@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共有フォルダー · JhyalOS ガイド</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
+<a href="./">はじめに</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">初期セットアップ</a>
+<a href="shares.html" aria-current="page">共有フォルダー</a>
+<a href="moving.html">引っ越し</a>
+<a href="apps.html">アプリ</a>
+<a href="safety.html">安全に使う</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<a href="pools.html">ドライブに合ったプール</a>
+<a href="updates.html">アップデート</a>
+<a href="recovery.html">問題が起きたとき</a>
+<a href="commands.html">コマンドライン</a>
+<div class="langs" aria-label="言語"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<a href="../de/shares.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/shares.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/shares.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/shares.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/shares.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/shares.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="shared-folders">共有フォルダー</h1>
+<h2 id="open-a-shared-folder">共有フォルダーを開く</h2>
+<p>NAS の名前とパスワードでサインインします。</p>
+<ul><li><b>Windows</b>: エクスプローラーのアドレスバーに <code>\\attic\Shared</code> と入力します。NAS の名前とフォルダーの名前はご自身のものに置き換えてください。</li><li><b>Mac</b>: Finder で「移動」から「サーバへ接続」を選び、<code>smb://attic.local/Shared</code> と入力します。</li><li><b>Linux</b>: ファイルマネージャーで <code>smb://attic.local/Shared</code> を開きます。</li><li><b>iPhone と iPad</b>: 「ファイル」アプリで三点アイコンをタップし、「サーバへ接続」を選びます。</li><li><b>Android</b>: ネットワークフォルダー (SMB) を開けるファイルマネージャーを使います。</li><li><b>どのブラウザーでも</b>: NAS のデスクトップにある「ファイル」アプリを使います。</li></ul>
+<p>両側に複数のネットワークポートがあるか、処理を複数のキューに分散できる高速なポートがあると、コピーが速くなります。Windows 10 と 11、最近の Mac は、そのとき複数の接続を同時に使います (SMB multichannel)。何もオンにする必要はありません。共有フォルダーが変わると、NAS は各ポートの速さを相手に伝えます。</p>
+<h2 id="share-with-your-family">家族と共有する</h2>
+<ol><li><b>ユーザー</b>で人を追加します。パスワードは本人があとで変更できます。</li><li><b>ストレージ</b>でフォルダーを作ります。</li><li><b>共有フォルダー</b>でそのフォルダーを共有し、誰が読めて誰が変更できるかを選びます。一覧にない人には、中身すら見えません。</li></ol>
+<p>同じ人たちが多くのフォルダーを使うなら、グループを使うと手間が省けます。</p>
+<h3 id="let-them-pick-their-own-password">パスワードを本人に決めてもらう</h3>
+<p>誰かのパスワードを考える代わりに、<b>ユーザー</b>で<b>招待</b>を選び、その人の名前を入力します。リンクが作られるので、メッセージやメールで送ってください。相手がリンクを開いてパスワードを決めると、Web でも共有フォルダーでも使えるアカウントができあがります。リンクは 1 回限り、最長 30 日間有効です。使われるまでは「ユーザー」に*招待中*と表示され、そこで取り消すこともできます。</p>
+<h2 id="back-up-a-mac-to-the-nas">Mac を NAS にバックアップする</h2>
+<p><b>共有フォルダー</b>で共有フォルダーを開き、<b>Mac から Time Machine でここにバックアップできるようにする</b>にチェックを入れます。Mac で「システム設定」の「一般」から「Time Machine」を開き、バックアップディスクを追加します。一覧にその共有フォルダーが表示されます。共有フォルダーを変更できる人としてサインインしてください。</p>
+<p>Time Machine は与えられた容量をすべて使い切るので、先に<b>ストレージ</b>でフォルダーにサイズの上限を設定しておきましょう。</p>
+<h2 id="a-network-drive-over-the-web">Web 経由のネットワークドライブ</h2>
+<p>スマートフォンや一部のコンピューターは、通常のファイル共有を使えません。そのような場合は、<b>設定</b>の<b>ファイルサービス</b>で<b>Web 経由のネットワークドライブ</b> (WebDAV) をオンにします。アドレスは <code>https://</code> と NAS の名前、続けて <code>/dav/</code> です（例: <code>https://attic.local/dav/</code>）。各自の名前とパスワードでサインインし、自分の共有フォルダーだけが表示されます。</p>
+<ul><li><b>Mac</b>: Finder で「移動」から「サーバへ接続」を選び、アドレスを入力します。</li><li><b>Windows</b>: エクスプローラーで「PC」を右クリックし、「ネットワークの場所を追加する」を選んで、アドレスを入力します。</li><li><b>スマートフォン</b>: 多くのファイルアプリで WebDAV のアドレスを開けます。</li></ul>
+<p>https でしか使えないため、デバイスが NAS を信頼している必要があります。コードを求めることができないので、2 段階認証でサインインする人は使えません。<a href="safety.html#use-it-away-from-home">外出先から使う</a>をご覧ください。</p>
+<p>SFTP、FTP、rsync は、まだ JhyalOS に含まれていません。</p>
+<h2 id="usb-drives">USB ドライブ</h2>
+<p><b>設定</b>の<b>外付けドライブ</b>に、接続中のドライブが一覧表示されます。<b>ファイルを取り込む</b>で、ドライブから NAS にコピーできます。ドライブを抜く前に<b>取り出す</b>を押し、一覧から消えるまで待ってください。</p>
+<h2 id="files-in-the-browser">ブラウザーでファイルを扱う</h2>
+<p><b>ファイル</b>アプリには、自分が一覧に入っているすべての共有フォルダーが表示されます。左側にフォルダーが並びます。フォルダーはリストかアイコンで表示でき、名前、日付、種類、サイズで並べ替えられます。クリックすると、一覧の横に詳細が表示されます。ダブルクリックで開きます。右クリックすると、できる操作がすべて表示されます。</p>
+<p>検索ボックスでは、共有フォルダー全体を名前で検索できます。2 文字以上入力してください。</p>
+<h3 id="deleted-by-mistake">間違えて削除したとき</h3>
+<p>「ファイル」で削除しても、すぐには消えません。ファイルは<b>最近削除した項目</b>（左下）に 30 日間移動します。共有フォルダーを変更できる人なら誰でも、そこから元に戻したり、完全に削除したりできます。30 日たつと自動的に消えます。それまでは容量を使い続けます。</p>
+<p>ネットワーク経由（Finder やエクスプローラー）で削除したものは「最近削除した項目」に入りません。それを取り戻すにはスナップショットを使います。</p>
+<h3 id="give-a-file-to-someone-without-an-account">アカウントのない人にファイルを渡す</h3>
+<p>ファイルを選んで<b>リンクで共有</b>を選びます。リンクの有効期間を 1〜90 日で決め、必要ならパスワードを付けます。リンクを知っている人は誰でもそのファイル 1 つをダウンロードできます。それ以外は何も見えません。左下の<b>共有リンク</b>には、作ったリンクとそれぞれの使用回数が表示されます。そこで停止すると、リンクはすぐに使えなくなります。共有フォルダーへのアクセス権を失った場合も、リンクは使えなくなります。</p>
+<p>家の外の人がリンクを開けるのは、NAS にインターネットからアクセスできる場合だけです。<a href="safety.html#use-it-away-from-home">外出先から使う</a>をご覧ください。</p>
+<h2 id="get-an-old-version-back">以前のバージョンを取り戻す</h2>
+<p>NAS は、フォルダーのスナップショットを毎時と毎日に作成できます。<b>ストレージ</b>でフォルダーの設定を開き、いくつ保持するかを決めます。</p>
+<p>ファイルやフォルダーを 1 つだけ取り戻すには、<b>ファイル</b>でそのフォルダーを開き、時計のボタンを押します。時点を選ぶと、その時点のフォルダーが表示されます。ここでは何も変更できません。必要なものを選び、<b>復元</b>を選びます。現在のものの隣に、名前に日付を付けてコピーされるので、何も上書きされません。</p>
+<p>フォルダー全体を以前の状態に戻すには、<b>ストレージ</b>で<b>スナップショット</b>を開き、1 つ選びます。そのスナップショットより新しいものはすべて破棄されるので、残したいものは先にコピーしてください。</p>
+<p>フレックスプールはスナップショットを保持しません。</p>
+<p class="note">スナップショットはファイルと同じドライブにあります。操作ミスには役立ちますが、火事には役立ちません。</p>
+<p class="next"><a href="moving.html">次へ: 引っ越し</a></p>
+</main>
+</body>
+</html>

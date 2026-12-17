@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>कमान्ड लाइन · JhyalOS गाइड</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
+<a href="./">यहाँबाट सुरु गर्नुहोस्</a>
+<a href="install.html">इन्स्टल गर्नुहोस्</a>
+<a href="setup.html">पहिलो पटकको सेटअप</a>
+<a href="shares.html">साझा फोल्डरहरू</a>
+<a href="moving.html">सरेर आउनुहोस्</a>
+<a href="apps.html">एपहरू</a>
+<a href="safety.html">सुरक्षित राख्नुहोस्</a>
+<a href="backup.html">अर्को ठाउँमा ब्याकअप</a>
+<a href="network.html">नेटवर्क र ठेगाना</a>
+<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
+<a href="pools.html">तपाईंका ड्राइभहरू सुहाउने पूलहरू</a>
+<a href="updates.html">अपडेटहरू</a>
+<a href="recovery.html">केही बिग्रिँदा</a>
+<a href="commands.html" aria-current="page">कमान्ड लाइन</a>
+<div class="langs" aria-label="भाषाहरू"><a href="../commands.html" lang="en" hreflang="en">English</a>
+<a href="../de/commands.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/commands.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/commands.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/commands.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/commands.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/commands.html" lang="ne" hreflang="ne" aria-current="true">नेपाली</a>
+<a href="../pt/commands.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/commands.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/commands.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="command-line">कमान्ड लाइन</h1>
+<p>वेब पेजले गर्ने सबै कुरा <code>jhyal</code> बाट पनि गर्न सकिन्छ, NAS मै वा अर्को कम्प्युटरबाट।</p>
+<pre><code>jhyal login NAME
+jhyal drives
+jhyal pools
+jhyal alerts
+jhyal updates
+jhyal network
+jhyal backup
+jhyal backup copies
+jhyal domain
+jhyal encryption
+jhyal restart
+jhyal -h</code></pre>
+<p>अर्को कम्प्युटरबाट, ठेगाना थप्नुहोस्: <code>jhyal -url http://attic.local login NAME</code>। यसले ठेगाना र साइन इन सम्झन्छ।</p>
+<p>अरू प्रोग्रामले पढ्न सक्ने जवाफ पाउन <code>-json</code> थप्नुहोस्।</p>
+<h2 id="where-things-are">कुन कुरा कहाँ छ</h2>
+<div class="scroll"><table><tr><th>ठाउँ</th><th>के</th></tr><tr><td><code>/mnt/pools</code></td><td>तपाईंका पूल र फाइलहरू</td></tr><tr><td><code>/var/lib/jhyal</code></td><td>प्रयोगकर्ता, साझा फोल्डर, एप र अरू सेटिङहरू</td></tr><tr><td><code>/etc/jhyal</code></td><td>प्रमाणपत्र, नामहरू, नेटवर्क, र इन्क्रिप्ट गरिएका फोल्डरहरूको ताल्चा कसरी खुल्छ</td></tr><tr><td>हरेक पूलमा <code>.jhyal</code></td><td>सेटिङहरूका ताल्चा लगाइएका प्रतिलिपिहरू</td></tr></table></div>
+<p>JhyalOS ले के गरिरहेको छ भनेर <code>journalctl -u jhyald -u jhyal-agent</code> बाट हेर्नुहोस्।</p>
+<h2 id="for-your-own-programs">तपाईंका आफ्नै प्रोग्रामहरूका लागि</h2>
+<p>वेब पेज र <code>jhyal</code> दुवैले <code>/api/v1</code> मा रहेको NAS को API प्रयोग गर्छन्, जसको वर्णन JhyalOS को source मा <code>api/openapi.yaml</code> मा छ। संस्करण 1 स्थिर गरिएको छ: पछिको रिलिजले यसमा थप्न सक्छ, तर संस्करण 1 का लागि लेखिएको प्रोग्रामले प्रयोग गर्ने कुनै कुरा हटाउँदैन, नाम बदल्दैन, वा नयाँ गरी अनिवार्य बनाउँदैन। थाहा नभएका फिल्डहरूलाई बेवास्ता गर्नुहोस्, र रोजाइका सूचीहरूमा नयाँ मानहरू आउन सक्छन् भनेर तयार रहनुहोस्। एउटा परीक्षणले हरेक रिलिजलाई <code>api/v1.yaml</code>, अर्थात् वाचा गरिएको API, सँग जाँच्छ।</p>
+
+</main>
+</body>
+</html>

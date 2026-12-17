@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>इन्क्रिप्ट गरिएका फोल्डरहरू · JhyalOS गाइड</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
+<a href="./">यहाँबाट सुरु गर्नुहोस्</a>
+<a href="install.html">इन्स्टल गर्नुहोस्</a>
+<a href="setup.html">पहिलो पटकको सेटअप</a>
+<a href="shares.html">साझा फोल्डरहरू</a>
+<a href="moving.html">सरेर आउनुहोस्</a>
+<a href="apps.html">एपहरू</a>
+<a href="safety.html">सुरक्षित राख्नुहोस्</a>
+<a href="backup.html">अर्को ठाउँमा ब्याकअप</a>
+<a href="network.html">नेटवर्क र ठेगाना</a>
+<a href="encryption.html" aria-current="page">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
+<a href="pools.html">तपाईंका ड्राइभहरू सुहाउने पूलहरू</a>
+<a href="updates.html">अपडेटहरू</a>
+<a href="recovery.html">केही बिग्रिँदा</a>
+<a href="commands.html">कमान्ड लाइन</a>
+<div class="langs" aria-label="भाषाहरू"><a href="../encryption.html" lang="en" hreflang="en">English</a>
+<a href="../de/encryption.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/encryption.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/encryption.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/encryption.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/encryption.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/encryption.html" lang="ne" hreflang="ne" aria-current="true">नेपाली</a>
+<a href="../pt/encryption.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/encryption.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="encrypted-folders">इन्क्रिप्ट गरिएका फोल्डरहरू</h1>
+<p>इन्क्रिप्ट गरिएको फोल्डर चोरिएको, बेचिएको वा मर्मतका लागि पठाइएको ड्राइभबाट पढ्न सकिँदैन। फोल्डर बनाउँदा, सेटअपमा वा <b>भण्डारण</b> मा, <b>यो फोल्डर इन्क्रिप्ट गर्नुहोस्</b> मा टिक लगाउनुहोस्। पहिले नै भएको फोल्डर पछि इन्क्रिप्ट गर्न सकिँदैन: नयाँ बनाउनुहोस् र फाइलहरू सार्नुहोस्।</p>
+<h2 id="how-it-unlocks">यसको ताल्चा कसरी खुल्छ</h2>
+<p>तपाईं सबै इन्क्रिप्ट गरिएका फोल्डरहरूका लागि एक पटक रोज्नुहुन्छ।</p>
+<div class="scroll"><table><tr><th>रोजाइ</th><th>पुनः सुरु गरेपछि</th><th>कसैले पूरै NAS लग्यो भने</th></tr><tr><td>आफैं ताल्चा खोल्ने</td><td>आफैं खुल्छ</td><td>उनीहरूले यसलाई सुरु गर्न सक्छन्, र फोल्डरहरू खुल्छन्। साइन इन गर्न भने उनीहरूलाई पासवर्ड चाहिन्छ।</td></tr><tr><td>मलाई सोध्नुहोस्</td><td>तपाईंले पासफ्रेज टाइप नगरेसम्म ताल्चा लागेरै रहन्छ</td><td>फाइलहरूमा ताल्चा लागेरै रहन्छ</td></tr><tr><td>USB स्टिकमा कुञ्जी</td><td>स्टिक जोडिएसम्म खुल्छ</td><td>स्टिक अर्कै ठाउँमा भए, फाइलहरूमा ताल्चा लागेरै रहन्छ</td></tr></table></div>
+<p><b>आफैं ताल्चा खोल्ने</b> ले कुञ्जी कम्प्युटरको सुरक्षा चिप (TPM) मा राख्छ, चिप छ भने। त्यसपछि कुञ्जी सिस्टम ड्राइभबाट पढ्न सकिँदैन। चिप नभए कुञ्जी सिस्टम ड्राइभमा एउटा फाइल हुन्छ, र त्यो ड्राइभ भएको जो कोहीले यसलाई प्रयोग गर्न सक्छ।</p>
+<p>फोल्डरहरूमा ताल्चा लागेको बेला, तिनका साझा फोल्डरहरू देखिँदैनन् र तिनलाई प्रयोग गर्ने एपहरू पर्खन्छन्। ताल्चा खोलेपछि ती फेरि सुरु हुन्छन्।</p>
+<h2 id="the-recovery-key-for-folders">फोल्डरहरूको रिकभरी कुञ्जी</h2>
+<p>पहिलो पटक तपाईंले एउटा रिकभरी कुञ्जी पाउनुहुन्छ। यो <a href="setup.html#the-recovery-key">सेटिङहरूको रिकभरी कुञ्जी</a> भन्दा फरक हो, र सिस्टम ड्राइभ बिग्रियो भने तपाईंलाई दुवै चाहिन्छ। यसलाई प्रिन्ट गर्नुहोस् वा पासवर्ड म्यानेजरमा राख्नुहोस्।</p>
+<p class="note">पासफ्रेज, स्टिक, चिप वा यो कुञ्जीबिना कसैले पनि फोल्डरहरू खोल्न सक्दैन। यसको कुनै उपाय छैन। NAS ले रिकभरी कुञ्जी राख्दैन, तर फोल्डरहरू खुला हुँदा <b>भण्डारण</b> ले नयाँ कुञ्जी बनाउन सक्छ।</p>
+<h2 id="what-it-does-not-do">यसले के गर्दैन</h2>
+<ul><li>फोल्डर खुला हुँदा यसले सघाउँदैन। साझा फोल्डरमा साइन इन गर्न सक्ने जो कोहीले यसलाई पढ्न सक्छ।</li><li>ड्राइभहरू भएको व्यक्तिबाट पूलका फोल्डरका नाम, साइज र फाइलहरूको सङ्ख्या लुकाइँदैन।</li><li>एपहरूले आफ्नै लागि राख्ने कुराहरू, जस्तै फोटो एपको डाटाबेस र पूर्वावलोकनहरू, इन्क्रिप्ट हुँदैनन्। तपाईंले तिनलाई दिएका फोल्डरहरू मात्र इन्क्रिप्ट हुन्छन्।</li></ul>
+<p class="next"><a href="pools.html">अर्को: तपाईंका ड्राइभहरू सुहाउने पूलहरू</a></p>
+</main>
+</body>
+</html>

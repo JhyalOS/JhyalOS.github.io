@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossiers partagés · Guide de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>Guide de JhyalOS</b>
+<a href="./">Pour commencer</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="shares.html" aria-current="page">Dossiers partagés</a>
+<a href="moving.html">Emménager</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Sécurité</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="updates.html">Mises à jour</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="commands.html">Ligne de commande</a>
+<div class="langs" aria-label="Langues"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<a href="../de/shares.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/shares.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/shares.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/shares.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/shares.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/shares.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="shared-folders">Dossiers partagés</h1>
+<h2 id="open-a-shared-folder">Ouvrir un dossier partagé</h2>
+<p>Connectez-vous avec votre nom et votre mot de passe du NAS.</p>
+<ul><li><b>Windows</b> : tapez <code>\\attic\Shared</code> dans la barre d’adresse de l’Explorateur de fichiers. Utilisez le nom de votre NAS et le nom de votre dossier.</li><li><b>Mac</b> : dans le Finder, choisissez Aller, puis Se connecter au serveur, et tapez <code>smb://attic.local/Shared</code>.</li><li><b>Linux</b> : ouvrez <code>smb://attic.local/Shared</code> dans le gestionnaire de fichiers.</li><li><b>iPhone et iPad</b> : dans l’app Fichiers, touchez les trois points, puis Se connecter au serveur.</li><li><b>Android</b> : utilisez un gestionnaire de fichiers qui sait ouvrir les dossiers réseau (SMB).</li><li><b>N’importe quel navigateur</b> : l’app Fichiers, sur le bureau du NAS lui-même.</li></ul>
+<p>Les copies sont plus rapides quand les deux côtés ont plus d’un port réseau, ou un port rapide capable de répartir le travail sur plusieurs files : Windows 10 et 11, ainsi que les Mac récents, utilisent alors plusieurs connexions à la fois (SMB multichannel). Il n’y a rien à activer. Le NAS leur indique la vitesse de chacun de ses ports quand ses partages changent.</p>
+<h2 id="share-with-your-family">Partager avec votre famille</h2>
+<ol><li>Dans <b>Utilisateurs</b>, ajoutez une personne. Elle pourra changer son mot de passe plus tard.</li><li>Dans <b>Stockage</b>, créez un dossier.</li><li>Dans <b>Partages</b>, partagez le dossier et choisissez qui peut le lire et qui peut le modifier. Une personne qui n’est pas dans la liste ne voit même pas ce qu’il contient.</li></ol>
+<p>Les groupes font gagner du temps quand les mêmes personnes utilisent de nombreux dossiers.</p>
+<h3 id="let-them-pick-their-own-password">Laisser chacun choisir son mot de passe</h3>
+<p>Au lieu d’inventer un mot de passe pour quelqu’un, choisissez <b>Inviter</b> dans <b>Utilisateurs</b> et tapez son nom. Vous obtenez un lien à lui envoyer par message ou par e-mail. La personne l’ouvre, choisit un mot de passe, et son compte est prêt, pour le web comme pour les partages. Le lien fonctionne une seule fois, pendant 30 jours au maximum. Tant qu’il n’a pas servi, il apparaît dans Utilisateurs comme *Invité*, où vous pouvez l’annuler.</p>
+<h2 id="back-up-a-mac-to-the-nas">Sauvegarder un Mac sur le NAS</h2>
+<p>Ouvrez le partage dans <b>Partages</b> et cochez <b>Les Mac peuvent se sauvegarder ici avec Time Machine</b>. Sur le Mac, ouvrez Réglages Système, puis Général, puis Time Machine, et ajoutez un disque de sauvegarde : le partage figure dans la liste. Connectez-vous avec le compte d’une personne qui peut modifier le partage.</p>
+<p>Time Machine remplit toute la place qu’on lui donne : fixez donc d’abord une taille maximale pour le dossier dans <b>Stockage</b>.</p>
+<h2 id="a-network-drive-over-the-web">Un lecteur réseau via le web</h2>
+<p>Les téléphones et certains ordinateurs ne savent pas utiliser le partage de fichiers ordinaire. Pour eux, activez <b>Lecteur réseau via le web</b> (WebDAV) dans <b>Paramètres</b>, <b>Services de fichiers</b>. L’adresse est <code>https://</code> suivi du nom de votre NAS, puis <code>/dav/</code>, par exemple <code>https://attic.local/dav/</code>. Chacun se connecte avec son propre nom et son mot de passe, et ne voit que ses partages.</p>
+<ul><li><b>Mac</b> : dans le Finder, choisissez Aller, puis Se connecter au serveur, et tapez l’adresse.</li><li><b>Windows</b> : dans l’Explorateur de fichiers, faites un clic droit sur Ce PC, choisissez Ajouter un emplacement réseau, et tapez l’adresse.</li><li><b>Téléphones</b> : beaucoup d’apps de fichiers savent ouvrir une adresse WebDAV.</li></ul>
+<p>Cela ne fonctionne qu’en https : l’appareil doit donc faire confiance au NAS. Il ne peut pas demander de code, il ne laisse donc pas entrer les personnes qui se connectent en deux étapes. Voir <a href="safety.html#use-it-away-from-home">Y accéder hors de chez vous</a>.</p>
+<p>La copie sécurisée (SFTP), FTP et rsync ne font pas encore partie de JhyalOS.</p>
+<h2 id="usb-drives">Disques USB</h2>
+<p><b>Paramètres</b>, <b>Disques externes</b> liste ce qui est branché. <b>Importer des fichiers</b> copie le contenu d’un disque sur le NAS. Avant de débrancher un disque, appuyez sur <b>Éjecter</b> et attendez qu’il disparaisse de la liste.</p>
+<h2 id="files-in-the-browser">Les fichiers dans le navigateur</h2>
+<p>L’app <b>Fichiers</b> affiche chaque partage dont vous êtes sur la liste. Les dossiers sont à gauche. Vous pouvez afficher un dossier en liste ou en icônes, et trier par nom, date, type ou taille. Cliquez sur un élément pour voir ses détails à côté de la liste. Double-cliquez pour l’ouvrir. Faites un clic droit pour tout ce que vous pouvez en faire.</p>
+<p>Le champ de recherche parcourt tout le partage par nom. Tapez au moins deux lettres.</p>
+<h3 id="deleted-by-mistake">Supprimé par erreur</h3>
+<p>Supprimer dans Fichiers ne supprime pas tout de suite. Le fichier va dans <b>Supprimés récemment</b> (en bas à gauche) pendant 30 jours. Toute personne qui peut modifier le partage peut l’y restaurer, ou le supprimer définitivement. Au bout de 30 jours, il disparaît de lui-même. D’ici là, il occupe toujours de la place.</p>
+<p>Une suppression par le réseau (depuis le Finder ou l’Explorateur de fichiers) ne passe pas par Supprimés récemment. Ce sont les instantanés qui permettent de récupérer ces fichiers-là.</p>
+<h3 id="give-a-file-to-someone-without-an-account">Donner un fichier à quelqu’un qui n’a pas de compte</h3>
+<p>Sélectionnez un fichier et choisissez <b>Lien de partage</b>. Indiquez combien de temps le lien doit fonctionner, de 1 à 90 jours, et ajoutez un mot de passe si vous le souhaitez. Toute personne qui a le lien peut télécharger ce fichier, et lui seul. Elle ne voit rien d’autre. <b>Liens partagés</b>, en bas à gauche, liste vos liens et combien de fois chacun a servi. Désactivez-en un à cet endroit et il cesse aussitôt de fonctionner. Un lien cesse aussi de fonctionner si vous perdez l’accès au partage.</p>
+<p>Les personnes hors de chez vous ne peuvent ouvrir un lien que si le NAS est accessible depuis Internet. Voir <a href="safety.html#use-it-away-from-home">Y accéder hors de chez vous</a>.</p>
+<h2 id="get-an-old-version-back">Récupérer une ancienne version</h2>
+<p>Le NAS peut prendre des instantanés d’un dossier toutes les heures et tous les jours. Dans <b>Stockage</b>, ouvrez les paramètres du dossier pour indiquer combien en garder.</p>
+<p>Pour récupérer un seul fichier ou dossier, ouvrez son dossier dans <b>Fichiers</b> et appuyez sur le bouton en forme d’horloge. Choisissez un moment. Vous voyez maintenant le dossier tel qu’il était alors. Rien ne peut y être modifié. Sélectionnez ce que vous voulez et choisissez <b>Restaurer</b>. L’élément est copié à côté de ce qui existe maintenant, avec la date dans son nom : rien n’est écrasé.</p>
+<p>Pour remettre tout un dossier dans son état d’avant, ouvrez <b>Instantanés</b> dans <b>Stockage</b> et choisissez-en un. Tout ce qui est plus récent que l’instantané est supprimé : copiez donc d’abord ce que vous voulez garder.</p>
+<p>Les pools flexibles ne gardent pas d’instantanés.</p>
+<p class="note">Les instantanés sont sur les mêmes disques que les fichiers. Ils aident après une erreur, pas après un incendie.</p>
+<p class="next"><a href="moving.html">Suivant : Emménager</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sécurité · Guide de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>Guide de JhyalOS</b>
+<a href="./">Pour commencer</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="shares.html">Dossiers partagés</a>
+<a href="moving.html">Emménager</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html" aria-current="page">Sécurité</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="updates.html">Mises à jour</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="commands.html">Ligne de commande</a>
+<div class="langs" aria-label="Langues"><a href="../safety.html" lang="en" hreflang="en">English</a>
+<a href="../de/safety.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/safety.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/safety.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/safety.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/safety.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/safety.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/safety.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/safety.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="keep-it-safe">Sécurité</h1>
+<h2 id="trust-the-nas-s-certificate">Faire confiance au certificat du NAS</h2>
+<p>Votre navigateur indique « non sécurisé » parce qu’il ne connaît pas encore votre NAS. Dans <b>Paramètres</b>, puis <b>Sécurité</b>, appuyez sur <b>Se connecter de façon sécurisée</b>. Les étapes s’affichent pour votre téléphone ou votre ordinateur. Ensuite, vous utilisez <code>https://attic.local</code>, et personne sur le réseau ne peut lire ce qui passe.</p>
+<p>Quand tous vos appareils utilisent https, vous pouvez y désactiver http.</p>
+<h2 id="two-step-sign-in">Connexion en deux étapes</h2>
+<p>Appuyez sur votre lettre en haut à droite, puis sur <b>Connexion en deux étapes</b>. À partir de là, il vous faut un code de votre téléphone en plus de votre mot de passe. Gardez les codes de récupération sur papier.</p>
+<h2 id="passkeys">Clés d’accès</h2>
+<p>Une clé d’accès vous connecte avec votre empreinte digitale, votre visage ou le code PIN de votre téléphone ou de votre ordinateur, à la place du mot de passe. Appuyez sur votre lettre en haut à droite, puis sur <b>Clés d’accès</b>, et sur <b>Ajouter une clé d’accès</b>. Il faut l’adresse sécurisée : faites d’abord confiance au certificat, comme ci-dessus. Ajoutez-en une pour chaque appareil ; la page de connexion propose alors <b>Se connecter avec une clé d’accès</b>.</p>
+<p>Une clé d’accès compte pour les deux étapes d’une connexion en deux étapes. Si un appareil est perdu, supprimez sa clé d’accès au même endroit. Un administrateur peut supprimer toutes les clés d’accès d’une personne dans <b>Utilisateurs</b>.</p>
+<h2 id="wrong-passwords">Mots de passe erronés</h2>
+<p>Après plusieurs mots de passe erronés, l’adresse d’où ils viennent est bloquée pendant un moment, pour la page web comme pour les dossiers partagés. Si vous vous êtes bloqué vous-même, utilisez un autre appareil pour la débloquer dans <b>Paramètres</b>, ou le <a href="recovery.html#the-recovery-menu">menu de récupération</a>.</p>
+<h2 id="use-it-away-from-home">Y accéder hors de chez vous</h2>
+<p>N’ouvrez pas de ports sur votre routeur pour le NAS. Utilisez <b>Paramètres</b>, puis <b>Accès à distance</b> :</p>
+<ol><li>Activez-le. Le NAS télécharge Tailscale.</li><li>Appuyez sur <b>Se connecter à Tailscale</b> et reliez le NAS à votre compte.</li><li>Installez l’app Tailscale sur votre téléphone ou votre ordinateur portable et connectez-vous au même compte.</li></ol>
+<p>Vous accédez alors au NAS de n’importe où, à l’adresse affichée à cet endroit. Tailscale est une société distincte. Elle voit lesquels de vos appareils se connectent, pas ce qu’ils envoient.</p>
+<h2 id="a-power-cut">Une coupure de courant</h2>
+<p>Avec un onduleur (UPS), c’est-à-dire une batterie entre la prise murale et le NAS, le NAS s’éteint proprement avant que la batterie soit vide : rien ne reste à moitié écrit. Branchez le câble USB de l’onduleur sur le NAS, ouvrez <b>Paramètres</b>, <b>Ce NAS</b>, et sous <b>Coupures de courant</b> appuyez sur <b>Configurer un onduleur</b>. Le NAS le cherche, puis affiche le niveau de la batterie. Choisissez quand s’éteindre : après quelques minutes sans courant, ou quand la batterie est presque vide.</p>
+<p>Si l’onduleur est branché sur un autre NAS ou ordinateur qui le partage sur le réseau (NUT), choisissez <b>Sur un autre NAS ou ordinateur</b> et tapez son adresse ainsi que le nom et le mot de passe qu’il demande. Sur un Synology, le nom est <code>monuser</code>.</p>
+<p>Pour que le NAS redémarre de lui-même au retour du courant, activez « restore after power loss » (redémarrage après coupure) dans son BIOS.</p>
+<h2 id="more">Pour aller plus loin</h2>
+<ul><li><a href="backup.html">Une sauvegarde dans un autre lieu</a></li><li><a href="network.html">Une adresse fixe, des ports regroupés et une adresse web à vous</a></li><li><a href="encryption.html">Dossiers chiffrés</a></li></ul>
+<p class="next"><a href="backup.html">Suivant : Sauvegarde externe</a></p>
+</main>
+</body>
+</html>

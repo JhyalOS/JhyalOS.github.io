@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quando algo quebra · Guia do JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guia"><b>Guia do JhyalOS</b>
+<a href="./">Comece aqui</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Configuração inicial</a>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="moving.html">Mudança</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<a href="pools.html">Pools que combinam com as suas unidades</a>
+<a href="updates.html">Atualizações</a>
+<a href="recovery.html" aria-current="page">Quando algo quebra</a>
+<a href="commands.html">Linha de comando</a>
+<div class="langs" aria-label="Idiomas"><a href="../recovery.html" lang="en" hreflang="en">English</a>
+<a href="../de/recovery.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/recovery.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/recovery.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/recovery.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/recovery.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/recovery.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/recovery.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/recovery.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/recovery.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="when-something-breaks">Quando algo quebra</h1>
+<h2 id="a-drive-failed">Uma unidade falhou</h2>
+<p>O NAS diz qual foi, com o número de série. Seus arquivos continuam funcionando enquanto o pool disser &quot;Precisa de atenção&quot;.</p>
+<ol><li>Desligue o NAS, retire essa unidade e coloque uma nova de pelo menos o mesmo tamanho.</li><li>Em <b>Armazenamento</b>, abra o pool e pressione <b>Substituir</b> ao lado da unidade que falta.</li><li>Espere até terminar. Isso pode levar horas, e o NAS funciona enquanto isso.</li></ol>
+<h2 id="the-system-drive-died-or-you-have-a-new-computer">A unidade do sistema morreu, ou você tem um computador novo</h2>
+<p>Seus arquivos e configurações estão no pool.</p>
+<ol><li>Instale o JhyalOS em uma nova unidade do sistema e conecte <b>todas</b> as unidades do NAS antigo.</li><li>Abra-o no navegador e escolha <b>Recuperar um NAS a partir das unidades dele</b>.</li><li>Digite sua chave de recuperação.</li></ol>
+<p>Pessoas, senhas, compartilhamentos, grupos, apps e o nome e o certificado do NAS voltam. As configurações de rede não voltam, já que o novo computador pode estar em outra rede.</p>
+<p>As pastas criptografadas ficam bloqueadas até você desbloqueá-las uma vez em <b>Armazenamento</b> com <a href="encryption.html#the-recovery-key-for-folders">a chave de recuperação delas</a>. Um endereço web próprio também volta, com o novo endereço da sua casa.</p>
+<p class="note">Se você não tiver a chave de recuperação, configure o NAS como novo. O pool dele é oferecido durante a configuração, com todos os arquivos. Depois você cria de novo as pessoas e os compartilhamentos.</p>
+<h2 id="the-nas-and-all-its-drives-are-gone">O NAS e todas as unidades dele se foram</h2>
+<p>Se você tinha um <a href="backup.html#bring-back-a-whole-nas">backup externo</a>, tudo o que está nele pode voltar para um NAS novo.</p>
+<h2 id="the-recovery-menu">O menu de recuperação</h2>
+<p>Com a imagem de disco, uma tela conectada ao NAS mostra um menu. Em um sistema que você mesmo instalou, entre e execute <code>sudo jhyal console</code>. Ele pode:</p>
+<ul><li>dar uma nova senha ao proprietário e desativar a verificação em duas etapas dele,</li><li>voltar a rede para automática,</li><li>liberar de novo endereços bloqueados,</li><li>salvar um arquivo de suporte em um pen drive,</li><li>desfazer a última atualização,</li><li>redefinir as configurações ou apagar tudo (veja <a href="updates.html#reset-settings-keep-files">Redefinir e apagar</a>),</li><li>reiniciar ou desligar.</li></ul>
+<p>Qualquer pessoa que consiga tocar no NAS também pode fazer isso. Deixe-o em um lugar de confiança.</p>
+<h2 id="ask-for-help">Pedir ajuda</h2>
+<p>Em <b>Configurações</b>, depois <b>Este NAS</b>, crie um arquivo de suporte. Nomes, endereços, senhas e nomes de arquivos são substituídos antes de você vê-lo. Leia-o e depois anexe-o à sua pergunta.</p>
+<p class="next"><a href="commands.html">Próximo: Linha de comando</a></p>
+</main>
+</body>
+</html>

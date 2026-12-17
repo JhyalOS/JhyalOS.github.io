@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>はじめに · JhyalOS ガイド</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
+<a href="./" aria-current="page">はじめに</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">初期セットアップ</a>
+<a href="shares.html">共有フォルダー</a>
+<a href="moving.html">引っ越し</a>
+<a href="apps.html">アプリ</a>
+<a href="safety.html">安全に使う</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<a href="pools.html">ドライブに合ったプール</a>
+<a href="updates.html">アップデート</a>
+<a href="recovery.html">問題が起きたとき</a>
+<a href="commands.html">コマンドライン</a>
+<div class="langs" aria-label="言語"><a href=".././" lang="en" hreflang="en">English</a>
+<a href="../de/./" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/./" lang="es" hreflang="es">Español</a>
+<a href="../fr/./" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/./" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/./" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/./" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/./" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/./" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/./" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="start-here">はじめに</h1>
+<p>JhyalOS は、PC や Raspberry Pi を NAS に変えます。NAS とは、家族のファイルを保管し、家にあるすべてのデバイスと共有し、写真や映画などのアプリを動かす小さなコンピューターです。管理はブラウザーから、わかりやすい言葉で行えます。</p>
+<h2 id="what-you-need">必要なもの</h2>
+<ul><li>64 ビットの PC、または Raspberry Pi 4 か 5 で、メモリが 2 GB 以上あるもの。アプリを使うなら 4 GB 以上がおすすめです。</li><li>システム用の小さなドライブ。SSD が最適です。SD カードや USB メモリでも動きますが、消耗していきます。</li><li>ファイル用のドライブを 1 台以上。同じ容量のドライブ 2 台から始めるのがおすすめです。そうすれば 1 台が故障しても何も失いません。<a href="pools.html">容量の異なるドライブ</a>も使えます。</li><li>ルーターにつなぐネットワークケーブル。</li></ul>
+<p class="note">JhyalOS はまだ新しく、保証はありません。失いたくないものは、必ず別の場所にもコピーを置いてください。NAS が守ってくれるのはドライブの故障からであり、火事や盗難、自分の操作ミスからではありません。</p>
+<h2 id="the-first-hour">最初の 1 時間</h2>
+<ol><li><a href="install.html">インストール</a>して、表示されたアドレスをブラウザーで開きます。</li><li><a href="setup.html">セットアップの質問に答えます</a>。復旧キーが表示されたら書き留めてください。</li><li>コンピューターで<a href="shares.html">共有フォルダーを開き</a>、何かコピーしてみます。</li><li>写真用の Immich などの<a href="apps.html">アプリを追加します</a>。</li><li><a href="safety.html">安全に使えるようにします</a>。NAS の証明書を信頼し、2 段階認証をオンにします。</li></ol>
+<h2 id="around-the-desktop">デスクトップの使い方</h2>
+<p>NAS はデスクトップとして開きます。左側にアプリ、右側にウィジェットが並びます。</p>
+<ul><li><b>検索</b>。Ctrl+K（Mac では Cmd+K）を押すか、上部バーの虫めがねをクリックします。アプリ、設定、再起動などの操作、ストアのアプリが見つかります。</li><li><b>ウインドウ</b>。タイトルバーをドラッグしてウインドウを動かします。左右の端に置くと画面の半分、隅に置くと 4 分の 1、上部バーに置くと画面いっぱいに広がります。端を引っ張るとサイズを変えられます。タイトルバーを右クリックしても同じ操作を選べます。</li><li><b>デスクトップを右クリック</b>すると、ウインドウを並べたり重ねたり、デスクトップを表示したり、壁紙を変えたり、ウィジェットを編集したり、画面をロックしたりできます。アイコンを右クリックすると非表示にできます。</li><li><b>ウィジェット</b>。プロセッサーとメモリ、ネットワーク、温度、バックアップ、UPS、アプリなど、表示するウィジェットを「ウィジェットを編集」で選びます。ドラッグして好きな順に並べられます。「はじめに」には、まだ設定が残っている項目が表示され、すべて終わると消えます。</li><li><b>お知らせ</b>。対応が必要なことがあったときや、始めた作業が終わったときには、右上にお知らせが表示されます。ベルには、対応が必要なものすべてと、それがいつからなのかが表示されます。</li><li><b>外観</b>は、イニシャルの下のメニューにあり、色と壁紙を変えられます。これは使っているブラウザーに保存されるので、コンピューターごとに別の設定にできます。</li><li><b>画面をロック</b>は同じメニューにあります。席を離れるときに使ってください。ロックするとそのブラウザーはサインアウトされ、再び開くにはパスワードかパスキーが必要です。ウインドウは元の場所に戻ります。「外観」で、何も操作しない時間が数分続いたら自動でロックするように設定できます。</li></ul>
+<p class="next"><a href="install.html">次へ: インストール</a></p>
+</main>
+</body>
+</html>

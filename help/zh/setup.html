@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>首次设置 · JhyalOS 指南</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="指南"><b>JhyalOS 指南</b>
+<a href="./">从这里开始</a>
+<a href="install.html">安装</a>
+<a href="setup.html" aria-current="page">首次设置</a>
+<a href="shares.html">共享文件夹</a>
+<a href="moving.html">搬家</a>
+<a href="apps.html">应用</a>
+<a href="safety.html">保护好它</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<a href="encryption.html">加密文件夹</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="updates.html">更新</a>
+<a href="recovery.html">出问题时</a>
+<a href="commands.html">命令行</a>
+<div class="langs" aria-label="语言"><a href="../setup.html" lang="en" hreflang="en">English</a>
+<a href="../de/setup.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/setup.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/setup.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/setup.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/setup.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/setup.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/setup.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/setup.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/setup.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
+<main>
+<h1 id="first-time-setup">首次设置</h1>
+<p>打开安装程序显示的地址，例如 <code>http://192.168.1.20</code>。只有账户是必须设置的。其他都可以跳过，稍后再设置。</p>
+<p class="note">安装后请尽快完成这一步。在有所有者之前，你网络中的任何人都可以成为所有者。</p>
+<h2 id="language">语言</h2>
+<p>JhyalOS 支持英语、尼泊尔语 (नेपाली)、印地语 (हिन्दी)、中文 (简体中文)、西班牙语、法语、德语、葡萄牙语、日语和俄语。如果它认识你浏览器的语言，就会以该语言启动。要更改语言，请打开“设置”，然后打开“日期与时间”，在<b>语言</b>下查看。选择尼泊尔语时，还可以用尼泊尔数字显示数字。每个浏览器会保存各自的选择。</p>
+<h2 id="the-owner-account">所有者账户</h2>
+<p>所有者管理一切。请选择一个名称和一个至少 10 个字符的密码。访问共享文件夹时也使用同样的名称和密码。</p>
+<h2 id="the-recovery-key">恢复密钥</h2>
+<p>NAS 会在你的硬盘上保存其设置的副本，并用这个密钥加密。如果系统盘损坏，只要有这些硬盘和密钥，就能<a href="recovery.html">找回同一台 NAS</a>。请把它打印出来，或保存在密码管理器中。不要只把它保存在 NAS 上。</p>
+<p>没有密钥，任何人都无法打开这些副本，也没有人能重新生成这个密钥。你的文件不受它加密：没有密钥，你会失去设置，但不会失去文件。</p>
+<h2 id="a-name">名称</h2>
+<p>如果名称是 <code>attic</code>，你就可以在 <code>http://attic.local</code> 找到这台 NAS。如果你的电脑无法识别这类名称，请使用数字地址。更改名称后，页面可能会有一两秒没有响应。</p>
+<h2 id="your-drives">你的硬盘</h2>
+<p>存储池会把多块硬盘合并成一个存放文件的地方。</p>
+<div class="scroll"><table><tr><th>选项</th><th>硬盘</th><th>可以损坏几块</th><th>可用容量</th></tr><tr><td>镜像</td><td>2 块或更多</td><td>除一块以外的所有硬盘</td><td>一块硬盘的容量</td></tr><tr><td>单盘保护</td><td>3 块或更多</td><td>一块</td><td>所有硬盘减去一块</td></tr><tr><td>双盘保护</td><td>4 块或更多</td><td>两块</td><td>所有硬盘减去两块</td></tr><tr><td>弹性存储池</td><td>2 块或更多，容量不限</td><td>一块或两块</td><td>所有硬盘减去最大的一块或两块。<a href="pools.html#what-a-flex-pool-gives-up">它会放弃一些功能</a>。</td></tr><tr><td>无保护</td><td>1 块</td><td>不能损坏</td><td>这块硬盘的容量</td></tr></table></div>
+<p>创建存储池会抹掉你勾选的硬盘。已存有内容的硬盘永远不会被当作空硬盘提供。</p>
+<h2 id="alerts">提醒</h2>
+<p>硬盘在损坏之前通常会有一些征兆。让 NAS 把提醒发送到你的手机（通过 ntfy）、电子邮箱，或者通过 webhook 发送到聊天工具。它会立即发送一条测试消息。</p>
+<p class="next"><a href="shares.html">下一页： 共享文件夹</a></p>
+</main>
+</body>
+</html>

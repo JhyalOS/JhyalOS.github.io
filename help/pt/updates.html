@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atualizações · Guia do JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guia"><b>Guia do JhyalOS</b>
+<a href="./">Comece aqui</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Configuração inicial</a>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="moving.html">Mudança</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<a href="pools.html">Pools que combinam com as suas unidades</a>
+<a href="updates.html" aria-current="page">Atualizações</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="commands.html">Linha de comando</a>
+<div class="langs" aria-label="Idiomas"><a href="../updates.html" lang="en" hreflang="en">English</a>
+<a href="../de/updates.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/updates.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/updates.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/updates.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/updates.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/updates.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/updates.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/updates.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/updates.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="updates">Atualizações</h1>
+<p>Tudo aqui fica em <b>Configurações</b>, depois <b>Atualizações e redefinição</b>.</p>
+<h2 id="installing-a-new-version">Instalar uma nova versão</h2>
+<ol><li>Pressione <b>Instalar</b> ao lado de uma nova versão. Ou baixe um arquivo de atualização (ele termina em <code>.jhyalos</code>) e pressione <b>Instalar de um arquivo</b>. Um arquivo em um pen drive conectado ao NAS aparece sozinho.</li><li>O NAS continua funcionando enquanto instala.</li><li>Pressione <b>Reiniciar agora</b> quando for conveniente. Os compartilhamentos e os apps ficam indisponíveis por cerca de um minuto.</li></ol>
+<p>Só são aceitos arquivos assinados pelo JhyalOS, venham de onde vierem.</p>
+<h2 id="when-an-update-does-not-work">Quando uma atualização não funciona</h2>
+<p>A nova versão é colocada ao lado da que você tem, nunca por cima dela. Depois de reiniciar, o NAS verifica a si mesmo: o auxiliar de armazenamento, a página web e os seus pools precisam funcionar. Se não funcionarem, ou se ele nem iniciar, ele tenta três vezes e então <b>volta para a versão anterior</b>. Isso pode levar um quarto de hora. Um Raspberry Pi tenta uma vez. Você recebe um alerta que diz o que deu errado.</p>
+<p>Seus arquivos não são tocados por uma atualização.</p>
+<h2 id="going-back-yourself">Voltar por conta própria</h2>
+<p>Pressione <b>Voltar para</b> a versão anterior. O NAS reinicia com ela. Se a página web não abrir, use <b>Desfazer a última atualização</b> no <a href="recovery.html#the-recovery-menu">menu de recuperação</a>.</p>
+<p>As configurações ficam como estão. Só se a versão mais antiga não conseguir lê-las é que ela usa as de antes da atualização, e avisa.</p>
+<p class="note">Você pode voltar uma versão, até instalar a próxima.</p>
+<h2 id="security-updates">Atualizações de segurança</h2>
+<p>Elas são instaladas automaticamente entre 3 e 5 da madrugada. Você pode desativar isso. Todas as outras atualizações esperam por você.</p>
+<h2 id="if-you-used-the-install-script">Se você usou o script de instalação</h2>
+<p>Nesse caso, o JhyalOS roda em um sistema seu, e não há uma segunda versão para a qual voltar. Para atualizar, execute o instalador da versão mais nova.</p>
+<h2 id="date-time-and-the-power-schedule">Data, hora e a programação de energia</h2>
+<p><b>Configurações</b>, <b>Data e hora</b> mostra o relógio do NAS. Escolha ali o seu fuso horário, para que agendamentos, snapshots e logs usem o seu horário. O NAS acerta o relógio pela internet; desative isso só se ele nunca tiver acesso à internet, e então ajuste a hora manualmente.</p>
+<p>Logo abaixo, a <b>Programação de energia</b> pode desligar ou reiniciar o NAS em horários definidos, como desligar às 23:00 nos dias úteis. Depois de desligado, ele fica desligado até alguém apertar o botão de energia, a menos que as configurações do próprio computador o liguem em um horário.</p>
+<p><b>Relógio</b> escolhe entre o formato de 12 ou de 24 horas para este navegador.</p>
+<h2 id="reset-settings-keep-files">Redefinir configurações, manter arquivos</h2>
+<p>Em <b>Configurações</b>, <b>Atualizações e redefinição</b>, <b>Redefinir configurações</b> volta a rede, o acesso remoto, os alertas, a programação de energia, o WebDAV, as configurações de atualização, o nobreak e a segurança para como estavam depois da configuração inicial. Serve para quando algo foi alterado e nada funciona como deveria.</p>
+<p>O que fica: arquivos, pastas, snapshots, pools, pessoas e suas senhas, grupos, compartilhamentos, apps, o backup externo, a chave de recuperação, o nome do NAS e o fuso horário dele.</p>
+<p>Todas as outras pessoas são desconectadas. Se a rede mudou, o endereço do NAS também pode mudar; a página faz uma contagem regressiva de um minuto, como em qualquer mudança de rede, e você pressiona <b>Funciona, manter</b> se ele ainda responder. Se não responder, a rede antiga volta sozinha. Abra <code>name.local</code> (o nome do NAS) para encontrá-lo de novo.</p>
+<p>As configurações antigas ficam salvas. Por 7 dias, <b>Restaurar as configurações antigas</b> as traz de volta. O acesso remoto é reativado, se estava ativado.</p>
+<h2 id="erase-everything">Apagar tudo</h2>
+<p><b>Apagar tudo</b> serve para vender o NAS, doá-lo ou recomeçar do zero. Ele exclui todos os arquivos, snapshots, pessoas, compartilhamentos e apps, e tudo o que o JhyalOS guarda, e então começa na configuração inicial. O próprio JhyalOS continua instalado.</p>
+<p>Ele não mexe em unidades que nunca estiveram em um pool, em unidades USB nem no seu backup externo. Para recuperar um backup externo em um NAS novo, você precisa da chave de recuperação, então confira se você a tem.</p>
+<p>Você escolhe como:</p>
+<ul><li><b>Rápido</b> leva alguns minutos. Nada pode ser aberto ou visto depois por meios normais. É suficiente, a menos que as unidades saiam da sua casa.</li><li><b>Completo</b> grava por cima de cada unidade que esteve em um pool, uma vez. Leva horas em discos rígidos grandes. Para vender ou doar o NAS.</li></ul>
+<p>Para que seja difícil fazer isso por engano, ou por alguém que roubou sua senha:</p>
+<ul><li>só o proprietário pode fazer isso, digitando a senha de novo (e o código, com a verificação em duas etapas),</li><li>só a partir de um computador em casa, não pelo acesso remoto nem pelo seu endereço web próprio,</li><li>você digita o nome do NAS,</li><li>ele espera um minuto. Todos que recebem alertas ficam sabendo na hora, e qualquer administrador pode pressionar <b>Parar</b>.</li></ul>
+<p>O menu de recuperação na tela do próprio NAS também pode redefinir e apagar.</p>
+<p class="next"><a href="recovery.html">Próximo: Quando algo quebra</a></p>
+</main>
+</body>
+</html>

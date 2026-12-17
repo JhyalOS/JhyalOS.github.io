@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emménager · Guide de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>Guide de JhyalOS</b>
+<a href="./">Pour commencer</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="shares.html">Dossiers partagés</a>
+<a href="moving.html" aria-current="page">Emménager</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Sécurité</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="updates.html">Mises à jour</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="commands.html">Ligne de commande</a>
+<div class="langs" aria-label="Langues"><a href="../moving.html" lang="en" hreflang="en">English</a>
+<a href="../de/moving.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/moving.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/moving.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/moving.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/moving.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/moving.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/moving.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/moving.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/moving.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="moving-in">Emménager</h1>
+<p>Les fichiers d’un ancien NAS, d’un disque USB ou d’un autre ordinateur se copient avec <b>Importer des fichiers</b> sur le bureau. La source est seulement lue, jamais modifiée : l’ancienne copie reste intacte jusqu’à ce que vous soyez sûr de vous.</p>
+<h2 id="before-you-start">Avant de commencer</h2>
+<ul><li><b>Créez d’abord les dossiers partagés</b>, dans <b>Stockage</b>, par exemple Photos et Documents. Les fichiers sont copiés dans l’un d’eux.</li><li><b>Regardez combien il y a de données.</b> Le pool doit avoir de la place pour tout, avec de la marge.</li><li>Une seule copie à la fois. Une grosse copie peut prendre une journée ; vous pouvez utiliser le NAS pendant ce temps.</li></ul>
+<h2 id="from-a-usb-drive">Depuis un disque USB</h2>
+<p>Branchez le disque sur le NAS et choisissez <b>Disque USB</b>. Les disques de Windows (NTFS, exFAT, FAT32), de Mac (APFS, HFS+) et de Linux (ext4, XFS, Btrfs) peuvent être lus. Un disque verrouillé par un mot de passe (BitLocker, FileVault) ne le peut pas : déverrouillez-le sur son propre ordinateur et copiez plutôt depuis celui-ci par le réseau.</p>
+<p>Si Windows n’a pas été arrêté correctement, le disque risque de ne pas s’ouvrir. Branchez-le une fois sur Windows, puis retirez-le en toute sécurité.</p>
+<h2 id="from-a-synology">Depuis un Synology</h2>
+<p>Le plus simple est de passer par le partage réseau que vous utilisez déjà.</p>
+<ol><li>Choisissez <b>Un autre ordinateur (SMB)</b>.</li><li>Tapez le nom du Synology, par exemple <code>diskstation.local</code>, ou son adresse. <b>Panneau de configuration</b>, <b>Réseau</b> l’affiche.</li><li>Tapez le dossier partagé, par exemple <code>photo</code> ou <code>home</code>, ainsi que le nom et le mot de passe d’un compte du Synology autorisé à le lire.</li><li>Cochez les dossiers à copier et choisissez où ils vont.</li></ol>
+<p>Pour des centaines de milliers de petits fichiers, rsync est plus rapide. Sur le Synology, ouvrez <b>Panneau de configuration</b>, <b>Services de fichiers</b>, <b>rsync</b> et cochez <b>Activer le service rsync</b>. Choisissez ensuite ici <b>Un autre NAS (rsync)</b>, laissez <b>Module</b> vide pour voir les dossiers partagés, et utilisez le même compte.</p>
+<p>Les miniatures que Synology garde dans les dossiers <code>@eaDir</code> et ses corbeilles sont exclues.</p>
+<h2 id="from-a-truenas">Depuis un TrueNAS</h2>
+<p>Vos partages sur un TrueNAS sont en général des partages SMB : choisissez donc <b>Un autre ordinateur (SMB)</b> et tapez son nom ou son adresse, le partage, ainsi que le nom et le mot de passe d’un utilisateur TrueNAS autorisé à le lire. Si un service rsync y tourne, <b>Un autre NAS (rsync)</b> fonctionne aussi.</p>
+<p>Les dossiers d’instantanés cachés <code>.zfs</code> sont exclus.</p>
+<h2 id="from-a-windows-pc-or-a-mac">Depuis un PC Windows ou un Mac</h2>
+<p>Partagez d’abord le dossier sur cet ordinateur. Sous Windows : clic droit dessus, <b>Propriétés</b>, <b>Partage</b>. Sur un Mac : <b>Réglages Système</b>, <b>Général</b>, <b>Partage</b>, <b>Partage de fichiers</b>, puis activez le partage de fichiers Windows pour votre compte sous <b>Options</b>. Choisissez ensuite <b>Un autre ordinateur (SMB)</b> avec le nom de l’ordinateur et vos propres nom et mot de passe.</p>
+<h2 id="while-it-copies-and-after">Pendant la copie, et après</h2>
+<p>La fenêtre montre où en est la copie. <b>Arrêter</b> l’arrête ; <b>Reprendre</b> plus tard ne copie que ce qui manque encore, car les fichiers déjà présents avec la même taille et la même date sont ignorés.</p>
+<p>Quand tout est copié, chaque fichier est relu des deux côtés et comparé. Un fichier qui diffère, par exemple parce qu’il a changé entre-temps sur l’ancien NAS, est copié à nouveau, et la fenêtre l’indique. Elle affiche ensuite <b>Terminé</b>.</p>
+<p>Les fichiers copiés appartiennent au dossier partagé comme tout ce qu’il contient : quiconque peut utiliser le partage peut les utiliser. Les liens et les fichiers spéciaux sont exclus.</p>
+<p>Le mot de passe de l’autre ordinateur n’est gardé sur ce NAS que jusqu’à la fin de la copie, pour qu’elle puisse reprendre après un arrêt. <b>Oublier</b> le supprime plus tôt.</p>
+<p class="next"><a href="apps.html">Suivant : Apps</a></p>
+</main>
+</body>
+</html>

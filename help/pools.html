@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pools that fit your drives · JhyalOS guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>JhyalOS guide</b>
+<a href="./">Start here</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="shares.html">Shared folders</a>
+<a href="moving.html">Moving in</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Keep it safe</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<a href="encryption.html">Encrypted folders</a>
+<a href="pools.html" aria-current="page">Pools that fit your drives</a>
+<a href="updates.html">Updates</a>
+<a href="recovery.html">When something breaks</a>
+<a href="commands.html">Command line</a>
+<div class="langs" aria-label="Languages"><a href="pools.html" lang="en" hreflang="en" aria-current="true">English</a>
+<a href="de/pools.html" lang="de" hreflang="de">Deutsch</a>
+<a href="es/pools.html" lang="es" hreflang="es">Español</a>
+<a href="fr/pools.html" lang="fr" hreflang="fr">Français</a>
+<a href="hi/pools.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="ja/pools.html" lang="ja" hreflang="ja">日本語</a>
+<a href="ne/pools.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="pt/pools.html" lang="pt" hreflang="pt">Português</a>
+<a href="ru/pools.html" lang="ru" hreflang="ru">Русский</a>
+<a href="zh/pools.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="pools-that-fit-your-drives">Pools that fit your drives</h1>
+<p>A pool joins drives into one place for files. This page is about drives of different sizes, adding drives later and replacing them.</p>
+<h2 id="drives-of-different-sizes">Drives of different sizes</h2>
+<p>In a mirror, or a pool with one or two drives of protection, every drive counts as the smallest one. A <b>flex pool</b> uses each drive in full, except the largest, which protects the others.</p>
+<div class="scroll"><table><tr><th>Your drives</th><th>One drive of protection</th><th>Flex pool</th></tr><tr><td>4 TB, 4 TB, 4 TB</td><td>8 TB</td><td>8 TB</td></tr><tr><td>8 TB, 4 TB, 3 TB</td><td>6 TB</td><td>7 TB</td></tr><tr><td>12 TB, 8 TB, 4 TB, 2 TB</td><td>6 TB</td><td>14 TB</td></tr></table></div>
+<p>With drives of the same size, take the other kind. It does more.</p>
+<h3 id="what-a-flex-pool-gives-up">What a flex pool gives up</h3>
+<ul><li><b>New files are not protected at once.</b> It happens every night, and after a large amount was copied. If a drive fails before that, files on it that are new or changed since the last time are lost. Changing or deleting files on the other drives in that time can also cost files on the failed one.</li><li><b>No snapshots</b>, so no going back to how a folder was. No encryption and no size limits either.</li><li><b>Apps keep their own data elsewhere.</b> They need snapshots for safe updates. One small SSD as a pool of its own is enough. Apps can still use the folders on a flex pool, for example a film collection.</li></ul>
+<p>That makes it a good place for films, music, photos and backups, and a bad one for the only copy of something you work on every day.</p>
+<p><b>Storage</b> shows when files were last protected. <b>Protect now</b> does it at once, for example after copying your photos.</p>
+<h3 id="when-it-asks-you-first">When it asks you first</h3>
+<p>If most files were deleted or changed since the last time, protecting waits and you get an alert. Until you say yes, the old files can still be brought back. If it was not you, switch off the computers that can write to the NAS and ask for help before you do anything else.</p>
+<h2 id="when-a-drive-fails">When a drive fails</h2>
+<ol><li>The NAS tells you. On a flex pool the files on that drive are away until it is replaced, and nothing in the pool can be changed. On other pools everything goes on as before.</li><li>Put in a new drive that is at least as large.</li><li>In <b>Storage</b>, choose <b>Replace</b> next to the drive, and pick the new one.</li></ol>
+<p>Rebuilding takes hours on large drives. A drive that comes back by itself, after a loose cable for example, is simply used again.</p>
+<p>After a rebuild a flex pool says how many files could not be brought back, and names the first of them. What there is of them has <code>.unrecoverable</code> at the end of its name.</p>
+<p>You can replace a drive that still works in the same way, to get a larger one. On other pools than flex the room grows once every drive is larger.</p>
+<h2 id="adding-drives">Adding drives</h2>
+<p>Choose <b>Add drives</b> on the pool. A drive that was added cannot be taken out again, only replaced.</p>
+<div class="scroll"><table><tr><th>Pool</th><th>More room</th><th>To survive one more failure</th></tr><tr><td>One drive</td><td>not possible</td><td>one drive, which makes it a mirror</td></tr><tr><td>Mirror</td><td>two drives at a time</td><td>one drive</td></tr><tr><td>One or two drives of protection</td><td>one drive at a time</td><td>not possible</td></tr><tr><td>Flex pool</td><td>one drive at a time</td><td>one drive, once</td></tr></table></div>
+<p>On a flex pool no drive may be larger than the one that protects the others. Got a larger one? Let it <b>replace</b> the one that says &quot;Protects the others&quot;. Then erase the old one and add it for files.</p>
+<h2 id="drive-sleep-beta">Drive sleep (beta)</h2>
+<p>Hard drives can stop spinning when nobody uses them, which saves power and noise. It is off unless you turn it on: in Storage, each pool with hard drives has <b>Drive sleep</b>, with a choice of after 10 minutes up to after 4 hours.</p>
+<ul><li>Each wake-up takes a few seconds, and starting a drive wears it more than leaving it spinning. It suits a pool of files you seldom open, such as an archive or backups.</li><li>Apps on a pool read and write all the time, so a pool with apps rarely sleeps.</li><li>The NAS's own health checks do not wake a sleeping drive.</li><li>SSDs and NVMe drives have nothing to stop, so they are left alone.</li><li>The pool shows whether its drives are asleep and since when.</li></ul>
+<p>If the drives keep waking, the pool says what most likely woke them, each time: JhyalOS's own work such as a data check or a backup, an app writing or reading its data, or a folder, with the apps and shares that use it and the computers connected to those shares at that moment. It is a good guess, not proof: reads that are answered from memory count too, although they do not reach a drive. The usual cures are to move an app's data to another pool, or to have a computer stop opening the share by itself.</p>
+<h2 id="moving-to-another-nas">Moving to another NAS</h2>
+<p>Connect all drives to the other NAS. <b>Storage</b> finds the pool and offers to bring it in. This works for every kind of pool.</p>
+<p class="next"><a href="updates.html">Next: Updates</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初期セットアップ · JhyalOS ガイド</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
+<a href="./">はじめに</a>
+<a href="install.html">インストール</a>
+<a href="setup.html" aria-current="page">初期セットアップ</a>
+<a href="shares.html">共有フォルダー</a>
+<a href="moving.html">引っ越し</a>
+<a href="apps.html">アプリ</a>
+<a href="safety.html">安全に使う</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<a href="pools.html">ドライブに合ったプール</a>
+<a href="updates.html">アップデート</a>
+<a href="recovery.html">問題が起きたとき</a>
+<a href="commands.html">コマンドライン</a>
+<div class="langs" aria-label="言語"><a href="../setup.html" lang="en" hreflang="en">English</a>
+<a href="../de/setup.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/setup.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/setup.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/setup.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/setup.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/setup.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/setup.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/setup.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/setup.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="first-time-setup">初期セットアップ</h1>
+<p>インストーラーが表示したアドレス（例: <code>http://192.168.1.20</code>）を開きます。必須なのはアカウントだけです。それ以外はすべてスキップして、あとから設定できます。</p>
+<p class="note">インストールしたら、なるべく早くセットアップしてください。オーナーが決まるまでは、ネットワーク上の誰でもオーナーになれてしまいます。</p>
+<h2 id="language">言語</h2>
+<p>JhyalOS は、英語、ネパール語 (नेपाली)、ヒンディー語 (हिन्दी)、中国語 (简体中文)、スペイン語、フランス語、ドイツ語、ポルトガル語、日本語、ロシア語に対応しています。ブラウザーの言語に対応していれば、その言語で始まります。変更するには「設定」の「日付と時刻」を開き、<b>言語</b>を見てください。ネパール語では、数字をネパール数字で表示することもできます。選んだ言語はブラウザーごとに保存されます。</p>
+<h2 id="the-owner-account">オーナーアカウント</h2>
+<p>オーナーはすべてを管理します。名前と、10 文字以上のパスワードを決めてください。共有フォルダーにも同じ名前とパスワードを使います。</p>
+<h2 id="the-recovery-key">復旧キー</h2>
+<p>NAS は設定のコピーをドライブに保存し、このキーでロックしています。システムドライブが壊れても、ドライブとキーさえあれば<a href="recovery.html">同じ NAS を復元</a>できます。印刷するか、パスワードマネージャーに保存してください。NAS の中だけに保管しないでください。</p>
+<p>キーがなければ誰もコピーを開けず、キーを作り直すこともできません。ファイル自体はこのキーでロックされていません。キーがなくて失うのは設定であり、ファイルではありません。</p>
+<h2 id="a-name">名前</h2>
+<p>名前を <code>attic</code> にすると、<code>http://attic.local</code> で NAS を開けます。お使いのコンピューターがこの形式の名前に対応していない場合は、数字のアドレスを使ってください。名前を変えた直後は、ページが 1〜2 秒応答しなくなることがあります。</p>
+<h2 id="your-drives">ドライブ</h2>
+<p>プールは、複数のドライブをまとめて 1 つのファイル置き場にします。</p>
+<div class="scroll"><table><tr><th>選択肢</th><th>ドライブ</th><th>故障しても大丈夫な台数</th><th>使える容量</th></tr><tr><td>ミラー</td><td>2 台以上</td><td>1 台を残してすべて</td><td>ドライブ 1 台分</td></tr><tr><td>ドライブ 1 台分の保護</td><td>3 台以上</td><td>1 台</td><td>全ドライブから 1 台分を引いた容量</td></tr><tr><td>ドライブ 2 台分の保護</td><td>4 台以上</td><td>2 台</td><td>全ドライブから 2 台分を引いた容量</td></tr><tr><td>フレックスプール</td><td>2 台以上、容量はばらばらでも可</td><td>1 台、または 2 台</td><td>全ドライブから最大の 1 台または 2 台を引いた容量。<a href="pools.html#what-a-flex-pool-gives-up">できないこともあります</a>。</td></tr><tr><td>保護なし</td><td>1 台</td><td>なし</td><td>ドライブの容量</td></tr></table></div>
+<p>プールを作ると、チェックを入れたドライブは消去されます。すでに何か入っているドライブが、空のドライブとして表示されることはありません。</p>
+<h2 id="alerts">通知</h2>
+<p>ドライブは、故障する前に何かしらの兆候を見せることがほとんどです。NAS からスマートフォン（ntfy を使用）、メール、または Webhook 経由でチャットに通知を送れるようにしましょう。設定するとすぐにテスト通知が送られます。</p>
+<p class="next"><a href="shares.html">次へ: 共有フォルダー</a></p>
+</main>
+</body>
+</html>

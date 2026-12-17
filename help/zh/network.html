@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网络和地址 · JhyalOS 指南</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="指南"><b>JhyalOS 指南</b>
+<a href="./">从这里开始</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="shares.html">共享文件夹</a>
+<a href="moving.html">搬家</a>
+<a href="apps.html">应用</a>
+<a href="safety.html">保护好它</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html" aria-current="page">网络和地址</a>
+<a href="encryption.html">加密文件夹</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="updates.html">更新</a>
+<a href="recovery.html">出问题时</a>
+<a href="commands.html">命令行</a>
+<div class="langs" aria-label="语言"><a href="../network.html" lang="en" hreflang="en">English</a>
+<a href="../de/network.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/network.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/network.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/network.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/network.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/network.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/network.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/network.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/network.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
+<main>
+<h1 id="network-and-address">网络和地址</h1>
+<p>这些都在<b>设置</b>中的<b>网络</b>里。对网口的每项更改，如果你没有在一分钟内确认它正常工作，就会被撤销，所以你不会把自己锁在外面。在 Raspberry Pi OS 上，网络由 NetworkManager 管理，需要改用 <code>sudo nmtui</code> 来更改。</p>
+<h2 id="a-fixed-address">固定地址</h2>
+<p>打开网口，然后选择<b>固定</b>。选择一个不在路由器自动分配范围内的地址，或者让路由器把这个地址保留给 NAS。</p>
+<h2 id="two-network-ports-as-one">把两个网口合而为一</h2>
+<p>如果 NAS 有两个或更多网口，<b>合并端口</b>可以把它们合并成一个。</p>
+<div class="scroll"><table><tr><th>选项</th><th>需要什么</th><th>你能得到什么</th></tr><tr><td>故障切换</td><td>无</td><td>当某根网线或某个网口出故障时，NAS 仍然可以访问</td></tr><tr><td>使用网管交换机提速</td><td>一台支持 LACP 的交换机，并把这些端口设置为一组</td><td>所有网口同时工作，供多台设备使用</td></tr><tr><td>负载均衡，无需设置交换机</td><td>无</td><td>设备会被分散到各个网口上</td></tr></table></div>
+<p>一台设备复制一个文件时，以上任何一种都不会更快。要做到这一点，两端都需要更快的网口，例如 2.5 Gb。</p>
+<h2 id="separate-networks">独立网络</h2>
+<p>有些家庭会把网络分成几部分，例如一部分专门给摄像头用，每部分有一个编号 (VLAN)。<b>添加独立网络</b>可以让 NAS 在这样的部分中获得一个地址。你的路由器或交换机必须把这个编号发送到 NAS 的网口。NAS 不会在这些网络之间转发任何内容。</p>
+<h2 id="your-own-web-address">你自己的网址</h2>
+<p>有了自己的域名，你就可以通过 <code>https://home.example.com</code> 这样的地址访问 NAS，通过 <code>https://jellyfin.home.example.com</code> 访问应用。浏览器本来就信任这类证书，所以不需要在每台设备上做任何设置。</p>
+<p>你需要：</p>
+<ol><li>一个 DNS 托管在 Cloudflare、deSEC 或 DigitalOcean 的域名，或者一个来自 DuckDNS 的免费名称。</li><li>该公司提供的一个可以更改该域名 DNS 的令牌。页面上会说明在哪里找到它。如果可以，请把它限制为只能用于这一个域名。</li></ol>
+<p>然后按<b>设置</b>，在你的域名下选择一个名称。如果某个名称已经指向一个网站，NAS 会拒绝使用它。它会设置 DNS 记录，从 Let's Encrypt 获取证书，并自动续期。</p>
+<ul><li>不会向互联网开放任何东西。这个名称指向 NAS 在家中的地址，只能在家里使用。</li><li>任何人都能查到这个名称以及 NAS 在家中的地址，而且这个名称会出现在公开的证书日志中。</li><li>如果在家里打不开这个名称，可能是你的路由器隐藏了指向家庭地址的公共名称。请在路由器中查找 <b>DNS rebind protection</b>，并把你的域名添加为例外。</li></ul>
+<p>要从外面访问 NAS，请使用<a href="safety.html#use-it-away-from-home">远程访问</a>。如果你的 Tailscale 账户开启了 HTTPS 证书，NAS 也会为它的 Tailscale 名称获取一个证书。</p>
+<p class="next"><a href="encryption.html">下一页： 加密文件夹</a></p>
+</main>
+</body>
+</html>

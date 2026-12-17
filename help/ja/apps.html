@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アプリ · JhyalOS ガイド</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
+<a href="./">はじめに</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">初期セットアップ</a>
+<a href="shares.html">共有フォルダー</a>
+<a href="moving.html">引っ越し</a>
+<a href="apps.html" aria-current="page">アプリ</a>
+<a href="safety.html">安全に使う</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<a href="pools.html">ドライブに合ったプール</a>
+<a href="updates.html">アップデート</a>
+<a href="recovery.html">問題が起きたとき</a>
+<a href="commands.html">コマンドライン</a>
+<div class="langs" aria-label="言語"><a href="../apps.html" lang="en" hreflang="en">English</a>
+<a href="../de/apps.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/apps.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/apps.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/apps.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/apps.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/apps.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/apps.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/apps.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/apps.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="apps">アプリ</h1>
+<p>アプリストアには、写真、映画、音楽、書類、パスワードなどのためのアプリがあります。1 つ選んで「インストール」を押し、開くだけです。各アプリには <code>http://immich.attic.local</code> のような専用のアドレスが付きます。</p>
+<ul><li>アプリが見られるのは、許可したフォルダーだけです。</li><li>アプリが通常より多くの権限を必要とする場合は、NAS がそれを伝え、先に確認します。</li><li>アプリごとにメモリの上限があるので、1 つのアプリが全体を遅くすることはありません。</li><li>アップデートは、以前のバージョンが残っている間は元に戻せます。アップデート後にアプリが起動しない場合は、NAS が自動で元に戻します。</li><li>アプリを削除しても、そのデータは 30 日間保持されます。</li></ul>
+<p>インストールしたアプリは、開くことを許可された全員のデスクトップにも表示されます。</p>
+<h2 id="one-account-for-every-app">すべてのアプリに 1 つのアカウント</h2>
+<p>多くのアプリでは、NAS ですでに使っている名前とパスワードを使えるので、2 つ目のアカウントは必要ありません。アプリの一覧で<b>管理</b>を押し、<b>サインイン</b>を見てください。</p>
+<ul><li><b>JhyalOS アカウントを使う</b>。Mealie、Paperless-ngx、Komga、Miniflux、Open WebUI など、これに自分で対応できるアプリでは最初からオンになっています。アプリ自身のアカウントも引き続き使えます。Immich、Audiobookshelf、Forgejo などは、アプリ自身の設定ページに入力する必要があります。オンにして保存し、もう一度<b>管理</b>を開くと、3 つの値とその入力先が表示されます。Navidrome は、NAS にサインインした人の名前を使います。</li><li><b>開く前に JhyalOS アカウントを求める</b>。Stirling PDF や IT Tools のように自前のサインインがないアプリや、家族だけで使いたいアプリ向けです。ここでサインインするまで、誰もアプリを見られません。この場合、アプリは <code>http://stirling-pdf.attic.local</code> のような名前でしか開けず、ほとんどのスマートフォンアプリは通れなくなります。スマートフォンアプリから使うアプリではオフにしておいてください。</li><li><b>開ける人</b>。アカウントを持つ全員か、チェックを入れたユーザーとグループだけかを選べます。管理者は常に開けます。これにより、JhyalOS アカウントを使うアプリや、手前でサインインを求めるアプリから、ほかの人を締め出せます。アプリ自身のアカウントについては、アプリ側の管理になります。</li></ul>
+<p>NAS からサインアウトすると、NAS のサインインの後ろにあるアプリも閉じられます。NAS の <code>admins</code> グループのメンバーと、NAS を運用している人は、アプリが対応していればアプリに管理者として入ります。</p>
+<p>これには <code>immich.attic.local</code> のようなアプリ名が使える必要があります。独自の Web アドレスを設定している場合は、アプリもそれを使います。</p>
+<h2 id="groups-of-apps">アプリのグループ</h2>
+<p>Media や Downloads のように、関連するアプリをグループにまとめられます。<b>管理</b>を押し、<b>グループ</b>にグループ名を入力して保存します。アプリの一覧には、グループごとに動作中のアプリの数が表示され、グループ全体に対して<b>すべて起動</b>、<b>すべて停止</b>、<b>すべてアップデート</b>を使えます。新しいバージョンがないなど、実行できないアプリはそのままになります。</p>
+<h2 id="sending-an-app-through-a-vpn">アプリの通信を VPN 経由にする</h2>
+<p>ダウンロード用アプリなど、自宅のアドレスから外に出したくないアプリもあります。まず VPN を一度設定します。「アプリ」で <b>VPN</b> を押し、プロバイダーを選んで、その WireGuard 設定ファイルの内容（または OpenVPN のユーザー名とパスワード）を貼り付けます。VPN を使う各アプリの横で Gluetun が動きます。</p>
+<p>次に、そのアプリの<b>管理</b>で<b>このアプリの通信を VPN 経由にする</b>にチェックを入れます。</p>
+<ul><li>VPN が切れると、アプリは一切通信できなくなります。自宅の回線に切り替わることはありません。</li><li>アプリのページは、自宅ではこれまでと同じアドレスで開けます。</li><li><b>管理</b>には、VPN が接続中かどうかと、アプリがどのアドレスから通信しているように見えるかが表示されます。</li><li>今のところ、VPN を通せるのはコンテナ 1 つでできたアプリだけです。</li></ul>
+<h2 id="apps-from-another-nas">別の NAS のアプリ</h2>
+<p>別の NAS システムからの乗り換えですか？「アプリ」の<b>見つける</b>で<b>別の NAS から</b>を押し、そのシステムがアプリを保存しているフォルダーを選びます。</p>
+<ul><li>アプリごとに専用フォルダーに compose ファイルを置くシステムの場合: そのアプリのフォルダー。</li><li>umbrelOS の場合: <code>app-data</code> フォルダー。</li><li>Unraid の場合: フラッシュドライブ上の Docker 設定にある <code>templates-user</code>。アプリごとに <code>.xml</code> ファイルが 1 つあります。</li></ul>
+<p>フォルダーは先に自分のコンピューターにコピーするか、ネットワーク経由で開いてください。読み取るのはアプリを記述したファイルだけで、古いシステムには何も変更を加えません。</p>
+<p>見つかったアプリごとに、ストアにあるかどうかを NAS が伝えます。ストアのアプリは JhyalOS でテスト済みなので、そこからインストールしてください。それ以外は<b>compose ファイルから追加</b>で開かれます。古いシステムのアプリ用フォルダー（<code>/DATA/AppData/...</code> や <code>/mnt/user/appdata/...</code> など）はアプリ専用のフォルダーに置き換えられ、変更点がそれぞれ表示されます。</p>
+<p>この方法ではアプリのデータはコピーされません。先に<b>ファイルを取り込む</b>で古いアプリ用フォルダーを取り込み、アプリにフォルダーを聞かれたらそれを選ぶか、アプリ専用のフォルダーにファイルをコピーしてください。</p>
+<h2 id="community-apps">コミュニティアプリ</h2>
+<p>JhyalOS 向けのアプリカタログを公開している人たちもいます。「アプリ」の<b>見つける</b>で<b>コミュニティアプリ</b>を押し、カタログのアドレスを入力します。アプリごとに 1 つのフォルダーが入った .tar.gz ファイルへの https リンクで、GitHub リポジトリのダウンロードリンクなどです。</p>
+<ul><li>NAS は各アプリを、ストアのアプリと同じ方法でチェックします。何を要求するか、フォルダー、権限、ロゴです。チェックに通らないアプリは除外され、ダイアログに理由が表示されます。</li><li>アプリはストアに <b>コミュニティ（動作未確認）</b> と表示されます。インストールするときは、それを理解したことを示すチェックを入れる必要があります。</li><li>インストール後は、コミュニティアプリもストアのアプリと同じ扱いを受けます。事前にスナップショットを取るアップデート、元に戻す機能、バックアップへの組み込みです。</li><li>カタログは 1 日 1 回取得し直されます。<b>使用をやめる</b>を押すと、そのアプリはストアから消えます。インストール済みのアプリは残ります。</li></ul>
+<p>コミュニティカタログ向けにアプリを作るには、<code>apps/README.md</code> をご覧ください。</p>
+<h2 id="your-own-apps">自分のアプリ</h2>
+<p>Docker をご存じなら、<b>compose ファイルから追加</b>で自分のアプリを追加できます。まずチェックが行われ、そのアプリに何が許可されるかが表示されます。</p>
+<h2 id="the-app-s-page-does-not-open">アプリのページが開かないとき</h2>
+<p><b>ログ</b>を押して、アプリのメッセージを確認してください。大きなアプリは、初回の起動に数分かかります。デバイスで <code>immich.attic.local</code> のような名前が使えない場合、アプリの一覧には NAS のアドレスに番号を付けたものが表示されます。</p>
+<p class="next"><a href="safety.html">次へ: 安全に使う</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configuración inicial · Guía de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guía"><b>Guía de JhyalOS</b>
+<a href="./">Empieza aquí</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html" aria-current="page">Configuración inicial</a>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="moving.html">La mudanza</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<a href="pools.html">Grupos de almacenamiento a la medida de tus unidades</a>
+<a href="updates.html">Actualizaciones</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="commands.html">Línea de comandos</a>
+<div class="langs" aria-label="Idiomas"><a href="../setup.html" lang="en" hreflang="en">English</a>
+<a href="../de/setup.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/setup.html" lang="es" hreflang="es" aria-current="true">Español</a>
+<a href="../fr/setup.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/setup.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/setup.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/setup.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/setup.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/setup.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/setup.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="first-time-setup">Configuración inicial</h1>
+<p>Abre la dirección que muestra el instalador, por ejemplo <code>http://192.168.1.20</code>. Solo la cuenta es obligatoria. Todo lo demás se puede saltar y hacer más tarde.</p>
+<p class="note">Hazlo poco después de instalar. Mientras no haya propietario, cualquiera en tu red puede convertirse en propietario.</p>
+<h2 id="language">Idioma</h2>
+<p>JhyalOS habla inglés, nepalí (नेपाली), hindi (हिन्दी), chino (简体中文), español, francés, alemán, portugués, japonés y ruso. Empieza en el idioma de tu navegador si lo conoce. Para cambiarlo, abre Ajustes, luego Fecha y hora, y mira en <b>Idioma</b>. Con el nepalí también puedes mostrar los números con cifras nepalíes. Cada navegador guarda su propia elección.</p>
+<h2 id="the-owner-account">La cuenta de propietario</h2>
+<p>El propietario lo gestiona todo. Elige un nombre y una contraseña de al menos 10 caracteres. Usarás el mismo nombre y la misma contraseña para las carpetas compartidas.</p>
+<h2 id="the-recovery-key">La clave de recuperación</h2>
+<p>El NAS guarda copias de sus ajustes en tus unidades, protegidas con esta clave. Si la unidad del sistema se estropea, las unidades y la clave son todo lo que necesitas para <a href="recovery.html">recuperar el mismo NAS</a>. Imprímela o guárdala en un gestor de contraseñas. No la guardes solo en el NAS.</p>
+<p>Nadie puede abrir las copias sin la clave, y nadie puede volver a generarla. Tus archivos no están protegidos con ella: sin la clave pierdes los ajustes, no los archivos.</p>
+<h2 id="a-name">Un nombre</h2>
+<p>Con el nombre <code>attic</code> encuentras el NAS en <code>http://attic.local</code>. Si tu ordenador no reconoce ese tipo de nombres, usa la dirección con números. Después de cambiar el nombre, la página puede dejar de responder uno o dos segundos.</p>
+<h2 id="your-drives">Tus unidades</h2>
+<p>Un grupo de almacenamiento une varias unidades en un solo lugar para archivos.</p>
+<div class="scroll"><table><tr><th>Opción</th><th>Unidades</th><th>Qué puede fallar</th><th>Qué obtienes</th></tr><tr><td>Espejo</td><td>2 o más</td><td>todas menos una unidad</td><td>el tamaño de una unidad</td></tr><tr><td>Protección de una unidad</td><td>3 o más</td><td>una unidad</td><td>todas las unidades menos una</td></tr><tr><td>Protección de dos unidades</td><td>4 o más</td><td>dos unidades</td><td>todas las unidades menos dos</td></tr><tr><td>Grupo flexible</td><td>2 o más, de cualquier tamaño</td><td>una unidad, o dos</td><td>todas las unidades menos la más grande o las dos más grandes. <a href="pools.html#what-a-flex-pool-gives-up">Renuncia a algunas cosas</a>.</td></tr><tr><td>Sin protección</td><td>1</td><td>nada</td><td>el tamaño de la unidad</td></tr></table></div>
+<p>Al crear un grupo de almacenamiento se borran las unidades que marques. Las unidades que ya contienen algo nunca se ofrecen como vacías.</p>
+<h2 id="alerts">Alertas</h2>
+<p>Las unidades suelen avisar antes de fallar. Deja que el NAS te envíe alertas al teléfono (con ntfy), por correo electrónico o a un chat mediante un webhook. Envía una prueba al momento.</p>
+<p class="next"><a href="shares.html">Siguiente: Carpetas compartidas</a></p>
+</main>
+</body>
+</html>

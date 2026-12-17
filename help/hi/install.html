@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>इंस्टॉल करें · JhyalOS गाइड</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
+<a href="./">यहां से शुरू करें</a>
+<a href="install.html" aria-current="page">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="moving.html">अपनी फ़ाइलें लाना</a>
+<a href="apps.html">ऐप्स</a>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="updates.html">अपडेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="commands.html">कमांड लाइन</a>
+<div class="langs" aria-label="भाषाएं"><a href="../install.html" lang="en" hreflang="en">English</a>
+<a href="../de/install.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/install.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/install.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/install.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a>
+<a href="../ja/install.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/install.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/install.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/install.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="install">इंस्टॉल करें</h1>
+<p>इसके दो तरीके हैं। <b>डिस्क इमेज</b> एक पूरा सिस्टम है, और इसी के अपडेट वापस लिए जा सकते हैं। <b>इंस्टॉल स्क्रिप्ट</b> JhyalOS को किसी ऐसे Debian या Raspberry Pi सिस्टम पर लगाती है जिसकी देखभाल आप खुद करते हैं।</p>
+<p class="note">डिस्क इमेज को अभी तक सिर्फ़ वर्चुअल मशीनों में आज़माया गया है। असली कंप्यूटरों पर, अभी के लिए इंस्टॉल स्क्रिप्ट ज़्यादा सुरक्षित विकल्प है।</p>
+<h2 id="with-the-disk-image-on-a-pc">डिस्क इमेज से, PC पर</h2>
+<p>आपको कम से कम 8 GB की एक USB स्टिक चाहिए, और NAS में कम से कम 15 GB की एक छोटी SSD जो सिर्फ़ सिस्टम के लिए हो। कंप्यूटर की सेटिंग्स में Secure Boot बंद करें।</p>
+<ol><li>इमेज को अनपैक करें और balenaEtcher या Raspberry Pi Imager जैसे किसी प्रोग्राम से उसे स्टिक पर लिखें।</li><li>स्क्रीन और कीबोर्ड जोड़कर, कंप्यूटर को स्टिक से चालू करें।</li><li>स्क्रीन पर दिखे मेन्यू में <b>Install JhyalOS onto a drive in this computer</b> (इस कंप्यूटर की किसी ड्राइव पर JhyalOS इंस्टॉल करें) चुनें। यह ड्राइव की सूची दिखाता है। जो ड्राइव किसी पूल का हिस्सा हैं, उन्हें चुना नहीं जा सकता।</li><li>ड्राइव का नाम टाइप करें। <b>उस ड्राइव पर मौजूद सब कुछ मिट जाता है।</b></li><li>कंप्यूटर बंद करें, स्टिक निकालें, और कंप्यूटर फिर से चालू करें।</li></ol>
+<p>फिर स्क्रीन पर दिखा पता ब्राउज़र में खोलें।</p>
+<h2 id="with-the-image-for-a-raspberry-pi">Raspberry Pi की इमेज से</h2>
+<p>Raspberry Pi 5 के लिए, या 4 GB या ज़्यादा वाले Raspberry Pi 4 के लिए। आपको कम से कम 16 GB का एक SD कार्ड या, बेहतर, एक SSD चाहिए जो सिर्फ़ सिस्टम के लिए हो। आपकी फ़ाइलों की ड्राइव इसके अलावा हैं।</p>
+<ol><li>Raspberry Pi Imager में अपना बोर्ड चुनें, फिर <b>Use custom</b> और Raspberry Pi के लिए JhyalOS इमेज। जब यह सेटिंग्स बदलने को पूछे तो मना कर दें: वे किसी दूसरे सिस्टम के लिए हैं।</li><li>इसे लिखें। <b>उस कार्ड या ड्राइव पर मौजूद सब कुछ मिट जाता है।</b></li><li>इसे Pi में लगाएं, नेटवर्क केबल जोड़ें, और चालू करें। पहली बार चालू होने में कुछ मिनट लगते हैं।</li></ol>
+<p>फिर ब्राउज़र में <code>http://jhyal.local</code> खोलें।</p>
+<p class="note">इस इमेज को अभी तक किसी असली Raspberry Pi पर नहीं आज़माया गया है। अगर Pi 4 चालू न हो, तो पहले उसका बूटलोडर अपडेट करें: Raspberry Pi Imager में, <b>Misc utility images</b> के अंदर।</p>
+<h2 id="with-the-install-script">इंस्टॉल स्क्रिप्ट से</h2>
+<p>JhyalOS, Debian 13 पर, या उस पर आधारित 64-bit Raspberry Pi OS पर इंस्टॉल होता है। एक नया सिस्टम इस्तेमाल करें: JhyalOS शेयरिंग और ड्राइव खुद संभालता है, और ऐसा ही करने वाले दूसरे प्रोग्रामों के रास्ते में आ जाएगा।</p>
+<h3 id="on-a-pc">PC पर</h3>
+<ol><li>सिस्टम ड्राइव पर <a href="https://www.debian.org/distrib/" rel="noreferrer">Debian 13</a> लगाएं। जब यह पूछे कि क्या इंस्टॉल करना है, तो सिर्फ़ &quot;SSH server&quot; और &quot;standard system utilities&quot; चुनें। डेस्कटॉप की ज़रूरत नहीं है।</li><li><code>amd64</code> के लिए JhyalOS डाउनलोड को उस पर कॉपी करें और अनपैक करें।</li><li>इंस्टॉलर चलाएं:</li></ol>
+<pre><code>tar xzf jhyalos-*-amd64.tar.gz
+cd jhyalos-*-amd64
+sudo ./install.sh</code></pre>
+<h3 id="on-a-raspberry-pi">Raspberry Pi पर</h3>
+<ol><li>Raspberry Pi Imager से &quot;Raspberry Pi OS Lite (64-bit)&quot; को किसी SSD या SD कार्ड पर लिखें। उसकी सेटिंग्स में SSH चालू करें और अपने लिए एक नाम और पासवर्ड रखें।</li><li><code>arm64</code> वाला डाउनलोड इस्तेमाल करें, ऊपर वाली उन्हीं तीन कमांड के साथ।</li></ol>
+<p>Raspberry Pi पर ड्राइव USB से या NVMe बोर्ड से जुड़ती हैं। अपनी बिजली वाला ड्राइव केस इस्तेमाल करें: Pi की अपनी बिजली पर कई ड्राइव चलाना परेशानी की सबसे आम वजह है।</p>
+<h3 id="on-other-arm-boards">दूसरे ARM बोर्ड पर</h3>
+<p>Rockchip RK3588 या RK3588S प्रोसेसर वाले बोर्ड, जैसे Orange Pi 5, Radxa Rock 5 और NanoPi R6, के चलने की उम्मीद है, पर हर रिलीज़ के साथ उनकी जांच नहीं होती। बोर्ड पर <a href="https://www.armbian.com/" rel="noreferrer">Armbian</a> का Debian 13 (Trixie) &quot;minimal&quot; सिस्टम लगाएं, फिर उन्हीं तीन कमांड के साथ <code>arm64</code> वाला डाउनलोड इस्तेमाल करें। स्क्रिप्ट Armbian का कर्नेल ढूंढती है और उसके लिए ZFS कंपाइल करती है।</p>
+<div class="scroll"><table><tr><th>बोर्ड</th><th></th></tr><tr><td>Raspberry Pi 5, 4 GB या ज़्यादा वाला Raspberry Pi 4, Compute Module 4 और 5</td><td>हर रिलीज़ के साथ जांचा गया</td></tr><tr><td>Armbian पर Rockchip RK3588 और RK3588S बोर्ड</td><td>चलने की उम्मीद है</td></tr><tr><td>4 GB या ज़्यादा वाले दूसरे 64-bit ARM बोर्ड, Debian 13 या Armbian पर</td><td>आज़माया नहीं गया। स्क्रिप्ट यह बताती है और आगे बढ़ती है; कृपया बताएं कि कैसा रहा</td></tr><tr><td>Raspberry Pi 3 और पुराने, Pi Zero, कोई भी 32-bit या 2 GB से कम मेमोरी वाला</td><td>समर्थित नहीं। स्क्रिप्ट वजह बताती है और रुक जाती है</td></tr></table></div>
+<p>कुछ भी इंस्टॉल करने से पहले यह जानने के लिए कि स्क्रिप्ट किसी बोर्ड के बारे में क्या सोचती है: <code>sudo ./install.sh --check</code>।</p>
+<h3 id="measure-it">इसे मापें</h3>
+<p>डाउनलोड में एक दूसरी स्क्रिप्ट है जो किसी NAS को उन रफ़्तारों से मिलाकर देखती है जिनका लक्ष्य JhyalOS रखता है: यह कितनी मेमोरी लेता है, चालू होने के कितनी देर बाद वेब पेज जवाब देता है, डेस्कटॉप कितनी जल्दी खुलता है, और नेटवर्क पर फ़ाइलें कितनी तेज़ी से कॉपी होती हैं। पहला हिस्सा NAS पर चलाएं, उसे चालू करके पांच मिनट तक बिना छुए छोड़ने के ठीक बाद, और दूसरा उसी नेटवर्क के किसी दूसरे कंप्यूटर पर:</p>
+<pre><code>sudo ./speed.sh here
+./speed.sh from jhyal.local Family sita</code></pre>
+<p>डिस्क इमेज पर पहली कमांड <code>sudo /usr/lib/jhyal/speed.sh here</code> है। कॉपी करने के लिए दूसरे कंप्यूटर पर <code>smbclient</code> चाहिए। अगर आप इसका नतीजा प्रोजेक्ट के पेज पर किसी हार्डवेयर रिपोर्ट में शेयर करते हैं, तो आपका बोर्ड सूची में ऊपर आ सकता है।</p>
+<h3 id="what-the-script-does">स्क्रिप्ट क्या करती है</h3>
+<p>यह पहले कंप्यूटर को देखती है और बताती है कि उसे क्या मिला। जब तक आप yes टाइप नहीं करते, कुछ नहीं बदलता। फिर यह Debian के अपने पैकेज से वह सब इंस्टॉल करती है जो JhyalOS को चाहिए, आपके कंप्यूटर के लिए ZFS कंपाइल करती है, और JhyalOS शुरू करती है। <b>यह किसी दूसरी ड्राइव को नहीं छूती।</b></p>
+<p>सिर्फ़ देखने के लिए: <code>sudo ./install.sh --check</code></p>
+<h2 id="updating-and-removing">अपडेट करना और हटाना</h2>
+<p>डिस्क इमेज वाला सिस्टम <a href="updates.html">सेटिंग्स</a> में अपडेट होता है। इंस्टॉल स्क्रिप्ट के साथ, नए वर्शन का इंस्टॉलर चलाएं। JhyalOS को फिर से हटाने के लिए <code>sudo ./install.sh --uninstall</code> चलाएं। आपके पूल, फ़ाइलें और सेटिंग्स जहां हैं वहीं रहती हैं।</p>
+<p class="next"><a href="setup.html">आगे: पहली बार की सेटअप</a></p>
+</main>
+</body>
+</html>

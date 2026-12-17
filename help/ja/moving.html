@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>引っ越し · JhyalOS ガイド</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
+<a href="./">はじめに</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">初期セットアップ</a>
+<a href="shares.html">共有フォルダー</a>
+<a href="moving.html" aria-current="page">引っ越し</a>
+<a href="apps.html">アプリ</a>
+<a href="safety.html">安全に使う</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<a href="pools.html">ドライブに合ったプール</a>
+<a href="updates.html">アップデート</a>
+<a href="recovery.html">問題が起きたとき</a>
+<a href="commands.html">コマンドライン</a>
+<div class="langs" aria-label="言語"><a href="../moving.html" lang="en" hreflang="en">English</a>
+<a href="../de/moving.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/moving.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/moving.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/moving.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/moving.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/moving.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/moving.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/moving.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/moving.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="moving-in">引っ越し</h1>
+<p>古い NAS、USB ドライブ、別のコンピューターにあるファイルは、デスクトップの<b>ファイルを取り込む</b>でコピーします。コピー元は読み取るだけで変更しないので、安心できるまで古いコピーはそのまま残ります。</p>
+<h2 id="before-you-start">始める前に</h2>
+<ul><li><b>先に共有フォルダーを作ります</b>。<b>ストレージ</b>で、Photos や Documents などを作成します。ファイルはそのどれかにコピーされます。</li><li><b>量を確認します</b>。プールには、すべてのファイルが入る容量に加えて、多少の余裕が必要です。</li><li>コピーは一度に 1 つずつ実行されます。大きなコピーは 1 日かかることもありますが、その間も NAS は使えます。</li></ul>
+<h2 id="from-a-usb-drive">USB ドライブから</h2>
+<p>ドライブを NAS に挿し、<b>USB ドライブ</b>を選びます。Windows (NTFS、exFAT、FAT32)、Mac (APFS、HFS+)、Linux (ext4、XFS、Btrfs) のドライブを読み取れます。パスワードでロックされたドライブ (BitLocker、FileVault) は読み取れません。元のコンピューターでロックを解除し、そこからネットワーク経由でコピーしてください。</p>
+<p>Windows が正しくシャットダウンされていなかった場合、ドライブが開けないことがあります。一度 Windows に挿してから、安全に取り外してください。</p>
+<h2 id="from-a-synology">Synology から</h2>
+<p>いちばん簡単なのは、すでに使っているネットワーク共有を使う方法です。</p>
+<ol><li><b>別のコンピューター (SMB)</b> を選びます。</li><li><code>diskstation.local</code> のような Synology の名前か、そのアドレスを入力します。アドレスは<b>コントロールパネル</b>の<b>ネットワーク</b>で確認できます。</li><li><code>photo</code> や <code>home</code> などの共有フォルダーと、それを読み取れる Synology のアカウントの名前とパスワードを入力します。</li><li>コピーするフォルダーにチェックを入れ、コピー先を選びます。</li></ol>
+<p>小さなファイルが何十万もある場合は、rsync のほうが速くなります。Synology で<b>コントロールパネル</b>、<b>ファイルサービス</b>、<b>rsync</b> を開き、<b>rsync サービスを有効化</b>をオンにします。次にこちらで<b>別の NAS (rsync)</b> を選び、<b>モジュール</b>を空欄にすると共有フォルダーが表示されます。アカウントは同じものを使います。</p>
+<p>Synology が <code>@eaDir</code> フォルダーに保存しているサムネイルと、ごみ箱は除外されます。</p>
+<h2 id="from-a-truenas">TrueNAS から</h2>
+<p>TrueNAS の共有はたいてい SMB 共有なので、<b>別のコンピューター (SMB)</b> を選び、名前かアドレス、共有、それを読み取れる TrueNAS ユーザーの名前とパスワードを入力します。rsync サービスを動かしている場合は、<b>別の NAS (rsync)</b> も使えます。</p>
+<p>隠しフォルダーの <code>.zfs</code> スナップショットは除外されます。</p>
+<h2 id="from-a-windows-pc-or-a-mac">Windows PC または Mac から</h2>
+<p>まず、そのコンピューターでフォルダーを共有します。Windows では、フォルダーを右クリックし、<b>プロパティ</b>、<b>共有</b>の順に開きます。Mac では、<b>システム設定</b>、<b>一般</b>、<b>共有</b>、<b>ファイル共有</b>の順に開き、<b>オプション</b>で自分のアカウントの Windows ファイル共有をオンにします。そのあと、<b>別のコンピューター (SMB)</b> を選び、コンピューターの名前と、自分の名前とパスワードを入力します。</p>
+<h2 id="while-it-copies-and-after">コピー中とコピー後</h2>
+<p>ウインドウに進み具合が表示されます。<b>停止</b>で止められます。あとで<b>再開</b>すると、まだないファイルだけをコピーします。同じサイズと日付のファイルがすでにある場合はスキップされるためです。</p>
+<p>すべてコピーし終わると、両側のファイルをもう一度読み込んで比較します。たとえばコピー中に古い NAS で変更されたなどの理由で一致しないファイルは、もう一度コピーされ、ウインドウに一覧表示されます。そのあと<b>完了</b>と表示されます。</p>
+<p>コピーしたファイルは、共有フォルダー内のほかのファイルと同じ扱いになります。その共有フォルダーを使える人なら誰でも使えます。リンクや特殊なファイルは除外されます。</p>
+<p>コピー元のコンピューターのパスワードは、停止後に再開できるよう、コピーが終わるまでこの NAS に保存されます。<b>履歴から削除</b>を押すと、それより早く削除されます。</p>
+<p class="next"><a href="apps.html">次へ: アプリ</a></p>
+</main>
+</body>
+</html>

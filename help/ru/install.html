@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Установка · Руководство JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Руководство"><b>Руководство JhyalOS</b>
+<a href="./">С чего начать</a>
+<a href="install.html" aria-current="page">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="shares.html">Общие папки</a>
+<a href="moving.html">Переезд</a>
+<a href="apps.html">Приложения</a>
+<a href="safety.html">Безопасность</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="updates.html">Обновления</a>
+<a href="recovery.html">Если что-то сломалось</a>
+<a href="commands.html">Командная строка</a>
+<div class="langs" aria-label="Языки"><a href="../install.html" lang="en" hreflang="en">English</a>
+<a href="../de/install.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/install.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/install.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/install.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/install.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/install.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/install.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/install.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="install">Установка</h1>
+<p>Есть два способа. <b>Образ диска</b> — это полная система, и только её обновления можно отменить. <b>Скрипт установки</b> ставит JhyalOS на систему Debian или Raspberry Pi, за которой вы следите сами.</p>
+<p class="note">Образ диска пока проверялся только в виртуальных машинах. На настоящих компьютерах сейчас надёжнее использовать скрипт установки.</p>
+<h2 id="with-the-disk-image-on-a-pc">С образом диска на ПК</h2>
+<p>Понадобится USB-флешка не меньше 8 GB, а в самом NAS — небольшой SSD не меньше 15 GB только для системы. Выключите Secure Boot в настройках компьютера.</p>
+<ol><li>Распакуйте образ и запишите его на флешку программой вроде balenaEtcher или Raspberry Pi Imager.</li><li>Загрузите компьютер с флешки, подключив экран и клавиатуру.</li><li>В меню на экране выберите <b>Install JhyalOS onto a drive in this computer</b>. Появится список дисков. Диски, входящие в пул, выбрать нельзя.</li><li>Введите имя диска. <b>Всё содержимое этого диска будет стёрто.</b></li><li>Выключите компьютер, извлеките флешку и включите его снова.</li></ol>
+<p>Затем откройте в браузере адрес, показанный на экране.</p>
+<h2 id="with-the-image-for-a-raspberry-pi">С образом для Raspberry Pi</h2>
+<p>Для Raspberry Pi 5 или Raspberry Pi 4 с памятью от 4 GB. Понадобится SD-карта или, лучше, SSD не меньше 16 GB только для системы. Диски для файлов — отдельно.</p>
+<ol><li>В Raspberry Pi Imager выберите свою плату, затем <b>Use custom</b> и образ JhyalOS для Raspberry Pi. Когда программа предложит изменить настройки, откажитесь: они предназначены для другой системы.</li><li>Запишите образ. <b>Всё содержимое этой карты или диска будет стёрто.</b></li><li>Вставьте её в Pi, подключите сетевой кабель и включите. Первый запуск занимает несколько минут.</li></ol>
+<p>Затем откройте в браузере <code>http://jhyal.local</code>.</p>
+<p class="note">Этот образ ещё не проверялся на настоящем Raspberry Pi. Если Pi 4 не запускается, сначала обновите его загрузчик: в Raspberry Pi Imager, в разделе <b>Misc utility images</b>.</p>
+<h2 id="with-the-install-script">Со скриптом установки</h2>
+<p>JhyalOS устанавливается поверх Debian 13 или основанной на нём 64-битной Raspberry Pi OS. Используйте чистую систему: JhyalOS сам управляет общим доступом и дисками и будет мешать другим программам, которые делают то же самое.</p>
+<h3 id="on-a-pc">На ПК</h3>
+<ol><li>Установите <a href="https://www.debian.org/distrib/" rel="noreferrer">Debian 13</a> на системный диск. Когда установщик спросит, что устанавливать, выберите только «SSH server» и «standard system utilities». Рабочий стол не нужен.</li><li>Скопируйте на него загрузку JhyalOS для <code>amd64</code> и распакуйте её.</li><li>Запустите установщик:</li></ol>
+<pre><code>tar xzf jhyalos-*-amd64.tar.gz
+cd jhyalos-*-amd64
+sudo ./install.sh</code></pre>
+<h3 id="on-a-raspberry-pi">На Raspberry Pi</h3>
+<ol><li>С помощью Raspberry Pi Imager запишите «Raspberry Pi OS Lite (64-bit)» на SSD или SD-карту. В её настройках включите SSH и задайте себе имя и пароль.</li><li>Возьмите загрузку для <code>arm64</code> и выполните те же три команды, что и выше.</li></ol>
+<p>На Raspberry Pi диски подключаются по USB или через плату NVMe. Используйте корпус для дисков с собственным питанием: несколько дисков на питании самого Pi — самая частая причина проблем.</p>
+<h3 id="on-other-arm-boards">На других платах ARM</h3>
+<p>Платы с процессором Rockchip RK3588 или RK3588S, например Orange Pi 5, Radxa Rock 5 и NanoPi R6, должны работать, но проверяются не с каждым выпуском. Установите на плату «minimal»-систему Debian 13 (Trixie) от <a href="https://www.armbian.com/" rel="noreferrer">Armbian</a>, затем возьмите загрузку для <code>arm64</code> и выполните те же три команды. Скрипт найдёт ядро Armbian и скомпилирует для него ZFS.</p>
+<div class="scroll"><table><tr><th>Плата</th><th></th></tr><tr><td>Raspberry Pi 5, Raspberry Pi 4 с памятью от 4 GB, Compute Module 4 и 5</td><td>Проверяется с каждым выпуском</td></tr><tr><td>Платы Rockchip RK3588 и RK3588S на Armbian</td><td>Должны работать</td></tr><tr><td>Другие 64-битные платы ARM с памятью от 4 GB на Debian 13 или Armbian</td><td>Не проверялись. Скрипт сообщит об этом и продолжит; пожалуйста, расскажите, как всё прошло</td></tr><tr><td>Raspberry Pi 3 и более ранние, Pi Zero, любые 32-битные платы, а также с памятью меньше 2 GB</td><td>Не поддерживаются. Скрипт объяснит почему и остановится</td></tr></table></div>
+<p>Чтобы узнать, что скрипт думает о плате, ничего не устанавливая: <code>sudo ./install.sh --check</code>.</p>
+<h3 id="measure-it">Измерьте скорость</h3>
+<p>В загрузке есть второй скрипт, который сравнивает NAS с целевыми показателями скорости JhyalOS: сколько памяти он использует, как скоро после включения отвечает веб-страница, как быстро открывается рабочий стол и как быстро файлы копируются по сети. Первую часть запустите на NAS сразу после включения, оставив его на пять минут в покое, а вторую — на другом компьютере в той же сети:</p>
+<pre><code>sudo ./speed.sh here
+./speed.sh from jhyal.local Family sita</code></pre>
+<p>На образе диска первая команда — <code>sudo /usr/lib/jhyal/speed.sh here</code>. Для копирования на другом компьютере нужен <code>smbclient</code>. Если вы поделитесь результатом в отчёте об оборудовании на странице проекта, ваша плата может подняться в списке.</p>
+<h3 id="what-the-script-does">Что делает скрипт</h3>
+<p>Сначала он изучает компьютер и сообщает, что нашёл. Ничего не меняется, пока вы не введёте yes. Затем он устанавливает всё, что нужно JhyalOS, из собственных пакетов Debian, компилирует ZFS для вашего компьютера и запускает JhyalOS. <b>Другие диски он не трогает.</b></p>
+<p>Чтобы только посмотреть: <code>sudo ./install.sh --check</code></p>
+<h2 id="updating-and-removing">Обновление и удаление</h2>
+<p>Система из образа диска обновляется в <a href="updates.html">Настройках</a>. При установке скриптом запустите установщик более новой версии. Чтобы удалить JhyalOS, выполните <code>sudo ./install.sh --uninstall</code>. Ваши пулы, файлы и настройки останутся на месте.</p>
+<p class="next"><a href="setup.html">Далее: Начальная настройка</a></p>
+</main>
+</body>
+</html>

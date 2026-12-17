@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pools que combinam com as suas unidades · Guia do JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guia"><b>Guia do JhyalOS</b>
+<a href="./">Comece aqui</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Configuração inicial</a>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="moving.html">Mudança</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<a href="pools.html" aria-current="page">Pools que combinam com as suas unidades</a>
+<a href="updates.html">Atualizações</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="commands.html">Linha de comando</a>
+<div class="langs" aria-label="Idiomas"><a href="../pools.html" lang="en" hreflang="en">English</a>
+<a href="../de/pools.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/pools.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/pools.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/pools.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/pools.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/pools.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/pools.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/pools.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/pools.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="pools-that-fit-your-drives">Pools que combinam com as suas unidades</h1>
+<p>Um pool junta unidades em um só lugar para arquivos. Esta página trata de unidades de tamanhos diferentes, de adicionar unidades depois e de substituí-las.</p>
+<h2 id="drives-of-different-sizes">Unidades de tamanhos diferentes</h2>
+<p>Em um espelho, ou em um pool com proteção de uma ou duas unidades, cada unidade conta como a menor delas. Um <b>pool flexível</b> usa cada unidade por inteiro, menos a maior, que protege as outras.</p>
+<div class="scroll"><table><tr><th>Suas unidades</th><th>Proteção de uma unidade</th><th>Pool flexível</th></tr><tr><td>4 TB, 4 TB, 4 TB</td><td>8 TB</td><td>8 TB</td></tr><tr><td>8 TB, 4 TB, 3 TB</td><td>6 TB</td><td>7 TB</td></tr><tr><td>12 TB, 8 TB, 4 TB, 2 TB</td><td>6 TB</td><td>14 TB</td></tr></table></div>
+<p>Com unidades do mesmo tamanho, escolha o outro tipo. Ele faz mais.</p>
+<h3 id="what-a-flex-pool-gives-up">Do que um pool flexível abre mão</h3>
+<ul><li><b>Os arquivos novos não são protegidos na hora.</b> Isso acontece toda noite, e depois que uma grande quantidade foi copiada. Se uma unidade falhar antes disso, os arquivos nela que são novos ou foram alterados desde a última vez são perdidos. Alterar ou excluir arquivos nas outras unidades nesse intervalo também pode custar arquivos da unidade que falhou.</li><li><b>Sem snapshots</b>, então não dá para voltar a como uma pasta era. Também não há criptografia nem limites de tamanho.</li><li><b>Os apps guardam os próprios dados em outro lugar.</b> Eles precisam de snapshots para atualizações seguras. Um SSD pequeno como pool próprio é suficiente. Os apps ainda podem usar as pastas de um pool flexível, por exemplo uma coleção de filmes.</li></ul>
+<p>Isso faz dele um bom lugar para filmes, música, fotos e backups, e um lugar ruim para a única cópia de algo em que você trabalha todos os dias.</p>
+<p><b>Armazenamento</b> mostra quando os arquivos foram protegidos pela última vez. <b>Proteger agora</b> faz isso na hora, por exemplo depois de copiar suas fotos.</p>
+<h3 id="when-it-asks-you-first">Quando ele pergunta antes</h3>
+<p>Se a maioria dos arquivos foi excluída ou alterada desde a última vez, a proteção espera e você recebe um alerta. Até você confirmar, os arquivos antigos ainda podem ser recuperados. Se não foi você, desligue os computadores que podem gravar no NAS e peça ajuda antes de fazer qualquer outra coisa.</p>
+<h2 id="when-a-drive-fails">Quando uma unidade falha</h2>
+<ol><li>O NAS avisa você. Em um pool flexível, os arquivos daquela unidade ficam indisponíveis até ela ser substituída, e nada no pool pode ser alterado. Nos outros pools, tudo continua como antes.</li><li>Coloque uma unidade nova que seja pelo menos do mesmo tamanho.</li><li>Em <b>Armazenamento</b>, escolha <b>Substituir</b> ao lado da unidade e selecione a nova.</li></ol>
+<p>A reconstrução leva horas em unidades grandes. Uma unidade que volta sozinha, depois de um cabo solto, por exemplo, simplesmente volta a ser usada.</p>
+<p>Depois de uma reconstrução, um pool flexível diz quantos arquivos não puderam ser recuperados e cita os primeiros. O que restou deles tem <code>.unrecoverable</code> no fim do nome.</p>
+<p>Você pode substituir do mesmo jeito uma unidade que ainda funciona, para ter uma maior. Nos pools que não são flexíveis, o espaço aumenta quando todas as unidades forem maiores.</p>
+<h2 id="adding-drives">Adicionar unidades</h2>
+<p>Escolha <b>Adicionar unidades</b> no pool. Uma unidade adicionada não pode ser retirada depois, só substituída.</p>
+<div class="scroll"><table><tr><th>Pool</th><th>Mais espaço</th><th>Para resistir a mais uma falha</th></tr><tr><td>Uma unidade</td><td>não é possível</td><td>uma unidade, o que o transforma em espelho</td></tr><tr><td>Espelho</td><td>duas unidades por vez</td><td>uma unidade</td></tr><tr><td>Proteção de uma ou duas unidades</td><td>uma unidade por vez</td><td>não é possível</td></tr><tr><td>Pool flexível</td><td>uma unidade por vez</td><td>uma unidade, uma única vez</td></tr></table></div>
+<p>Em um pool flexível, nenhuma unidade pode ser maior que a que protege as outras. Tem uma maior? Use-a para <b>substituir</b> a que diz &quot;Protege as outras&quot;. Depois apague a antiga e adicione-a para arquivos.</p>
+<h2 id="drive-sleep-beta">Repouso das unidades (beta)</h2>
+<p>Discos rígidos podem parar de girar quando ninguém os usa, o que economiza energia e reduz o barulho. Isso fica desativado até você ativar: em Armazenamento, cada pool com discos rígidos tem <b>Repouso das unidades</b>, com opções que vão de depois de 10 minutos até depois de 4 horas.</p>
+<ul><li>Cada despertar leva alguns segundos, e ligar uma unidade a desgasta mais do que deixá-la girando. Isso combina com um pool de arquivos que você abre raramente, como um arquivo morto ou backups.</li><li>Os apps em um pool leem e gravam o tempo todo, então um pool com apps raramente entra em repouso.</li><li>As verificações de saúde do próprio NAS não acordam uma unidade em repouso.</li><li>SSDs e unidades NVMe não têm nada para parar, então ficam como estão.</li><li>O pool mostra se as unidades dele estão em repouso e desde quando.</li></ul>
+<p>Se as unidades ficam acordando, o pool diz o que mais provavelmente as acordou, a cada vez: o trabalho do próprio JhyalOS, como uma verificação de dados ou um backup, um app gravando ou lendo seus dados, ou uma pasta, com os apps e compartilhamentos que a usam e os computadores conectados a esses compartilhamentos naquele momento. É um bom palpite, não uma prova: leituras respondidas pela memória também contam, mesmo sem chegar a uma unidade. As soluções mais comuns são mover os dados de um app para outro pool, ou fazer um computador parar de abrir o compartilhamento sozinho.</p>
+<h2 id="moving-to-another-nas">Mudar para outro NAS</h2>
+<p>Conecte todas as unidades ao outro NAS. <b>Armazenamento</b> encontra o pool e oferece importá-lo. Isso funciona para todos os tipos de pool.</p>
+<p class="next"><a href="updates.html">Próximo: Atualizações</a></p>
+</main>
+</body>
+</html>

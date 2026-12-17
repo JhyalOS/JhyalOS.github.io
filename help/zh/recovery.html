@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出问题时 · JhyalOS 指南</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="指南"><b>JhyalOS 指南</b>
+<a href="./">从这里开始</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="shares.html">共享文件夹</a>
+<a href="moving.html">搬家</a>
+<a href="apps.html">应用</a>
+<a href="safety.html">保护好它</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<a href="encryption.html">加密文件夹</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="updates.html">更新</a>
+<a href="recovery.html" aria-current="page">出问题时</a>
+<a href="commands.html">命令行</a>
+<div class="langs" aria-label="语言"><a href="../recovery.html" lang="en" hreflang="en">English</a>
+<a href="../de/recovery.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/recovery.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/recovery.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/recovery.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/recovery.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/recovery.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/recovery.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/recovery.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/recovery.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
+<main>
+<h1 id="when-something-breaks">出问题时</h1>
+<h2 id="a-drive-failed">有硬盘损坏了</h2>
+<p>NAS 会告诉你是哪一块，并附上它的序列号。只要存储池显示“需要注意”，你的文件就仍然可以使用。</p>
+<ol><li>关闭 NAS，取出那块硬盘，装入一块至少一样大的新硬盘。</li><li>在<b>存储</b>中打开该存储池，然后按缺失硬盘旁边的<b>替换</b>。</li><li>等它完成。这可能需要好几个小时，在此期间 NAS 仍可正常工作。</li></ol>
+<h2 id="the-system-drive-died-or-you-have-a-new-computer">系统盘坏了，或者你换了新电脑</h2>
+<p>你的文件和设置都在存储池上。</p>
+<ol><li>把 JhyalOS 装到一块新的系统盘上，并连接旧 NAS 的<b>所有</b>硬盘。</li><li>在浏览器中打开它，然后选择<b>从硬盘恢复 NAS</b>。</li><li>输入你的恢复密钥。</li></ol>
+<p>用户、密码、共享文件夹、群组、应用以及 NAS 的名称和证书都会恢复。网络设置不会恢复，因为新电脑可能在另一个网络中。</p>
+<p>加密文件夹会保持锁定，直到你在<b>存储</b>中用<a href="encryption.html#the-recovery-key-for-folders">它们自己的恢复密钥</a>解锁一次。你自己的网址也会恢复，并使用新的家庭地址。</p>
+<p class="note">如果你没有恢复密钥，请把 NAS 设置为新 NAS。设置过程中会提供它的存储池，上面的所有文件都在。之后你需要重新创建用户和共享文件夹。</p>
+<h2 id="the-nas-and-all-its-drives-are-gone">NAS 和所有硬盘都没了</h2>
+<p>如果你有<a href="backup.html#bring-back-a-whole-nas">异地备份</a>，其中的所有内容都可以恢复到一台新的 NAS 上。</p>
+<h2 id="the-recovery-menu">恢复菜单</h2>
+<p>使用磁盘映像时，连接到 NAS 的显示器上会显示一个菜单。在你自己安装的系统上，请登录并运行 <code>sudo jhyal console</code>。它可以：</p>
+<ul><li>为所有者设置新密码，并关闭其两步验证登录，</li><li>把网络设置恢复为自动，</li><li>重新放行被封锁的地址，</li><li>把支持文件保存到 U 盘，</li><li>撤销上次更新，</li><li>重置设置，或抹掉所有内容（请参阅<a href="updates.html#reset-settings-keep-files">重置和抹掉</a>），</li><li>重新启动或关机。</li></ul>
+<p>任何能接触到 NAS 的人也都能这样做。请把它放在你信任的地方。</p>
+<h2 id="ask-for-help">寻求帮助</h2>
+<p>在<b>设置</b>中打开<b>这台 NAS</b>，生成一个支持文件。在你看到它之前，名称、地址、密码和文件名都会被替换掉。读一遍，然后把它附在你的问题中。</p>
+<p class="next"><a href="commands.html">下一页： 命令行</a></p>
+</main>
+</body>
+</html>

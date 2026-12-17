@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encrypted folders · JhyalOS guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>JhyalOS guide</b>
+<a href="./">Start here</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="shares.html">Shared folders</a>
+<a href="moving.html">Moving in</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Keep it safe</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<a href="encryption.html" aria-current="page">Encrypted folders</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="updates.html">Updates</a>
+<a href="recovery.html">When something breaks</a>
+<a href="commands.html">Command line</a>
+<div class="langs" aria-label="Languages"><a href="encryption.html" lang="en" hreflang="en" aria-current="true">English</a>
+<a href="de/encryption.html" lang="de" hreflang="de">Deutsch</a>
+<a href="es/encryption.html" lang="es" hreflang="es">Español</a>
+<a href="fr/encryption.html" lang="fr" hreflang="fr">Français</a>
+<a href="hi/encryption.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="ja/encryption.html" lang="ja" hreflang="ja">日本語</a>
+<a href="ne/encryption.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="pt/encryption.html" lang="pt" hreflang="pt">Português</a>
+<a href="ru/encryption.html" lang="ru" hreflang="ru">Русский</a>
+<a href="zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="encrypted-folders">Encrypted folders</h1>
+<p>An encrypted folder cannot be read from a drive that was stolen, sold or sent in for repair. Tick <b>Encrypt this folder</b> when you make it, in the setup or in <b>Storage</b>. A folder that exists cannot be encrypted later: make a new one and move the files.</p>
+<h2 id="how-it-unlocks">How it unlocks</h2>
+<p>You choose once, for all encrypted folders.</p>
+<div class="scroll"><table><tr><th>Choice</th><th>After a restart</th><th>If someone takes the whole NAS</th></tr><tr><td>Unlock by itself</td><td>opens on its own</td><td>they can start it, and the folders open. They still need a password to sign in.</td></tr><tr><td>Ask me</td><td>stays locked until you type a passphrase</td><td>the files stay locked</td></tr><tr><td>Key on a USB stick</td><td>opens while the stick is in</td><td>the files stay locked, if the stick is elsewhere</td></tr></table></div>
+<p><b>Unlock by itself</b> keeps the key in the computer's security chip (TPM), if it has one. Then the key cannot be read from the system drive. Without a chip the key is a file on the system drive, and anyone who has that drive can use it.</p>
+<p>While folders are locked, their shares are away and apps that use them wait. They start again when you unlock.</p>
+<h2 id="the-recovery-key-for-folders">The recovery key for folders</h2>
+<p>You get a recovery key the first time. It is not the same as the <a href="setup.html#the-recovery-key">recovery key for the settings</a>, and you need both if the system drive dies. Print it or put it in a password manager.</p>
+<p class="note">Nobody can open the folders without the passphrase, the stick, the chip or this key. There is no way around it. The NAS does not keep the recovery key, but <b>Storage</b> can make a new one while the folders are open.</p>
+<h2 id="what-it-does-not-do">What it does not do</h2>
+<ul><li>It does not help while the folder is open. Whoever can sign in to the share can read it.</li><li>Folder names, sizes and the number of files in a pool are not hidden from someone with the drives.</li><li>What apps keep for themselves, such as a photo app's database and previews, is not encrypted. Only the folders you give them are.</li></ul>
+<p class="next"><a href="pools.html">Next: Pools that fit your drives</a></p>
+</main>
+</body>
+</html>

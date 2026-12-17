@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Des pools adaptés à vos disques · Guide de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>Guide de JhyalOS</b>
+<a href="./">Pour commencer</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="shares.html">Dossiers partagés</a>
+<a href="moving.html">Emménager</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Sécurité</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<a href="pools.html" aria-current="page">Des pools adaptés à vos disques</a>
+<a href="updates.html">Mises à jour</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="commands.html">Ligne de commande</a>
+<div class="langs" aria-label="Langues"><a href="../pools.html" lang="en" hreflang="en">English</a>
+<a href="../de/pools.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/pools.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/pools.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/pools.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/pools.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/pools.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/pools.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/pools.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/pools.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="pools-that-fit-your-drives">Des pools adaptés à vos disques</h1>
+<p>Un pool réunit plusieurs disques en un seul espace pour les fichiers. Cette page traite des disques de tailles différentes, de l’ajout de disques plus tard et de leur remplacement.</p>
+<h2 id="drives-of-different-sizes">Disques de tailles différentes</h2>
+<p>Dans un miroir, ou dans un pool avec protection d’un ou de deux disques, chaque disque compte comme le plus petit. Un <b>pool flexible</b> utilise chaque disque en entier, sauf le plus grand, qui protège les autres.</p>
+<div class="scroll"><table><tr><th>Vos disques</th><th>Protection d’un disque</th><th>Pool flexible</th></tr><tr><td>4 TB, 4 TB, 4 TB</td><td>8 TB</td><td>8 TB</td></tr><tr><td>8 TB, 4 TB, 3 TB</td><td>6 TB</td><td>7 TB</td></tr><tr><td>12 TB, 8 TB, 4 TB, 2 TB</td><td>6 TB</td><td>14 TB</td></tr></table></div>
+<p>Avec des disques de même taille, prenez l’autre type. Il en fait davantage.</p>
+<h3 id="what-a-flex-pool-gives-up">Ce à quoi renonce un pool flexible</h3>
+<ul><li><b>Les nouveaux fichiers ne sont pas protégés tout de suite.</b> La protection a lieu chaque nuit, et après la copie d’une grande quantité de données. Si un disque tombe en panne avant, les fichiers de ce disque qui sont nouveaux ou ont changé depuis la dernière fois sont perdus. Modifier ou supprimer des fichiers sur les autres disques pendant ce temps peut aussi coûter des fichiers sur le disque en panne.</li><li><b>Pas d’instantanés</b>, donc pas de retour à l’état antérieur d’un dossier. Pas de chiffrement ni de taille maximale non plus.</li><li><b>Les apps gardent leurs propres données ailleurs.</b> Elles ont besoin d’instantanés pour des mises à jour sûres. Un petit SSD formant son propre pool suffit. Les apps peuvent tout de même utiliser les dossiers d’un pool flexible, par exemple une collection de films.</li></ul>
+<p>C’est donc un bon endroit pour les films, la musique, les photos et les sauvegardes, et un mauvais pour l’unique copie d’un travail que vous modifiez tous les jours.</p>
+<p><b>Stockage</b> indique quand les fichiers ont été protégés pour la dernière fois. <b>Protéger maintenant</b> le fait aussitôt, par exemple après avoir copié vos photos.</p>
+<h3 id="when-it-asks-you-first">Quand il vous demande d’abord</h3>
+<p>Si la plupart des fichiers ont été supprimés ou modifiés depuis la dernière fois, la protection attend et vous recevez une alerte. Tant que vous n’avez pas dit oui, les anciens fichiers peuvent encore être récupérés. Si ce n’était pas vous, éteignez les ordinateurs qui peuvent écrire sur le NAS et demandez de l’aide avant de faire quoi que ce soit d’autre.</p>
+<h2 id="when-a-drive-fails">Quand un disque tombe en panne</h2>
+<ol><li>Le NAS vous prévient. Sur un pool flexible, les fichiers de ce disque sont absents jusqu’à son remplacement, et rien dans le pool ne peut être modifié. Sur les autres pools, tout continue comme avant.</li><li>Mettez un nouveau disque au moins aussi grand.</li><li>Dans <b>Stockage</b>, choisissez <b>Remplacer</b> à côté du disque, puis sélectionnez le nouveau.</li></ol>
+<p>La reconstruction prend des heures sur les gros disques. Un disque qui revient de lui-même, par exemple après un câble mal branché, est simplement réutilisé.</p>
+<p>Après une reconstruction, un pool flexible indique combien de fichiers n’ont pas pu être récupérés et nomme les premiers d’entre eux. Ce qu’il en reste porte <code>.unrecoverable</code> à la fin de son nom.</p>
+<p>Vous pouvez remplacer de la même façon un disque qui fonctionne encore, pour en mettre un plus grand. Sur les pools autres que flexibles, l’espace augmente une fois que tous les disques sont plus grands.</p>
+<h2 id="adding-drives">Ajouter des disques</h2>
+<p>Choisissez <b>Ajouter des disques</b> sur le pool. Un disque ajouté ne peut plus être retiré, seulement remplacé.</p>
+<div class="scroll"><table><tr><th>Pool</th><th>Plus d’espace</th><th>Pour résister à une panne de plus</th></tr><tr><td>Un seul disque</td><td>impossible</td><td>un disque, ce qui en fait un miroir</td></tr><tr><td>Miroir</td><td>deux disques à la fois</td><td>un disque</td></tr><tr><td>Protection d’un ou de deux disques</td><td>un disque à la fois</td><td>impossible</td></tr><tr><td>Pool flexible</td><td>un disque à la fois</td><td>un disque, une seule fois</td></tr></table></div>
+<p>Sur un pool flexible, aucun disque ne peut être plus grand que celui qui protège les autres. Vous en avez un plus grand ? Faites-lui <b>remplacer</b> celui qui indique « Protège les autres ». Effacez ensuite l’ancien et ajoutez-le pour les fichiers.</p>
+<h2 id="drive-sleep-beta">Veille des disques (bêta)</h2>
+<p>Les disques durs peuvent cesser de tourner quand personne ne les utilise, ce qui économise de l’énergie et du bruit. C’est désactivé tant que vous ne l’activez pas : dans Stockage, chaque pool avec des disques durs a <b>Veille des disques</b>, avec un choix allant d’après 10 minutes à après 4 heures.</p>
+<ul><li>Chaque réveil prend quelques secondes, et démarrer un disque l’use davantage que de le laisser tourner. Cela convient à un pool de fichiers que vous ouvrez rarement, comme des archives ou des sauvegardes.</li><li>Les apps d’un pool lisent et écrivent en permanence : un pool avec des apps se met donc rarement en veille.</li><li>Les contrôles de santé du NAS lui-même ne réveillent pas un disque en veille.</li><li>Les SSD et les disques NVMe n’ont rien à arrêter : ils sont laissés tels quels.</li><li>Le pool indique si ses disques sont en veille, et depuis quand.</li></ul>
+<p>Si les disques se réveillent sans cesse, le pool indique chaque fois ce qui les a le plus probablement réveillés : le travail de JhyalOS lui-même, comme une vérification des données ou une sauvegarde, une app qui écrit ou lit ses données, ou un dossier, avec les apps et les partages qui l’utilisent et les ordinateurs connectés à ces partages à ce moment-là. C’est une bonne estimation, pas une preuve : les lectures servies depuis la mémoire comptent aussi, bien qu’elles n’atteignent pas le disque. Les remèdes habituels sont de déplacer les données d’une app vers un autre pool, ou d’empêcher un ordinateur d’ouvrir le partage de lui-même.</p>
+<h2 id="moving-to-another-nas">Passer à un autre NAS</h2>
+<p>Branchez tous les disques sur l’autre NAS. <b>Stockage</b> trouve le pool et propose de l’importer. Cela fonctionne pour tous les types de pools.</p>
+<p class="next"><a href="updates.html">Suivant : Mises à jour</a></p>
+</main>
+</body>
+</html>

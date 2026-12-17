@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>पहली बार की सेटअप · JhyalOS गाइड</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
+<a href="./">यहां से शुरू करें</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html" aria-current="page">पहली बार की सेटअप</a>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="moving.html">अपनी फ़ाइलें लाना</a>
+<a href="apps.html">ऐप्स</a>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="updates.html">अपडेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="commands.html">कमांड लाइन</a>
+<div class="langs" aria-label="भाषाएं"><a href="../setup.html" lang="en" hreflang="en">English</a>
+<a href="../de/setup.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/setup.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/setup.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/setup.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a>
+<a href="../ja/setup.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/setup.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/setup.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/setup.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/setup.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="first-time-setup">पहली बार की सेटअप</h1>
+<p>इंस्टॉलर जो पता दिखाए, उसे खोलें, जैसे <code>http://192.168.1.20</code>। सिर्फ़ खाता बनाना ज़रूरी है। बाकी सब छोड़कर बाद में किया जा सकता है।</p>
+<p class="note">इंस्टॉल करने के तुरंत बाद यह करें। जब तक कोई मालिक नहीं है, आपके नेटवर्क पर कोई भी मालिक बन सकता है।</p>
+<h2 id="language">भाषा</h2>
+<p>JhyalOS अंग्रेज़ी (English), नेपाली, हिंदी, चीनी (简体中文), स्पेनिश, फ़्रेंच, जर्मन, पुर्तगाली, जापानी और रूसी बोलता है। अगर यह आपके ब्राउज़र की भाषा जानता है, तो उसी में शुरू होता है। इसे बदलने के लिए सेटिंग्स खोलें, फिर तारीख और समय, और <b>भाषा</b> के नीचे देखें। नेपाली के साथ आप अंकों को नेपाली अंकों में भी दिखा सकते हैं। हर ब्राउज़र अपना अलग विकल्प रखता है।</p>
+<h2 id="the-owner-account">मालिक का खाता</h2>
+<p>मालिक सब कुछ संभालता है। एक नाम और कम से कम 10 अक्षरों का पासवर्ड चुनें। शेयर किए गए फ़ोल्डरों के लिए भी आप यही नाम और पासवर्ड इस्तेमाल करते हैं।</p>
+<h2 id="the-recovery-key">रिकवरी कुंजी</h2>
+<p>NAS अपनी सेटिंग्स की कॉपी आपकी ड्राइव पर रखता है, इस कुंजी से लॉक करके। अगर सिस्टम ड्राइव खराब हो जाए, तो <a href="recovery.html">वही NAS वापस पाने</a> के लिए आपको बस ड्राइव और यह कुंजी चाहिए। इसे प्रिंट कर लें या किसी पासवर्ड मैनेजर में रखें। इसे सिर्फ़ NAS पर न रखें।</p>
+<p>कुंजी के बिना कोई भी इन कॉपी को नहीं खोल सकता, और कोई भी यह कुंजी दोबारा नहीं बना सकता। आपकी फ़ाइलें इससे लॉक नहीं होतीं: कुंजी के बिना आप सेटिंग्स खोते हैं, फ़ाइलें नहीं।</p>
+<h2 id="a-name">एक नाम</h2>
+<p><code>attic</code> नाम रखने पर आप NAS को <code>http://attic.local</code> पर पाते हैं। अगर आपका कंप्यूटर ऐसे नाम नहीं समझता, तो अंकों वाला पता इस्तेमाल करें। नाम बदलने के बाद पेज एक-दो सेकंड के लिए जवाब देना बंद कर सकता है।</p>
+<h2 id="your-drives">आपकी ड्राइव</h2>
+<p>पूल कई ड्राइव को जोड़कर फ़ाइलों के लिए एक जगह बनाता है।</p>
+<div class="scroll"><table><tr><th>विकल्प</th><th>ड्राइव</th><th>क्या खराब हो सकता है</th><th>आपको क्या मिलता है</th></tr><tr><td>मिरर</td><td>2 या ज़्यादा</td><td>एक को छोड़कर सभी ड्राइव</td><td>एक ड्राइव जितनी जगह</td></tr><tr><td>एक ड्राइव की सुरक्षा</td><td>3 या ज़्यादा</td><td>एक ड्राइव</td><td>सभी ड्राइव में से एक कम</td></tr><tr><td>दो ड्राइव की सुरक्षा</td><td>4 या ज़्यादा</td><td>दो ड्राइव</td><td>सभी ड्राइव में से दो कम</td></tr><tr><td>फ़्लेक्स पूल</td><td>2 या ज़्यादा, किसी भी आकार की</td><td>एक ड्राइव, या दो</td><td>सभी ड्राइव में से सबसे बड़ी एक या दो कम। <a href="pools.html#what-a-flex-pool-gives-up">इसमें कुछ चीज़ें छूट जाती हैं</a>।</td></tr><tr><td>कोई सुरक्षा नहीं</td><td>1</td><td>कुछ नहीं</td><td>ड्राइव जितनी जगह</td></tr></table></div>
+<p>पूल बनाने से वे ड्राइव मिट जाती हैं जिन पर आप टिक करते हैं। जिन ड्राइव में पहले से कुछ है, उन्हें कभी खाली बताकर नहीं दिखाया जाता।</p>
+<h2 id="alerts">अलर्ट</h2>
+<p>ड्राइव खराब होने से पहले आमतौर पर कुछ संकेत देती हैं। NAS को अलर्ट आपके फ़ोन पर (ntfy से), ईमेल से, या webhook के ज़रिए किसी चैट में भेजने दें। यह तुरंत एक टेस्ट भेजता है।</p>
+<p class="next"><a href="shares.html">आगे: शेयर किए गए फ़ोल्डर</a></p>
+</main>
+</body>
+</html>

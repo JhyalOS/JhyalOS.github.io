@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ligne de commande · Guide de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>Guide de JhyalOS</b>
+<a href="./">Pour commencer</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="shares.html">Dossiers partagés</a>
+<a href="moving.html">Emménager</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Sécurité</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="updates.html">Mises à jour</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="commands.html" aria-current="page">Ligne de commande</a>
+<div class="langs" aria-label="Langues"><a href="../commands.html" lang="en" hreflang="en">English</a>
+<a href="../de/commands.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/commands.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/commands.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/commands.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/commands.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/commands.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/commands.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/commands.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/commands.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="command-line">Ligne de commande</h1>
+<p>Tout ce que fait la page web peut aussi se faire avec <code>jhyal</code>, sur le NAS ou depuis un autre ordinateur.</p>
+<pre><code>jhyal login NAME
+jhyal drives
+jhyal pools
+jhyal alerts
+jhyal updates
+jhyal network
+jhyal backup
+jhyal backup copies
+jhyal domain
+jhyal encryption
+jhyal restart
+jhyal -h</code></pre>
+<p>Depuis un autre ordinateur, ajoutez l’adresse : <code>jhyal -url http://attic.local login NAME</code>. Il retient l’adresse et la connexion.</p>
+<p>Ajoutez <code>-json</code> pour obtenir une réponse que d’autres programmes peuvent lire.</p>
+<h2 id="where-things-are">Où se trouvent les choses</h2>
+<div class="scroll"><table><tr><th>Emplacement</th><th>Contenu</th></tr><tr><td><code>/mnt/pools</code></td><td>vos pools et vos fichiers</td></tr><tr><td><code>/var/lib/jhyal</code></td><td>utilisateurs, partages, apps et autres réglages</td></tr><tr><td><code>/etc/jhyal</code></td><td>certificats, noms, réseau, et façon dont les dossiers chiffrés se déverrouillent</td></tr><tr><td><code>.jhyal</code> sur chaque pool</td><td>copies verrouillées des réglages</td></tr></table></div>
+<p>Voyez ce que fait JhyalOS avec <code>journalctl -u jhyald -u jhyal-agent</code>.</p>
+<h2 id="for-your-own-programs">Pour vos propres programmes</h2>
+<p>La page web et <code>jhyal</code> utilisent tous deux l’API du NAS à <code>/api/v1</code>, décrite dans <code>api/openapi.yaml</code> dans le code source de JhyalOS. La version 1 est figée : une version ultérieure peut y ajouter des choses, mais elle ne retire, ne renomme ni ne rend obligatoire rien de ce qu’utilise un programme écrit pour la version 1. Ignorez les champs que vous ne connaissez pas, et attendez-vous à de nouvelles valeurs dans les listes de choix. Un test vérifie chaque version par rapport à <code>api/v1.yaml</code>, l’API telle qu’elle a été promise.</p>
+
+</main>
+</body>
+</html>

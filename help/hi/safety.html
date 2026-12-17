@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>इसे सुरक्षित रखें · JhyalOS गाइड</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
+<a href="./">यहां से शुरू करें</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="moving.html">अपनी फ़ाइलें लाना</a>
+<a href="apps.html">ऐप्स</a>
+<a href="safety.html" aria-current="page">इसे सुरक्षित रखें</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="updates.html">अपडेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="commands.html">कमांड लाइन</a>
+<div class="langs" aria-label="भाषाएं"><a href="../safety.html" lang="en" hreflang="en">English</a>
+<a href="../de/safety.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/safety.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/safety.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/safety.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a>
+<a href="../ja/safety.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/safety.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/safety.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/safety.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="keep-it-safe">इसे सुरक्षित रखें</h1>
+<h2 id="trust-the-nas-s-certificate">NAS के सर्टिफ़िकेट पर भरोसा करें</h2>
+<p>आपका ब्राउज़र &quot;not secure&quot; (सुरक्षित नहीं) कहता है क्योंकि वह अभी आपके NAS को नहीं जानता। <b>सेटिंग्स</b> में, फिर <b>सुरक्षा</b> में, <b>सुरक्षित रूप से कनेक्ट करें</b> दबाएं। यह आपके फ़ोन या कंप्यूटर के लिए कदम दिखाता है। उसके बाद आप <code>https://attic.local</code> इस्तेमाल करते हैं, और नेटवर्क पर कोई भी बीच में पढ़ नहीं सकता।</p>
+<p>जब आपके सभी डिवाइस https इस्तेमाल करने लगें, तो आप वहां http बंद कर सकते हैं।</p>
+<h2 id="two-step-sign-in">दो-चरण साइन इन</h2>
+<p>ऊपर दाईं ओर अपने अक्षर पर दबाएं, फिर <b>दो-चरण साइन इन</b> पर। उसके बाद से आपको पासवर्ड के साथ-साथ अपने फ़ोन का एक कोड भी चाहिए। रिकवरी कोड कागज़ पर लिखकर रखें।</p>
+<h2 id="passkeys">पासकी</h2>
+<p>पासकी आपको पासवर्ड के बजाय आपकी उंगली के निशान, चेहरे या आपके फ़ोन या कंप्यूटर के PIN से साइन इन कराती है। ऊपर दाईं ओर अपने अक्षर पर दबाएं, फिर <b>पासकी</b>, और <b>पासकी जोड़ें</b>। इसके लिए सुरक्षित पता चाहिए: पहले ऊपर बताए तरीके से सर्टिफ़िकेट पर भरोसा करें। हर डिवाइस के लिए एक जोड़ें; तब साइन इन पेज पर <b>पासकी से साइन इन करें</b> दिखता है।</p>
+<p>पासकी दो-चरण साइन इन के दोनों चरणों के बराबर गिनी जाती है। अगर कोई डिवाइस खो जाए, तो उसी जगह उसकी पासकी हटा दें। एडमिनिस्ट्रेटर <b>लोग</b> में किसी व्यक्ति की सभी पासकी हटा सकता है।</p>
+<h2 id="wrong-passwords">गलत पासवर्ड</h2>
+<p>कई बार गलत पासवर्ड डालने पर, जिस पते से वे आए, उसे कुछ समय के लिए ब्लॉक कर दिया जाता है, वेब पेज और शेयर किए गए फ़ोल्डरों दोनों के लिए। अगर आपने खुद को ब्लॉक कर लिया है, तो किसी दूसरे डिवाइस से <b>सेटिंग्स</b> में, या <a href="recovery.html#the-recovery-menu">रिकवरी मेन्यू</a> से उसे अनब्लॉक करें।</p>
+<h2 id="use-it-away-from-home">घर से दूर इस्तेमाल करें</h2>
+<p>NAS के लिए अपने राउटर पर पोर्ट न खोलें। <b>सेटिंग्स</b>, फिर <b>रिमोट एक्सेस</b> इस्तेमाल करें:</p>
+<ol><li>इसे चालू करें। NAS, Tailscale डाउनलोड करता है।</li><li><b>Tailscale में साइन इन करें</b> दबाएं और NAS को अपने खाते से जोड़ें।</li><li>अपने फ़ोन या लैपटॉप पर Tailscale ऐप इंस्टॉल करें और उसी खाते में साइन इन करें।</li></ol>
+<p>तब आप वहां दिखाए गए पते पर कहीं से भी NAS तक पहुंच सकते हैं। Tailscale एक अलग कंपनी है। उसे दिखता है कि आपके कौन से डिवाइस जुड़ते हैं, यह नहीं कि वे क्या भेजते हैं।</p>
+<h2 id="a-power-cut">बिजली कटौती</h2>
+<p>UPS के साथ, यानी दीवार और NAS के बीच एक बैटरी, NAS बैटरी खत्म होने से पहले ठीक से बंद हो जाता है, ताकि कुछ भी आधा लिखा न रह जाए। UPS की USB केबल NAS से जोड़ें, <b>सेटिंग्स</b>, <b>यह NAS</b> खोलें, और <b>बिजली कटौती</b> के नीचे <b>UPS सेट अप करें</b> दबाएं। NAS उसे ढूंढता है और फिर दिखाता है कि बैटरी कितनी भरी है। चुनें कि कब बंद होना है: बिजली जाने के कुछ मिनट बाद, या जब बैटरी लगभग खाली हो।</p>
+<p>अगर UPS किसी दूसरे NAS या कंप्यूटर से जुड़ा है जो उसे नेटवर्क पर शेयर करता है (NUT), तो <b>किसी दूसरे NAS या कंप्यूटर से</b> चुनें और उसका पता, और वह जो नाम और पासवर्ड मांगता है, टाइप करें। Synology पर नाम <code>monuser</code> है।</p>
+<p>बिजली वापस आने पर NAS अपने-आप फिर से चालू हो, इसके लिए उसके BIOS में &quot;restore after power loss&quot; चालू करें।</p>
+<h2 id="more">और जानें</h2>
+<ul><li><a href="backup.html">किसी दूसरी जगह बैकअप</a></li><li><a href="network.html">तय पता, जोड़े गए पोर्ट और आपका अपना वेब पता</a></li><li><a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a></li></ul>
+<p class="next"><a href="backup.html">आगे: ऑफ़-साइट बैकअप</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps · Guia do JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guia"><b>Guia do JhyalOS</b>
+<a href="./">Comece aqui</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Configuração inicial</a>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="moving.html">Mudança</a>
+<a href="apps.html" aria-current="page">Apps</a>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<a href="pools.html">Pools que combinam com as suas unidades</a>
+<a href="updates.html">Atualizações</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="commands.html">Linha de comando</a>
+<div class="langs" aria-label="Idiomas"><a href="../apps.html" lang="en" hreflang="en">English</a>
+<a href="../de/apps.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/apps.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/apps.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/apps.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/apps.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/apps.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/apps.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/apps.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/apps.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="apps">Apps</h1>
+<p>A loja de apps tem apps para fotos, filmes, música, documentos, senhas e muito mais. Escolha um, pressione Instalar e abra. Cada app recebe o próprio endereço, como <code>http://immich.attic.local</code>.</p>
+<ul><li>Os apps só enxergam as pastas que você der a eles.</li><li>Quando um app precisa de mais permissões do que o normal, o NAS avisa e pergunta antes.</li><li>Cada app tem um limite de memória, para que um app sozinho não deixe tudo lento.</li><li>Uma atualização pode ser desfeita enquanto a versão anterior estiver guardada. Se um app não iniciar depois de uma atualização, o NAS volta sozinho.</li><li>Quando você remove um app, os dados dele são guardados por 30 dias.</li></ul>
+<p>Os apps que você instala também aparecem na área de trabalho, para todos que podem abri-los.</p>
+<h2 id="one-account-for-every-app">Uma conta para todos os apps</h2>
+<p>Muitos apps podem usar o nome e a senha que as pessoas já têm no NAS, então ninguém precisa de uma segunda conta. Na lista de apps, pressione <b>Gerenciar</b> e veja em <b>Entrada</b>:</p>
+<ul><li><b>Usar a conta do JhyalOS.</b> Apps que conseguem fazer isso sozinhos, como Mealie, Paperless-ngx, Komga, Miniflux e Open WebUI, já vêm com isso ativado; as contas próprias deles continuam funcionando. Alguns, como Immich, Audiobookshelf e Forgejo, precisam que isso seja digitado na página de configurações deles: ative, salve e abra <b>Gerenciar</b> de novo para ver os três valores e onde colocá-los. O Navidrome usa o nome de quem entrou no NAS.</li><li><b>Pedir a conta do JhyalOS antes de abrir.</b> Para um app sem entrada própria, como Stirling PDF ou IT Tools, ou um que você quer manter só para a família. Ninguém vê o app antes de entrar aqui. O app passa a abrir só pelo nome dele, como <code>http://stirling-pdf.attic.local</code>, e a maioria dos apps de celular não consegue passar, então deixe isso desativado para apps que você usa por um app de celular.</li><li><b>Quem pode abrir.</b> Todos com uma conta, ou só as pessoas e grupos que você marcar. Os administradores sempre podem. Isso impede que outros entrem em apps que usam a conta do JhyalOS ou a entrada na frente; as contas próprias de um app ficam a cargo do app.</li></ul>
+<p>Sair do NAS também fecha os apps que estão atrás da entrada dele. As pessoas do grupo <code>admins</code> no NAS, e todos que o administram, chegam aos apps como administradores, quando o app permite.</p>
+<p>Para isso, nomes de apps como <code>immich.attic.local</code> precisam funcionar. Quando o seu próprio endereço web estiver configurado, os apps passam a usá-lo.</p>
+<h2 id="groups-of-apps">Grupos de apps</h2>
+<p>Coloque apps que combinam em um grupo, como Mídia ou Downloads: pressione <b>Gerenciar</b>, digite o nome do grupo em <b>Grupo</b> e salve. A lista de apps passa a mostrar cada grupo com quantos dos seus apps estão rodando, e <b>Iniciar todos</b>, <b>Parar todos</b> e <b>Atualizar todos</b> para o grupo inteiro. Um app que não pode fazer isso, como um que não tem versão mais nova, fica como está.</p>
+<h2 id="sending-an-app-through-a-vpn">Passar um app por uma VPN</h2>
+<p>Alguns apps, como um app de downloads, não devem sair pelo endereço da sua casa. Configure a VPN uma vez: em Apps, pressione <b>VPN</b>, escolha seu provedor e cole os dados do arquivo de configuração WireGuard dele (ou o nome de usuário e a senha do OpenVPN). Ele roda o Gluetun ao lado de cada app que o usa.</p>
+<p>Depois, em <b>Gerenciar</b> do app, marque <b>Enviar o tráfego deste app pela VPN</b>.</p>
+<ul><li>Se a VPN cair, o app fica sem nenhuma conexão. Ele nunca volta a usar a conexão da sua casa.</li><li>A página do app continua abrindo em casa, no mesmo endereço de antes.</li><li><b>Gerenciar</b> mostra se a VPN está conectada e o endereço de onde o app parece vir.</li><li>Por enquanto, só apps feitos de um único contêiner podem passar pela VPN.</li></ul>
+<h2 id="apps-from-another-nas">Apps de outro NAS</h2>
+<p>Vindo de outro sistema de NAS? Em Apps, em <b>Descobrir</b>, pressione <b>De outro NAS</b> e escolha a pasta onde ele guarda os apps:</p>
+<ul><li>Um sistema que guarda cada app como um arquivo compose em uma pasta própria: essa pasta de apps.</li><li>umbrelOS: a pasta <code>app-data</code>.</li><li>Unraid: <code>templates-user</code> nas configurações do Docker no pen drive, um arquivo <code>.xml</code> por app.</li></ul>
+<p>Copie a pasta para o seu computador antes, ou abra-a pela rede. Só os arquivos que descrevem os apps são lidos, e nada no sistema antigo é alterado.</p>
+<p>Para cada app encontrado, o NAS diz se a loja o tem. Um app da loja é testado no JhyalOS, então instale-o por lá. Todo o resto abre em <b>Adicionar de um arquivo compose</b>, com as pastas de apps do sistema antigo (como <code>/DATA/AppData/...</code> ou <code>/mnt/user/appdata/...</code>) transformadas em pastas do próprio app, e cada mudança é mostrada.</p>
+<p>Os dados dos apps não são copiados por aqui. Traga antes as pastas dos apps antigos com <b>Trazer arquivos</b>, depois escolha essa pasta quando o app pedir uma, ou copie os arquivos para a pasta do próprio app.</p>
+<h2 id="community-apps">Apps da comunidade</h2>
+<p>Outras pessoas mantêm catálogos de apps para o JhyalOS. Em Apps, em <b>Descobrir</b>, pressione <b>Apps da comunidade</b> e informe o endereço do catálogo: um link https para um arquivo .tar.gz com uma pasta por app, como o link de download de um repositório no GitHub.</p>
+<ul><li>O NAS verifica cada app do mesmo jeito que os da loja: o que ele pede, as pastas, as permissões, o logotipo. Um app que não passa fica de fora, e a janela diz o motivo.</li><li>Os apps aparecem na loja marcados como <b>Comunidade, não testado por nós</b>. Para instalar um, você precisa marcar que está ciente.</li><li>Depois de instalado, um app da comunidade recebe tudo o que um app da loja recebe: atualizações com um snapshot antes, a possibilidade de voltar e um lugar nos backups.</li><li>O catálogo é buscado de novo uma vez por dia. <b>Parar de usar</b> tira os apps dele da loja; os que já estão instalados continuam.</li></ul>
+<p>Para escrever um app para um catálogo da comunidade, veja <code>apps/README.md</code>.</p>
+<h2 id="your-own-apps">Seus próprios apps</h2>
+<p>Se você conhece o Docker, <b>Adicionar de um arquivo compose</b> aceita os seus. Ele é verificado antes, e você vê o que ele teria permissão para fazer.</p>
+<h2 id="the-app-s-page-does-not-open">A página do app não abre</h2>
+<p>Pressione <b>Logs</b> para ver o que ele diz. Apps grandes levam alguns minutos na primeira vez que iniciam. Se nomes como <code>immich.attic.local</code> não funcionarem em um aparelho, a lista de apps usa o endereço do NAS com um número depois.</p>
+<p class="next"><a href="safety.html">Próximo: Mantenha tudo seguro</a></p>
+</main>
+</body>
+</html>

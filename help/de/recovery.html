@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wenn etwas kaputtgeht · JhyalOS-Anleitung</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Anleitung"><b>JhyalOS-Anleitung</b>
+<a href="./">Hier anfangen</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="moving.html">Einziehen</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Sicher halten</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="updates.html">Updates</a>
+<a href="recovery.html" aria-current="page">Wenn etwas kaputtgeht</a>
+<a href="commands.html">Befehlszeile</a>
+<div class="langs" aria-label="Sprachen"><a href="../recovery.html" lang="en" hreflang="en">English</a>
+<a href="../de/recovery.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/recovery.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/recovery.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/recovery.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/recovery.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/recovery.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/recovery.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/recovery.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/recovery.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="when-something-breaks">Wenn etwas kaputtgeht</h1>
+<h2 id="a-drive-failed">Ein Laufwerk ist ausgefallen</h2>
+<p>Das NAS sagt dir, welches, mit seiner Seriennummer. Deine Dateien funktionieren weiter, solange der Pool „Braucht Aufmerksamkeit“ meldet.</p>
+<ol><li>Fahr das NAS herunter, nimm dieses Laufwerk heraus und setz ein neues ein, das mindestens genauso groß ist.</li><li>Öffne unter <b>Speicher</b> den Pool und drücke <b>Ersetzen</b> neben dem fehlenden Laufwerk.</li><li>Warte, bis es fertig ist. Das kann Stunden dauern, und das NAS arbeitet währenddessen.</li></ol>
+<h2 id="the-system-drive-died-or-you-have-a-new-computer">Das Systemlaufwerk ist ausgefallen, oder du hast einen neuen Computer</h2>
+<p>Deine Dateien und Einstellungen liegen im Pool.</p>
+<ol><li>Installiere JhyalOS auf einem neuen Systemlaufwerk und schließ <b>alle</b> Laufwerke des alten NAS an.</li><li>Öffne es in einem Browser und wähle <b>NAS von seinen Laufwerken wiederherstellen</b>.</li><li>Gib deinen Wiederherstellungsschlüssel ein.</li></ol>
+<p>Personen, Passwörter, Freigaben, Gruppen, Apps sowie Name und Zertifikat des NAS kommen zurück. Netzwerkeinstellungen nicht, denn der neue Computer ist vielleicht in einem anderen Netzwerk.</p>
+<p>Verschlüsselte Ordner bleiben gesperrt, bis du sie einmal unter <b>Speicher</b> mit <a href="encryption.html#the-recovery-key-for-folders">ihrem eigenen Wiederherstellungsschlüssel</a> entsperrst. Eine eigene Webadresse kommt auch zurück, mit der neuen Adresse zu Hause.</p>
+<p class="note">Hast du keinen Wiederherstellungsschlüssel, richte das NAS neu ein. Sein Pool wird während der Einrichtung angeboten, mit allen Dateien darauf. Personen und Freigaben legst du dann neu an.</p>
+<h2 id="the-nas-and-all-its-drives-are-gone">Das NAS und alle seine Laufwerke sind weg</h2>
+<p>Hattest du ein <a href="backup.html#bring-back-a-whole-nas">externes Backup</a>, kann alles darin auf ein neues NAS zurückkommen.</p>
+<h2 id="the-recovery-menu">Das Wiederherstellungsmenü</h2>
+<p>Beim Disk-Image zeigt ein Bildschirm, der am NAS angeschlossen ist, ein Menü. Auf einem selbst installierten System meldest du dich an und führst <code>sudo jhyal console</code> aus. Es kann:</p>
+<ul><li>dem Eigentümer ein neues Passwort geben und seine Anmeldung in zwei Schritten ausschalten,</li><li>das Netzwerk auf automatisch zurückstellen,</li><li>gesperrte Adressen wieder hereinlassen,</li><li>eine Supportdatei auf einem USB-Stick speichern,</li><li>das letzte Update widerrufen,</li><li>die Einstellungen zurücksetzen oder alles löschen (siehe <a href="updates.html#reset-settings-keep-files">Zurücksetzen und löschen</a>),</li><li>neu starten oder herunterfahren.</li></ul>
+<p>Wer das NAS anfassen kann, kann das auch. Stell es an einen Ort, dem du vertraust.</p>
+<h2 id="ask-for-help">Um Hilfe bitten</h2>
+<p>Erstelle unter <b>Einstellungen</b>, dann <b>Dieses NAS</b>, eine Supportdatei. Namen, Adressen, Passwörter und Dateinamen werden ersetzt, bevor du sie siehst. Lies sie und füge sie dann deiner Frage bei.</p>
+<p class="next"><a href="commands.html">Weiter: Befehlszeile</a></p>
+</main>
+</body>
+</html>

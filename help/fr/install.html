@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation · Guide de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>Guide de JhyalOS</b>
+<a href="./">Pour commencer</a>
+<a href="install.html" aria-current="page">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="shares.html">Dossiers partagés</a>
+<a href="moving.html">Emménager</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Sécurité</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="updates.html">Mises à jour</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="commands.html">Ligne de commande</a>
+<div class="langs" aria-label="Langues"><a href="../install.html" lang="en" hreflang="en">English</a>
+<a href="../de/install.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/install.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/install.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/install.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/install.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/install.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/install.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/install.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="install">Installation</h1>
+<p>Il y a deux façons de faire. L’<b>image disque</b> est un système complet, et c’est celle dont les mises à jour peuvent être annulées. Le <b>script d’installation</b> installe JhyalOS sur un système Debian ou Raspberry Pi que vous entretenez vous-même.</p>
+<p class="note">Pour l’instant, l’image disque n’a été essayée que dans des machines virtuelles. Sur de vrais ordinateurs, le script d’installation est pour le moment le choix le plus sûr.</p>
+<h2 id="with-the-disk-image-on-a-pc">Avec l’image disque, sur un PC</h2>
+<p>Il vous faut une clé USB d’au moins 8 GB et, dans le NAS, un petit SSD d’au moins 15 GB réservé au système. Désactivez Secure Boot dans les réglages de l’ordinateur.</p>
+<ol><li>Décompressez l’image et écrivez-la sur la clé avec un programme comme balenaEtcher ou Raspberry Pi Imager.</li><li>Démarrez l’ordinateur sur la clé, avec un écran et un clavier branchés.</li><li>Dans le menu à l’écran, choisissez <b>Install JhyalOS onto a drive in this computer</b> (installer JhyalOS sur un disque de cet ordinateur). Il liste les disques. Ceux qui font partie d’un pool ne peuvent pas être choisis.</li><li>Tapez le nom du disque. <b>Tout le contenu de ce disque est effacé.</b></li><li>Éteignez, retirez la clé, puis rallumez l’ordinateur.</li></ol>
+<p>Ouvrez ensuite dans un navigateur l’adresse affichée à l’écran.</p>
+<h2 id="with-the-image-for-a-raspberry-pi">Avec l’image pour Raspberry Pi</h2>
+<p>Pour un Raspberry Pi 5, ou un Raspberry Pi 4 avec 4 GB ou plus. Il vous faut une carte SD ou, mieux, un SSD d’au moins 16 GB réservé au système. Les disques pour vos fichiers viennent en plus.</p>
+<ol><li>Dans Raspberry Pi Imager, choisissez votre carte, puis <b>Use custom</b> (image personnalisée) et l’image JhyalOS pour Raspberry Pi. Répondez non quand il propose de modifier des réglages : ils sont prévus pour un autre système.</li><li>Écrivez l’image. <b>Tout le contenu de cette carte ou de ce disque est effacé.</b></li><li>Insérez-la dans le Pi, branchez un câble réseau et allumez-le. Le premier démarrage prend quelques minutes.</li></ol>
+<p>Ouvrez ensuite <code>http://jhyal.local</code> dans un navigateur.</p>
+<p class="note">Cette image n’a pas encore été essayée sur un vrai Raspberry Pi. Si un Pi 4 ne démarre pas, mettez d’abord son bootloader à jour : dans Raspberry Pi Imager, sous <b>Misc utility images</b>.</p>
+<h2 id="with-the-install-script">Avec le script d’installation</h2>
+<p>JhyalOS s’installe par-dessus Debian 13, ou par-dessus le Raspberry Pi OS 64 bits qui en est dérivé. Partez d’un système neuf : JhyalOS gère lui-même le partage et les disques, et gênerait d’autres programmes qui font la même chose.</p>
+<h3 id="on-a-pc">Sur un PC</h3>
+<ol><li>Installez <a href="https://www.debian.org/distrib/" rel="noreferrer">Debian 13</a> sur le disque système. Quand il demande quoi installer, choisissez seulement « serveur SSH » et « utilitaires usuels du système ». Aucun bureau n’est nécessaire.</li><li>Copiez-y le téléchargement JhyalOS pour <code>amd64</code> et décompressez-le.</li><li>Lancez l’installateur :</li></ol>
+<pre><code>tar xzf jhyalos-*-amd64.tar.gz
+cd jhyalos-*-amd64
+sudo ./install.sh</code></pre>
+<h3 id="on-a-raspberry-pi">Sur un Raspberry Pi</h3>
+<ol><li>Avec Raspberry Pi Imager, écrivez « Raspberry Pi OS Lite (64-bit) » sur un SSD ou une carte SD. Dans ses réglages, activez SSH et choisissez un nom et un mot de passe.</li><li>Utilisez le téléchargement pour <code>arm64</code>, avec les trois mêmes commandes que ci-dessus.</li></ol>
+<p>Sur un Raspberry Pi, les disques se branchent en USB ou via une carte NVMe. Utilisez un boîtier de disque avec sa propre alimentation : plusieurs disques alimentés par le Pi lui-même sont la cause de problèmes la plus fréquente.</p>
+<h3 id="on-other-arm-boards">Sur d’autres cartes ARM</h3>
+<p>Les cartes avec un processeur Rockchip RK3588 ou RK3588S, comme l’Orange Pi 5, la Radxa Rock 5 et la NanoPi R6, devraient fonctionner, mais ne sont pas testées à chaque version. Installez le système Debian 13 (Trixie) « minimal » d’<a href="https://www.armbian.com/" rel="noreferrer">Armbian</a> sur la carte, puis utilisez le téléchargement pour <code>arm64</code> avec les trois mêmes commandes. Le script trouve le noyau d’Armbian et compile ZFS pour lui.</p>
+<div class="scroll"><table><tr><th>Carte</th><th></th></tr><tr><td>Raspberry Pi 5, Raspberry Pi 4 avec 4 GB ou plus, Compute Module 4 et 5</td><td>Testés à chaque version</td></tr><tr><td>Cartes Rockchip RK3588 et RK3588S sous Armbian</td><td>Devraient fonctionner</td></tr><tr><td>Autres cartes ARM 64 bits avec 4 GB ou plus, sous Debian 13 ou Armbian</td><td>Pas essayées. Le script le signale et continue ; dites-nous comment cela s’est passé</td></tr><tr><td>Raspberry Pi 3 et plus anciens, Pi Zero, tout ce qui est 32 bits ou a moins de 2 GB de mémoire</td><td>Non pris en charge. Le script explique pourquoi et s’arrête</td></tr></table></div>
+<p>Pour savoir ce que le script pense d’une carte avant d’installer quoi que ce soit : <code>sudo ./install.sh --check</code>.</p>
+<h3 id="measure-it">Mesurer</h3>
+<p>Le téléchargement contient un second script qui compare un NAS aux vitesses visées par JhyalOS : combien de mémoire il utilise, combien de temps après la mise sous tension la page web répond, à quelle vitesse le bureau s’ouvre et à quelle vitesse les fichiers se copient sur le réseau. Lancez la première partie sur le NAS, juste après l’avoir allumé et laissé tranquille pendant cinq minutes, et la seconde sur un autre ordinateur du même réseau :</p>
+<pre><code>sudo ./speed.sh here
+./speed.sh from jhyal.local Family sita</code></pre>
+<p>Sur l’image disque, la première commande est <code>sudo /usr/lib/jhyal/speed.sh here</code>. La copie nécessite <code>smbclient</code> sur l’autre ordinateur. Si vous partagez ce qu’il affiche dans un rapport matériel sur la page du projet, votre carte peut monter dans la liste.</p>
+<h3 id="what-the-script-does">Ce que fait le script</h3>
+<p>Il examine d’abord l’ordinateur et vous dit ce qu’il a trouvé. Rien ne change tant que vous n’avez pas tapé oui. Il installe ensuite ce dont JhyalOS a besoin à partir des paquets de Debian, compile ZFS pour votre ordinateur et démarre JhyalOS. <b>Il ne touche à aucun autre disque.</b></p>
+<p>Pour seulement examiner : <code>sudo ./install.sh --check</code></p>
+<h2 id="updating-and-removing">Mettre à jour et désinstaller</h2>
+<p>Un système installé depuis l’image disque se met à jour dans les <a href="updates.html">Paramètres</a>. Avec le script d’installation, lancez l’installateur d’une version plus récente. Pour retirer JhyalOS, lancez <code>sudo ./install.sh --uninstall</code>. Vos pools, vos fichiers et vos réglages restent où ils sont.</p>
+<p class="next"><a href="setup.html">Suivant : Première configuration</a></p>
+</main>
+</body>
+</html>

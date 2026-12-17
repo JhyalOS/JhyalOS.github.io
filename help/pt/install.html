@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalação · Guia do JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guia"><b>Guia do JhyalOS</b>
+<a href="./">Comece aqui</a>
+<a href="install.html" aria-current="page">Instalação</a>
+<a href="setup.html">Configuração inicial</a>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="moving.html">Mudança</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<a href="pools.html">Pools que combinam com as suas unidades</a>
+<a href="updates.html">Atualizações</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="commands.html">Linha de comando</a>
+<div class="langs" aria-label="Idiomas"><a href="../install.html" lang="en" hreflang="en">English</a>
+<a href="../de/install.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/install.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/install.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/install.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/install.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/install.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/install.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/install.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="install">Instalação</h1>
+<p>Há duas formas. A <b>imagem de disco</b> é um sistema completo, e é a única cujas atualizações podem ser desfeitas. O <b>script de instalação</b> coloca o JhyalOS em um sistema Debian ou Raspberry Pi do qual você mesmo cuida.</p>
+<p class="note">Até agora, a imagem de disco só foi testada em máquinas virtuais. Em computadores reais, o script de instalação é a escolha mais segura por enquanto.</p>
+<h2 id="with-the-disk-image-on-a-pc">Com a imagem de disco, em um PC</h2>
+<p>Você precisa de um pen drive de pelo menos 8 GB e, no NAS, de um SSD pequeno de pelo menos 15 GB, só para o sistema. Desative o Secure Boot nas configurações do computador.</p>
+<ol><li>Descompacte a imagem e grave-a no pen drive com um programa como o balenaEtcher ou o Raspberry Pi Imager.</li><li>Inicie o computador pelo pen drive, com uma tela e um teclado conectados.</li><li>No menu da tela, escolha <b>Instalar o JhyalOS em uma unidade deste computador</b>. Ele lista as unidades. As que fazem parte de um pool não podem ser escolhidas.</li><li>Digite o nome da unidade. <b>Tudo o que está nessa unidade será apagado.</b></li><li>Desligue, retire o pen drive e ligue o computador de novo.</li></ol>
+<p>Depois, abra no navegador o endereço que aparece na tela.</p>
+<h2 id="with-the-image-for-a-raspberry-pi">Com a imagem para Raspberry Pi</h2>
+<p>Para um Raspberry Pi 5, ou um Raspberry Pi 4 com 4 GB ou mais. Você precisa de um cartão SD ou, melhor ainda, de um SSD de pelo menos 16 GB, só para o sistema. As unidades para os seus arquivos são à parte.</p>
+<ol><li>No Raspberry Pi Imager, escolha sua placa, depois <b>Use custom</b> e a imagem do JhyalOS para Raspberry Pi. Responda que não quando ele oferecer para alterar configurações: elas são para outro sistema.</li><li>Grave a imagem. <b>Tudo o que está nesse cartão ou nessa unidade será apagado.</b></li><li>Coloque-o no Pi, conecte um cabo de rede e ligue. A primeira inicialização leva alguns minutos.</li></ol>
+<p>Depois, abra <code>http://jhyal.local</code> no navegador.</p>
+<p class="note">Esta imagem ainda não foi testada em um Raspberry Pi de verdade. Se um Pi 4 não iniciar, atualize primeiro o bootloader dele: no Raspberry Pi Imager, em <b>Misc utility images</b>.</p>
+<h2 id="with-the-install-script">Com o script de instalação</h2>
+<p>O JhyalOS é instalado sobre o Debian 13, ou sobre o Raspberry Pi OS de 64 bits que é baseado nele. Use um sistema recém-instalado: o JhyalOS cuida sozinho do compartilhamento e das unidades, e atrapalharia outros programas que fazem o mesmo.</p>
+<h3 id="on-a-pc">Em um PC</h3>
+<ol><li>Instale o <a href="https://www.debian.org/distrib/" rel="noreferrer">Debian 13</a> na unidade do sistema. Quando ele perguntar o que instalar, escolha apenas &quot;SSH server&quot; e &quot;standard system utilities&quot;. Não é preciso área de trabalho.</li><li>Copie para ele o download do JhyalOS para <code>amd64</code> e descompacte.</li><li>Execute o instalador:</li></ol>
+<pre><code>tar xzf jhyalos-*-amd64.tar.gz
+cd jhyalos-*-amd64
+sudo ./install.sh</code></pre>
+<h3 id="on-a-raspberry-pi">Em um Raspberry Pi</h3>
+<ol><li>Use o Raspberry Pi Imager para gravar o &quot;Raspberry Pi OS Lite (64-bit)&quot; em um SSD ou cartão SD. Nas configurações dele, ative o SSH e defina um nome de usuário e uma senha para você.</li><li>Use o download para <code>arm64</code>, com os mesmos três comandos acima.</li></ol>
+<p>No Raspberry Pi, as unidades são conectadas por USB ou por uma placa NVMe. Use um gabinete de unidade com alimentação própria: várias unidades ligadas na alimentação do próprio Pi são a causa mais comum de problemas.</p>
+<h3 id="on-other-arm-boards">Em outras placas ARM</h3>
+<p>Placas com processador Rockchip RK3588 ou RK3588S, como a Orange Pi 5, a Radxa Rock 5 e a NanoPi R6, devem funcionar, mas não são testadas a cada versão. Instale na placa o sistema &quot;minimal&quot; do Debian 13 (Trixie) do <a href="https://www.armbian.com/" rel="noreferrer">Armbian</a>, depois use o download para <code>arm64</code> com os mesmos três comandos. O script encontra o kernel do Armbian e compila o ZFS para ele.</p>
+<div class="scroll"><table><tr><th>Placa</th><th></th></tr><tr><td>Raspberry Pi 5, Raspberry Pi 4 com 4 GB ou mais, Compute Module 4 e 5</td><td>Testadas a cada versão</td></tr><tr><td>Placas Rockchip RK3588 e RK3588S com Armbian</td><td>Devem funcionar</td></tr><tr><td>Outras placas ARM de 64 bits com 4 GB ou mais, com Debian 13 ou Armbian</td><td>Não testadas. O script avisa e continua; conte para nós como foi</td></tr><tr><td>Raspberry Pi 3 e anteriores, Pi Zero, qualquer coisa de 32 bits ou com menos de 2 GB de memória</td><td>Sem suporte. O script explica o motivo e para</td></tr></table></div>
+<p>Para saber o que o script acha de uma placa antes de instalar qualquer coisa: <code>sudo ./install.sh --check</code>.</p>
+<h3 id="measure-it">Meça o desempenho</h3>
+<p>O download traz um segundo script que compara um NAS com as velocidades que o JhyalOS busca: quanta memória ele usa, quanto tempo depois de ligado a página web responde, com que rapidez a área de trabalho abre e com que rapidez os arquivos são copiados pela rede. Execute a primeira parte no NAS, logo depois de ligá-lo e deixá-lo parado por cinco minutos, e a segunda em outro computador da mesma rede:</p>
+<pre><code>sudo ./speed.sh here
+./speed.sh from jhyal.local Family sita</code></pre>
+<p>Na imagem de disco, o primeiro comando é <code>sudo /usr/lib/jhyal/speed.sh here</code>. A cópia precisa do <code>smbclient</code> no outro computador. Se você compartilhar o resultado em um relatório de hardware na página do projeto, sua placa pode subir na lista.</p>
+<h3 id="what-the-script-does">O que o script faz</h3>
+<p>Primeiro ele examina o computador e conta o que encontrou. Nada muda até você digitar yes. Depois ele instala o que o JhyalOS precisa a partir dos pacotes do próprio Debian, compila o ZFS para o seu computador e inicia o JhyalOS. <b>Ele não mexe em nenhuma outra unidade.</b></p>
+<p>Para só examinar: <code>sudo ./install.sh --check</code></p>
+<h2 id="updating-and-removing">Atualizar e remover</h2>
+<p>Um sistema instalado pela imagem de disco é atualizado em <a href="updates.html">Configurações</a>. Com o script de instalação, execute o instalador de uma versão mais nova. Para remover o JhyalOS, execute <code>sudo ./install.sh --uninstall</code>. Seus pools, arquivos e configurações ficam onde estão.</p>
+<p class="next"><a href="setup.html">Próximo: Configuração inicial</a></p>
+</main>
+</body>
+</html>

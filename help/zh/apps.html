@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>应用 · JhyalOS 指南</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="指南"><b>JhyalOS 指南</b>
+<a href="./">从这里开始</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="shares.html">共享文件夹</a>
+<a href="moving.html">搬家</a>
+<a href="apps.html" aria-current="page">应用</a>
+<a href="safety.html">保护好它</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<a href="encryption.html">加密文件夹</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="updates.html">更新</a>
+<a href="recovery.html">出问题时</a>
+<a href="commands.html">命令行</a>
+<div class="langs" aria-label="语言"><a href="../apps.html" lang="en" hreflang="en">English</a>
+<a href="../de/apps.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/apps.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/apps.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/apps.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/apps.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/apps.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/apps.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/apps.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/apps.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
+<main>
+<h1 id="apps">应用</h1>
+<p>应用商店里有用于照片、电影、音乐、文档、密码等的各种应用。选一个，按“安装”，然后打开它。每个应用都有自己的地址，例如 <code>http://immich.attic.local</code>。</p>
+<ul><li>应用只能看到你交给它们的文件夹。</li><li>当某个应用需要比平常更多的权限时，NAS 会告诉你并先征求你的同意。</li><li>每个应用都有内存上限，所以一个应用不会拖慢所有东西。</li><li>只要上一个版本还保留着，更新就可以撤销。如果某个应用在更新后无法启动，NAS 会自动回退。</li><li>删除应用后，它的数据会保留 30 天。</li></ul>
+<p>你安装的应用也会出现在桌面上，所有有权打开它们的人都能看到。</p>
+<h2 id="one-account-for-every-app">一个账户用于所有应用</h2>
+<p>很多应用可以使用大家在 NAS 上已有的名称和密码，所以没有人需要第二个账户。在应用列表中按<b>管理</b>，然后在<b>登录方式</b>下查看：</p>
+<ul><li><b>使用 JhyalOS 账户</b>。能自行支持这一点的应用，例如 Mealie、Paperless-ngx、Komga、Miniflux 和 Open WebUI，从一开始就已开启；它们自己的账户仍然可以继续使用。有些应用，例如 Immich、Audiobookshelf 和 Forgejo，需要在它们自己的设置页面中填写：开启后保存，再次打开<b>管理</b>即可看到三个值以及应该填在哪里。Navidrome 会使用在 NAS 上登录的人的名称。</li><li><b>打开前要求登录 JhyalOS 账户</b>。适用于本身没有登录功能的应用，例如 Stirling PDF 或 IT Tools，或者你只想让家人使用的应用。在这里登录之前，任何人都看不到该应用。之后该应用只能通过它的名称打开，例如 <code>http://stirling-pdf.attic.local</code>，而且大多数手机 App 无法通过，所以对于你会用手机 App 访问的应用，请不要开启这一项。</li><li><b>可以打开它的人</b>。所有有账户的人，或者只有你勾选的用户和群组。管理员始终可以打开。这可以把其他人挡在使用 JhyalOS 账户或前置登录的应用之外；应用自己的账户则由应用自己管理。</li></ul>
+<p>退出 NAS 登录时，位于其登录之后的应用也会一起关闭。NAS 上 <code>admins</code> 群组中的人，以及所有运行它的人，在应用允许的情况下会以管理员身份进入应用。</p>
+<p>这需要 <code>immich.attic.local</code> 这样的应用名称能够正常使用。设置了你自己的网址后，应用会使用它。</p>
+<h2 id="groups-of-apps">应用分组</h2>
+<p>把相关的应用放进一个分组，例如“媒体”或“下载”：按<b>管理</b>，在<b>分组</b>下输入分组名称，然后保存。之后应用列表会显示每个分组以及其中有多少个应用正在运行，还有作用于整个分组的<b>全部启动</b>、<b>全部停止</b>和<b>全部更新</b>。无法执行该操作的应用（例如没有更新版本的应用）会保持原样。</p>
+<h2 id="sending-an-app-through-a-vpn">让应用通过 VPN 访问网络</h2>
+<p>有些应用，例如下载应用，不应该从你的家庭地址访问外网。只需设置一次 VPN：在“应用”中按 <b>VPN</b>，选择你的服务商，然后粘贴其 WireGuard 配置文件中的信息（或者 OpenVPN 的用户名和密码）。它会在每个使用它的应用旁边运行 Gluetun。</p>
+<p>然后，在该应用的<b>管理</b>中，勾选<b>让此应用的流量通过 VPN</b>。</p>
+<ul><li>如果 VPN 断开，该应用会完全没有网络连接。它绝不会退回使用你的家庭网络。</li><li>在家里仍然可以通过和以前相同的地址打开该应用的页面。</li><li><b>管理</b>会显示 VPN 是否已连接，以及该应用对外显示的地址。</li><li>目前只有由一个容器组成的应用可以通过 VPN。</li></ul>
+<h2 id="apps-from-another-nas">来自另一台 NAS 的应用</h2>
+<p>从另一个 NAS 系统迁移过来？在“应用”中的<b>发现</b>下，按<b>从另一台 NAS 导入</b>，然后选择它存放应用的文件夹：</p>
+<ul><li>将每个应用以 compose 文件形式存放在各自文件夹中的系统：那个应用文件夹。</li><li>umbrelOS：<code>app-data</code> 文件夹。</li><li>Unraid：U 盘上 Docker 设置中的 <code>templates-user</code>，每个应用一个 <code>.xml</code> 文件。</li></ul>
+<p>请先把文件夹复制到你的电脑上，或通过网络打开它。只会读取描述应用的文件，旧系统上的任何内容都不会被更改。</p>
+<p>对于找到的每个应用，NAS 会告诉你应用商店里有没有它。应用商店中的应用都在 JhyalOS 上测试过，所以请从那里安装。其他应用会在<b>从 compose 文件添加</b>中打开，旧系统的应用文件夹（例如 <code>/DATA/AppData/...</code> 或 <code>/mnt/user/appdata/...</code>）会被换成该应用自己的文件夹，并显示每一处更改。</p>
+<p>此操作不会复制应用数据。请先用<b>导入文件</b>把旧的应用文件夹导入，然后在应用要求选择文件夹时选择该文件夹，或者把文件复制到该应用自己的文件夹中。</p>
+<h2 id="community-apps">社区应用</h2>
+<p>其他人会为 JhyalOS 维护应用目录。在“应用”中的<b>发现</b>下，按<b>社区应用</b>，然后填写目录地址：一个指向 .tar.gz 文件的 https 链接，其中每个应用一个文件夹，例如 GitHub 仓库的下载链接。</p>
+<ul><li>NAS 会像检查应用商店中的应用一样检查每个应用：它请求什么、它的文件夹、它的权限、它的图标。未通过检查的应用不会被列入，对话框会说明原因。</li><li>这些应用会出现在应用商店中，并标记为<b>社区应用，未经我们测试</b>。安装时需要你勾选表示知情。</li><li>安装后，社区应用会获得与应用商店中的应用相同的一切：更新前先创建快照、可以回退，以及被纳入备份。</li><li>目录每天会重新获取一次。<b>停止使用</b>会把它的应用从应用商店中移除；已安装的应用会保留。</li></ul>
+<p>要为社区目录编写应用，请参阅 <code>apps/README.md</code>。</p>
+<h2 id="your-own-apps">你自己的应用</h2>
+<p>如果你熟悉 Docker，可以用<b>从 compose 文件添加</b>添加你自己的应用。它会先经过检查，你可以看到它将被允许做什么。</p>
+<h2 id="the-app-s-page-does-not-open">应用的页面打不开</h2>
+<p>按<b>日志</b>查看它的输出。大型应用第一次启动时需要几分钟。如果 <code>immich.attic.local</code> 这样的名称在某台设备上无法使用，应用列表会改用 NAS 的地址加上一个数字。</p>
+<p class="next"><a href="safety.html">下一页： 保护好它</a></p>
+</main>
+</body>
+</html>

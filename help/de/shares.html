@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freigegebene Ordner · JhyalOS-Anleitung</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Anleitung"><b>JhyalOS-Anleitung</b>
+<a href="./">Hier anfangen</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="shares.html" aria-current="page">Freigegebene Ordner</a>
+<a href="moving.html">Einziehen</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Sicher halten</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="updates.html">Updates</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="commands.html">Befehlszeile</a>
+<div class="langs" aria-label="Sprachen"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<a href="../de/shares.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/shares.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/shares.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/shares.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/shares.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/shares.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="shared-folders">Freigegebene Ordner</h1>
+<h2 id="open-a-shared-folder">Einen freigegebenen Ordner öffnen</h2>
+<p>Melde dich mit deinem Namen und Passwort vom NAS an.</p>
+<ul><li><b>Windows</b>: Gib <code>\\attic\Shared</code> in die Adressleiste des Datei-Explorers ein. Nimm den Namen deines NAS und den Namen deines Ordners.</li><li><b>Mac</b>: Wähle im Finder „Gehe zu“, dann „Mit Server verbinden“, und gib <code>smb://attic.local/Shared</code> ein.</li><li><b>Linux</b>: Öffne <code>smb://attic.local/Shared</code> im Dateimanager.</li><li><b>iPhone und iPad</b>: Tippe in der App „Dateien“ auf die drei Punkte, dann auf „Mit Server verbinden“.</li><li><b>Android</b>: Nimm einen Dateimanager, der Netzwerkordner (SMB) öffnen kann.</li><li><b>Jeder Browser</b>: die App „Dateien“ auf dem Schreibtisch des NAS selbst.</li></ul>
+<p>Kopieren geht schneller, wenn beide Seiten mehr als einen Netzwerkanschluss haben oder einen schnellen Anschluss, der die Arbeit auf mehrere Warteschlangen verteilen kann: Windows 10 und 11 und neuere Macs nutzen dann mehrere Verbindungen gleichzeitig (SMB multichannel). Du musst nichts einschalten. Das NAS teilt ihnen mit, wie schnell jeder seiner Anschlüsse ist, wenn sich seine Freigaben ändern.</p>
+<h2 id="share-with-your-family">Mit deiner Familie teilen</h2>
+<ol><li>Füge unter <b>Personen</b> eine Person hinzu. Sie kann ihr Passwort später ändern.</li><li>Erstelle unter <b>Speicher</b> einen Ordner.</li><li>Gib den Ordner unter <b>Freigaben</b> frei und wähle, wer ihn lesen und wer etwas ändern darf. Wer nicht auf der Liste steht, sieht nicht einmal, was darin ist.</li></ol>
+<p>Gruppen sparen Zeit, wenn dieselben Leute viele Ordner nutzen.</p>
+<h3 id="let-them-pick-their-own-password">Lass sie ihr eigenes Passwort wählen</h3>
+<p>Statt dir ein Passwort für jemanden auszudenken, wähle unter <b>Personen</b> <b>Einladen</b> und gib den Namen ein. Du bekommst einen Link, den du per Nachricht oder E-Mail schickst. Die Person öffnet ihn, wählt ein Passwort, und ihr Konto ist bereit, für das Web und für Freigaben. Der Link funktioniert einmal, bis zu 30 Tage lang. Solange er nicht benutzt wurde, steht die Person unter „Personen“ als *Eingeladen*, und du kannst die Einladung dort zurückziehen.</p>
+<h2 id="back-up-a-mac-to-the-nas">Einen Mac auf dem NAS sichern</h2>
+<p>Öffne die Freigabe unter <b>Freigaben</b> und kreuze <b>Macs können hier mit Time Machine sichern</b> an. Öffne auf dem Mac „Systemeinstellungen“, dann „Allgemein“, dann „Time Machine“, und füge ein Backup-Volume hinzu: Die Freigabe steht in der Liste. Melde dich als jemand an, der die Freigabe ändern darf.</p>
+<p>Time Machine füllt jeden Platz, den es bekommt, also gib dem Ordner zuerst unter <b>Speicher</b> ein Größenlimit.</p>
+<h2 id="a-network-drive-over-the-web">Ein Netzlaufwerk über das Web</h2>
+<p>Telefone und manche Computer können die normale Dateifreigabe nicht nutzen. Schalte für sie <b>Netzlaufwerk über das Web</b> (WebDAV) unter <b>Einstellungen</b>, <b>Dateidienste</b> ein. Die Adresse ist <code>https://</code> und der Name deines NAS, dann <code>/dav/</code>, etwa <code>https://attic.local/dav/</code>. Alle melden sich mit ihrem eigenen Namen und Passwort an und sehen nur ihre Freigaben.</p>
+<ul><li><b>Mac</b>: Wähle im Finder „Gehe zu“, dann „Mit Server verbinden“, und gib die Adresse ein.</li><li><b>Windows</b>: Klicke im Datei-Explorer mit der rechten Maustaste auf „Dieser PC“, wähle „Netzwerkadresse hinzufügen“ und gib die Adresse ein.</li><li><b>Telefone</b>: Viele Datei-Apps können eine WebDAV-Adresse öffnen.</li></ul>
+<p>Es funktioniert nur über https, also muss das Gerät dem NAS vertrauen. Es kann nicht nach einem Code fragen, also lässt es niemanden herein, der sich in zwei Schritten anmeldet. Siehe <a href="safety.html#use-it-away-from-home">Unterwegs nutzen</a>.</p>
+<p>Sicheres Kopieren (SFTP), FTP und rsync sind noch nicht Teil von JhyalOS.</p>
+<h2 id="usb-drives">USB-Laufwerke</h2>
+<p><b>Einstellungen</b>, <b>Externe Laufwerke</b> zeigt, was angeschlossen ist. <b>Dateien übernehmen</b> kopiert von einem Laufwerk auf das NAS. Bevor du ein Laufwerk abziehst, drücke <b>Auswerfen</b> und warte, bis es aus der Liste verschwindet.</p>
+<h2 id="files-in-the-browser">Dateien im Browser</h2>
+<p>Die App <b>Dateien</b> zeigt jede Freigabe, für die du eingetragen bist. Die Ordner stehen links. Du kannst einen Ordner als Liste oder als Symbole anzeigen und nach Name, Datum, Typ oder Größe sortieren. Klick auf etwas, um seine Details neben der Liste zu sehen. Doppelklick öffnet es. Ein Rechtsklick zeigt alles, was du damit machen kannst.</p>
+<p>Das Suchfeld durchsucht die ganze Freigabe nach Namen. Gib zwei oder mehr Buchstaben ein.</p>
+<h3 id="deleted-by-mistake">Aus Versehen gelöscht</h3>
+<p>Löschen in „Dateien“ löscht nicht sofort. Die Datei kommt 30 Tage lang nach <b>Zuletzt gelöscht</b> (unten links). Wer die Freigabe ändern darf, kann sie von dort zurückholen oder endgültig löschen. Nach 30 Tagen verschwindet sie von selbst. Bis dahin belegt sie noch Platz.</p>
+<p>Löschen über das Netzwerk (im Finder oder Datei-Explorer) nutzt „Zuletzt gelöscht“ nicht. Solche Dateien holen Snapshots zurück.</p>
+<h3 id="give-a-file-to-someone-without-an-account">Jemandem ohne Konto eine Datei geben</h3>
+<p>Wähle eine Datei und dann <b>Link teilen</b>. Leg fest, wie lange der Link funktionieren soll, von 1 bis 90 Tagen, und füge auf Wunsch ein Passwort hinzu. Jeder mit dem Link kann diese eine Datei herunterladen. Sonst sieht er nichts. <b>Geteilte Links</b>, unten links, zeigt deine Links und wie oft jeder benutzt wurde. Deaktivierst du dort einen, funktioniert er sofort nicht mehr. Ein Link funktioniert auch nicht mehr, wenn du den Zugriff auf die Freigabe verlierst.</p>
+<p>Leute außerhalb deines Zuhauses können einen Link nur öffnen, wenn das NAS aus dem Internet erreichbar ist. Siehe <a href="safety.html#use-it-away-from-home">Unterwegs nutzen</a>.</p>
+<h2 id="get-an-old-version-back">Eine alte Version zurückholen</h2>
+<p>Das NAS kann jede Stunde und jeden Tag Snapshots eines Ordners erstellen. Öffne unter <b>Speicher</b> die Einstellungen des Ordners, um festzulegen, wie viele behalten werden.</p>
+<p>Um eine Datei oder einen Ordner zurückzuholen, öffne den Ordner, in dem sie liegen, in <b>Dateien</b> und drücke die Uhr-Taste. Wähle einen Zeitpunkt. Jetzt siehst du den Ordner so, wie er damals war. Darin kann nichts geändert werden. Wähle, was du willst, und dann <b>Wiederherstellen</b>. Es wird neben das Vorhandene kopiert, mit dem Datum im Namen, sodass nichts überschrieben wird.</p>
+<p>Um einen ganzen Ordner auf einen früheren Stand zurückzusetzen, öffne <b>Snapshots</b> unter <b>Speicher</b> und wähle einen aus. Alles, was neuer ist als der Snapshot, wird verworfen, also kopiere vorher, was du behalten willst.</p>
+<p>Flex-Pools haben keine Snapshots.</p>
+<p class="note">Snapshots liegen auf denselben Laufwerken wie die Dateien. Sie helfen nach einem Fehler, nicht nach einem Feuer.</p>
+<p class="next"><a href="moving.html">Weiter: Einziehen</a></p>
+</main>
+</body>
+</html>

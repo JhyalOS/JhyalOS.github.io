@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carpetas compartidas · Guía de JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guía"><b>Guía de JhyalOS</b>
+<a href="./">Empieza aquí</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="shares.html" aria-current="page">Carpetas compartidas</a>
+<a href="moving.html">La mudanza</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<a href="pools.html">Grupos de almacenamiento a la medida de tus unidades</a>
+<a href="updates.html">Actualizaciones</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="commands.html">Línea de comandos</a>
+<div class="langs" aria-label="Idiomas"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<a href="../de/shares.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/shares.html" lang="es" hreflang="es" aria-current="true">Español</a>
+<a href="../fr/shares.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/shares.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/shares.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/shares.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="shared-folders">Carpetas compartidas</h1>
+<h2 id="open-a-shared-folder">Abrir una carpeta compartida</h2>
+<p>Inicia sesión con tu nombre y contraseña del NAS.</p>
+<ul><li><b>Windows</b>: escribe <code>\\attic\Shared</code> en la barra de direcciones del Explorador de archivos. Usa el nombre de tu NAS y el de tu carpeta.</li><li><b>Mac</b>: en el Finder elige Ir, luego Conectarse al servidor, y escribe <code>smb://attic.local/Shared</code>.</li><li><b>Linux</b>: abre <code>smb://attic.local/Shared</code> en el gestor de archivos.</li><li><b>iPhone y iPad</b>: en la app Archivos toca los tres puntos y luego Conectarse al servidor.</li><li><b>Android</b>: usa un gestor de archivos que pueda abrir carpetas de red (SMB).</li><li><b>Cualquier navegador</b>: la app Archivos del propio escritorio del NAS.</li></ul>
+<p>Las copias son más rápidas cuando ambos lados tienen más de un puerto de red, o un puerto rápido que puede repartir el trabajo en varias colas: Windows 10 y 11, y los Mac recientes, usan entonces varias conexiones a la vez (SMB multichannel). No hay que activar nada. El NAS les indica la velocidad de cada uno de sus puertos cuando cambian sus carpetas compartidas.</p>
+<h2 id="share-with-your-family">Compartir con tu familia</h2>
+<ol><li>En <b>Personas</b>, añade a una persona. Podrá cambiar su contraseña más tarde.</li><li>En <b>Almacenamiento</b>, crea una carpeta.</li><li>En <b>Carpetas compartidas</b>, comparte la carpeta y elige quién puede leerla y quién puede modificarla. Quien no está en la lista ni siquiera ve lo que hay dentro.</li></ol>
+<p>Los grupos ahorran tiempo cuando las mismas personas usan muchas carpetas.</p>
+<h3 id="let-them-pick-their-own-password">Deja que elijan su propia contraseña</h3>
+<p>En lugar de inventar una contraseña para alguien, elige <b>Invitar</b> en <b>Personas</b> y escribe su nombre. Recibes un enlace para enviárselo por mensaje o correo electrónico. Lo abre, elige una contraseña y su cuenta queda lista, para la web y para las carpetas compartidas. El enlace funciona una sola vez, durante un máximo de 30 días. Hasta que se use, aparece en Personas como *Invitado*, donde puedes retirarlo.</p>
+<h2 id="back-up-a-mac-to-the-nas">Hacer copias de seguridad de un Mac en el NAS</h2>
+<p>Abre la carpeta compartida en <b>Carpetas compartidas</b> y marca <b>Los Mac pueden hacer copias de seguridad aquí con Time Machine</b>. En el Mac, abre Ajustes del Sistema, luego General, luego Time Machine, y añade un disco de copia de seguridad: la carpeta compartida aparece en la lista. Inicia sesión como alguien que pueda modificar la carpeta compartida.</p>
+<p>Time Machine llena todo el espacio que tenga, así que pon antes un límite de tamaño a la carpeta en <b>Almacenamiento</b>.</p>
+<h2 id="a-network-drive-over-the-web">Una unidad de red a través de la web</h2>
+<p>Los teléfonos y algunos ordenadores no pueden usar el uso compartido de archivos normal. Para ellos, activa <b>Unidad de red a través de la web</b> (WebDAV) en <b>Ajustes</b>, <b>Servicios de archivos</b>. La dirección es <code>https://</code> y el nombre de tu NAS, y luego <code>/dav/</code>, como <code>https://attic.local/dav/</code>. Cada persona inicia sesión con su propio nombre y contraseña y solo ve sus carpetas compartidas.</p>
+<ul><li><b>Mac</b>: en el Finder elige Ir, luego Conectarse al servidor, y escribe la dirección.</li><li><b>Windows</b>: en el Explorador de archivos, haz clic derecho en Este equipo, elige Agregar una ubicación de red y escribe la dirección.</li><li><b>Teléfonos</b>: muchas apps de archivos pueden abrir una dirección WebDAV.</li></ul>
+<p>Solo funciona con https, así que el dispositivo tiene que confiar en el NAS. No puede pedir un código, así que no deja entrar a quienes inician sesión con verificación en dos pasos. Consulta <a href="safety.html#use-it-away-from-home">Úsalo fuera de casa</a>.</p>
+<p>La copia segura (SFTP), FTP y rsync todavía no forman parte de JhyalOS.</p>
+<h2 id="usb-drives">Unidades USB</h2>
+<p><b>Ajustes</b>, <b>Unidades externas</b> muestra lo que está conectado. <b>Traer archivos</b> copia desde una unidad al NAS. Antes de desconectar una unidad, pulsa <b>Expulsar</b> y espera a que desaparezca de la lista.</p>
+<h2 id="files-in-the-browser">Archivos en el navegador</h2>
+<p>La app <b>Archivos</b> muestra todas las carpetas compartidas en cuya lista estás. Las carpetas aparecen a la izquierda. Puedes ver una carpeta como lista o como iconos, y ordenar por nombre, fecha, tipo o tamaño. Haz clic en algo para ver sus detalles junto a la lista. Haz doble clic para abrirlo. Haz clic derecho para ver todo lo que puedes hacer con ello.</p>
+<p>El cuadro de búsqueda busca por nombre en toda la carpeta compartida. Escribe dos letras o más.</p>
+<h3 id="deleted-by-mistake">Eliminado por error</h3>
+<p>Eliminar en Archivos no elimina al instante. El archivo va a <b>Eliminados recientemente</b> (abajo a la izquierda) durante 30 días. Cualquiera que pueda modificar la carpeta compartida puede restaurarlo desde ahí, o eliminarlo para siempre. Pasados 30 días se elimina solo. Hasta entonces sigue ocupando espacio.</p>
+<p>Eliminar por la red (desde el Finder o el Explorador de archivos) no usa Eliminados recientemente. Esos archivos se recuperan con las instantáneas.</p>
+<h3 id="give-a-file-to-someone-without-an-account">Dar un archivo a alguien sin cuenta</h3>
+<p>Elige un archivo y pulsa <b>Compartir enlace</b>. Indica cuánto tiempo debe funcionar el enlace, de 1 a 90 días, y añade una contraseña si quieres. Cualquiera con el enlace puede descargar ese archivo. No ve nada más. <b>Enlaces compartidos</b>, abajo a la izquierda, muestra tus enlaces y cuántas veces se ha usado cada uno. Si desactivas uno ahí, deja de funcionar al instante. Un enlace también deja de funcionar si pierdes el acceso a la carpeta compartida.</p>
+<p>Las personas de fuera de tu casa solo pueden abrir un enlace si el NAS es accesible desde internet. Consulta <a href="safety.html#use-it-away-from-home">Úsalo fuera de casa</a>.</p>
+<h2 id="get-an-old-version-back">Recuperar una versión anterior</h2>
+<p>El NAS puede tomar instantáneas de una carpeta cada hora y cada día. En <b>Almacenamiento</b>, abre los ajustes de la carpeta para indicar cuántas conservar.</p>
+<p>Para recuperar un archivo o una carpeta, abre su carpeta en <b>Archivos</b> y pulsa el botón del reloj. Elige un momento. Ahora ves la carpeta como estaba entonces. No se puede cambiar nada en ella. Elige lo que quieras y pulsa <b>Recuperar</b>. Se copia junto a lo que hay ahora, con la fecha en el nombre, así que no se sobrescribe nada.</p>
+<p>Para devolver una carpeta entera a como estaba, abre <b>Instantáneas</b> en <b>Almacenamiento</b> y elige una. Todo lo posterior a la instantánea se descarta, así que copia antes lo que quieras conservar.</p>
+<p>Los grupos flexibles no guardan instantáneas.</p>
+<p class="note">Las instantáneas están en las mismas unidades que los archivos. Ayudan tras un error, no tras un incendio.</p>
+<p class="next"><a href="moving.html">Siguiente: La mudanza</a></p>
+</main>
+</body>
+</html>

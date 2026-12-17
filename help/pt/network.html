@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rede e endereço · Guia do JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guia"><b>Guia do JhyalOS</b>
+<a href="./">Comece aqui</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Configuração inicial</a>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="moving.html">Mudança</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html" aria-current="page">Rede e endereço</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<a href="pools.html">Pools que combinam com as suas unidades</a>
+<a href="updates.html">Atualizações</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="commands.html">Linha de comando</a>
+<div class="langs" aria-label="Idiomas"><a href="../network.html" lang="en" hreflang="en">English</a>
+<a href="../de/network.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/network.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/network.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/network.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/network.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/network.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/network.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/network.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/network.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="network-and-address">Rede e endereço</h1>
+<p>Tudo isto fica em <b>Configurações</b>, depois <b>Rede</b>. Toda mudança em uma porta é desfeita depois de um minuto, a menos que você confirme que funciona, então você não tem como ficar trancado do lado de fora. No Raspberry Pi OS, a rede é controlada pelo NetworkManager e é alterada com <code>sudo nmtui</code>.</p>
+<h2 id="a-fixed-address">Um endereço fixo</h2>
+<p>Abra a porta e escolha <b>Fixo</b>. Escolha um endereço fora da faixa que o seu roteador distribui, ou peça ao roteador para reservá-lo para o NAS.</p>
+<h2 id="two-network-ports-as-one">Duas portas de rede como uma só</h2>
+<p>Se o NAS tiver duas ou mais portas, <b>Juntar portas</b> as transforma em uma.</p>
+<div class="scroll"><table><tr><th>Opção</th><th>Do que precisa</th><th>O que você ganha</th></tr><tr><td>Failover</td><td>nada</td><td>o NAS continua acessível quando um cabo ou uma porta falha</td></tr><tr><td>Mais rápido com um switch gerenciável</td><td>um switch com LACP, com as portas configuradas como um grupo</td><td>todas as portas ao mesmo tempo, para vários aparelhos</td></tr><tr><td>Balanceamento sem configurar o switch</td><td>nada</td><td>os aparelhos são distribuídos entre as portas</td></tr></table></div>
+<p>Um único aparelho copiando um único arquivo não fica mais rápido com nenhuma dessas opções. Para isso, você precisa de uma porta mais rápida, como 2.5 gigabit, nas duas pontas.</p>
+<h2 id="separate-networks">Redes separadas</h2>
+<p>Algumas casas dividem a rede em partes, por exemplo uma para câmeras, com um número para cada (uma VLAN). <b>Adicionar uma rede separada</b> dá ao NAS um endereço em uma dessas partes. Seu roteador ou switch precisa enviar esse número para a porta do NAS. O NAS não repassa nada entre as redes.</p>
+<h2 id="your-own-web-address">Seu próprio endereço web</h2>
+<p>Com um domínio próprio, você acessa o NAS em um endereço como <code>https://home.example.com</code> e os apps em <code>https://jellyfin.home.example.com</code>. Os navegadores já confiam no certificado, então não é preciso configurar nada em cada aparelho.</p>
+<p>Você precisa de:</p>
+<ol><li>Um domínio cujo DNS esteja na Cloudflare, na deSEC ou na DigitalOcean, ou um nome gratuito do DuckDNS.</li><li>Um token dessa empresa que possa alterar o DNS do domínio. A página diz onde encontrá-lo. Limite-o a esse único domínio, se puder.</li></ol>
+<p>Depois pressione <b>Configurar</b> e escolha um nome dentro do seu domínio. O NAS recusa um nome que já leva a um site. Ele cria os registros DNS, obtém um certificado do Let's Encrypt e o renova sozinho.</p>
+<ul><li>Nada fica aberto para a internet. O nome leva ao endereço do NAS na sua casa e só funciona lá.</li><li>O nome e o endereço do NAS na sua casa podem ser consultados por qualquer pessoa, e o nome aparece nos registros públicos de certificados.</li><li>Se o nome não abrir em casa, talvez seu roteador esteja escondendo nomes públicos que levam a endereços domésticos. Procure <b>DNS rebind protection</b> no roteador e adicione seu domínio como exceção.</li></ul>
+<p>Para acessar o NAS de fora, use o <a href="safety.html#use-it-away-from-home">acesso remoto</a>. Se os certificados HTTPS estiverem ativados na sua conta do Tailscale, o NAS também recebe um para o nome dele no Tailscale.</p>
+<p class="next"><a href="encryption.html">Próximo: Pastas criptografadas</a></p>
+</main>
+</body>
+</html>

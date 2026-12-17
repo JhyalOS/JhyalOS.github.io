@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving in · JhyalOS guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<nav aria-label="Guide"><b>JhyalOS guide</b>
+<a href="./">Start here</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="shares.html">Shared folders</a>
+<a href="moving.html" aria-current="page">Moving in</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Keep it safe</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<a href="encryption.html">Encrypted folders</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="updates.html">Updates</a>
+<a href="recovery.html">When something breaks</a>
+<a href="commands.html">Command line</a>
+<div class="langs" aria-label="Languages"><a href="moving.html" lang="en" hreflang="en" aria-current="true">English</a>
+<a href="de/moving.html" lang="de" hreflang="de">Deutsch</a>
+<a href="es/moving.html" lang="es" hreflang="es">Español</a>
+<a href="fr/moving.html" lang="fr" hreflang="fr">Français</a>
+<a href="hi/moving.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="ja/moving.html" lang="ja" hreflang="ja">日本語</a>
+<a href="ne/moving.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="pt/moving.html" lang="pt" hreflang="pt">Português</a>
+<a href="ru/moving.html" lang="ru" hreflang="ru">Русский</a>
+<a href="zh/moving.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="moving-in">Moving in</h1>
+<p>Files from an old NAS, a USB drive or another computer are copied in with <b>Bring files in</b> on the desktop. The source is only read, never changed, so the old copy stays as it is until you are sure.</p>
+<h2 id="before-you-start">Before you start</h2>
+<ul><li><b>Make the shared folders first</b>, under <b>Storage</b>, such as Photos and Documents. Files are copied into one of them.</li><li><b>Look at how much there is.</b> The pool needs room for all of it, plus some to spare.</li><li>One copy runs at a time. A large one can take a day; the NAS can be used meanwhile.</li></ul>
+<h2 id="from-a-usb-drive">From a USB drive</h2>
+<p>Plug the drive into the NAS and choose <b>USB drive</b>. Drives from Windows (NTFS, exFAT, FAT32), Mac (APFS, HFS+) and Linux (ext4, XFS, Btrfs) can be read. A drive locked with a password (BitLocker, FileVault) cannot: unlock it on its own computer and copy from there over the network instead.</p>
+<p>If Windows was not shut down properly, the drive may not open. Plug it into Windows once, then remove it safely.</p>
+<h2 id="from-a-synology">From a Synology</h2>
+<p>The easiest way is the network share you already use.</p>
+<ol><li>Choose <b>Another computer (SMB)</b>.</li><li>Type the Synology's name, such as <code>diskstation.local</code>, or its address. <b>Control Panel</b>, <b>Network</b> shows it.</li><li>Type the shared folder, such as <code>photo</code> or <code>home</code>, and a name and password of an account on the Synology that may read it.</li><li>Tick the folders to copy, and choose where they go.</li></ol>
+<p>For hundreds of thousands of small files, rsync is faster. On the Synology, open <b>Control Panel</b>, <b>File Services</b>, <b>rsync</b> and turn on <b>Enable rsync service</b>. Then choose <b>Another NAS (rsync)</b> here, leave <b>Module</b> empty to see the shared folders, and use the same account.</p>
+<p>The thumbnails Synology keeps in <code>@eaDir</code> folders and its recycle bins are left out.</p>
+<h2 id="from-a-truenas">From a TrueNAS</h2>
+<p>Your shares on a TrueNAS are usually SMB shares, so choose <b>Another computer (SMB)</b> and type its name or address, the share, and the name and password of a TrueNAS user who may read it. If you run an rsync service on it, <b>Another NAS (rsync)</b> works as well.</p>
+<p>The hidden <code>.zfs</code> snapshot folders are left out.</p>
+<h2 id="from-a-windows-pc-or-a-mac">From a Windows PC or a Mac</h2>
+<p>Share the folder there first. On Windows: right-click it, <b>Properties</b>, <b>Sharing</b>. On a Mac: <b>System Settings</b>, <b>General</b>, <b>Sharing</b>, <b>File Sharing</b>, and turn on Windows file sharing for your account under <b>Options</b>. Then choose <b>Another computer (SMB)</b> with the computer's name and your own name and password.</p>
+<h2 id="while-it-copies-and-after">While it copies, and after</h2>
+<p>The window shows how far it is. <b>Stop</b> stops it; <b>Go on</b> later copies only what is still missing, because files that are already here with the same size and date are skipped.</p>
+<p>When everything is copied, every file is read again on both sides and compared. A file that is not the same, for example because it changed on the old NAS in the meantime, is copied again, and the window lists it. Then it says <b>Done</b>.</p>
+<p>The copied files belong to the shared folder like everything else in it: whoever may use the share may use them. Links and special files are left out.</p>
+<p>The password of the other computer is kept on this NAS only until the copy is done, so that it can go on after a stop. <b>Forget</b> removes it sooner.</p>
+<p class="next"><a href="apps.html">Next: Apps</a></p>
+</main>
+</body>
+</html>

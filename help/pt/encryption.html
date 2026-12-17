@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pastas criptografadas · Guia do JhyalOS</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="Guia"><b>Guia do JhyalOS</b>
+<a href="./">Comece aqui</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Configuração inicial</a>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="moving.html">Mudança</a>
+<a href="apps.html">Apps</a>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<a href="encryption.html" aria-current="page">Pastas criptografadas</a>
+<a href="pools.html">Pools que combinam com as suas unidades</a>
+<a href="updates.html">Atualizações</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="commands.html">Linha de comando</a>
+<div class="langs" aria-label="Idiomas"><a href="../encryption.html" lang="en" hreflang="en">English</a>
+<a href="../de/encryption.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/encryption.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/encryption.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/encryption.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/encryption.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/encryption.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/encryption.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/encryption.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
+<main>
+<h1 id="encrypted-folders">Pastas criptografadas</h1>
+<p>Uma pasta criptografada não pode ser lida a partir de uma unidade que foi roubada, vendida ou mandada para conserto. Marque <b>Criptografar esta pasta</b> ao criá-la, na configuração inicial ou em <b>Armazenamento</b>. Uma pasta que já existe não pode ser criptografada depois: crie uma nova e mova os arquivos.</p>
+<h2 id="how-it-unlocks">Como ela é desbloqueada</h2>
+<p>Você escolhe uma vez, para todas as pastas criptografadas.</p>
+<div class="scroll"><table><tr><th>Opção</th><th>Depois de reiniciar</th><th>Se alguém levar o NAS inteiro</th></tr><tr><td>Desbloquear automaticamente</td><td>abre sozinha</td><td>a pessoa consegue ligá-lo, e as pastas abrem. Ela ainda precisa de uma senha para entrar.</td></tr><tr><td>Perguntar</td><td>fica bloqueada até você digitar uma frase secreta</td><td>os arquivos continuam bloqueados</td></tr><tr><td>Chave em um pen drive</td><td>abre enquanto o pen drive estiver conectado</td><td>os arquivos continuam bloqueados, se o pen drive estiver em outro lugar</td></tr></table></div>
+<p><b>Desbloquear automaticamente</b> guarda a chave no chip de segurança do computador (TPM), se ele tiver um. Assim, a chave não pode ser lida a partir da unidade do sistema. Sem o chip, a chave é um arquivo na unidade do sistema, e qualquer pessoa que tiver essa unidade pode usá-la.</p>
+<p>Enquanto as pastas estão bloqueadas, os compartilhamentos delas ficam indisponíveis e os apps que as usam aguardam. Eles voltam a funcionar quando você desbloqueia.</p>
+<h2 id="the-recovery-key-for-folders">A chave de recuperação das pastas</h2>
+<p>Você recebe uma chave de recuperação na primeira vez. Ela não é a mesma que a <a href="setup.html#the-recovery-key">chave de recuperação das configurações</a>, e você precisa das duas se a unidade do sistema morrer. Imprima-a ou guarde-a em um gerenciador de senhas.</p>
+<p class="note">Ninguém consegue abrir as pastas sem a frase secreta, o pen drive, o chip ou esta chave. Não há como contornar isso. O NAS não guarda a chave de recuperação, mas <b>Armazenamento</b> pode criar uma nova enquanto as pastas estiverem abertas.</p>
+<h2 id="what-it-does-not-do">O que ela não faz</h2>
+<ul><li>Ela não ajuda enquanto a pasta está aberta. Quem consegue entrar no compartilhamento consegue lê-la.</li><li>Os nomes das pastas, os tamanhos e o número de arquivos em um pool não ficam escondidos de quem tem as unidades.</li><li>O que os apps guardam para si, como o banco de dados e as miniaturas de um app de fotos, não é criptografado. Só as pastas que você der a eles são.</li></ul>
+<p class="next"><a href="pools.html">Próximo: Pools que combinam com as suas unidades</a></p>
+</main>
+</body>
+</html>

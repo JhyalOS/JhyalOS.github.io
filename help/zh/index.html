@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从这里开始 · JhyalOS 指南</title>
+<link rel="stylesheet" href="../guide.css">
+</head>
+<body>
+<nav aria-label="指南"><b>JhyalOS 指南</b>
+<a href="./" aria-current="page">从这里开始</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="shares.html">共享文件夹</a>
+<a href="moving.html">搬家</a>
+<a href="apps.html">应用</a>
+<a href="safety.html">保护好它</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<a href="encryption.html">加密文件夹</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="updates.html">更新</a>
+<a href="recovery.html">出问题时</a>
+<a href="commands.html">命令行</a>
+<div class="langs" aria-label="语言"><a href=".././" lang="en" hreflang="en">English</a>
+<a href="../de/./" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/./" lang="es" hreflang="es">Español</a>
+<a href="../fr/./" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/./" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/./" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/./" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/./" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/./" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/./" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
+<main>
+<h1 id="start-here">从这里开始</h1>
+<p>JhyalOS 能把一台 PC 或 Raspberry Pi 变成 NAS：一台小电脑，用来保存全家的文件，把文件共享给家里的每台设备，还能运行照片、电影等各种应用。你可以在浏览器里管理它，用的都是平实易懂的说法。</p>
+<h2 id="what-you-need">你需要准备什么</h2>
+<ul><li>一台 64 位 PC，或一台 Raspberry Pi 4 或 5，内存至少 2 GB。如果想运行应用，4 GB 或更多会更好。</li><li>一块用来装系统的小硬盘。最好是 SSD。SD 卡和 U 盘也能用，但容易磨损。</li><li>一块或多块用来存放文件的其他硬盘。两块容量相同的硬盘是不错的开始：这样即使坏了一块，也不会丢失任何内容。<a href="pools.html">容量不同</a>的硬盘也可以使用。</li><li>一根连接路由器的网线。</li></ul>
+<p class="note">JhyalOS 还很年轻，不提供任何担保。对于不能丢失的内容，请另外保留一份副本。NAS 能在硬盘损坏时保护你，但无法防范火灾、盗窃或你自己的误操作。</p>
+<h2 id="the-first-hour">第一个小时</h2>
+<ol><li><a href="install.html">安装</a>，然后在浏览器中打开它显示的地址。</li><li><a href="setup.html">回答设置问题</a>。显示恢复密钥时，请把它记下来。</li><li>在你的电脑上<a href="shares.html">打开共享文件夹</a>，并往里面复制一些东西。</li><li><a href="apps.html">添加一个应用</a>，例如用来管理照片的 Immich。</li><li><a href="safety.html">确保安全</a>：信任 NAS 的证书，并开启两步验证登录。</li></ol>
+<h2 id="around-the-desktop">认识桌面</h2>
+<p>NAS 打开后是一个桌面，左边是你的应用，右边是小组件。</p>
+<ul><li><b>搜索</b>。按 Ctrl+K（Mac 上按 Cmd+K），或点击顶栏中的放大镜。它可以找到应用、设置、可执行的操作（例如重新启动），以及应用商店中的应用。</li><li><b>窗口</b>。拖动窗口的标题栏即可移动窗口。把它放到屏幕左边缘或右边缘，可占满那一半屏幕；放到角落可占四分之一；放到顶栏可占满整个屏幕。拖动任意边缘可以调整大小。右键点击标题栏也能找到这些选项。</li><li><b>右键点击桌面</b>，可以并排或层叠窗口、显示桌面、更换墙纸、编辑小组件或锁定屏幕。右键点击图标可以将其隐藏。</li><li><b>小组件</b>。通过“编辑小组件”选择要显示哪些小组件，例如处理器和内存、网络、温度、备份、UPS 以及你的应用。可以拖动它们，按你喜欢的顺序排列。“入门”会列出还有哪些需要设置，全部完成后它就会消失。</li><li><b>通知</b>。当有事项需要你注意，或你开始的任务完成时，右上角会弹出通知。铃铛会列出所有需要注意的事项，以及从何时开始。</li><li><b>外观</b>位于你名字首字母下的菜单中，可以更改颜色和墙纸。这些设置保存在你使用的浏览器中，所以每台电脑都可以有自己的设置。</li><li>离开时，可以在同一个菜单中<b>锁定屏幕</b>。锁定会让该浏览器退出登录，需要你的密码或通行密钥才能重新打开。你的窗口会恢复到原来的位置。“外观”还可以在一段时间无操作后自动锁定屏幕。</li></ul>
+<p class="next"><a href="install.html">下一页： 安装</a></p>
+</main>
+</body>
+</html>
