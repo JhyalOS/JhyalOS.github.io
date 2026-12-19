@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquivos no navegador · Guia do JhyalOS</title>
+<meta name="description" content="O app Arquivos mostra todas as pastas compartilhadas que você pode usar, em qualquer navegador, sem nada para instalar. Envie, baixe, arrume, recupere o que foi excluído e entregue um arquivo a alguém de fora da família.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../files.html" lang="en" hreflang="en">English</a>
+<a href="../de/files.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/files.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/files.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/files.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/files.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/files.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/files.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/files.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/files.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html" aria-current="page">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> No dia a dia</p>
+
+<h1 id="arquivos-no-navegador">Arquivos no navegador</h1>
+<p class="lead">O app Arquivos mostra todas as pastas compartilhadas que você pode usar, em qualquer navegador, sem nada para instalar. Envie, baixe, arrume, recupere o que foi excluído e entregue um arquivo a alguém de fora da família.</p>
+<figure><img src="../img/files.webp" alt="Arquivos: seus compartilhamentos à esquerda, uma pasta no meio e os detalhes do que você escolheu à direita." loading="lazy"><figcaption>Arquivos: seus compartilhamentos à esquerda, uma pasta no meio e os detalhes do que você escolheu à direita.</figcaption></figure>
+<h2 id="finding-your-way"><a class="self" href="#finding-your-way">Como se localizar</a></h2>
+<ul><li>Os <b>compartilhamentos</b> ficam à esquerda. Clique em um para abri-lo.</li><li><b>Voltar</b>, <b>Avançar</b> e <b>Subir uma pasta</b> ficam no alto e, ao lado deles, o caminho até onde você está.</li><li>Mostre uma pasta <b>como lista</b> ou <b>como ícones</b>. As imagens aparecem em miniatura nos dois modos.</li><li><b>Ordene</b> por nome, data, tipo ou tamanho.</li><li><b>Clique</b> em algo para ver os detalhes ao lado da lista. <b>Clique duas vezes</b> para abrir. <b>Clique com o botão direito</b> para ver tudo o que dá para fazer com ele.</li></ul>
+<p>O campo de pesquisa procura pelo nome em todo o compartilhamento. Digite duas letras ou mais.</p>
+<h2 id="upload-and-download"><a class="self" href="#upload-and-download">Enviar e baixar</a></h2>
+<ul><li><b>Enviar</b>: pressione <b>Enviar</b>, ou arraste arquivos do seu computador para a janela. Uma barra mostra o andamento de cada um, e <b>Parar</b> interrompe o envio.</li><li><b>Baixar</b>: escolha um arquivo e pressione <b>Baixar</b>.</li><li><b>Nova pasta</b>, <b>Renomear</b> e <b>Excluir</b> ficam no menu do botão direito e no alto.</li></ul>
+<p>Se você só pode ler um compartilhamento, o Arquivos diz <b>Você pode ver, mas não alterar</b>, e os botões que alteram coisas desaparecem.</p>
+<h2 id="deleted-by-mistake"><a class="self" href="#deleted-by-mistake">Excluído sem querer</a></h2>
+<p>Excluir no Arquivos não exclui na hora. O arquivo vai para <b>Excluídos recentemente</b> (embaixo, à esquerda) por 30 dias.</p>
+<ol><li>Abra <b>Excluídos recentemente</b>. Cada linha diz onde o arquivo estava e quem o excluiu, e quando.</li><li>Pressione <b>Restaurar</b>. O arquivo volta para onde estava.</li></ol>
+<p>Quem pode alterar o compartilhamento pode restaurar os itens, ou excluí-los de vez. Depois de 30 dias, eles somem sozinhos. Até lá, eles ainda ocupam espaço; <b>Esvaziar agora</b> libera esse espaço.</p>
+<div class="note warn"><b>Cuidado</b><p>Excluir pela rede (do Finder ou do Explorador de Arquivos) não usa Excluídos recentemente. Quem traz esses arquivos de volta são os <a href="snapshots.html">snapshots</a>.</p></div>
+<h2 id="see-a-folder-as-it-was"><a class="self" href="#see-a-folder-as-it-was">Ver uma pasta como ela era</a></h2>
+<p>Se a pasta tem <a href="snapshots.html">snapshots</a>, o Arquivos pode mostrá-la como ela era em um momento anterior.</p>
+<ol><li>Abra a pasta e pressione o botão do relógio, <b>Mostrar este compartilhamento como era antes</b>.</li><li>Escolha um momento. Agora você vê a pasta como ela era então. Nada nela pode ser alterado.</li><li>Escolha o que você quer e selecione <b>Recuperar</b>. A cópia é feita ao lado do que existe agora, com a data no nome, então nada é sobrescrito.</li><li><b>Voltar ao presente</b> leva você de volta ao presente.</li></ol>
+<h2 id="share-link"><a class="self" href="#share-link">Entregar um arquivo a quem não tem conta</a></h2>
+<ol><li>Escolha um arquivo e selecione <b>Compartilhar link</b>.</li><li>Diga por quanto tempo o link deve funcionar, de 1 a 90 dias. Marque <b>Pedir também uma senha</b> se quiser.</li><li>Pressione <b>Criar o link</b>, depois <b>Copiar</b>, e envie-o.</li></ol>
+<p>Quem tiver o link pode baixar aquele arquivo, e só ele. A pessoa não vê mais nada. <b>Links compartilhados</b>, embaixo à esquerda, lista os seus links e quantas vezes cada um foi usado. Pare um link ali e ele deixa de funcionar na hora. Um link também deixa de funcionar se você perder o acesso ao compartilhamento.</p>
+<div class="note note"><b>Bom saber</b><p>Pessoas de fora da sua casa só conseguem abrir um link se o NAS puder ser alcançado de onde elas estão. Veja <a href="safety.html#use-it-away-from-home">Use fora de casa</a>.</p></div>
+<h2 id="keys"><a class="self" href="#keys">Teclas</a></h2>
+<div class="scroll"><table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>Abre o que está escolhido</td></tr><tr><td><kbd>Delete</kbd>, ou <kbd>Cmd</kbd>+<kbd>Backspace</kbd> no Mac</td><td>Exclui, enviando para Excluídos recentemente</td></tr><tr><td><kbd>Backspace</kbd></td><td>Sobe uma pasta</td></tr><tr><td><kbd>F2</kbd></td><td>Renomeia</td></tr><tr><td>Setas</td><td>Movem pela lista</td></tr></tbody></table></div>
+<h2 id="related"><a class="self" href="#related">Veja também</a></h2>
+<ul><li><a href="shares.html">Pastas compartilhadas</a>: abra as mesmas pastas pelo Finder, pelo Explorador de Arquivos ou por um celular.</li><li><a href="snapshots.html">Snapshots</a>: como as versões antigas são guardadas e por quanto tempo.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="shares.html"><small>Anterior</small>Pastas compartilhadas</a><a class="next" href="people.html"><small>Próximo</small>Pessoas e grupos</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#finding-your-way">Como se localizar</a>
+<a href="#upload-and-download">Enviar e baixar</a>
+<a href="#deleted-by-mistake">Excluído sem querer</a>
+<a href="#see-a-folder-as-it-was">Ver uma pasta como ela era</a>
+<a href="#share-link">Entregar um arquivo a quem não tem conta</a>
+<a href="#keys">Teclas</a>
+<a href="#related">Veja também</a></aside>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>词汇表 · JhyalOS 指南</title>
+<meta name="description" content="JhyalOS 使用平实的词语。下面是每一个词，以及你可能在别处见过的技术名称。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../glossary.html" lang="en" hreflang="en">English</a>
+<a href="../de/glossary.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/glossary.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/glossary.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/glossary.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/glossary.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/glossary.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/glossary.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/glossary.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/glossary.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html" aria-current="page">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 帮助与参考</p>
+
+<h1 id="part-0">词汇表</h1>
+<p class="lead">JhyalOS 使用平实的词语。下面是每一个词，以及你可能在别处见过的技术名称。</p>
+<div class="scroll"><table><thead><tr><th>JhyalOS 的说法</th><th>也叫做</th><th>它是什么</th></tr></thead><tbody><tr><td><b>NAS</b></td><td>Network-attached storage, home server</td><td>一台一直开着的小电脑，为家里的每台设备保存文件</td></tr><tr><td><b>硬盘</b></td><td>Disk, HDD, SSD, NVMe</td><td>用来存放文件的设备</td></tr><tr><td><b>系统盘</b></td><td>Boot drive</td><td>JhyalOS 本身所在的硬盘，与你的文件分开</td></tr><tr><td><b>存储池</b></td><td>Storage pool, volume, array, zpool</td><td>合并成一个存放文件的地方的多块硬盘</td></tr><tr><td><b>镜像</b></td><td>RAID 1</td><td>每块硬盘存的内容都一样；除一块以外都可以损坏</td></tr><tr><td><b>单盘保护</b></td><td>RAID 5, RAIDZ1</td><td>可以损坏一块硬盘</td></tr><tr><td><b>双盘保护</b></td><td>RAID 6, RAIDZ2</td><td>可以损坏两块硬盘</td></tr><tr><td><b>弹性存储池</b></td><td>SnapRAID with mergerfs</td><td>由容量不同的硬盘组成、按计划进行保护的存储池</td></tr><tr><td><b>无保护</b></td><td>Single drive, stripe</td><td>任何一块损坏，都会丢失那块硬盘上的内容</td></tr><tr><td><b>文件夹</b></td><td>Dataset</td><td>存储池上的一个位置，有自己的容量限制、快照和加密</td></tr><tr><td><b>共享文件夹</b></td><td>SMB share, network drive</td><td>可以通过网络打开的文件夹</td></tr><tr><td><b>快照</b></td><td></td><td>文件夹在某一刻的样子，可以回到那时</td></tr><tr><td><b>锁定的快照</b></td><td>Immutable snapshot, hold</td><td>在设定的日期之前，没有人能删除的快照</td></tr><tr><td><b>数据检查</b></td><td>Scrub</td><td>读取每个文件，以发现并修复悄悄出现的损坏</td></tr><tr><td><b>重建</b></td><td>Resilver</td><td>在替换硬盘之后，把新硬盘填满</td></tr><tr><td><b>硬盘健康状况</b></td><td>SMART</td><td>硬盘对自身状态的报告</td></tr><tr><td><b>读取缓存</b></td><td>L2ARC</td><td>一块保存常被读取的文件副本的 SSD</td></tr><tr><td><b>硬盘休眠</b></td><td>Spin-down</td><td>不使用时，机械硬盘停止转动</td></tr><tr><td><b>加密文件夹</b></td><td>Encryption at rest</td><td>无法从被偷走的硬盘上读取的文件夹</td></tr><tr><td><b>恢复密钥</b></td><td></td><td>用来打开你的设置的加锁副本和你的异地备份的密钥</td></tr><tr><td><b>异地备份</b></td><td>Cloud backup</td><td>放在另一座建筑里的、所有内容的加密副本</td></tr><tr><td><b>保存在另一台 NAS 上的副本</b></td><td>Replication</td><td>发送到第二台 JhyalOS NAS 的文件夹</td></tr><tr><td><b>应用</b></td><td>Container, Docker app</td><td>在 NAS 上、在自己的空间里运行的程序</td></tr><tr><td><b>compose 文件</b></td><td>docker-compose.yml</td><td>描述一个应用的文本文件</td></tr><tr><td><b>社区应用</b></td><td>Third-party catalogue</td><td>由其他人列出的应用，未经我们测试</td></tr><tr><td><b>所有者</b></td><td>Root, admin</td><td>在设置时创建的账户，可以做任何事</td></tr><tr><td><b>两步验证登录</b></td><td>Two-factor authentication, 2FA, TOTP</td><td>除了密码，还要用手机上的验证码</td></tr><tr><td><b>通行密钥</b></td><td>WebAuthn, FIDO2</td><td>用指纹、面容或 PIN 代替密码登录</td></tr><tr><td><b>证书</b></td><td>TLS certificate, CA</td><td>让浏览器知道自己正在私密地与你的 NAS 通信的东西</td></tr><tr><td><b>安全地址</b></td><td>https</td><td>以 <code>https://</code> 开头的地址</td></tr><tr><td><b>远程访问</b></td><td>VPN, Tailscale</td><td>在外面访问 NAS，而不向互联网开放它</td></tr><tr><td><b>固定地址</b></td><td>Static IP</td><td>不会改变的地址</td></tr><tr><td><b>合并端口</b></td><td>Link aggregation, bonding, LACP</td><td>两个网络端口当作一个来用</td></tr><tr><td><b>独立网络</b></td><td>VLAN</td><td>家庭网络中被隔开的一部分，有自己的编号</td></tr><tr><td><b>通过网页访问的网络驱动器</b></td><td>WebDAV</td><td>通过 https 访问文件，适用于没有普通文件共享的设备</td></tr><tr><td><b>UPS</b></td><td>Uninterruptible power supply</td><td>墙上插座和 NAS 之间的一块电池</td></tr><tr><td><b>提醒</b></td><td>Notification</td><td>一条说明有事需要你处理的消息</td></tr><tr><td><b>恢复菜单</b></td><td>Console, rescue mode</td><td>NAS 自己屏幕上的菜单，在网页无法访问时使用</td></tr><tr><td><b>支持文件</b></td><td>Support bundle, diagnostics</td><td>用于提交问题报告的文件，其中的私密内容已被替换</td></tr><tr><td><b>Bikram Sambat</b></td><td>BS, विक्रम संवत्</td><td>尼泊尔的历法，可作为日期的一种选项</td></tr></tbody></table></div>
+<footer>
+<div class="turn"><a class="prev" href="faq.html"><small>上一页</small>常见问题</a><a class="next" href="commands.html"><small>下一页</small>命令行</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+
+</body>
+</html>

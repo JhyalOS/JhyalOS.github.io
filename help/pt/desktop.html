@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A área de trabalho · Guia do JhyalOS</title>
+<meta name="description" content="O NAS abre como uma área de trabalho no seu navegador: apps como ícones, janelas que você pode mover e widgets que mostram como o NAS está. Esta página mostra como tudo funciona.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../desktop.html" lang="en" hreflang="en">English</a>
+<a href="../de/desktop.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/desktop.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/desktop.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/desktop.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/desktop.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/desktop.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/desktop.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/desktop.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/desktop.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html" aria-current="page">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> Primeiros passos</p>
+
+<h1 id="a-rea-de-trabalho">A área de trabalho</h1>
+<p class="lead">O NAS abre como uma área de trabalho no seu navegador: apps como ícones, janelas que você pode mover e widgets que mostram como o NAS está. Esta página mostra como tudo funciona.</p>
+<figure><img src="../img/desktop.webp" alt="A área de trabalho. Ícones à esquerda, widgets à direita, a barra superior no alto e o dock embaixo." loading="lazy"><figcaption>A área de trabalho. Ícones à esquerda, widgets à direita, a barra superior no alto e o dock embaixo.</figcaption></figure>
+<h2 id="what-is-where"><a class="self" href="#what-is-where">O que fica onde</a></h2>
+<ul><li><b>A barra superior.</b> O botão Jhyal, à esquerda, abre todos os apps. Ao lado dele fica o nome da janela que está na frente. No meio está a pesquisa. À direita ficam o sino, com tudo o que precisa de atenção, o relógio e a sua inicial, que abre o seu próprio menu.</li><li><b>Ícones</b>, à esquerda. Clique duas vezes em um para abri-lo. Os apps que você instala também aparecem aqui, para todos que podem abri-los.</li><li><b>Widgets</b>, à direita. Saúde, armazenamento, unidades e mais, sempre atualizados.</li><li><b>O dock</b>, embaixo. O primeiro botão dele abre todos os apps; os outros são os apps que você tem abertos ou usa com frequência.</li></ul>
+<h2 id="the-apps-that-come-with-it"><a class="self" href="#the-apps-that-come-with-it">Os apps que já vêm com ele</a></h2>
+<div class="scroll"><table><thead><tr><th>App</th><th>Para que serve</th></tr></thead><tbody><tr><td><b>Arquivos</b></td><td>Suas pastas compartilhadas no navegador: enviar, baixar, renomear, recuperar. Veja <a href="files.html">Arquivos</a>.</td></tr><tr><td><b>Apps</b></td><td>A loja de apps e os apps deste NAS. Veja <a href="apps.html">Apps</a>.</td></tr><tr><td><b>Armazenamento</b></td><td>Unidades, pools, pastas e snapshots. Veja <a href="storage.html">Armazenamento</a>.</td></tr><tr><td><b>Compartilhamentos</b></td><td>Quais pastas estão na rede e quem pode usá-las. Veja <a href="shares.html">Pastas compartilhadas</a>.</td></tr><tr><td><b>Pessoas</b></td><td>Contas e grupos. Veja <a href="people.html">Pessoas e grupos</a>.</td></tr><tr><td><b>Atividade</b></td><td>Quão ocupado o NAS está, no que está trabalhando e quem mudou o quê. Veja <a href="alerts.html#activity">Alertas e saúde</a>.</td></tr><tr><td><b>Configurações</b></td><td>Todo o resto, em seções, com uma pesquisa.</td></tr><tr><td><b>Trazer arquivos</b></td><td>Copia arquivos de um NAS antigo, de uma unidade USB ou de outro computador. Veja <a href="moving.html">Trazendo seus arquivos</a>.</td></tr></tbody></table></div>
+<figure><img src="../img/settings.webp" alt="Configurações: todas as seções em grupos, com uma pesquisa no alto." loading="lazy"><figcaption>Configurações: todas as seções em grupos, com uma pesquisa no alto.</figcaption></figure>
+<p>Quem não é administrador vê Arquivos e os apps que pode abrir.</p>
+<h2 id="search"><a class="self" href="#search">Pesquisa</a></h2>
+<p>Pressione <kbd>Ctrl</kbd>+<kbd>K</kbd>, ou <kbd>Cmd</kbd>+<kbd>K</kbd> no Mac, ou clique no campo de pesquisa da barra superior. Ela encontra apps, configurações, ações como reiniciar e apps da loja. Digite algumas letras e pressione <kbd>Enter</kbd>.</p>
+<figure><img src="../img/search.webp" alt="A pesquisa encontra apps, configurações e ações a partir de algumas letras." loading="lazy"><figcaption>A pesquisa encontra apps, configurações e ações a partir de algumas letras.</figcaption></figure>
+<div class="note tip"><b>Dica</b><p>Você não precisa lembrar onde fica cada configuração. Digite o que você quer, como &quot;papel de parede&quot;, &quot;reiniciar&quot; ou &quot;e-mail&quot;, e a pesquisa leva você até lá.</p></div>
+<h2 id="windows"><a class="self" href="#windows">Janelas</a></h2>
+<ul><li><b>Mova</b> uma janela pela barra de título.</li><li><b>Encaixe-a</b>: solte-a na borda esquerda ou direita para ocupar aquela metade da tela, em um canto para ocupar um quarto, ou na barra superior para ocupar a tela inteira.</li><li><b>Mude o tamanho</b> puxando qualquer borda ou canto.</li><li><b>Clique com o botão direito em uma barra de título</b> para ver as mesmas opções e para devolver a janela ao tamanho original.</li><li><b>Clique com o botão direito na área de trabalho</b> para organizar as janelas lado a lado, em cascata, ou para mostrar a área de trabalho.</li></ul>
+<p>As janelas são lembradas: quando você voltar, elas estarão onde você as deixou.</p>
+<h2 id="widgets"><a class="self" href="#widgets">Widgets</a></h2>
+<p>Clique com o botão direito na área de trabalho e escolha <b>Editar widgets</b> para escolher quais aparecem. Arraste-os para a ordem que preferir.</p>
+<div class="scroll"><table><thead><tr><th>Widget</th><th>Mostra</th></tr></thead><tbody><tr><td>Data e hora</td><td>A hora e a data de hoje</td></tr><tr><td>Primeiros passos</td><td>O que ainda falta configurar. Some quando tudo estiver pronto</td></tr><tr><td>Saúde</td><td>Tudo o que precisa da sua atenção</td></tr><tr><td>Armazenamento</td><td>Quão cheio o NAS está</td></tr><tr><td>Sistema</td><td>Processador e memória nos últimos cinco minutos</td></tr><tr><td>Unidades</td><td>Cada unidade, a saúde e a temperatura dela</td></tr><tr><td>Backups</td><td>Quando o backup externo funcionou pela última vez</td></tr><tr><td>Temperaturas</td><td>O processador e cada unidade</td></tr><tr><td>Rede</td><td>Quão rápido os dados estão entrando e saindo</td></tr><tr><td>Energia</td><td>A bateria do nobreak (UPS), se houver um</td></tr><tr><td>Apps</td><td>Se cada app está em execução</td></tr></tbody></table></div>
+<h2 id="the-bell-and-notes"><a class="self" href="#the-bell-and-notes">O sino e os avisos</a></h2>
+<p>Quando algo precisa da sua atenção, ou quando uma tarefa que você iniciou termina, um aviso aparece no canto superior direito. O sino lista tudo o que precisa de atenção, e desde quando. Cada alerta diz o que está errado, se os seus arquivos estão seguros e o que fazer em seguida. Veja <a href="alerts.html">Alertas e saúde</a>.</p>
+<h2 id="make-it-yours"><a class="self" href="#make-it-yours">Deixe do seu jeito</a></h2>
+<p><b>Aparência</b>, no menu sob a sua inicial, muda as cores e o papel de parede. Há nove temas discretos, de Nilo Raat (noite azul, o tema com que o JhyalOS começa) a Nilo Din (dia azul), e sete papéis de parede: três treliças e quatro cenas de montanhas. Um NAS novo começa nas montanhas ao luar.</p>
+<figure><img src="../img/appearance.webp" alt="Aparência: nove temas e sete papéis de parede." loading="lazy"><figcaption>Aparência: nove temas e sete papéis de parede.</figcaption></figure>
+<p>Essas escolhas ficam guardadas no navegador que você usa, então cada computador e cada pessoa pode ter as suas.</p>
+<p>Clique com o botão direito em um ícone para ocultá-lo da área de trabalho. Clique com o botão direito na área de trabalho e escolha <b>Mostrar todos os ícones</b> para trazê-los de volta.</p>
+<h2 id="lock-the-screen"><a class="self" href="#lock-the-screen">Bloquear a tela</a></h2>
+<p>Escolha <b>Bloquear a tela</b> no menu sob a sua inicial quando se afastar. Bloquear desconecta aquele navegador, então é preciso sua senha ou uma chave de acesso para abrir de novo. Suas janelas voltam onde estavam. Em <b>Aparência</b>, a tela pode ser bloqueada automaticamente depois de alguns minutos sem uso.</p>
+<h2 id="on-a-phone"><a class="self" href="#on-a-phone">No celular</a></h2>
+<p>Abra o mesmo endereço no celular. A área de trabalho vira uma única coluna, e os apps ocupam a tela. Tudo funciona; nada precisa ser instalado.</p>
+<figure><img src="../img/phone.webp" alt="No celular, a área de trabalho vira uma única coluna." loading="lazy"><figcaption>No celular, a área de trabalho vira uma única coluna.</figcaption></figure>
+<h2 id="help"><a class="self" href="#help">Ajuda</a></h2>
+<p><b>Abrir o guia</b>, no menu sob a sua inicial e em <b>Configurações</b>, <b>Este NAS</b>, abre este guia no seu idioma. Uma cópia fica guardada no NAS, então ele funciona sem internet.</p>
+<footer>
+<div class="turn"><a class="prev" href="setup.html"><small>Anterior</small>Primeira configuração</a><a class="next" href="shares.html"><small>Próximo</small>Pastas compartilhadas</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#what-is-where">O que fica onde</a>
+<a href="#the-apps-that-come-with-it">Os apps que já vêm com ele</a>
+<a href="#search">Pesquisa</a>
+<a href="#windows">Janelas</a>
+<a href="#widgets">Widgets</a>
+<a href="#the-bell-and-notes">O sino e os avisos</a>
+<a href="#make-it-yours">Deixe do seu jeito</a>
+<a href="#lock-the-screen">Bloquear a tela</a>
+<a href="#on-a-phone">No celular</a>
+<a href="#help">Ajuda</a></aside>
+</body>
+</html>

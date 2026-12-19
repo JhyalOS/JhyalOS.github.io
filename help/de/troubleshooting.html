@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fehlerbehebung · JhyalOS-Anleitung</title>
+<meta name="description" content="Häufige Probleme und was hilft, die wahrscheinlichste Ursache zuerst. Steht deines nicht hier, hol dir Hilfe mit einer Supportdatei.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../troubleshooting.html" lang="en" hreflang="en">English</a>
+<a href="../de/troubleshooting.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/troubleshooting.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/troubleshooting.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/troubleshooting.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/troubleshooting.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/troubleshooting.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/troubleshooting.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/troubleshooting.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/troubleshooting.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html" aria-current="page">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Pflegen</p>
+
+<h1 id="fehlerbehebung">Fehlerbehebung</h1>
+<p class="lead">Häufige Probleme und was hilft, die wahrscheinlichste Ursache zuerst. Steht deines nicht hier, <a href="recovery.html#ask-for-help">hol dir Hilfe</a> mit einer Supportdatei.</p>
+<h2 id="i-cannot-find-the-nas"><a class="self" href="#i-cannot-find-the-nas">Ich finde das NAS nicht</a></h2>
+<ol><li><b>Ist es an, mit einem Kabel darin?</b> Die Lichter am Netzwerkanschluss sollten blinken.</li><li><b>Probier die Adresse mit Zahlen.</b> Mit angeschlossenem Bildschirm zeigt das NAS seine Adresse an. Sonst such in der Geräteliste deines Routers nach einem Gerät namens <code>jhyal</code> oder dem Namen, den du vergeben hast, und öffne <code>http://</code> gefolgt von dieser Adresse.</li><li>**Namen, die auf <code>.local</code> enden, funktionieren nicht überall.** Manche Android-Telefone, manche Linux-Computer und manche Firmenlaptops können sie nicht nachschlagen. Die Adresse mit Zahlen funktioniert immer.</li><li><b>Sind beide im selben Netzwerk?</b> Ein Telefon mit mobilen Daten oder im Gast-WLAN kann das NAS nicht sehen.</li><li><b>Hast du die Netzwerkeinstellungen geändert?</b> Sie machen sich nach einer Minute selbst rückgängig, wenn sie nicht bestätigt werden. Hat das nicht geholfen, stell das Netzwerk im <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a> auf automatisch zurück.</li></ol>
+<div class="note tip"><b>Tipp</b><p>Das NAS antwortet immer auch auf Port 8080, etwa <code>http://192.168.1.20:8080</code>. Nutze ihn als Weg zurück hinein, wenn die übliche Adresse etwas anderes zeigt.</p></div>
+<h2 id="the-browser-says-not-secure"><a class="self" href="#the-browser-says-not-secure">Der Browser sagt „nicht sicher“</a></h2>
+<p>Das ist zu erwarten, bis das Gerät deinem NAS vertraut. Es dauert zwei Minuten pro Gerät: siehe <a href="safety.html#trust-the-nas-s-certificate">Vertraue dem Zertifikat des NAS</a>.</p>
+<h2 id="i-cannot-sign-in"><a class="self" href="#i-cannot-sign-in">Ich kann mich nicht anmelden</a></h2>
+<ul><li><b>Falsches Passwort.</b> Ein Administrator kann unter <b>Personen</b> ein neues festlegen. Beim Eigentümer nutze das <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a>.</li><li><b>Die Seite sagt, die Adresse sei gesperrt.</b> Von deinem Gerät kamen zu viele falsche Versuche. Warte 15 Minuten, oder lass einen Administrator von einem anderen Gerät aus in <b>Einstellungen</b>, <b>Sicherheit</b> auf <b>Entsperren</b> drücken.</li><li><b>Der Code vom Telefon wird abgelehnt.</b> Prüfe, ob die Uhr des Telefons richtig geht; die Codes hängen davon ab. Oder nimm einen deiner Wiederherstellungscodes.</li><li><b>Telefon verloren.</b> Siehe <a href="safety.html#two-step-sign-in">Anmeldung in zwei Schritten</a>.</li></ul>
+<h2 id="a-shared-folder-does-not-open"><a class="self" href="#a-shared-folder-does-not-open">Ein freigegebener Ordner öffnet sich nicht</a></h2>
+<ul><li><b>Windows fragt immer wieder nach dem Passwort.</b> Gib den Namen als <code>attic\deinname</code> ein, mit dem Namen deines NAS vor dem Backslash.</li><li><b>Eine neue Person kann sich nicht verbinden.</b> Jemand, der hinzugefügt wurde, sich aber nie auf der Webseite angemeldet hat, muss sich dort vielleicht erst einmal anmelden.</li><li><b>„Zugriff verweigert.“</b> Du stehst nicht auf der Liste dieser Freigabe. Ein Administrator ändert das unter <b>Freigaben</b>.</li><li><b>Es hat nach falschen Passwörtern aufgehört zu funktionieren.</b> Die Adresse des Geräts ist für eine Weile gesperrt. Siehe oben.</li><li><b>Die Freigabe ist weg.</b> Ist ihr Ordner verschlüsselt und gesperrt, sind Freigaben weg, bis er <a href="encryption.html#unlock-and-lock-by-hand">entsperrt</a> wird.</li></ul>
+<h2 id="copies-are-slow"><a class="self" href="#copies-are-slow">Das Kopieren ist langsam</a></h2>
+<ul><li><b>WLAN ist der übliche Grund.</b> Probier denselben Kopiervorgang von einem Computer am Kabel.</li><li><b>Ein Kabel oder Anschluss mit 100 Megabit.</b> Ein Gigabit-Netzwerk kopiert mit etwa 110 MB pro Sekunde; ein altes Kabel senkt das auf 11. Probier ein anderes Kabel und einen Anschluss am Router, der nicht mit 100 gekennzeichnet ist.</li><li><b>Das NAS ist beschäftigt.</b> Ein Neuaufbau oder eine Datenprüfung bremst alles. <b>Speicher</b> zeigt, ob gerade eine läuft.</li><li><b>Tausende winziger Dateien</b> sind immer langsamer als ein paar große.</li></ul>
+<p><code>speed.sh</code> misst dein NAS richtig. Siehe <a href="install.html#measure-it">Miss nach</a>.</p>
+<h2 id="an-app-does-not-open"><a class="self" href="#an-app-does-not-open">Eine App öffnet sich nicht</a></h2>
+<p>Siehe <a href="apps.html#if-an-app-does-not-open">Wenn eine App sich nicht öffnet</a>. Kurz gesagt: Warte nach dem Installieren ein paar Minuten und sieh dann in die <b>Protokolle</b>.</p>
+<h2 id="a-pool-says-needs-attention"><a class="self" href="#a-pool-says-needs-attention">Ein Pool sagt „Braucht Aufmerksamkeit“</a></h2>
+<p>Ein Laufwerk fehlt oder fällt aus. Deine Dateien funktionieren noch. Öffne <b>Speicher</b>, um zu sehen, welches Laufwerk, und folge dann <a href="pools.html#when-a-drive-fails">Wenn ein Laufwerk ausfällt</a>.</p>
+<p>Hat das Laufwerk nur ein wackliges Kabel, schalte das NAS aus, steck die Kabel fest ein und schalte es wieder ein: Ein Laufwerk, das zurückkommt, wird einfach wieder genutzt.</p>
+<h2 id="the-pool-is-full"><a class="self" href="#the-pool-is-full">Der Pool ist voll</a></h2>
+<p>Siehe <a href="storage.html#when-a-pool-fills-up">Wenn ein Pool voll wird</a>. Dateien zu löschen schafft keinen Platz, solange Snapshots sie noch festhalten: Lösche auch alte Snapshots.</p>
+<h2 id="the-drives-never-sleep"><a class="self" href="#the-drives-never-sleep">Die Laufwerke schlafen nie</a></h2>
+<p>Der Pool sagt jedes Mal, was sie am wahrscheinlichsten geweckt hat. Siehe <a href="pools.html#drive-sleep-beta">Ruhezustand der Laufwerke</a>.</p>
+<h2 id="no-alerts-arrive"><a class="self" href="#no-alerts-arrive">Es kommen keine Meldungen an</a></h2>
+<p>Öffne <b>Einstellungen</b>, <b>Meldungen</b>. Jeder Weg zeigt, wann er zuletzt etwas gesendet hat oder woran der letzte Versuch gescheitert ist. Drücke noch einmal <b>Speichern und Test senden</b>. Bei E-Mail sind die meisten Fehler ein normales Passwort, wo ein App-Passwort verlangt wird.</p>
+<h2 id="the-nas-does-not-start-after-an-update"><a class="self" href="#the-nas-does-not-start-after-an-update">Das NAS startet nach einem Update nicht</a></h2>
+<p>Warte eine Viertelstunde. Ein NAS aus dem Disk-Image versucht die neue Version dreimal und geht dann von selbst zu der von vorher zurück. Siehe <a href="updates.html#when-an-update-does-not-work">Wenn ein Update nicht funktioniert</a>.</p>
+<h2 id="the-clock-is-wrong"><a class="self" href="#the-clock-is-wrong">Die Uhr geht falsch</a></h2>
+<p><b>Einstellungen</b>, <b>Datum und Uhrzeit</b>: Wähle deine Zeitzone und lass <b>Uhrzeit aus dem Internet beziehen</b> eingeschaltet. Eine falsche Uhr lässt auch Codes für zwei Schritte scheitern.</p>
+<h2 id="i-changed-something"><a class="self" href="#i-changed-something">Ich habe etwas geändert, und jetzt funktioniert nichts mehr</a></h2>
+<p><b>Einstellungen</b>, <b>Updates und Zurücksetzen</b>, <b>Einstellungen zurücksetzen</b> setzt das Netzwerk, den Fernzugriff, Meldungen und die Sicherheit auf den Stand nach der Einrichtung zurück und behält Dateien, Personen, Freigaben und Apps. Es lässt sich 7 Tage lang rückgängig machen. Siehe <a href="updates.html#reset-settings-keep-files">Einstellungen zurücksetzen, Dateien behalten</a>.</p>
+<p>Kannst du die Webseite gar nicht erreichen, kann das <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a> auf dem eigenen Bildschirm des NAS dasselbe tun.</p>
+<footer>
+<div class="turn"><a class="prev" href="recovery.html"><small>Davor</small>Wenn etwas kaputtgeht</a><a class="next" href="faq.html"><small>Weiter</small>Fragen, die Leute stellen</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#i-cannot-find-the-nas">Ich finde das NAS nicht</a>
+<a href="#the-browser-says-not-secure">Der Browser sagt „nicht sicher“</a>
+<a href="#i-cannot-sign-in">Ich kann mich nicht anmelden</a>
+<a href="#a-shared-folder-does-not-open">Ein freigegebener Ordner öffnet sich nicht</a>
+<a href="#copies-are-slow">Das Kopieren ist langsam</a>
+<a href="#an-app-does-not-open">Eine App öffnet sich nicht</a>
+<a href="#a-pool-says-needs-attention">Ein Pool sagt „Braucht Aufmerksamkeit“</a>
+<a href="#the-pool-is-full">Der Pool ist voll</a>
+<a href="#the-drives-never-sleep">Die Laufwerke schlafen nie</a>
+<a href="#no-alerts-arrive">Es kommen keine Meldungen an</a>
+<a href="#the-nas-does-not-start-after-an-update">Das NAS startet nach einem Update nicht</a>
+<a href="#the-clock-is-wrong">Die Uhr geht falsch</a>
+<a href="#i-changed-something">Ich habe etwas geändert, und jetzt funktioniert nichts mehr</a></aside>
+</body>
+</html>

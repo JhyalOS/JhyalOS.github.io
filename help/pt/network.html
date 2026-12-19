@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rede e endereço · Guia do JhyalOS</title>
+<meta name="description" content="Um endereço fixo, duas portas como uma, redes separadas e um endereço web seu. A maioria das casas não precisa de nada disso: o NAS funciona assim que o cabo é ligado.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guia"><b>Guia do JhyalOS</b>
-<a href="./">Comece aqui</a>
-<a href="install.html">Instalação</a>
-<a href="setup.html">Configuração inicial</a>
-<a href="shares.html">Pastas compartilhadas</a>
-<a href="moving.html">Mudança</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenha tudo seguro</a>
-<a href="backup.html">Backup externo</a>
-<a href="network.html" aria-current="page">Rede e endereço</a>
-<a href="encryption.html">Pastas criptografadas</a>
-<a href="pools.html">Pools que combinam com as suas unidades</a>
-<a href="updates.html">Atualizações</a>
-<a href="recovery.html">Quando algo quebra</a>
-<a href="commands.html">Linha de comando</a>
-<div class="langs" aria-label="Idiomas"><a href="../network.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../network.html" lang="en" hreflang="en">English</a>
 <a href="../de/network.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/network.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/network.html" lang="fr" hreflang="fr">Français</a>
@@ -31,26 +23,72 @@
 <a href="../ne/network.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/network.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
 <a href="../ru/network.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/network.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="network-and-address">Rede e endereço</h1>
-<p>Tudo isto fica em <b>Configurações</b>, depois <b>Rede</b>. Toda mudança em uma porta é desfeita depois de um minuto, a menos que você confirme que funciona, então você não tem como ficar trancado do lado de fora. No Raspberry Pi OS, a rede é controlada pelo NetworkManager e é alterada com <code>sudo nmtui</code>.</p>
-<h2 id="a-fixed-address">Um endereço fixo</h2>
-<p>Abra a porta e escolha <b>Fixo</b>. Escolha um endereço fora da faixa que o seu roteador distribui, ou peça ao roteador para reservá-lo para o NAS.</p>
-<h2 id="two-network-ports-as-one">Duas portas de rede como uma só</h2>
-<p>Se o NAS tiver duas ou mais portas, <b>Juntar portas</b> as transforma em uma.</p>
-<div class="scroll"><table><tr><th>Opção</th><th>Do que precisa</th><th>O que você ganha</th></tr><tr><td>Failover</td><td>nada</td><td>o NAS continua acessível quando um cabo ou uma porta falha</td></tr><tr><td>Mais rápido com um switch gerenciável</td><td>um switch com LACP, com as portas configuradas como um grupo</td><td>todas as portas ao mesmo tempo, para vários aparelhos</td></tr><tr><td>Balanceamento sem configurar o switch</td><td>nada</td><td>os aparelhos são distribuídos entre as portas</td></tr></table></div>
-<p>Um único aparelho copiando um único arquivo não fica mais rápido com nenhuma dessas opções. Para isso, você precisa de uma porta mais rápida, como 2.5 gigabit, nas duas pontas.</p>
-<h2 id="separate-networks">Redes separadas</h2>
-<p>Algumas casas dividem a rede em partes, por exemplo uma para câmeras, com um número para cada (uma VLAN). <b>Adicionar uma rede separada</b> dá ao NAS um endereço em uma dessas partes. Seu roteador ou switch precisa enviar esse número para a porta do NAS. O NAS não repassa nada entre as redes.</p>
-<h2 id="your-own-web-address">Seu próprio endereço web</h2>
-<p>Com um domínio próprio, você acessa o NAS em um endereço como <code>https://home.example.com</code> e os apps em <code>https://jellyfin.home.example.com</code>. Os navegadores já confiam no certificado, então não é preciso configurar nada em cada aparelho.</p>
+<a href="../zh/network.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html" aria-current="page">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> Mantenha seguro</p>
+
+<h1 id="rede-e-endere-o">Rede e endereço</h1>
+<p class="lead">Um endereço fixo, duas portas como uma, redes separadas e um endereço web seu. A maioria das casas não precisa de nada disso: o NAS funciona assim que o cabo é ligado.</p>
+<p>Tudo isto fica em <b>Configurações</b>, depois <b>Rede</b>.</p>
+<div class="note tip"><b>Dica</b><p>Toda mudança em uma porta é testada antes: a página faz uma contagem regressiva de um minuto e pergunta <b>Ainda está funcionando?</b> Pressione <b>Funciona, manter</b>. Se você não conseguir, porque o NAS deixou de ser alcançável, as configurações antigas voltam sozinhas. Você não consegue se trancar para fora.</p></div>
+<p>No Raspberry Pi OS, a rede é gerenciada pelo NetworkManager e é alterada com <code>sudo nmtui</code>.</p>
+<h2 id="a-fixed-address"><a class="self" href="#a-fixed-address">Um endereço fixo</a></h2>
+<p>Abra a porta e escolha <b>Fixo</b>. Escolha um endereço fora da faixa que o seu roteador distribui, ou diga ao roteador para reservá-lo para o NAS.</p>
+<h2 id="two-network-ports-as-one"><a class="self" href="#two-network-ports-as-one">Duas portas de rede como uma</a></h2>
+<p>Se o NAS tem duas ou mais portas, <b>Juntar portas</b> faz delas uma só.</p>
+<div class="scroll"><table><thead><tr><th>Escolha</th><th>O que exige</th><th>O que você ganha</th></tr></thead><tbody><tr><td>Failover</td><td>nada</td><td>o NAS continua acessível quando um cabo ou uma porta falha</td></tr><tr><td>Mais rápido com um switch gerenciável</td><td>um switch com LACP, com as portas configuradas como um grupo</td><td>todas as portas ao mesmo tempo, para vários aparelhos</td></tr><tr><td>Balanceamento sem configurar o switch</td><td>nada</td><td>os aparelhos são distribuídos entre as portas</td></tr></tbody></table></div>
+<p>Um aparelho copiando um arquivo não fica mais rápido com nenhuma dessas opções. Para isso você precisa de uma porta mais rápida, como 2,5 gigabits, nas duas pontas.</p>
+<h2 id="separate-networks"><a class="self" href="#separate-networks">Redes separadas</a></h2>
+<p>Algumas casas dividem a rede em partes, por exemplo uma para câmeras, com um número para cada uma (uma VLAN). <b>Adicionar uma rede separada</b> dá ao NAS um endereço em uma dessas partes. O seu roteador ou switch precisa enviar esse número para a porta do NAS. O NAS não repassa nada entre as redes.</p>
+<h2 id="your-own-web-address"><a class="self" href="#your-own-web-address">Seu próprio endereço web</a></h2>
+<p>Com um domínio seu, você alcança o NAS em um endereço como <code>https://home.example.com</code> e os apps em <code>https://jellyfin.home.example.com</code>. Os navegadores já confiam no certificado, então nada precisa ser configurado em cada aparelho.</p>
 <p>Você precisa de:</p>
-<ol><li>Um domínio cujo DNS esteja na Cloudflare, na deSEC ou na DigitalOcean, ou um nome gratuito do DuckDNS.</li><li>Um token dessa empresa que possa alterar o DNS do domínio. A página diz onde encontrá-lo. Limite-o a esse único domínio, se puder.</li></ol>
-<p>Depois pressione <b>Configurar</b> e escolha um nome dentro do seu domínio. O NAS recusa um nome que já leva a um site. Ele cria os registros DNS, obtém um certificado do Let's Encrypt e o renova sozinho.</p>
-<ul><li>Nada fica aberto para a internet. O nome leva ao endereço do NAS na sua casa e só funciona lá.</li><li>O nome e o endereço do NAS na sua casa podem ser consultados por qualquer pessoa, e o nome aparece nos registros públicos de certificados.</li><li>Se o nome não abrir em casa, talvez seu roteador esteja escondendo nomes públicos que levam a endereços domésticos. Procure <b>DNS rebind protection</b> no roteador e adicione seu domínio como exceção.</li></ul>
-<p>Para acessar o NAS de fora, use o <a href="safety.html#use-it-away-from-home">acesso remoto</a>. Se os certificados HTTPS estiverem ativados na sua conta do Tailscale, o NAS também recebe um para o nome dele no Tailscale.</p>
-<p class="next"><a href="encryption.html">Próximo: Pastas criptografadas</a></p>
+<ol><li>Um domínio cujo DNS esteja na Cloudflare, na deSEC ou na DigitalOcean, ou um nome gratuito do DuckDNS.</li><li>Um token dessa empresa que possa alterar o DNS do domínio. A página diz onde encontrá-lo. Limite-o a este único domínio, se puder.</li></ol>
+<p>Depois pressione <b>Configurar</b> e escolha um nome sob o seu domínio. O NAS recusa um nome que já leva a um site. Ele configura os registros de DNS e obtém um certificado do Let's Encrypt, e o renova sozinho.</p>
+<ul><li>Nada é aberto para a internet. O nome leva ao endereço do NAS em casa e só funciona lá.</li><li>O nome e o endereço do NAS em casa podem ser consultados por qualquer pessoa, e o nome fica listado nos registros públicos de certificados.</li><li>Se o nome não abrir em casa, o seu roteador pode estar escondendo nomes públicos que levam a endereços domésticos. Procure <b>DNS rebind protection</b> no roteador e adicione o seu domínio como exceção.</li></ul>
+<p>Para alcançar o NAS de fora, use o <a href="safety.html#use-it-away-from-home">acesso remoto</a>. Se os certificados HTTPS estiverem ativados na sua conta do Tailscale, o NAS recebe um também para o nome dele no Tailscale.</p>
+<footer>
+<div class="turn"><a class="prev" href="backup.html"><small>Anterior</small>Backup externo</a><a class="next" href="updates.html"><small>Próximo</small>Atualizações, hora e redefinição</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#a-fixed-address">Um endereço fixo</a>
+<a href="#two-network-ports-as-one">Duas portas de rede como uma</a>
+<a href="#separate-networks">Redes separadas</a>
+<a href="#your-own-web-address">Seu próprio endereço web</a></aside>
 </body>
 </html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>通知と健康状態 · JhyalOS ガイド</title>
+<meta name="description" content="NAS は、ドライブ、プール、バックアップ、電源などを自分で見守っています。対応が必要なときは、何が問題か、ファイルは無事か、次に何をすればよいかを伝えます。このページでは、その連絡がきちんと届くようにする方法と、NAS の状態の見方を説明します。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../alerts.html" lang="en" hreflang="en">English</a>
+<a href="../de/alerts.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/alerts.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/alerts.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/alerts.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/alerts.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/alerts.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/alerts.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/alerts.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/alerts.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html" aria-current="page">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> 安全に保つ</p>
+
+<h1 id="part-0">通知と健康状態</h1>
+<p class="lead">NAS は、ドライブ、プール、バックアップ、電源などを自分で見守っています。対応が必要なときは、何が問題か、ファイルは無事か、次に何をすればよいかを伝えます。このページでは、その連絡がきちんと届くようにする方法と、NAS の状態の見方を説明します。</p>
+<figure><img src="../img/alerts.webp" alt="設定の通知。NAS からの連絡方法と、過去の通知が表示されます。" loading="lazy"><figcaption>設定の通知。NAS からの連絡方法と、過去の通知が表示されます。</figcaption></figure>
+<h2 id="where-alerts-show"><a class="self" href="#where-alerts-show">通知が表示される場所</a></h2>
+<ul><li>上部バーの <b>ベル</b> には、今対応が必要なものの数と、それぞれがいつ始まったかが表示されます。</li><li>デスクトップの <b>健康状態</b> ウィジェットには、<b>すべて正常に動作しています</b> と、または対応が必要なものの数が表示されます。</li><li>新しいことが起きると、右上にポップアップの通知が表示されます。</li><li><b>スマートフォンやメールの受信箱</b>。下の方法を設定すると届きます。これがいちばん大切です。毎日 NAS を見る人はいないからです。</li></ul>
+<p>通知は、原因が解決すると自動で消えます。</p>
+<h2 id="choose-how-alerts-reach-you"><a class="self" href="#choose-how-alerts-reach-you">通知の届け方を選ぶ</a></h2>
+<p><b>設定</b> の <b>通知</b> で、<b>通知の受け取り方法を追加</b> を押します。</p>
+<div class="scroll"><table><thead><tr><th>方法</th><th>向いている人</th><th>必要なもの</th></tr></thead><tbody><tr><td><b>スマートフォンへの通知</b></td><td>ほとんどの人</td><td>無料の ntfy アプリ。アカウントは不要です</td></tr><tr><td><b>メール</b></td><td>毎日読む受信箱がある人</td><td>メールのプロバイダーの送信サーバーの情報</td></tr><tr><td><b>Webhook</b></td><td>Home Assistant、チャットサービス、スクリプト</td><td>メッセージを受け取るアドレス</td></tr></tbody></table></div>
+<p>どの方法でも、受け取る <b>通知の種類</b> を選びます。緊急のものだけ、緊急のものと警告、またはすべてです。そのあと <b>保存してテストを送信</b> を押すと、すぐにテストメッセージが送られます。届かないときは、最後の試行が何で失敗したかが、ページに表示されます。</p>
+<h3 id="to-your-phone-with-ntfy"><a class="self" href="#to-your-phone-with-ntfy">ntfy でスマートフォンに届ける</a></h3>
+<ol><li>スマートフォンに <b>ntfy</b> アプリをインストールします。</li><li><b>設定</b> の <b>通知</b> で、<b>スマートフォンへの通知</b> を選びます。NAS が、推測されにくい長い名前のトピックを提案します。</li><li>アプリで、そのトピックを購読します。</li><li><b>保存してテストを送信</b> を押します。数秒でスマートフォンが振動するはずです。</li></ol>
+<div class="note warn"><b>注意</b><p>トピックを知っている人は誰でも通知を読めます。NAS が提案する長いものをそのまま使ってください。</p></div>
+<h3 id="by-email"><a class="self" href="#by-email">メールで届ける</a></h3>
+<p><b>メール</b> を選び、送信先、プロバイダーの送信メールサーバー（プロバイダーでは SMTP と呼ばれます）、そのユーザー名とパスワードを入力します。多くのプロバイダーでは、ふだんのパスワードではなく <i>アプリパスワード</i> が必要です。メールアカウントのセキュリティ設定で探してください。</p>
+<h2 id="keep-reaching-you"><a class="self" href="#keep-reaching-you">連絡が届き続けるように NAS がすること</a></h2>
+<ul><li>送れなかったものは、1 週間再試行されます。インターネットにつながらなかった間の通知も、あとで届きます。</li><li><b>週に 1 回のあいさつ</b> で、経路がまだ使えることを確かめます。あいさつが届かなくなったら、NAS を見てください。</li><li>1 日失敗し続けている方法は、それ自体が通知になり、デスクトップに表示されます。</li><li><b>過去の通知</b> は、<b>設定</b> の <b>通知</b> に 1 年間残ります。</li></ul>
+<h2 id="what-alerts-mean"><a class="self" href="#what-alerts-mean">通知の意味</a></h2>
+<div class="scroll"><table><thead><tr><th>通知</th><th>ファイル</th><th>すること</th></tr></thead><tbody><tr><td>ドライブが劣化している</td><td>無事です</td><td>交換用を注文し、なるべく早く<a href="pools.html#when-a-drive-fails">交換します</a></td></tr><tr><td>ドライブが故障し、プールが要確認になった</td><td>プールの保護が残っている間は無事です</td><td>すぐに<a href="pools.html#when-a-drive-fails">ドライブを交換します</a></td></tr><tr><td>データチェックで破損が見つかった</td><td>修復できなかったものが、プールに表示されます</td><td><b>ストレージ</b> を開き、エラーのあるドライブを交換します</td></tr><tr><td>プールがいっぱいになってきている</td><td>無事です</td><td><a href="storage.html#when-a-pool-fills-up">空きを作る</a>か、ドライブを追加します</td></tr><tr><td>システムドライブがいっぱい</td><td>無事です</td><td>サポート用のファイルを作って、<a href="recovery.html#ask-for-help">助けを求めます</a></td></tr><tr><td>多くのファイルが一度に変更された</td><td>最後の正常なスナップショットがロックされています</td><td><a href="snapshots.html#when-many-files-change-at-once">判断します</a>: ご自分の操作でしたか？</td></tr><tr><td>オフサイトバックアップが 3 日間実行されていない</td><td>最近バックアップされていません</td><td><b>設定</b> の <b>バックアップ</b> を開き、理由を確認します</td></tr><tr><td>アドレスがブロックされた</td><td>無事です</td><td>ご自分でなければ、何もしなくて大丈夫です。<a href="safety.html#wrong-passwords">間違ったパスワード</a>をご覧ください</td></tr><tr><td>UPS がバッテリーで動いている</td><td>無事です。NAS は順番に終了します</td><td>何もしなくて大丈夫です。<a href="safety.html#a-power-cut">停電</a>をご覧ください</td></tr><tr><td>アップデートがうまくいかなかった</td><td>無事です。NAS は元に戻りました</td><td><a href="updates.html#when-an-update-does-not-work">アップデート</a>で、何が悪かったかを読みます</td></tr><tr><td>通知の送信方法が使えなくなった</td><td>無事です</td><td><b>設定</b> の <b>通知</b> で、直すか、置き換えます</td></tr></tbody></table></div>
+<h2 id="what-the-nas-checks-by-itself"><a class="self" href="#what-the-nas-checks-by-itself">NAS が自分で確認すること</a></h2>
+<div class="scroll"><table><thead><tr><th>いつ</th><th>何を</th></tr></thead><tbody><tr><td>常に</td><td>ドライブの健康状態、プールの状態、使用量、温度</td></tr><tr><td>10 分ごと</td><td>フォルダーで多くのファイルが一度に変更されていないか</td></tr><tr><td>毎晩</td><td>セキュリティアップデート、各アプリのデータのコピー、オフサイトバックアップ</td></tr><tr><td>毎週</td><td>各ドライブの短いセルフテスト、オフサイトバックアップの確認</td></tr><tr><td>毎月</td><td>各ドライブの長いセルフテスト、各プールのデータチェック</td></tr></tbody></table></div>
+<p>チェックは夜中に行われ、ドライブに対して 2 つが同時に動くことはありません。</p>
+<h2 id="activity"><a class="self" href="#activity">アクティビティ</a></h2>
+<figure><img src="../img/activity.webp" alt="アクティビティ。NAS の忙しさ、メモリを多く使っているアプリ、最近のジョブと変更が表示されます。" loading="lazy"><figcaption>アクティビティ。NAS の忙しさ、メモリを多く使っているアプリ、最近のジョブと変更が表示されます。</figcaption></figure>
+<p><b>アクティビティ</b> アプリには、次のものが表示されます。</p>
+<ul><li><b>プロセッサー、メモリ、ネットワーク</b>。それぞれ、直近の数分間のグラフが付いています。</li><li><b>今いちばんメモリを使っているもの</b>。使っているアプリと、それぞれの上限です。</li><li><b>最近のジョブ</b>。プールの作成、アプリやアップデートのインストールなど、NAS が行った作業や行っている作業と、待機中、実行中、完了、失敗のどれかです。</li><li><b>変更履歴</b>。すべての変更とサインインが、誰が、いつ、どのアドレスから行ったかとともに記録されます。90 日間残ります。<b>スプレッドシートとして保存</b> で、一覧を保存できます。</li></ul>
+<div class="note tip"><b>ヒント</b><p>NAS が遅いのはなぜでしょうか。まずアクティビティを開いてください。メモリを上限まで使っているアプリや、実行中のデータチェックが、たいてい原因です。</p></div>
+<footer>
+<div class="turn"><a class="prev" href="safety.html"><small>前へ</small>安全に使う</a><a class="next" href="backup.html"><small>次へ</small>オフサイトバックアップ</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#where-alerts-show">通知が表示される場所</a>
+<a href="#choose-how-alerts-reach-you">通知の届け方を選ぶ</a>
+<a href="#keep-reaching-you">連絡が届き続けるように NAS がすること</a>
+<a href="#what-alerts-mean">通知の意味</a>
+<a href="#what-the-nas-checks-by-itself">NAS が自分で確認すること</a>
+<a href="#activity">アクティビティ</a></aside>
+</body>
+</html>

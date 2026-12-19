@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Backup externo · Guia do JhyalOS</title>
+<meta name="description" content="Uma cópia de tudo em outro prédio: armazenamento online, um computador na casa de um amigo ou um segundo NAS JhyalOS. Criptografada antes de sair da sua casa.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guia"><b>Guia do JhyalOS</b>
-<a href="./">Comece aqui</a>
-<a href="install.html">Instalação</a>
-<a href="setup.html">Configuração inicial</a>
-<a href="shares.html">Pastas compartilhadas</a>
-<a href="moving.html">Mudança</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenha tudo seguro</a>
-<a href="backup.html" aria-current="page">Backup externo</a>
-<a href="network.html">Rede e endereço</a>
-<a href="encryption.html">Pastas criptografadas</a>
-<a href="pools.html">Pools que combinam com as suas unidades</a>
-<a href="updates.html">Atualizações</a>
-<a href="recovery.html">Quando algo quebra</a>
-<a href="commands.html">Linha de comando</a>
-<div class="langs" aria-label="Idiomas"><a href="../backup.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../backup.html" lang="en" hreflang="en">English</a>
 <a href="../de/backup.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/backup.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/backup.html" lang="fr" hreflang="fr">Français</a>
@@ -31,36 +23,87 @@
 <a href="../ne/backup.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/backup.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
 <a href="../ru/backup.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/backup.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="off-site-backup">Backup externo</h1>
-<p>Snapshots e unidades de reserva ajudam quando uma unidade falha ou alguém exclui uma pasta. Eles não ajudam depois de um incêndio, uma enchente ou um roubo. Para isso, você precisa de uma cópia em outro prédio.</p>
+<a href="../zh/backup.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html" aria-current="page">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> Mantenha seguro</p>
+
+<h1 id="backup-externo">Backup externo</h1>
+<p class="lead">Uma cópia de tudo em outro prédio: armazenamento online, um computador na casa de um amigo ou um segundo NAS JhyalOS. Criptografada antes de sair da sua casa.</p>
+<p>Snapshots e unidades de reserva ajudam quando uma unidade falha ou alguém exclui uma pasta. Eles não ajudam depois de um incêndio, uma inundação ou um roubo. Para isso você precisa de uma cópia em outro lugar.</p>
+<figure><img src="../img/backup.webp" alt="Backup: para onde a cópia vai, quando funcionou pela última vez e o que há nela." loading="lazy"><figcaption>Backup: para onde a cópia vai, quando funcionou pela última vez e o que há nela.</figcaption></figure>
 <p>Tudo aqui fica em <b>Configurações</b>, depois <b>Backup</b>.</p>
-<h2 id="before-you-start">Antes de começar</h2>
-<ul><li><b>Anote sua chave de recuperação</b> e guarde-a em outro lugar que não seja ao lado do NAS. O backup é criptografado com ela. Sem a chave, ninguém consegue abrir o backup, e nós também não podemos ajudar.</li><li>Escolha um local:</li></ul>
-<div class="scroll"><table><tr><th>Local</th><th>Você precisa de</th></tr><tr><td>Backblaze B2</td><td>uma conta, um bucket privado e uma chave de aplicativo que possa ler, gravar e excluir nele</td></tr><tr><td>Outro armazenamento online (S3)</td><td>o mesmo, de um provedor compatível com S3</td></tr><tr><td>Outro computador ou NAS</td><td>um que fique sempre ligado e que você consiga acessar por SSH, por exemplo na casa de um amigo pelo Tailscale</td></tr></table></div>
-<h2 id="set-it-up">Configurar</h2>
-<ol><li>Pressione <b>Configurar</b> e escolha o tipo de local.</li><li>Preencha o que o seu provedor mostra. Para outro computador, pressione <b>Consultar</b>, compare a impressão digital e adicione lá a chave do NAS para a conta que você usa.</li><li>Pressione <b>Começar o backup</b>. O primeiro backup começa na hora. Em uma conexão doméstica, ele pode levar dias, e continua de onde parou se for interrompido.</li></ol>
-<p>Depois disso, ele roda toda noite às 2h. Só o que mudou é enviado. Se um backup falhar, ele é tentado de novo depois de uma hora. Se algo ficar três dias sem backup, você recebe um alerta.</p>
-<h2 id="what-is-in-it">O que entra no backup</h2>
-<ul><li>Todas as pastas, inclusive as criptografadas. Essas precisam estar desbloqueadas enquanto ele roda.</li><li>Todos os apps com seus dados. Os bancos de dados do Immich e do Nextcloud também são gravados em um formato que outras versões conseguem ler.</li><li>As configurações do NAS: pessoas, compartilhamentos, grupos e apps.</li></ul>
-<p>Desmarque o que você não precisa, como filmes que você pode conseguir de novo. São guardadas cópias de cada um dos últimos 7 dias, 5 semanas, 12 meses e 3 anos.</p>
-<p>Os nomes e o conteúdo dos arquivos são criptografados antes de sair do NAS. O outro lado consegue ver quanto há e quando muda.</p>
-<h2 id="bring-back-a-folder-or-a-file">Recuperar uma pasta ou um arquivo</h2>
-<p>Pressione <b>Recuperar</b>, escolha a pasta e o dia, e abra para escolher uma parte. Ela vai para uma pasta <b>nova</b>, então o que você tem agora não é tocado.</p>
-<p>Os dados de um app voltam para o próprio app. O que o app salvou desde aquele dia é perdido, então o NAS pede que você digite o nome dele.</p>
-<h2 id="bring-back-a-whole-nas">Recuperar um NAS inteiro</h2>
+<h2 id="before-you-start"><a class="self" href="#before-you-start">Antes de começar</a></h2>
+<div class="note warn"><b>Cuidado</b><p>O backup é trancado com a sua chave de recuperação. Guarde a chave em um lugar que não seja ao lado do NAS: depois de um incêndio você precisa dela, e ela não pode ter queimado também.</p></div>
+<ul><li><b>Encontre a sua chave de recuperação.</b> <b>Configurações</b>, <b>Este NAS</b> a mostra de novo. O backup é criptografado com ela. Sem a chave, ninguém consegue abrir o backup, e nós também não podemos ajudar.</li><li>Escolha um lugar:</li></ul>
+<div class="scroll"><table><thead><tr><th>Lugar</th><th>Você precisa de</th></tr></thead><tbody><tr><td>Backblaze B2</td><td>uma conta, um bucket privado e uma chave de aplicação que possa ler, gravar e excluir nele</td></tr><tr><td>Outro armazenamento online (S3)</td><td>o mesmo, de um provedor que funcione com S3</td></tr><tr><td>Outro computador ou NAS</td><td>um que fique sempre ligado e que você alcance por SSH, por exemplo na casa de um amigo por meio do Tailscale</td></tr></tbody></table></div>
+<h2 id="set-it-up"><a class="self" href="#set-it-up">Configurar</a></h2>
+<ol><li>Pressione <b>Configurar</b> e escolha o tipo de lugar.</li><li>Preencha o que o seu provedor mostra. Para outro computador, pressione <b>Consultar</b>, compare a impressão digital e adicione ali a chave do NAS para a conta que você usa.</li><li>Pressione <b>Começar o backup</b>. O primeiro backup começa na hora. Em uma conexão doméstica, pode levar dias, e continua de onde parou se for interrompido.</li></ol>
+<p>Depois disso, ele roda toda noite às 2. Só o que mudou é enviado. Se um falhar, é tentado de novo depois de uma hora. Se algo não for copiado por três dias, você recebe um alerta.</p>
+<h2 id="what-is-in-it"><a class="self" href="#what-is-in-it">O que entra no backup</a></h2>
+<ul><li>Todas as pastas, inclusive as criptografadas. Elas precisam estar desbloqueadas enquanto o backup roda.</li><li>Todos os apps com os dados deles. Os bancos de dados do Immich e do Nextcloud também são gravados em um formato que outras versões conseguem ler.</li><li>As configurações do NAS: pessoas, compartilhamentos, grupos e apps.</li></ul>
+<p>Desmarque o que você não precisa, como filmes que você pode conseguir de novo. As cópias são mantidas para cada um dos últimos 7 dias, 5 semanas, 12 meses e 3 anos.</p>
+<p>Os nomes e o conteúdo dos arquivos são criptografados antes de saírem do NAS. A outra ponta consegue ver quanto há e quando muda.</p>
+<h2 id="bring-back-a-folder-or-a-file"><a class="self" href="#bring-back-a-folder-or-a-file">Recuperar uma pasta ou um arquivo</a></h2>
+<p>Pressione <b>Recuperar</b>, escolha a pasta e o dia, e abra-a para escolher uma parte. Ela vai para uma pasta <b>nova</b>, então o que você tem agora não é tocado.</p>
+<p>Os dados de um app voltam para o próprio app. O que o app salvou depois daquele dia é perdido, então o NAS pede que você digite o nome dele.</p>
+<h2 id="bring-back-a-whole-nas"><a class="self" href="#bring-back-a-whole-nas">Recuperar um NAS inteiro</a></h2>
 <p>Quando o NAS e as unidades dele se foram:</p>
-<ol><li>Configure o novo NAS e crie pools <b>com os mesmos nomes</b> de antes. Se você tinha pastas criptografadas, escolha em <b>Armazenamento</b> como elas são desbloqueadas.</li><li>Em <b>Configurações</b>, depois <b>Backup</b>, pressione <b>Configurar</b>. Escolha o mesmo local e marque <b>Este backup foi feito por outro NAS</b>. Digite a chave de recuperação do antigo.</li><li>Pressione <b>Recuperar tudo</b>.</li></ol>
-<p>Quando terminar, o NAS reinicia e volta a ser o antigo. Entre com a conta que você tinha lá. Se o local for outro computador, o novo NAS tem uma chave nova, que você adiciona lá mais uma vez.</p>
-<h2 id="good-to-know">Bom saber</h2>
-<ul><li>Uma vez por semana, o NAS verifica o backup e lê uma parte dele para encontrar danos.</li><li>Teste: recupere um arquivo de vez em quando. Um backup que ninguém testou é só uma esperança.</li><li>Cada NAS precisa de uma pasta própria do outro lado.</li><li>Desativar o backup deixa tudo do outro lado. Exclua lá se não quiser mais.</li></ul>
-<h2 id="copies-on-another-jhyalos-nas">Cópias em outro NAS JhyalOS</h2>
-<p>Um segundo NAS JhyalOS, na casa de um parente ou de um amigo, pode guardar cópias das suas pastas. Cada cópia envia só o que mudou desde a anterior, então, depois da primeira, é rápido. As pastas criptografadas continuam criptografadas lá: o outro NAS as guarda, mas não consegue abri-las. (Isso se chama replicação, em inglês replication.)</p>
-<ol><li>No NAS que vai guardar as cópias, abra Configurações, depois Backup. Em <b>Guardar cópias para outro NAS</b>, escolha um pool e depois <b>Mostrar um código</b>.</li><li>No seu NAS, no mesmo lugar, escolha <b>Parear com outro NAS</b>. Digite o nome ou o endereço do outro NAS e o código. O código funciona uma vez, por 30 minutos, e também confirma para o seu NAS que ele encontrou o NAS certo.</li><li>Marque as pastas a copiar e escolha a cada hora, toda noite ou só quando você pedir.</li></ol>
-<p>O outro NAS guarda as últimas 30 cópias de cada pasta. Ninguém lá pode alterá-las. Se o seu NAS for perdido, o outro pode transformar uma cópia em uma pasta normal com <b>Transformar em uma pasta aqui</b>. A cópia de uma pasta criptografada só abre em um NAS configurado de novo com a sua chave de recuperação.</p>
-<p>Se nenhuma cópia chegar por três dias, o seu NAS mostra um alerta. Os dois NAS precisam conseguir acessar a porta web um do outro (443), por exemplo pelo Tailscale.</p>
-<p class="next"><a href="network.html">Próximo: Rede e endereço</a></p>
+<ol><li>Configure o novo NAS e crie pools <b>com os mesmos nomes</b> de antes. Se você tinha pastas criptografadas, escolha em <b>Armazenamento</b> como elas são desbloqueadas.</li><li>Em <b>Configurações</b>, depois <b>Backup</b>, pressione <b>Configurar</b>. Escolha o mesmo lugar e marque <b>Este backup foi feito por outro NAS</b>. Digite a chave de recuperação do antigo.</li><li>Pressione <b>Recuperar tudo</b>.</li></ol>
+<p>Quando terminar, o NAS reinicia e volta a ser o antigo. Entre com a conta que você tinha lá. Se o lugar for outro computador, o novo NAS tem uma chave nova, que você adiciona ali mais uma vez.</p>
+<h2 id="good-to-know"><a class="self" href="#good-to-know">Bom saber</a></h2>
+<ul><li>Uma vez por semana, o NAS verifica o backup e lê uma parte dele para encontrar danos.</li></ul>
+<div class="note tip"><b>Dica</b><p>Experimente: recupere um arquivo de vez em quando. Um backup que ninguém testou é uma esperança.</p></div>
+<ul><li>Cada NAS precisa de uma pasta própria na outra ponta.</li><li>Desativar o backup deixa tudo como está na outra ponta. Exclua-o lá se não o quiser mais.</li></ul>
+<h2 id="copies-on-another-jhyalos-nas"><a class="self" href="#copies-on-another-jhyalos-nas">Cópias em outro NAS JhyalOS</a></h2>
+<p>Um segundo NAS JhyalOS, na casa de um parente ou de um amigo, pode guardar cópias das suas pastas. Cada cópia envia só o que mudou desde a anterior, então depois da primeira ela é rápida. As pastas criptografadas continuam criptografadas lá: o outro NAS as guarda, mas não consegue abri-las. (Isso se chama replicação.)</p>
+<ol><li>No NAS que vai guardar as cópias, abra Configurações e depois Backup. Em <b>Guardar cópias para outro NAS</b>, escolha um pool e depois <b>Mostrar um código</b>.</li><li>No seu NAS, no mesmo lugar, escolha <b>Parear com outro NAS</b>. Digite o nome ou o endereço do outro NAS e o código. O código funciona uma vez, por 30 minutos, e também avisa o seu NAS de que ele chegou ao NAS certo.</li><li>Marque as pastas a copiar e escolha a cada hora, a cada noite, ou só quando você pedir.</li></ol>
+<p>O outro NAS guarda as últimas 30 cópias de cada pasta. Ninguém lá pode alterá-las. Se o seu NAS for perdido, o outro pode transformar uma cópia em uma pasta normal com <b>Transformar em uma pasta aqui</b>. Uma cópia de uma pasta criptografada só abre em um NAS configurado de novo com a sua chave de recuperação.</p>
+<p>Se nenhuma cópia chegar por três dias, o seu NAS mostra um alerta. Os dois NAS precisam alcançar a porta web um do outro (443), por exemplo por meio do Tailscale.</p>
+<footer>
+<div class="turn"><a class="prev" href="alerts.html"><small>Anterior</small>Alertas e saúde</a><a class="next" href="network.html"><small>Próximo</small>Rede e endereço</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#before-you-start">Antes de começar</a>
+<a href="#set-it-up">Configurar</a>
+<a href="#what-is-in-it">O que entra no backup</a>
+<a href="#bring-back-a-folder-or-a-file">Recuperar uma pasta ou um arquivo</a>
+<a href="#bring-back-a-whole-nas">Recuperar um NAS inteiro</a>
+<a href="#good-to-know">Bom saber</a>
+<a href="#copies-on-another-jhyalos-nas">Cópias em outro NAS JhyalOS</a></aside>
 </body>
 </html>

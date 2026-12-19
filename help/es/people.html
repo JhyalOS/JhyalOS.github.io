@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personas y grupos · Guía de JhyalOS</title>
+<meta name="description" content="Todas las personas que usan el NAS tienen su propia cuenta: un nombre y una contraseña, para el escritorio en el navegador y para las carpetas compartidas. Esta página trata de añadir personas, de lo que puede hacer cada una y de qué hacer cuando alguien olvida su contraseña.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href="../people.html" lang="en" hreflang="en">English</a>
+<a href="../de/people.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/people.html" lang="es" hreflang="es" aria-current="true">Español</a>
+<a href="../fr/people.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/people.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/people.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/people.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/people.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/people.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/people.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html">Archivos en el navegador</a>
+<a href="people.html" aria-current="page">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html">Almacenamiento</a>
+<a href="pools.html">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html">Instantáneas y versiones anteriores</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guía de JhyalOS</a> <span aria-hidden="true">›</span> El día a día</p>
+
+<h1 id="personas-y-grupos">Personas y grupos</h1>
+<p class="lead">Todas las personas que usan el NAS tienen su propia cuenta: un nombre y una contraseña, para el escritorio en el navegador y para las carpetas compartidas. Esta página trata de añadir personas, de lo que puede hacer cada una y de qué hacer cuando alguien olvida su contraseña.</p>
+<figure><img src="../img/people.webp" alt="Personas muestra a todos los que pueden iniciar sesión y los grupos en los que están." loading="lazy"><figcaption>Personas muestra a todos los que pueden iniciar sesión y los grupos en los que están.</figcaption></figure>
+<h2 id="who-can-do-what"><a class="self" href="#who-can-do-what">Quién puede hacer qué</a></h2>
+<div class="scroll"><table><thead><tr><th>Rol</th><th>Puede</th></tr></thead><tbody><tr><td><b>Propietario</b></td><td>Todo. Solo hay un propietario: la cuenta creada en la configuración. Solo el propietario puede borrar el NAS.</td></tr><tr><td><b>Administrador</b></td><td>Cambiar el almacenamiento, las carpetas compartidas, las personas, las apps y los ajustes.</td></tr><tr><td><b>Persona</b></td><td>Usar los archivos compartidos con ella y las apps que puede abrir. No puede cambiar el NAS.</td></tr></tbody></table></div>
+<p>Da a la mayoría de las personas el rol normal. Un administrador puede deshacer casi cualquier cosa, pero una persona que no puede cambiar el NAS tampoco puede estropearlo.</p>
+<h2 id="add-a-person"><a class="self" href="#add-a-person">Añadir a una persona</a></h2>
+<p>Hay dos formas. <b>Invitar</b> es la mejor, porque nunca llegas a saber su contraseña.</p>
+<h3 id="invite-them"><a class="self" href="#invite-them">Invítala</a></h3>
+<ol><li>En <b>Personas</b>, pulsa <b>Invitar</b> y escribe su nombre.</li><li>Elige cuánto tiempo funciona el enlace, hasta 30 días, y pulsa <b>Crear el enlace</b>.</li><li>Envía el enlace por mensaje o correo electrónico. La persona lo abre, elige una contraseña y su cuenta queda lista, para la web y para las carpetas compartidas.</li></ol>
+<p>El enlace funciona una sola vez. Hasta que se use, la persona aparece en Personas como <i>Invitado</i>, donde <b>Retirar</b> lo anula. El enlace no se vuelve a mostrar: si se pierde, retira la invitación y crea una nueva.</p>
+<h3 id="make-the-account-yourself"><a class="self" href="#make-the-account-yourself">Crea tú la cuenta</a></h3>
+<ol><li>En <b>Personas</b>, pulsa <b>Añadir una persona</b>.</li><li>Escribe un nombre y una contraseña, y elige lo que puede hacer.</li><li>Dile tú la contraseña. Podrá cambiarla después de iniciar sesión, bajo su inicial arriba a la derecha, con <b>Cambiar contraseña</b>.</li></ol>
+<h2 id="groups"><a class="self" href="#groups">Grupos</a></h2>
+<p>Un grupo es una lista de personas. Da acceso a una carpeta compartida a un grupo y todos los que están en él tienen ese acceso. Cuando alguien nuevo se une a la familia o a la oficina, lo añades una vez al grupo en lugar de a cada carpeta compartida.</p>
+<p>En <b>Personas</b>, en <b>Grupos</b>, pulsa <b>Añadir un grupo</b>, ponle un nombre y marca quién está en él. Quitar un grupo no quita a las personas; las carpetas compartidas que incluían el grupo simplemente dejan de dar acceso a través de él.</p>
+<h2 id="what-a-person-sees"><a class="self" href="#what-a-person-sees">Lo que ve una persona</a></h2>
+<p>Quien no es administrador inicia sesión en un escritorio más sencillo: <b>Archivos</b>, con las carpetas compartidas con esa persona, y las apps que puede abrir. Llega a las mismas carpetas desde el Finder o el Explorador de archivos con el mismo nombre y la misma contraseña. Consulta <a href="shares.html#open-a-shared-folder">Carpetas compartidas</a>.</p>
+<p>Qué apps puede abrir una persona se decide para cada app. Consulta <a href="apps.html#one-account-for-every-app">Una cuenta para todas las apps</a>.</p>
+<h2 id="a-forgotten-password"><a class="self" href="#a-forgotten-password">Una contraseña olvidada</a></h2>
+<ul><li><b>Otra persona ha olvidado la suya.</b> En <b>Personas</b>, pulsa <b>Establecer contraseña</b> junto a su nombre. Se cierra su sesión en todas partes y desde ese momento usa la nueva contraseña, para la web y para las carpetas compartidas.</li><li><b>Ha perdido el teléfono de la verificación en dos pasos.</b> En <b>Personas</b>, desactiva su verificación en dos pasos. Inicia sesión solo con la contraseña hasta que la vuelva a activar.</li><li><b>El propietario ha olvidado la suya.</b> Usa el <a href="recovery.html#the-recovery-menu">menú de recuperación</a> en la propia pantalla del NAS. Le da al propietario una contraseña nueva.</li></ul>
+<h2 id="remove-a-person"><a class="self" href="#remove-a-person">Quitar a una persona</a></h2>
+<p>Pulsa <b>Quitar</b> junto a su nombre. Ya no podrá iniciar sesión ni conectarse a las carpetas compartidas. Los archivos que puso en carpetas compartidas se quedan.</p>
+<h2 id="each-person-s-own-settings"><a class="self" href="#each-person-s-own-settings">Los ajustes de cada persona</a></h2>
+<p>Bajo la inicial de arriba a la derecha, todos pueden:</p>
+<ul><li>cambiar su contraseña,</li><li>activar la <a href="safety.html#two-step-sign-in">verificación en dos pasos</a> y añadir <a href="safety.html#passkeys">llaves de acceso</a>,</li><li>elegir colores y un fondo de pantalla en <b>Aspecto</b>,</li><li>elegir su idioma, en <b>Ajustes</b>, <b>Fecha y hora</b>,</li><li>abrir esta guía.</li></ul>
+<h2 id="who-did-what"><a class="self" href="#who-did-what">Quién hizo qué</a></h2>
+<p>Cada cambio y cada inicio de sesión queda anotado: quién, cuándo y desde qué dirección. <b>Actividad</b> muestra la lista en <b>Cambios</b>, y <b>Guardar como hoja de cálculo</b> la guarda. Se conserva durante 90 días. Consulta <a href="alerts.html#activity">Alertas y estado</a>.</p>
+<footer>
+<div class="turn"><a class="prev" href="files.html"><small>Anterior</small>Archivos en el navegador</a><a class="next" href="apps.html"><small>Siguiente</small>Apps</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="En esta página"><b>En esta página</b>
+<a href="#who-can-do-what">Quién puede hacer qué</a>
+<a href="#add-a-person">Añadir a una persona</a>
+<a href="#groups">Grupos</a>
+<a href="#what-a-person-sees">Lo que ve una persona</a>
+<a href="#a-forgotten-password">Una contraseña olvidada</a>
+<a href="#remove-a-person">Quitar a una persona</a>
+<a href="#each-person-s-own-settings">Los ajustes de cada persona</a>
+<a href="#who-did-what">Quién hizo qué</a></aside>
+</body>
+</html>

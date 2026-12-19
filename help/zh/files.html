@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>浏览器中的文件 · JhyalOS 指南</title>
+<meta name="description" content="“文件”应用在任何浏览器中，都会显示你可以使用的每个共享文件夹，不需要安装任何东西。你可以上传、下载、整理，找回被删除的内容，还能把文件交给家庭以外的人。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../files.html" lang="en" hreflang="en">English</a>
+<a href="../de/files.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/files.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/files.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/files.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/files.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/files.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/files.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/files.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/files.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html" aria-current="page">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 日常使用</p>
+
+<h1 id="part-0">浏览器中的文件</h1>
+<p class="lead">“文件”应用在任何浏览器中，都会显示你可以使用的每个共享文件夹，不需要安装任何东西。你可以上传、下载、整理，找回被删除的内容，还能把文件交给家庭以外的人。</p>
+<figure><img src="../img/files.webp" alt="文件：左边是你的共享文件夹，中间是一个文件夹，右边是你所选内容的详细信息。" loading="lazy"><figcaption>文件：左边是你的共享文件夹，中间是一个文件夹，右边是你所选内容的详细信息。</figcaption></figure>
+<h2 id="finding-your-way"><a class="self" href="#finding-your-way">找到路</a></h2>
+<ul><li><b>共享文件夹</b>在左边。点击一个即可打开。</li><li><b>后退</b>、<b>前进</b>和<b>上一级文件夹</b>在顶部，旁边是你当前所在位置的路径。</li><li>文件夹可以<b>以列表</b>或<b>以图标</b>显示。图片在两种方式下都显示为小图。</li><li>可以按名称、日期、类型或大小<b>排序</b>。</li><li><b>单击</b>某项，会在列表旁边显示它的详细信息。<b>双击</b>可以打开它。<b>右键点击</b>会显示对它可以做的所有操作。</li></ul>
+<p>搜索框会按名称在整个共享文件夹中查找。请输入两个或更多字母。</p>
+<h2 id="upload-and-download"><a class="self" href="#upload-and-download">上传和下载</a></h2>
+<ul><li><b>上传</b>：按<b>上传</b>，或者把文件从你的电脑拖进窗口。进度条会显示每个文件传到哪里了，<b>停止</b>可以中止上传。</li><li><b>下载</b>：选中一个文件，然后按<b>下载</b>。</li><li><b>新建文件夹</b>、<b>重命名</b>和<b>删除</b>在右键菜单中，也在顶部。</li></ul>
+<p>如果你对某个共享文件夹只有读取权限，文件会提示<b>只能查看，不能更改</b>，而且会更改内容的按钮都会消失。</p>
+<h2 id="deleted-by-mistake"><a class="self" href="#deleted-by-mistake">误删了怎么办</a></h2>
+<p>在“文件”中删除，不会马上彻底删除。文件会进入<b>最近删除</b>（左下角），保留 30 天。</p>
+<ol><li>打开<b>最近删除</b>。每一行都会说明文件原来在哪里，以及是谁在什么时候删除的。</li><li>按<b>放回原处</b>。文件就回到了原来的位置。</li></ol>
+<p>任何能更改该共享文件夹的人，都可以放回这些文件，或者把它们彻底删除。30 天后它们会自动消失。在那之前它们仍然占用空间；<b>立即清空</b>可以释放这些空间。</p>
+<div class="note warn"><b>注意</b><p>通过网络删除（在访达或文件资源管理器中）不会进入“最近删除”。要找回这些，需要用<a href="snapshots.html">快照</a>。</p></div>
+<h2 id="see-a-folder-as-it-was"><a class="self" href="#see-a-folder-as-it-was">看看文件夹以前的样子</a></h2>
+<p>如果文件夹有<a href="snapshots.html">快照</a>，“文件”可以显示它在更早时间的样子。</p>
+<ol><li>打开文件夹，按时钟按钮，也就是<b>显示此共享文件夹以前的样子</b>。</li><li>选一个时间。你现在看到的就是文件夹当时的样子。其中的任何内容都不能更改。</li><li>选中你想要的内容，然后选择<b>恢复</b>。它会被复制到现在的内容旁边，名称里带有日期，所以不会覆盖任何东西。</li><li><b>返回现在</b>会回到当前的状态。</li></ol>
+<h2 id="share-link"><a class="self" href="#share-link">把文件交给没有账户的人</a></h2>
+<ol><li>选中一个文件，然后选择<b>共享链接</b>。</li><li>设定链接的有效时间，从 1 天到 90 天。如果愿意，可以勾选<b>同时要求输入密码</b>。</li><li>按<b>生成链接</b>，再按<b>拷贝</b>，然后把它发出去。</li></ol>
+<p>任何拿到链接的人，都可以下载那一个文件。他们看不到其他任何东西。左下角的<b>共享链接</b>会列出你的链接，以及每个链接被使用了多少次。在那里停用某个链接，它会立刻失效。如果你失去了对该共享文件夹的访问权限，链接也会失效。</p>
+<div class="note note"><b>值得了解</b><p>家庭以外的人，只有在能从他们所在的地方访问到 NAS 时，才能打开链接。请参阅<a href="safety.html#use-it-away-from-home">在外面使用</a>。</p></div>
+<h2 id="keys"><a class="self" href="#keys">快捷键</a></h2>
+<div class="scroll"><table><thead><tr><th>按键</th><th>作用</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>打开所选内容</td></tr><tr><td><kbd>Delete</kbd>，Mac 上用 <kbd>Cmd</kbd>+<kbd>Backspace</kbd></td><td>删除它，放进“最近删除”</td></tr><tr><td><kbd>Backspace</kbd></td><td>回到上一级文件夹</td></tr><tr><td><kbd>F2</kbd></td><td>重命名</td></tr><tr><td>方向键</td><td>在列表中移动</td></tr></tbody></table></div>
+<h2 id="related"><a class="self" href="#related">相关内容</a></h2>
+<ul><li><a href="shares.html">共享文件夹</a>：在访达、文件资源管理器或手机上打开同样的文件夹。</li><li><a href="snapshots.html">快照</a>：旧版本如何保存，以及保存多久。</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="shares.html"><small>上一页</small>共享文件夹</a><a class="next" href="people.html"><small>下一页</small>用户和群组</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#finding-your-way">找到路</a>
+<a href="#upload-and-download">上传和下载</a>
+<a href="#deleted-by-mistake">误删了怎么办</a>
+<a href="#see-a-folder-as-it-was">看看文件夹以前的样子</a>
+<a href="#share-link">把文件交给没有账户的人</a>
+<a href="#keys">快捷键</a>
+<a href="#related">相关内容</a></aside>
+</body>
+</html>

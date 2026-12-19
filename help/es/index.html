@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Empieza aquí · Guía de JhyalOS</title>
+<title>Guía de JhyalOS</title>
+<meta name="description" content="Todo sobre cómo configurar tu NAS y vivir con él, con palabras sencillas. ¿Eres nuevo? Sigue la primera hora, más abajo. ¿Buscas algo concreto? Usa el buscador de arriba o elige un tema.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guía"><b>Guía de JhyalOS</b>
-<a href="./" aria-current="page">Empieza aquí</a>
-<a href="install.html">Instalar</a>
-<a href="setup.html">Configuración inicial</a>
-<a href="shares.html">Carpetas compartidas</a>
-<a href="moving.html">La mudanza</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenlo seguro</a>
-<a href="backup.html">Copia de seguridad externa</a>
-<a href="network.html">Red y dirección</a>
-<a href="encryption.html">Carpetas cifradas</a>
-<a href="pools.html">Grupos de almacenamiento a la medida de tus unidades</a>
-<a href="updates.html">Actualizaciones</a>
-<a href="recovery.html">Cuando algo se estropea</a>
-<a href="commands.html">Línea de comandos</a>
-<div class="langs" aria-label="Idiomas"><a href=".././" lang="en" hreflang="en">English</a>
+<body class="home">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href=".././" lang="en" hreflang="en">English</a>
 <a href="../de/./" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/./" lang="es" hreflang="es" aria-current="true">Español</a>
 <a href="../fr/./" lang="fr" hreflang="fr">Français</a>
@@ -31,19 +23,84 @@
 <a href="../ne/./" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/./" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/./" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/./" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="start-here">Empieza aquí</h1>
-<p>JhyalOS convierte un PC o una Raspberry Pi en un NAS: un pequeño ordenador que guarda los archivos de tu familia, los comparte con todos los dispositivos de casa y ejecuta apps para fotos, películas y mucho más. Lo gestionas desde un navegador, con palabras sencillas.</p>
-<h2 id="what-you-need">Qué necesitas</h2>
-<ul><li>Un PC de 64 bits, o una Raspberry Pi 4 o 5, con al menos 2 GB de memoria. Con 4 GB o más es mejor si quieres usar apps.</li><li>Una unidad pequeña para el sistema. Lo mejor es un SSD. Las tarjetas SD y las memorias USB funcionan, pero se desgastan.</li><li>Una o más unidades adicionales para tus archivos. Dos del mismo tamaño son un buen comienzo: así una puede fallar sin que pierdas nada. También sirven unidades de <a href="pools.html">distintos tamaños</a>.</li><li>Un cable de red hasta tu router.</li></ul>
-<p class="note">JhyalOS es joven y no tiene garantía. Guarda otra copia de todo lo que no puedas perder. Un NAS te protege de una unidad averiada, no de un incendio, un robo o tus propios errores.</p>
-<h2 id="the-first-hour">La primera hora</h2>
-<ol><li><a href="install.html">Instálalo</a> y abre en un navegador la dirección que muestra.</li><li><a href="setup.html">Responde a las preguntas de configuración</a>. Apunta la clave de recuperación cuando aparezca.</li><li><a href="shares.html">Abre tu carpeta compartida</a> en tu ordenador y copia algo en ella.</li><li><a href="apps.html">Añade una app</a>, como Immich para tus fotos.</li><li><a href="safety.html">Hazlo seguro</a>: confía en el certificado del NAS y activa la verificación en dos pasos.</li></ol>
-<h2 id="around-the-desktop">Por el escritorio</h2>
-<p>El NAS se abre como un escritorio, con tus apps a la izquierda y los widgets a la derecha.</p>
-<ul><li><b>Buscar.</b> Pulsa Ctrl+K, o Cmd+K en un Mac, o haz clic en la lupa de la barra superior. Encuentra apps, ajustes, acciones como reiniciar y apps de la tienda.</li><li><b>Ventanas.</b> Arrastra una ventana por su barra de título. Suéltala en el borde izquierdo o derecho para que ocupe esa mitad de la pantalla, en una esquina para un cuarto, o en la barra superior para que ocupe toda la pantalla. Tira de cualquier borde para cambiar su tamaño. Haz clic derecho en una barra de título para ver las mismas opciones.</li><li><b>Haz clic derecho en el escritorio</b> para colocar las ventanas en mosaico o en cascada, mostrar el escritorio, cambiar el fondo de pantalla, editar los widgets o bloquear la pantalla. Haz clic derecho en un icono para ocultarlo.</li><li><b>Widgets.</b> Elige qué widgets se muestran, como procesador y memoria, red, temperaturas, copias de seguridad, el UPS y tus apps, con Editar widgets. Arrástralos en el orden que prefieras. Primeros pasos muestra lo que falta por configurar y desaparece cuando está todo hecho.</li><li><b>Avisos.</b> Cuando algo necesita tu atención, o termina una tarea que empezaste, aparece un aviso arriba a la derecha. La campana muestra todo lo que necesita atención, y desde cuándo.</li><li><b>Aspecto</b>, en el menú bajo tu inicial, cambia los colores y el fondo de pantalla. Se guardan en el navegador que usas, así que cada ordenador puede tener los suyos.</li><li><b>Bloquear la pantalla</b>, en el mismo menú, cuando te alejes. Al bloquear se cierra la sesión en ese navegador, así que hace falta tu contraseña o una llave de acceso para volver a abrirlo. Tus ventanas vuelven a donde estaban. Aspecto puede bloquearlo por ti tras unos minutos sin actividad.</li></ul>
-<p class="next"><a href="install.html">Siguiente: Instalar</a></p>
+<a href="../zh/./" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./" aria-current="page">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html">Archivos en el navegador</a>
+<a href="people.html">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html">Almacenamiento</a>
+<a href="pools.html">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html">Instantáneas y versiones anteriores</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+
+
+<h1 id="gu-a-de-jhyalos">Guía de JhyalOS</h1>
+<p class="lead">Todo sobre cómo configurar tu NAS y vivir con él, con palabras sencillas. ¿Eres nuevo? Sigue la primera hora, más abajo. ¿Buscas algo concreto? Usa el buscador de arriba o elige un tema.</p>
+<figure><img src="../img/desktop.webp" alt="El escritorio de JhyalOS: tus apps a la izquierda, una ventana en el centro y, a la derecha, widgets con el estado, el almacenamiento y las unidades." loading="lazy"><figcaption>El escritorio de JhyalOS: tus apps a la izquierda, una ventana en el centro y, a la derecha, widgets con el estado, el almacenamiento y las unidades.</figcaption></figure>
+<h2 id="what-jhyalos-is"><a class="self" href="#what-jhyalos-is">Qué es JhyalOS</a></h2>
+<p>JhyalOS convierte un PC o una Raspberry Pi en un NAS: un pequeño ordenador que siempre está encendido, guarda los archivos de tu familia en sus propias unidades, los comparte con todos los dispositivos de casa y ejecuta apps para fotos, películas, documentos y mucho más. Lo gestionas desde un escritorio en tu navegador. No se guarda nada con nosotros y no hace falta ninguna cuenta con nosotros.</p>
+<h2 id="the-first-hour"><a class="self" href="#the-first-hour">La primera hora</a></h2>
+<ol><li><b><a href="#what-you-need">Comprueba lo que necesitas</a></b>, unas líneas más abajo.</li><li><b><a href="install.html">Instálalo</a></b> y abre la dirección que muestra en un navegador de tu ordenador o de tu teléfono.</li><li><b><a href="setup.html">Responde a las preguntas de configuración</a>.</b> Solo la cuenta es obligatoria. Apunta la clave de recuperación cuando aparezca.</li><li><b><a href="shares.html">Abre tu carpeta compartida</a></b> desde tu ordenador y copia algo en ella.</li><li><b><a href="apps.html">Añade una app</a></b>, como Immich para tus fotos o Jellyfin para las películas.</li><li><b><a href="safety.html">Hazlo seguro</a></b>: confía en el certificado del NAS, activa la verificación en dos pasos y elige <a href="alerts.html">cómo te llegan las alertas</a>.</li></ol>
+<div class="note tip"><b>Consejo</b><p>El widget <b>Primeros pasos</b> del escritorio guarda la misma lista y tacha lo que ya está hecho.</p></div>
+<h2 id="what-you-need"><a class="self" href="#what-you-need">Qué necesitas</a></h2>
+<ul><li><b>Un ordenador para el NAS.</b> Un PC de 64 bits, o una Raspberry Pi 4 o 5, con al menos 2 GB de memoria. Con 4 GB o más es mejor si quieres usar apps.</li><li><b>Una unidad pequeña para el sistema.</b> Lo mejor es un SSD. Las tarjetas SD y las memorias USB funcionan, pero se desgastan.</li><li><b>Una o más unidades adicionales para tus archivos.</b> Dos del mismo tamaño son un buen comienzo: así una puede fallar sin que pierdas nada. También sirven unidades de <a href="pools.html">distintos tamaños</a>.</li><li><b>Un cable de red</b> hasta tu router. Un cable es más rápido y más estable que el wifi, y un NAS necesita las dos cosas.</li></ul>
+<div class="note warn"><b>Cuidado</b><p>JhyalOS es joven y no tiene garantía. Se ha probado en máquinas virtuales y busca personas que lo prueben en ordenadores reales. Guarda otra copia de todo lo que no puedas perder. Un NAS te protege de una unidad averiada, no de un incendio, un robo o tus propios errores. Para eso, mira la <a href="backup.html">Copia de seguridad externa</a>.</p></div>
+<section class="topics"><h2>Primeros pasos</h2><div class="cards"><a class="card" href="install.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/></svg><b>Instalar</b><span>Pon JhyalOS en un PC o en una Raspberry Pi. Se tarda media hora, casi toda esperando.</span></a>
+<a class="card" href="setup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><b>Configuración inicial</b><span>Unas cuantas preguntas y tu NAS está listo. Solo la cuenta es obligatoria; todo lo demás se puede saltar con Hacerlo más tarde y hacer desde el escritorio.</span></a>
+<a class="card" href="desktop.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4zM9 20h6M12 16v4"/></svg><b>El escritorio</b><span>El NAS se abre como un escritorio en tu navegador: apps como iconos, ventanas que puedes mover y widgets que muestran cómo va el NAS. Esta página te lo enseña.</span></a></div></section>
+<section class="topics"><h2>El día a día</h2><div class="cards"><a class="card" href="shares.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg><b>Carpetas compartidas</b><span>Una carpeta compartida es una carpeta del NAS que se abre en tu ordenador, tu teléfono o tu tele como cualquier otra carpeta. Esta página muestra cómo abrir una desde cada tipo de dispositivo y cómo compartir una con tu familia.</span></a>
+<a class="card" href="files.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5"/></svg><b>Archivos en el navegador</b><span>La app Archivos muestra todas las carpetas compartidas que puedes usar, en cualquier navegador y sin instalar nada. Sube, descarga, ordena, recupera lo que se eliminó y entrega un archivo a alguien de fuera de la familia.</span></a>
+<a class="card" href="people.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5.5M17 14.5a6 6 0 0 1 4 5.5"/></svg><b>Personas y grupos</b><span>Todas las personas que usan el NAS tienen su propia cuenta: un nombre y una contraseña, para el escritorio en el navegador y para las carpetas compartidas. Esta página trata de añadir personas, de lo que puede hacer cada una y de qué hacer cuando alguien olvida su contraseña.</span></a>
+<a class="card" href="apps.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><b>Apps</b><span>La tienda de apps tiene apps para fotos, películas, música, documentos, contraseñas y mucho más. Elige una, pulsa Instalar y ábrela. JhyalOS guarda cada app en su propio lugar, la actualiza de forma segura y hace copias de sus datos.</span></a>
+<a class="card" href="moving.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h13m0 0l-4-4m4 4l-4 4M20 5v14"/></svg><b>Traer tus archivos</b><span>Trae tus archivos de un NAS antiguo, una unidad USB u otro ordenador. Traer archivos, en el escritorio, los copia y luego vuelve a leer cada archivo en ambos lados para asegurarse de que cada uno llegó completo.</span></a></div></section>
+<section class="topics"><h2>Almacenamiento</h2><div class="cards"><a class="card" href="storage.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v4H4zM4 14h16v4H4zM7 8h.01M7 16h.01"/></svg><b>Almacenamiento</b><span>Almacenamiento es donde ves tus unidades, las unes en grupos de almacenamiento, creas carpetas y compruebas que todo está sano. Esta página explica las ideas una vez y luego cómo hacer cada cosa.</span></a>
+<a class="card" href="pools.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c4.4 0 8 1.1 8 2.5v11c0 1.4-3.6 2.5-8 2.5s-8-1.1-8-2.5v-11C4 5.100 7.600 4 12 4zM4 6.5C4 7.900 7.600 9 12 9s8-1.100 8-2.500M4 12c0 1.400 3.600 2.500 8 2.500s8-1.100 8-2.500"/></svg><b>Grupos que se adaptan a tus unidades</b><span>Qué tipo de grupo de almacenamiento elegir según las unidades que tienes, y cómo cambiar un grupo más tarde: sustituir una unidad, añadir unidades, añadir una caché de lectura o dejar que las unidades entren en reposo.</span></a>
+<a class="card" href="snapshots.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2M4.500 12a7.500 7.500 0 1 0 2.200-5.300M4 4v4h4"/></svg><b>Instantáneas y versiones anteriores</b><span>Una instantánea recuerda cómo estaba una carpeta en un momento. Al principio casi no ocupa espacio, y te permite recuperar un archivo que cambiaste o eliminaste, o una carpeta entera después de que algo saliera muy mal.</span></a>
+<a class="card" href="encryption.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z"/></svg><b>Carpetas cifradas</b><span>Una carpeta cifrada no se puede leer desde una unidad robada, vendida o enviada a reparar. Úsala para papeles, cartas y cualquier cosa que no quisieras que leyera un desconocido.</span></a></div></section>
+<section class="topics"><h2>Mantenlo seguro</h2><div class="cards"><a class="card" href="safety.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/></svg><b>Mantenlo seguro</b><span>Cinco cosas hacen seguro un NAS doméstico: una conexión que nadie pueda leer, un segundo paso al iniciar sesión, una forma de entrar desde fuera que no abra nada a internet, un plan para los cortes de luz y una copia de seguridad. Esta página trata las cuatro primeras.</span></a>
+<a class="card" href="alerts.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.500 2h-15zM10 21h4"/></svg><b>Alertas y estado</b><span>El NAS se vigila a sí mismo: unidades, grupos de almacenamiento, copias de seguridad, energía y más. Cuando algo te necesita, dice qué pasa, si tus archivos están a salvo y qué hacer a continuación. Esta página trata de asegurarte de que ese mensaje te llegue y de cómo leer el estado del NAS.</span></a>
+<a class="card" href="backup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.500-7.970A5.500 5.500 0 0 1 17.300 9 4.500 4.500 0 0 1 17 18M12 12v8m0-8l-3 3m3-3l3 3"/></svg><b>Copia de seguridad externa</b><span>Una copia de todo en otro edificio: almacenamiento en línea, un ordenador en casa de un amigo o un segundo NAS con JhyalOS. Cifrada antes de salir de tu casa.</span></a>
+<a class="card" href="network.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v6M5 21v-4h14v4M12 9v4M5 17v-4h14v4M10 3h4v0"/></svg><b>Red y dirección</b><span>Una dirección fija, dos puertos como uno, redes separadas y una dirección web propia. La mayoría de las casas no necesitan nada de esto: el NAS funciona en cuanto se le conecta el cable.</span></a></div></section>
+<section class="topics"><h2>Cuidarlo</h2><div class="cards"><a class="card" href="updates.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 12-4.900L19 9M19 4v5h-5M19 12a7 7 0 0 1-12 4.900L5 15M5 20v-5h5"/></svg><b>Actualizaciones, hora y restablecimiento</b><span>Las versiones nuevas de JhyalOS, y cómo una que sale mal se deshace sola. También en esta página: el reloj y el horario de encendido, cómo devolver los ajustes a su estado inicial y cómo borrar el NAS antes de regalarlo.</span></a>
+<a class="card" href="recovery.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM5.600 5.600l3.600 3.600M14.800 14.800l3.600 3.600M18.400 5.600l-3.600 3.600M9.200 14.800l-3.600 3.600"/></svg><b>Cuando algo se estropea</b><span>Ha fallado una unidad, se ha estropeado la unidad del sistema, el NAS entero ha desaparecido, o no puedes entrar. Para cada caso hay un camino de vuelta. Respira primero: en la mayoría de estos casos, tus archivos siguen a salvo.</span></a>
+<a class="card" href="troubleshooting.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 5.500a4.500 4.500 0 0 0-5.800 5.800L3 17l4 4 5.700-5.700a4.500 4.500 0 0 0 5.800-5.800l-3 3-2.500-.500-.500-2.500z"/></svg><b>Solución de problemas</b><span>Problemas habituales y lo que los arregla, con la causa más probable primero. Si el tuyo no está aquí, pide ayuda con un archivo de soporte.</span></a></div></section>
+<section class="topics"><h2>Ayuda y referencia</h2><div class="cards"><a class="card" href="faq.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.700.300-1 .900-1 1.700M12 17h.010"/></svg><b>Preguntas frecuentes</b><span>Respuestas cortas, con un enlace a la larga.</span></a>
+<a class="card" href="glossary.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg><b>Palabras</b><span>JhyalOS usa palabras sencillas. Aquí está cada una, con el nombre técnico que quizá conozcas de otros sitios.</span></a>
+<a class="card" href="commands.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM8 10l3 2-3 2M13 14h3"/></svg><b>Línea de comandos</b><span>Para quien disfruta con una terminal. Nada de esto hace falta para usar el NAS: todo lo que hace la página web también se puede hacer con jhyal, en el NAS o desde otro ordenador.</span></a></div></section>
+<h2 id="words-you-will-meet"><a class="self" href="#words-you-will-meet">Palabras que irás encontrando</a></h2>
+<ul><li>Una <b>unidad</b> es un disco duro o un SSD dentro del NAS.</li><li>Un <b>grupo de almacenamiento</b> une varias unidades en un solo lugar para archivos, de modo que una de ellas pueda fallar.</li><li>Una <b>carpeta</b> vive en un grupo de almacenamiento. Una <b>carpeta compartida</b> es una carpeta que se puede abrir a través de la red.</li><li>Una <b>instantánea</b> recuerda cómo estaba una carpeta en un momento, para que puedas volver atrás.</li></ul>
+<p>El <a href="glossary.html">glosario</a> tiene el resto, con el nombre técnico junto a cada palabra sencilla.</p>
+<footer>
+<div class="turn"><span></span><a class="next" href="install.html"><small>Siguiente</small>Instalar</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
 </main>
+
 </body>
 </html>

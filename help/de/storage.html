@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speicher · JhyalOS-Anleitung</title>
+<meta name="description" content="Im Speicher siehst du deine Laufwerke, fasst sie zu Pools zusammen, erstellst Ordner und prüfst, ob alles in Ordnung ist. Diese Seite erklärt die Begriffe einmal und dann, wie du jedes Ding machst.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html" aria-current="page">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Speicher</p>
+
+<h1 id="speicher">Speicher</h1>
+<p class="lead">Im Speicher siehst du deine Laufwerke, fasst sie zu Pools zusammen, erstellst Ordner und prüfst, ob alles in Ordnung ist. Diese Seite erklärt die Begriffe einmal und dann, wie du jedes Ding machst.</p>
+<figure><img src="../img/storage.webp" alt="Speicher, Übersicht: jeder Pool mit seinem Füllstand, seinen Laufwerken und seiner letzten Datenprüfung." loading="lazy"><figcaption>Speicher, Übersicht: jeder Pool mit seinem Füllstand, seinen Laufwerken und seiner letzten Datenprüfung.</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">Laufwerke, Pools, Ordner</a></h2>
+<ul><li>Ein <b>Laufwerk</b> ist eine Festplatte oder SSD im NAS. Das <b>Systemlaufwerk</b> enthält JhyalOS selbst und ist von deinen Dateien getrennt.</li><li>Ein <b>Pool</b> fasst die anderen Laufwerke zu einem Ort für Dateien zusammen. Die meisten Arten von Pools halten genug Ersatzkopie bereit, damit ein Laufwerk ausfallen kann, ohne dass etwas verloren geht.</li><li>Ein <b>Ordner</b> liegt auf einem Pool: Fotos, Dokumente, Backups. Jeder Ordner kann sein eigenes Größenlimit, seine eigenen <a href="snapshots.html">Snapshots</a> und seine eigene <a href="encryption.html">Verschlüsselung</a> haben.</li><li>Eine <b>Freigabe</b> ist ein Ordner, der ins Netzwerk gestellt wurde. Siehe <a href="shares.html">Freigegebene Ordner</a>.</li></ul>
+<p>Der Speicher hat an der Seite drei Bereiche: <b>Übersicht</b> (Pools), <b>Laufwerke</b> und <b>Ordner und Snapshots</b>. Warnungen und laufende Arbeiten erscheinen in allen dreien.</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">Einen Pool erstellen</a></h2>
+<ol><li>Drücke in <b>Speicher</b> auf <b>Neuer Pool</b>.</li><li>Gib ihm einen Namen, etwa <code>tank</code>.</li><li>Setz Haken bei den Laufwerken, die genutzt werden sollen. Es werden nur leere Laufwerke angeboten.</li><li>Wähle, wie der Pool deine Dateien schützt. Das Fenster zeigt, wie viel Platz jede Wahl übrig lässt.</li><li>Drücke <b>Pool erstellen</b>.</li></ol>
+<div class="scroll"><table><thead><tr><th>Auswahl</th><th>Laufwerke</th><th>Was ausfallen darf</th><th>Platz für Dateien</th></tr></thead><tbody><tr><td>Spiegelung</td><td>2 oder mehr</td><td>alle Laufwerke bis auf eines</td><td>die Größe eines Laufwerks</td></tr><tr><td>Schutz für ein Laufwerk</td><td>3 oder mehr</td><td>ein Laufwerk</td><td>alle Laufwerke minus eines</td></tr><tr><td>Schutz für zwei Laufwerke</td><td>4 oder mehr</td><td>zwei Laufwerke</td><td>alle Laufwerke minus zwei</td></tr><tr><td>Flex-Pool</td><td>2 oder mehr, beliebiger Größe</td><td>ein Laufwerk oder zwei</td><td>alle Laufwerke minus das größte oder die zwei größten</td></tr><tr><td>Kein Schutz</td><td>1</td><td>nichts</td><td>die Größe des Laufwerks</td></tr></tbody></table></div>
+<div class="note warn"><b>Vorsicht</b><p>Beim Erstellen eines Pools werden die Laufwerke gelöscht, bei denen du einen Haken setzt. Ein Laufwerk, auf dem schon etwas ist, zeigt <b>Enthält Daten</b> und wird nicht angeboten, bis du es selbst mit <b>Löschen</b> löschst.</p></div>
+<p>Ein kleiner Teil jedes Pools, 2 %, wird zurückgehalten, damit ein voller Pool noch Dinge löschen kann.</p>
+<p>Für Laufwerke unterschiedlicher Größe, das spätere Hinzufügen von Laufwerken, einen Lese-Cache und den Ruhezustand der Laufwerke siehe <a href="pools.html">Pools, die zu deinen Laufwerken passen</a>.</p>
+<h2 id="folders"><a class="self" href="#folders">Ordner</a></h2>
+<figure><img src="../img/folders.webp" alt="Ordner und Snapshots: jeder Ordner mit dem, was er enthält, und der Zahl der Snapshots, die er behält." loading="lazy"><figcaption>Ordner und Snapshots: jeder Ordner mit dem, was er enthält, und der Zahl der Snapshots, die er behält.</figcaption></figure>
+<ol><li>Öffne <b>Ordner und Snapshots</b> und drücke <b>Neuer Ordner</b>.</li><li>Wähle den Pool und einen Namen.</li><li>Gib ihm auf Wunsch ein <b>Größenlimit</b>, damit ein Ordner (etwa Backups) nicht den Pool füllen kann.</li><li>Setz einen Haken bei <b>Diesen Ordner verschlüsseln</b>, wenn er auf einem gestohlenen Laufwerk unlesbar sein soll. Das lässt sich nicht nachträglich hinzufügen. Siehe <a href="encryption.html">Verschlüsselte Ordner</a>.</li><li>Drücke <b>Ordner erstellen</b>.</li></ol>
+<p>Die <b>Einstellungen</b> eines Ordners enthalten sein Größenlimit und die Zahl der Snapshots, die er behält. Um ihn ins Netzwerk zu stellen, geh zu <a href="shares.html#share-with-your-family">Freigaben</a>.</p>
+<p>Ein Ordner, den eine App nutzt, oder einer mit gesperrten Snapshots kann nicht unter ihnen weg gelöscht werden.</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">Zustand der Laufwerke</a></h2>
+<figure><img src="../img/drives.webp" alt="Laufwerke: jedes Laufwerk im NAS, mit seinem Zustand und dem, wofür es genutzt wird." loading="lazy"><figcaption>Laufwerke: jedes Laufwerk im NAS, mit seinem Zustand und dem, wofür es genutzt wird.</figcaption></figure>
+<p><b>Laufwerke</b> listet jedes Laufwerk mit Größe, Art, Temperatur und Zustand auf:</p>
+<div class="scroll"><table><thead><tr><th>Zustand</th><th>Bedeutet</th><th>Tu das</th></tr></thead><tbody><tr><td><b>Gut</b></td><td>Das Laufwerk meldet keine Probleme</td><td>Nichts</td></tr><tr><td><b>Verschleißt</b></td><td>Das Laufwerk meldet erste Fehler. Deine Dateien sind noch sicher</td><td>Bestelle jetzt Ersatz und <a href="pools.html#when-a-drive-fails">ersetze es</a> bald</td></tr><tr><td><b>Fällt aus</b></td><td>Das Laufwerk erwartet auszufallen oder ist es schon</td><td>Ersetze es jetzt</td></tr><tr><td><b>Kein Bericht</b></td><td>Das Laufwerk sagt nicht, wie es ihm geht. Häufig bei USB-Gehäusen</td><td>Führe ab und zu eine Laufwerksprüfung durch</td></tr></tbody></table></div>
+<p>Von selbst, in den frühen Morgenstunden, führt das NAS jede Woche einen kurzen und jeden Monat einen langen Selbsttest jedes Laufwerks durch, nie zwei gleichzeitig.</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">Ein neues oder gebrauchtes Laufwerk prüfen</a></h3>
+<p>Bevor du einem Laufwerk Dateien anvertraust, überschreibt <b>Laufwerk prüfen</b> es ganz und liest es wieder zurück. Bei einem großen Laufwerk dauert das Stunden, und das Laufwerk wird gelöscht. Ein Laufwerk, das besteht, zeigt <b>Prüfung bestanden</b>.</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">Zustand der Pools</a></h2>
+<p>Ein Pool ist <b>Fehlerfrei</b>, oder er <b>Braucht Aufmerksamkeit</b>: Ein Laufwerk fehlt oder fällt aus, aber deine Dateien funktionieren noch. Der Pool zeigt dann, welches Laufwerk, und daneben eine Taste <b>Ersetzen</b>. <a href="pools.html#when-a-drive-fails">Wenn ein Laufwerk ausfällt</a> enthält die Schritte.</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">Datenprüfungen</a></h3>
+<p>Alle 30 Tage liest das NAS jede Datei in einem Pool und vergleicht sie mit ihrer Ersatzkopie. Schäden, die ein Laufwerk selbst nicht bemerkt hat, werden gefunden und aus der Ersatzkopie repariert. Der Pool zeigt, wann die letzte Prüfung war und was sie gefunden hat. <b>Daten jetzt prüfen</b> startet eine von Hand; das NAS kann währenddessen genutzt werden.</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">Wenn ein Pool voll wird</a></h2>
+<p>Du bekommst eine Meldung, wenn ein Pool sich füllt. Ist er zu mehr als 95 % voll, gibt er seine ältesten planmäßigen Snapshots her, um Platz zu schaffen, und behält die neuesten zwei jedes Ordners und jeden von Hand erstellten Snapshot. Um selbst Platz zu schaffen:</p>
+<ul><li>leere <b>Zuletzt gelöscht</b> in <a href="files.html#deleted-by-mistake">Dateien</a>,</li><li>lösche alte Snapshots unter <b>Ordner und Snapshots</b>,</li><li>entferne Apps, die du nicht nutzt, oder</li><li><a href="pools.html#adding-drives">füge Laufwerke hinzu</a>.</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">Ein Pool von einem anderen NAS</a></h2>
+<p>Schließ alle seine Laufwerke an. <b>Speicher</b> findet den Pool und zeigt <b>Weiterer Pool gefunden</b> mit <b>Übernehmen</b>. Nichts darauf wird gelöscht. Das funktioniert bei Pools, die von JhyalOS und von anderen ZFS-Systemen wie TrueNAS erstellt wurden.</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">Einen Pool zerstören</a></h2>
+<p><b>Löschen</b> löscht den Pool und alles darauf und verlangt, dass du seinen Namen eintippst. Ein Pool, der App-Daten oder gesperrte Snapshots enthält, kann nicht zerstört werden, bis diese weg sind.</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>Davor</small>Umzug</a><a class="next" href="pools.html"><small>Weiter</small>Pools, die zu deinen Laufwerken passen</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#drives-pools-folders">Laufwerke, Pools, Ordner</a>
+<a href="#make-a-pool">Einen Pool erstellen</a>
+<a href="#folders">Ordner</a>
+<a href="#drive-health">Zustand der Laufwerke</a>
+<a href="#pool-health">Zustand der Pools</a>
+<a href="#when-a-pool-fills-up">Wenn ein Pool voll wird</a>
+<a href="#a-pool-from-another-nas">Ein Pool von einem anderen NAS</a>
+<a href="#destroy-a-pool">Einen Pool zerstören</a></aside>
+</body>
+</html>

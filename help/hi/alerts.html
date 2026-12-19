@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>अलर्ट और सेहत · JhyalOS गाइड</title>
+<meta name="description" content="NAS खुद पर नज़र रखता है: ड्राइव, पूल, बैकअप, बिजली और बहुत कुछ। जब किसी चीज़ को आपकी ज़रूरत होती है, तो वह बताता है कि क्या गड़बड़ है, आपकी फ़ाइलें सुरक्षित हैं या नहीं, और आगे क्या करना है। यह पेज इस बारे में है कि वह संदेश आप तक पहुंचे, और NAS कैसा चल रहा है यह पढ़ना।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">सीधे पृष्ठ पर जाएं</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइड में खोजें" aria-label="गाइड में खोजें" autocomplete="off" spellcheck="false" data-none="कुछ नहीं मिला। कोई और शब्द आज़माएं।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>हिन्दी</span></summary><div><a href="../alerts.html" lang="en" hreflang="en">English</a>
+<a href="../de/alerts.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/alerts.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/alerts.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/alerts.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a>
+<a href="../ja/alerts.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/alerts.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/alerts.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/alerts.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/alerts.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सभी पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>शुरू करें</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="desktop.html">डेस्कटॉप</a>
+<h2>रोज़ का काम</h2>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="files.html">ब्राउज़र में फ़ाइलें</a>
+<a href="people.html">लोग और ग्रुप</a>
+<a href="apps.html">ऐप्स</a>
+<a href="moving.html">फ़ाइलें लाना</a>
+<h2>स्टोरेज</h2>
+<a href="storage.html">स्टोरेज</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="snapshots.html">स्नैपशॉट और पुराने संस्करण</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<h2>सुरक्षित रखें</h2>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="alerts.html" aria-current="page">अलर्ट और सेहत</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<h2>देखभाल</h2>
+<a href="updates.html">अपडेट, समय और रीसेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="troubleshooting.html">समस्या सुलझाना</a>
+<h2>मदद और संदर्भ</h2>
+<a href="faq.html">लोग जो सवाल पूछते हैं</a>
+<a href="glossary.html">शब्द</a>
+<a href="commands.html">कमांड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> सुरक्षित रखें</p>
+
+<h1 id="part-0">अलर्ट और सेहत</h1>
+<p class="lead">NAS खुद पर नज़र रखता है: ड्राइव, पूल, बैकअप, बिजली और बहुत कुछ। जब किसी चीज़ को आपकी ज़रूरत होती है, तो वह बताता है कि क्या गड़बड़ है, आपकी फ़ाइलें सुरक्षित हैं या नहीं, और आगे क्या करना है। यह पेज इस बारे में है कि वह संदेश आप तक पहुंचे, और NAS कैसा चल रहा है यह पढ़ना।</p>
+<figure><img src="../img/alerts.webp" alt="सेटिंग्स, अलर्ट: वे तरीके जिनसे NAS आप तक पहुंचता है, और पिछले अलर्ट।" loading="lazy"><figcaption>सेटिंग्स, अलर्ट: वे तरीके जिनसे NAS आप तक पहुंचता है, और पिछले अलर्ट।</figcaption></figure>
+<h2 id="where-alerts-show"><a class="self" href="#where-alerts-show">अलर्ट कहां दिखते हैं</a></h2>
+<ul><li>टॉप बार में <b>घंटी</b> गिनती है कि अभी किस पर ध्यान चाहिए, और हर एक के शुरू होने के समय के साथ उसे सूचीबद्ध करती है।</li><li>डेस्कटॉप पर <b>सेहत विजेट</b> कहता है <b>सब कुछ ठीक चल रहा है</b>, या यह कि कितनी चीज़ों पर ध्यान चाहिए।</li><li>जब कुछ नया होता है, तो ऊपर दाईं ओर एक <b>सूचना</b> आती है।</li><li><b>आपका फ़ोन या इनबॉक्स</b>, जब आप नीचे दिया कोई तरीका सेट कर लें। यही वह है जो मायने रखता है: कोई भी रोज़ अपना NAS नहीं देखता।</li></ul>
+<p>जब अलर्ट की वजह ठीक हो जाती है, तो अलर्ट अपने-आप चला जाता है।</p>
+<h2 id="choose-how-alerts-reach-you"><a class="self" href="#choose-how-alerts-reach-you">चुनें कि अलर्ट आप तक कैसे पहुंचें</a></h2>
+<p><b>सेटिंग्स</b> में, फिर <b>अलर्ट</b> में, <b>आप तक पहुंचने का कोई तरीका जोड़ें</b> दबाएं।</p>
+<div class="scroll"><table><thead><tr><th>तरीका</th><th>किसके लिए अच्छा</th><th>आपको चाहिए</th></tr></thead><tbody><tr><td><b>फ़ोन सूचना</b></td><td>ज़्यादातर लोगों के लिए</td><td>मुफ़्त ntfy ऐप। किसी खाते की ज़रूरत नहीं</td></tr><tr><td><b>ईमेल</b></td><td>ऐसा इनबॉक्स जो आप रोज़ पढ़ते हैं</td><td>आपके मेल प्रदाता के आउटगोइंग सर्वर का ब्योरा</td></tr><tr><td><b>वेबहुक</b></td><td>Home Assistant, चैट सेवाएं और स्क्रिप्ट</td><td>एक ऐसा पता जो संदेश लेता है</td></tr></tbody></table></div>
+<p>हर तरीके के लिए आप चुनते हैं कि उसे <b>कौन से अलर्ट</b> मिलें: सिर्फ़ ज़रूरी वाले, ज़रूरी वाले और चेतावनियां, या सभी। फिर <b>सहेजें और टेस्ट भेजें</b>: एक टेस्ट संदेश तुरंत जाता है। अगर वह नहीं पहुंचता, तो पेज बताता है कि आखिरी कोशिश किस वजह से नाकाम हुई।</p>
+<h3 id="to-your-phone-with-ntfy"><a class="self" href="#to-your-phone-with-ntfy">अपने फ़ोन पर, ntfy से</a></h3>
+<ol><li>अपने फ़ोन पर <b>ntfy</b> ऐप इंस्टॉल करें।</li><li><b>सेटिंग्स</b>, <b>अलर्ट</b> में <b>फ़ोन सूचना</b> चुनें। NAS एक टॉपिक सुझाता है, एक लंबा नाम जिसका अंदाज़ा लगाना मुश्किल है।</li><li>ऐप में उस टॉपिक को सब्सक्राइब करें।</li><li><b>सहेजें और टेस्ट भेजें</b> दबाएं। आपका फ़ोन कुछ ही सेकंड में बजना चाहिए।</li></ol>
+<div class="note warn"><b>सावधान</b><p>जो भी टॉपिक जानता है, वह आपके अलर्ट पढ़ सकता है, इसलिए NAS का सुझाया हुआ लंबा टॉपिक ही रखें।</p></div>
+<h3 id="by-email"><a class="self" href="#by-email">ईमेल से</a></h3>
+<p><b>ईमेल</b> चुनें और भरें कि कहां भेजना है, आपके प्रदाता का आउटगोइंग मेल सर्वर (आपका प्रदाता इसे SMTP कहता है), और उसके लिए यूज़र नेम और पासवर्ड। कई प्रदाता यहां आपके सामान्य पासवर्ड की जगह एक <i>ऐप पासवर्ड</i> चाहते हैं: उसे अपने मेल खाते की सुरक्षा सेटिंग्स में ढूंढें।</p>
+<h2 id="keep-reaching-you"><a class="self" href="#keep-reaching-you">आप तक पहुंचने के लिए NAS क्या करता है</a></h2>
+<ul><li>जो भेजा नहीं जा सकता, उसे एक हफ़्ते तक फिर से भेजने की कोशिश की जाती है, इसलिए बिना इंटरनेट के समय के अलर्ट भी पहुंच जाते हैं।</li><li><b>एक साप्ताहिक नमस्ते</b> दिखाता है कि रास्ता अब भी काम करता है। अगर नमस्ते आना बंद हो जाए, तो NAS को देखें।</li><li>जो तरीका एक दिन से नाकाम है, वह खुद एक अलर्ट है, जो डेस्कटॉप पर दिखता है।</li><li><b>पिछले अलर्ट</b> एक साल रखे जाते हैं, <b>सेटिंग्स</b>, <b>अलर्ट</b> में।</li></ul>
+<h2 id="what-alerts-mean"><a class="self" href="#what-alerts-mean">अलर्ट का मतलब</a></h2>
+<div class="scroll"><table><thead><tr><th>अलर्ट</th><th>आपकी फ़ाइलें</th><th>क्या करें</th></tr></thead><tbody><tr><td>कोई ड्राइव घिस रही है</td><td>सुरक्षित</td><td>नई ड्राइव मंगवाएं, और जल्दी <a href="pools.html#when-a-drive-fails">उसे बदलें</a></td></tr><tr><td>कोई ड्राइव खराब हुई, पूल को ध्यान चाहिए</td><td>सुरक्षित, जब तक पूल में सुरक्षा बची है</td><td>अभी <a href="pools.html#when-a-drive-fails">ड्राइव बदलें</a></td></tr><tr><td>डेटा जांच में नुकसान मिला</td><td>पूल बताता है कि क्या ठीक नहीं हो सका</td><td><b>स्टोरेज</b> खोलें; जिस ड्राइव में गड़बड़ियां हैं उसे बदलें</td></tr><tr><td>पूल भर रहा है</td><td>सुरक्षित</td><td><a href="storage.html#when-a-pool-fills-up">जगह बनाएं</a> या ड्राइव जोड़ें</td></tr><tr><td>सिस्टम ड्राइव भर गई है</td><td>सुरक्षित</td><td>एक सहायता फ़ाइल बनाएं और <a href="recovery.html#ask-for-help">मदद मांगें</a></td></tr><tr><td>कई फ़ाइलें एक साथ बदलीं</td><td>आखिरी ठीक स्नैपशॉट लॉक है</td><td><a href="snapshots.html#when-many-files-change-at-once">तय करें</a>: क्या यह आपने किया था?</td></tr><tr><td>ऑफ़-साइट बैकअप तीन दिन से नहीं चला</td><td>हाल में बैकअप नहीं हुआ</td><td><b>सेटिंग्स</b>, <b>बैकअप</b> खोलें और देखें कि क्यों</td></tr><tr><td>किसी पते को ब्लॉक किया गया</td><td>सुरक्षित</td><td>कुछ नहीं, जब तक वह आप नहीं थे। <a href="safety.html#wrong-passwords">गलत पासवर्ड</a> देखें</td></tr><tr><td>UPS बैटरी पर है</td><td>सुरक्षित; NAS क्रम से बंद हो जाता है</td><td>कुछ नहीं। <a href="safety.html#a-power-cut">बिजली कटना</a> देखें</td></tr><tr><td>कोई अपडेट काम नहीं किया</td><td>सुरक्षित; NAS पहले जैसा हो गया</td><td>क्या गड़बड़ थी यह पढ़ें, <a href="updates.html#when-an-update-does-not-work">अपडेट</a> में</td></tr><tr><td>अलर्ट भेजने का कोई तरीका काम करना बंद कर गया</td><td>सुरक्षित</td><td>उसे ठीक करें या बदलें, <b>सेटिंग्स</b>, <b>अलर्ट</b> में</td></tr></tbody></table></div>
+<h2 id="what-the-nas-checks-by-itself"><a class="self" href="#what-the-nas-checks-by-itself">NAS अपने-आप क्या जांचता है</a></h2>
+<div class="scroll"><table><thead><tr><th>कब</th><th>क्या</th></tr></thead><tbody><tr><td>हर समय</td><td>ड्राइव की सेहत, पूल की हालत, चीज़ें कितनी भरी हैं, तापमान</td></tr><tr><td>हर 10 मिनट</td><td>क्या किसी फ़ोल्डर में कई फ़ाइलें एक साथ बदलीं</td></tr><tr><td>हर रात</td><td>सुरक्षा अपडेट, हर ऐप के डेटा की कॉपियां, ऑफ़-साइट बैकअप</td></tr><tr><td>हर हफ़्ते</td><td>हर ड्राइव की एक छोटी स्व-जांच, ऑफ़-साइट बैकअप की एक जांच</td></tr><tr><td>हर महीने</td><td>हर ड्राइव की एक लंबी स्व-जांच, और हर पूल की एक डेटा जांच</td></tr></tbody></table></div>
+<p>जांचें रात के सन्नाटे में चलती हैं, ड्राइव पर कभी दो एक साथ नहीं।</p>
+<h2 id="activity"><a class="self" href="#activity">गतिविधि</a></h2>
+<figure><img src="../img/activity.webp" alt="गतिविधि: NAS कितना व्यस्त है, सबसे ज़्यादा मेमोरी इस्तेमाल करने वाले ऐप्स, हाल के काम और बदलाव।" loading="lazy"><figcaption>गतिविधि: NAS कितना व्यस्त है, सबसे ज़्यादा मेमोरी इस्तेमाल करने वाले ऐप्स, हाल के काम और बदलाव।</figcaption></figure>
+<p><b>गतिविधि</b> ऐप दिखाता है:</p>
+<ul><li><b>प्रोसेसर, मेमोरी और नेटवर्क</b>, हर एक पिछले कुछ मिनटों के ग्राफ़ के साथ।</li><li><b>अभी सबसे ज़्यादा मेमोरी ले रहे</b>: वे ऐप्स जो लेते हैं, और हर एक की सीमा।</li><li><b>हाल के काम</b>: वह काम जो NAS ने किया या कर रहा है, जैसे पूल बनाना, ऐप या अपडेट इंस्टॉल करना, इस बात के साथ कि वह इंतज़ार में है, चल रहा है, पूरा हुआ या नाकाम रहा।</li><li><b>बदलाव</b>: हर बदलाव और साइन इन, किसने, कब, और किस पते से। 90 दिन तक रखा जाता है। <b>स्प्रेडशीट के रूप में सहेजें</b> सूची सहेजता है।</li></ul>
+<div class="note tip"><b>सुझाव</b><p>सोच रहे हैं कि NAS धीमा क्यों है? पहले गतिविधि खोलें। कोई ऐप जो अपनी पूरी मेमोरी इस्तेमाल कर रहा है, या चल रही डेटा जांच, आमतौर पर इसे समझा देती है।</p></div>
+<footer>
+<div class="turn"><a class="prev" href="safety.html"><small>इससे पहले</small>इसे सुरक्षित रखें</a><a class="next" href="backup.html"><small>आगे</small>ऑफ़-साइट बैकअप</a></div>
+<p class="tell">इस पृष्ठ पर कुछ अस्पष्ट या गलत है? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हमें बताएं</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="इस पृष्ठ पर"><b>इस पृष्ठ पर</b>
+<a href="#where-alerts-show">अलर्ट कहां दिखते हैं</a>
+<a href="#choose-how-alerts-reach-you">चुनें कि अलर्ट आप तक कैसे पहुंचें</a>
+<a href="#keep-reaching-you">आप तक पहुंचने के लिए NAS क्या करता है</a>
+<a href="#what-alerts-mean">अलर्ट का मतलब</a>
+<a href="#what-the-nas-checks-by-itself">NAS अपने-आप क्या जांचता है</a>
+<a href="#activity">गतिविधि</a></aside>
+</body>
+</html>

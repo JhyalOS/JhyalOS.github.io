@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archivos en el navegador · Guía de JhyalOS</title>
+<meta name="description" content="La app Archivos muestra todas las carpetas compartidas que puedes usar, en cualquier navegador y sin instalar nada. Sube, descarga, ordena, recupera lo que se eliminó y entrega un archivo a alguien de fuera de la familia.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href="../files.html" lang="en" hreflang="en">English</a>
+<a href="../de/files.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/files.html" lang="es" hreflang="es" aria-current="true">Español</a>
+<a href="../fr/files.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/files.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/files.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/files.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/files.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/files.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/files.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html" aria-current="page">Archivos en el navegador</a>
+<a href="people.html">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html">Almacenamiento</a>
+<a href="pools.html">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html">Instantáneas y versiones anteriores</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guía de JhyalOS</a> <span aria-hidden="true">›</span> El día a día</p>
+
+<h1 id="archivos-en-el-navegador">Archivos en el navegador</h1>
+<p class="lead">La app Archivos muestra todas las carpetas compartidas que puedes usar, en cualquier navegador y sin instalar nada. Sube, descarga, ordena, recupera lo que se eliminó y entrega un archivo a alguien de fuera de la familia.</p>
+<figure><img src="../img/files.webp" alt="Archivos: tus carpetas compartidas a la izquierda, una carpeta en el centro y, a la derecha, los detalles de lo que has elegido." loading="lazy"><figcaption>Archivos: tus carpetas compartidas a la izquierda, una carpeta en el centro y, a la derecha, los detalles de lo que has elegido.</figcaption></figure>
+<h2 id="finding-your-way"><a class="self" href="#finding-your-way">Cómo moverte</a></h2>
+<ul><li>Las <b>carpetas compartidas</b> están a la izquierda. Haz clic en una para abrirla.</li><li><b>Atrás</b>, <b>Adelante</b> y <b>Subir una carpeta</b> están arriba, y a su lado la ruta de dónde estás.</li><li>Muestra una carpeta <b>como lista</b> o <b>como iconos</b>. Las imágenes se ven pequeñas en ambos casos.</li><li><b>Ordena</b> por nombre, fecha, tipo o tamaño.</li><li><b>Haz clic</b> en algo para ver sus detalles junto a la lista. <b>Haz doble clic</b> para abrirlo. <b>Haz clic derecho</b> para ver todo lo que puedes hacer con ello.</li></ul>
+<p>El cuadro de búsqueda busca por nombre en toda la carpeta compartida. Escribe dos letras o más.</p>
+<h2 id="upload-and-download"><a class="self" href="#upload-and-download">Subir y descargar</a></h2>
+<ul><li><b>Subir</b>: pulsa <b>Subir</b>, o arrastra archivos desde tu ordenador a la ventana. Una barra muestra cuánto lleva cada uno, y <b>Detener</b> lo detiene.</li><li><b>Descargar</b>: elige un archivo y pulsa <b>Descargar</b>.</li><li><b>Nueva carpeta</b>, <b>Cambiar nombre</b> y <b>Eliminar</b> están en el menú del clic derecho y arriba.</li></ul>
+<p>Si solo puedes leer una carpeta compartida, Archivos dice <b>Puedes ver, pero no cambiar</b>, y los botones que cambian cosas desaparecen.</p>
+<h2 id="deleted-by-mistake"><a class="self" href="#deleted-by-mistake">Eliminado por error</a></h2>
+<p>Eliminar en Archivos no elimina al instante. El archivo va a <b>Eliminados recientemente</b> (abajo a la izquierda) durante 30 días.</p>
+<ol><li>Abre <b>Eliminados recientemente</b>. Cada línea dice dónde estaba el archivo y quién lo eliminó y cuándo.</li><li>Pulsa <b>Restaurar</b>. El archivo vuelve a donde estaba.</li></ol>
+<p>Cualquiera que pueda modificar la carpeta compartida puede restaurar cosas, o eliminarlas para siempre. Pasados 30 días se eliminan solas. Hasta entonces siguen ocupando espacio; <b>Vaciar ahora</b> lo libera.</p>
+<div class="note warn"><b>Cuidado</b><p>Eliminar por la red (desde el Finder o el Explorador de archivos) no usa Eliminados recientemente. Lo que trae de vuelta esos archivos son las <a href="snapshots.html">instantáneas</a>.</p></div>
+<h2 id="see-a-folder-as-it-was"><a class="self" href="#see-a-folder-as-it-was">Ver una carpeta como estaba</a></h2>
+<p>Si la carpeta tiene <a href="snapshots.html">instantáneas</a>, Archivos puede mostrarla como estaba en un momento anterior.</p>
+<ol><li>Abre la carpeta y pulsa el botón del reloj, <b>Ver esta carpeta compartida como estaba antes</b>.</li><li>Elige un momento. Ahora ves la carpeta como estaba entonces. No se puede cambiar nada en ella.</li><li>Elige lo que quieras y pulsa <b>Recuperar</b>. Se copia junto a lo que hay ahora, con la fecha en el nombre, así que no se sobrescribe nada.</li><li><b>Volver al presente</b> te devuelve al presente.</li></ol>
+<h2 id="share-link"><a class="self" href="#share-link">Dar un archivo a alguien sin cuenta</a></h2>
+<ol><li>Elige un archivo y pulsa <b>Compartir enlace</b>.</li><li>Indica cuánto tiempo debe funcionar el enlace, de 1 a 90 días. Marca <b>Pedir también una contraseña</b> si quieres.</li><li>Pulsa <b>Crear el enlace</b>, luego <b>Copiar</b>, y envíalo.</li></ol>
+<p>Cualquiera con el enlace puede descargar ese único archivo. No ve nada más. <b>Enlaces compartidos</b>, abajo a la izquierda, muestra tus enlaces y cuántas veces se ha usado cada uno. Si desactivas uno ahí, deja de funcionar al instante. Un enlace también deja de funcionar si pierdes el acceso a la carpeta compartida.</p>
+<div class="note note"><b>Conviene saber</b><p>Las personas de fuera de tu casa solo pueden abrir un enlace si el NAS es accesible desde donde están. Consulta <a href="safety.html#use-it-away-from-home">Úsalo fuera de casa</a>.</p></div>
+<h2 id="keys"><a class="self" href="#keys">Teclas</a></h2>
+<div class="scroll"><table><thead><tr><th>Tecla</th><th>Qué hace</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>Abre lo que has elegido</td></tr><tr><td><kbd>Delete</kbd>, o <kbd>Cmd</kbd>+<kbd>Backspace</kbd> en un Mac</td><td>Lo elimina, y va a Eliminados recientemente</td></tr><tr><td><kbd>Backspace</kbd></td><td>Sube una carpeta</td></tr><tr><td><kbd>F2</kbd></td><td>Le cambia el nombre</td></tr><tr><td>Teclas de flecha</td><td>Te mueven por la lista</td></tr></tbody></table></div>
+<h2 id="related"><a class="self" href="#related">Relacionado</a></h2>
+<ul><li><a href="shares.html">Carpetas compartidas</a>: abre las mismas carpetas desde el Finder, el Explorador de archivos o un teléfono.</li><li><a href="snapshots.html">Instantáneas</a>: cómo se guardan las versiones antiguas y durante cuánto tiempo.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="shares.html"><small>Anterior</small>Carpetas compartidas</a><a class="next" href="people.html"><small>Siguiente</small>Personas y grupos</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="En esta página"><b>En esta página</b>
+<a href="#finding-your-way">Cómo moverte</a>
+<a href="#upload-and-download">Subir y descargar</a>
+<a href="#deleted-by-mistake">Eliminado por error</a>
+<a href="#see-a-folder-as-it-was">Ver una carpeta como estaba</a>
+<a href="#share-link">Dar un archivo a alguien sin cuenta</a>
+<a href="#keys">Teclas</a>
+<a href="#related">Relacionado</a></aside>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instantáneas y versiones anteriores · Guía de JhyalOS</title>
+<meta name="description" content="Una instantánea recuerda cómo estaba una carpeta en un momento. Al principio casi no ocupa espacio, y te permite recuperar un archivo que cambiaste o eliminaste, o una carpeta entera después de que algo saliera muy mal.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href="../snapshots.html" lang="en" hreflang="en">English</a>
+<a href="../de/snapshots.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/snapshots.html" lang="es" hreflang="es" aria-current="true">Español</a>
+<a href="../fr/snapshots.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/snapshots.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/snapshots.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/snapshots.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/snapshots.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/snapshots.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/snapshots.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html">Archivos en el navegador</a>
+<a href="people.html">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html">Almacenamiento</a>
+<a href="pools.html">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html" aria-current="page">Instantáneas y versiones anteriores</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guía de JhyalOS</a> <span aria-hidden="true">›</span> Almacenamiento</p>
+
+<h1 id="instant-neas-y-versiones-anteriores">Instantáneas y versiones anteriores</h1>
+<p class="lead">Una instantánea recuerda cómo estaba una carpeta en un momento. Al principio casi no ocupa espacio, y te permite recuperar un archivo que cambiaste o eliminaste, o una carpeta entera después de que algo saliera muy mal.</p>
+<div class="note warn"><b>Cuidado</b><p>Las instantáneas están en las mismas unidades que los archivos. Ayudan tras un error, no tras un incendio. Para eso necesitas una <a href="backup.html">copia de seguridad externa</a>.</p></div>
+<h2 id="turn-them-on"><a class="self" href="#turn-them-on">Actívalas</a></h2>
+<ol><li>En <b>Almacenamiento</b>, abre <b>Carpetas e instantáneas</b>.</li><li>Abre los <b>Ajustes</b> de la carpeta.</li><li>Indica cuántas instantáneas <b>por hora</b> y cuántas <b>diarias</b> conservar, y guarda.</li></ol>
+<div class="note tip"><b>Consejo</b><p>Un buen comienzo para una carpeta en la que trabajas: 24 por hora y 30 diarias. Es decir, cada hora del último día y cada día del último mes.</p></div>
+<p><b>Tomar una instantánea ahora</b>, en las <b>Instantáneas</b> de la carpeta, toma una a mano, por ejemplo antes de una gran limpieza. Las instantáneas tomadas a mano se conservan hasta que las eliminas.</p>
+<p>Una instantánea solo ocupa espacio por lo que ha cambiado desde entonces: guardar instantáneas de una carpeta que nunca cambias no cuesta nada. La lista muestra cuánto contiene cada una.</p>
+<div class="note note"><b>Conviene saber</b><p>Los grupos flexibles no guardan instantáneas. Consulta <a href="pools.html#what-a-flex-pool-gives-up">A qué renuncia un grupo flexible</a>.</p></div>
+<h2 id="get-one-file-or-folder-back"><a class="self" href="#get-one-file-or-folder-back">Recuperar un archivo o una carpeta</a></h2>
+<ol><li>Abre la carpeta en <b>Archivos</b> y pulsa el botón del reloj.</li><li>Elige un momento. Ves la carpeta como estaba entonces; no se puede cambiar nada en ella.</li><li>Elige lo que quieras y pulsa <b>Recuperar</b>.</li></ol>
+<p>Se copia junto a lo que hay ahora, con la fecha en el nombre, así que no se sobrescribe nada. <a href="files.html#see-a-folder-as-it-was">Archivos en el navegador</a> lo muestra con más detalle.</p>
+<h2 id="put-a-whole-folder-back"><a class="self" href="#put-a-whole-folder-back">Devolver una carpeta entera a como estaba</a></h2>
+<ol><li>En <b>Almacenamiento</b>, abre las <b>Instantáneas</b> de la carpeta.</li><li>Elige una y pulsa <b>Volver</b>.</li><li>Escribe el nombre de la carpeta para confirmar.</li></ol>
+<div class="note warn"><b>Cuidado</b><p>Todo lo posterior a la instantánea se descarta. Copia antes en otro sitio lo que quieras conservar.</p></div>
+<h2 id="locked-snapshots"><a class="self" href="#locked-snapshots">Instantáneas bloqueadas</a></h2>
+<p>En los ajustes de la carpeta puedes bloquear sus instantáneas diarias durante 7 a 90 días. Hasta entonces nadie puede eliminarlas: ni tú, ni una app, ni alguien que haya robado una contraseña. Mientras dura un bloqueo, tampoco se pueden eliminar la carpeta ni su grupo de almacenamiento. Aun así, puedes volver a una instantánea de la carpeta.</p>
+<p>Esta es tu protección contra el ransomware y contra una persona enfadada o descuidada que tenga la contraseña de un administrador.</p>
+<p>Un bloqueo cuenta según el reloj del NAS. Si el reloj no se ajusta desde internet, los bloqueos antiguos no se liberan, así que un reloj equivocado no sirve para terminarlos antes. Alguien frente a la pantalla del propio NAS puede liberar todos los bloqueos desde el <a href="recovery.html#the-recovery-menu">menú de recuperación</a>.</p>
+<h2 id="when-many-files-change-at-once"><a class="self" href="#when-many-files-change-at-once">Cuando cambian muchos archivos a la vez</a></h2>
+<p>Un ransomware cambia o renombra muchos archivos en poco tiempo. Cada 10 minutos, el NAS compara cada carpeta con su última instantánea. Cuando han cambiado cientos de archivos, deja de eliminar las instantáneas antiguas de esa carpeta, bloquea la última buena durante 30 días y muestra un aviso en <b>Almacenamiento</b>. El aviso nombra las apps y los ordenadores que usan la carpeta.</p>
+<ul><li><b>He sido yo</b>: lo hiciste a propósito, por ejemplo al ordenar fotos. Las instantáneas vuelven a la normalidad.</li><li><b>Recuperarla</b>: la carpeta vuelve a la instantánea de antes. Escribe el nombre de la carpeta para confirmar.</li></ul>
+<div class="note warn"><b>Cuidado</b><p>Apaga el ordenador que nombra el aviso antes de recuperar la carpeta, o puede volver a cambiar los archivos.</p></div>
+<h2 id="what-protects-against-what"><a class="self" href="#what-protects-against-what">Qué protege de qué</a></h2>
+<div class="scroll"><table><thead><tr><th></th><th>Falla una unidad</th><th>Un archivo eliminado por error</th><th>Ransomware</th><th>Incendio o robo</th></tr></thead><tbody><tr><td>Un grupo de almacenamiento con protección</td><td>sí</td><td>no</td><td>no</td><td>no</td></tr><tr><td>Eliminados recientemente, en Archivos</td><td>no</td><td>sí, durante 30 días</td><td>no</td><td>no</td></tr><tr><td>Instantáneas</td><td>no</td><td>sí</td><td>sí, con instantáneas bloqueadas</td><td>no</td></tr><tr><td><a href="backup.html">Copia de seguridad externa</a></td><td>sí</td><td>sí</td><td>sí</td><td>sí</td></tr></tbody></table></div>
+<p>Usa las cuatro. Cubren días malos distintos.</p>
+<footer>
+<div class="turn"><a class="prev" href="pools.html"><small>Anterior</small>Grupos que se adaptan a tus unidades</a><a class="next" href="encryption.html"><small>Siguiente</small>Carpetas cifradas</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="En esta página"><b>En esta página</b>
+<a href="#turn-them-on">Actívalas</a>
+<a href="#get-one-file-or-folder-back">Recuperar un archivo o una carpeta</a>
+<a href="#put-a-whole-folder-back">Devolver una carpeta entera a como estaba</a>
+<a href="#locked-snapshots">Instantáneas bloqueadas</a>
+<a href="#when-many-files-change-at-once">Cuando cambian muchos archivos a la vez</a>
+<a href="#what-protects-against-what">Qué protege de qué</a></aside>
+</body>
+</html>

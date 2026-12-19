@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armazenamento · Guia do JhyalOS</title>
+<meta name="description" content="Armazenamento é onde você vê as suas unidades, junta-as em pools, cria pastas e confere se tudo está saudável. Esta página explica as ideias uma vez e depois como fazer cada coisa.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html" aria-current="page">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> Armazenamento</p>
+
+<h1 id="armazenamento">Armazenamento</h1>
+<p class="lead">Armazenamento é onde você vê as suas unidades, junta-as em pools, cria pastas e confere se tudo está saudável. Esta página explica as ideias uma vez e depois como fazer cada coisa.</p>
+<figure><img src="../img/storage.webp" alt="Armazenamento, Visão geral: cada pool com o quanto está cheio, as unidades dele e a última verificação de dados." loading="lazy"><figcaption>Armazenamento, Visão geral: cada pool com o quanto está cheio, as unidades dele e a última verificação de dados.</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">Unidades, pools, pastas</a></h2>
+<ul><li>Uma <b>unidade</b> é um disco rígido ou SSD no NAS. A <b>unidade do sistema</b> guarda o próprio JhyalOS e fica separada dos seus arquivos.</li><li>Um <b>pool</b> junta as outras unidades em um único lugar para os arquivos. A maioria dos tipos de pool guarda cópia extra suficiente para que uma unidade possa falhar sem que nada se perca.</li><li>Uma <b>pasta</b> fica em um pool: Fotos, Documentos, Backups. Cada pasta pode ter o próprio limite de tamanho, os próprios <a href="snapshots.html">snapshots</a> e a própria <a href="encryption.html">criptografia</a>.</li><li>Um <b>compartilhamento</b> é uma pasta colocada na rede. Veja <a href="shares.html">Pastas compartilhadas</a>.</li></ul>
+<p>O Armazenamento tem três seções ao lado: <b>Visão geral</b> (pools), <b>Unidades</b> e <b>Pastas e instantâneos</b>. Avisos e tarefas em andamento aparecem nas três.</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">Criar um pool</a></h2>
+<ol><li>Em <b>Armazenamento</b>, pressione <b>Novo pool</b>.</li><li>Dê um nome a ele, como <code>tank</code>.</li><li>Marque as unidades a usar. Só unidades vazias são oferecidas.</li><li>Escolha como o pool protege os seus arquivos. A janela mostra quanto espaço cada escolha deixa.</li><li>Pressione <b>Criar pool</b>.</li></ol>
+<div class="scroll"><table><thead><tr><th>Escolha</th><th>Unidades</th><th>O que pode falhar</th><th>Espaço para arquivos</th></tr></thead><tbody><tr><td>Espelho</td><td>2 ou mais</td><td>todas menos uma</td><td>o tamanho de uma unidade</td></tr><tr><td>Proteção de uma unidade</td><td>3 ou mais</td><td>uma unidade</td><td>todas as unidades menos uma</td></tr><tr><td>Proteção de duas unidades</td><td>4 ou mais</td><td>duas unidades</td><td>todas as unidades menos duas</td></tr><tr><td>Pool flexível</td><td>2 ou mais, de qualquer tamanho</td><td>uma unidade, ou duas</td><td>todas as unidades menos a maior, ou as duas maiores</td></tr><tr><td>Sem proteção</td><td>1</td><td>nada</td><td>o tamanho da unidade</td></tr></tbody></table></div>
+<div class="note warn"><b>Cuidado</b><p>Criar um pool apaga as unidades que você marcar. Uma unidade que já contém algo mostra <b>Contém dados</b> e não é oferecida até que você mesmo a <b>Apague</b>.</p></div>
+<p>Uma pequena parte de todo pool, 2%, é reservada para que um pool cheio ainda consiga excluir coisas.</p>
+<p>Para unidades de tamanhos diferentes, adicionar unidades depois, um cache de leitura e o repouso das unidades, veja <a href="pools.html">Pools que se ajustam às suas unidades</a>.</p>
+<h2 id="folders"><a class="self" href="#folders">Pastas</a></h2>
+<figure><img src="../img/folders.webp" alt="Pastas e instantâneos: cada pasta com quanto ela guarda e quantos snapshots mantém." loading="lazy"><figcaption>Pastas e instantâneos: cada pasta com quanto ela guarda e quantos snapshots mantém.</figcaption></figure>
+<ol><li>Abra <b>Pastas e instantâneos</b> e pressione <b>Nova pasta</b>.</li><li>Escolha o pool e um nome.</li><li>Se quiser, defina um <b>limite de tamanho</b>, para que uma pasta (de backups, por exemplo) não encha o pool.</li><li>Marque <b>Criptografar esta pasta</b> se ela deve ficar ilegível em uma unidade roubada. Isso não pode ser acrescentado depois. Veja <a href="encryption.html">Pastas criptografadas</a>.</li><li>Pressione <b>Criar pasta</b>.</li></ol>
+<p>As <b>Configurações</b> de uma pasta guardam o limite de tamanho e quantos snapshots manter. Para colocá-la na rede, vá a <a href="shares.html#share-with-your-family">Compartilhamentos</a>.</p>
+<p>Uma pasta que um app usa, ou uma com snapshots bloqueados, não pode ser excluída por baixo deles.</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">Saúde das unidades</a></h2>
+<figure><img src="../img/drives.webp" alt="Unidades: cada unidade do NAS, com a saúde dela e para que é usada." loading="lazy"><figcaption>Unidades: cada unidade do NAS, com a saúde dela e para que é usada.</figcaption></figure>
+<p><b>Unidades</b> lista cada unidade com tamanho, tipo, temperatura e saúde:</p>
+<div class="scroll"><table><thead><tr><th>Saúde</th><th>Significa</th><th>O que fazer</th></tr></thead><tbody><tr><td><b>Boa</b></td><td>A unidade não relata problemas</td><td>Nada</td></tr><tr><td><b>Desgastando</b></td><td>A unidade começou a relatar erros. Seus arquivos ainda estão seguros</td><td>Encomende uma substituta agora e <a href="pools.html#when-a-drive-fails">substitua-a</a> logo</td></tr><tr><td><b>Falhando</b></td><td>A unidade espera falhar, ou já falhou</td><td>Substitua-a agora</td></tr><tr><td><b>Sem relatório</b></td><td>A unidade não diz como está. Comum em caixas USB</td><td>Faça um teste da unidade de vez em quando</td></tr></tbody></table></div>
+<p>Sozinho, de madrugada, o NAS executa um autoteste curto de cada unidade toda semana e um longo todo mês, nunca dois ao mesmo tempo.</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">Teste uma unidade nova ou usada</a></h3>
+<p>Antes de confiar arquivos a uma unidade, <b>Testar unidade</b> grava por cima dela inteira e lê tudo de volta. Leva horas em uma unidade grande, e apaga a unidade. Uma unidade que passa mostra <b>Passou no teste</b>.</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">Saúde do pool</a></h2>
+<p>Um pool está <b>Saudável</b>, ou <b>Precisa de atenção</b>: uma unidade está faltando ou falhando, mas os seus arquivos ainda funcionam. O pool então mostra qual é a unidade, com um botão <b>Substituir</b> ao lado. <a href="pools.html#when-a-drive-fails">Quando uma unidade falha</a> traz os passos.</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">Verificações de dados</a></h3>
+<p>A cada 30 dias, o NAS lê todos os arquivos de um pool e os compara com a cópia extra. Um dano que a unidade não percebeu sozinha é encontrado e reparado a partir da cópia extra. O pool mostra quando foi a última verificação e o que ela encontrou. <b>Verificar dados agora</b> inicia uma à mão; o NAS pode ser usado nesse meio-tempo.</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">Quando um pool enche</a></h2>
+<p>Você recebe um alerta quando um pool vai enchendo. Com mais de 95% de uso, o pool abre mão dos snapshots programados mais antigos para abrir espaço, mantendo os dois mais novos de cada pasta e todos os snapshots feitos à mão. Para abrir espaço você mesmo:</p>
+<ul><li>esvazie <b>Excluídos recentemente</b> no <a href="files.html#deleted-by-mistake">Arquivos</a>,</li><li>exclua snapshots antigos em <b>Pastas e instantâneos</b>,</li><li>remova apps que você não usa, ou</li><li><a href="pools.html#adding-drives">adicione unidades</a>.</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">Um pool de outro NAS</a></h2>
+<p>Conecte todas as unidades dele. <b>Armazenamento</b> encontra o pool e mostra <b>Outro pool encontrado</b>, com <b>Trazer para uso</b>. Nada nele é apagado. Isso funciona para pools criados pelo JhyalOS e por outros sistemas ZFS, como o TrueNAS.</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">Destruir um pool</a></h2>
+<p><b>Destruir</b> exclui o pool e tudo o que há nele, e pede que você digite o nome dele. Um pool que guarda dados de apps ou snapshots bloqueados não pode ser destruído até que eles não existam mais.</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>Anterior</small>Trazendo seus arquivos</a><a class="next" href="pools.html"><small>Próximo</small>Pools que se ajustam às suas unidades</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#drives-pools-folders">Unidades, pools, pastas</a>
+<a href="#make-a-pool">Criar um pool</a>
+<a href="#folders">Pastas</a>
+<a href="#drive-health">Saúde das unidades</a>
+<a href="#pool-health">Saúde do pool</a>
+<a href="#when-a-pool-fills-up">Quando um pool enche</a>
+<a href="#a-pool-from-another-nas">Um pool de outro NAS</a>
+<a href="#destroy-a-pool">Destruir um pool</a></aside>
+</body>
+</html>

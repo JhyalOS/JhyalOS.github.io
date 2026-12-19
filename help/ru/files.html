@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Файлы в браузере · Руководство JhyalOS</title>
+<meta name="description" content="Приложение «Файлы» показывает все общие папки, которыми вы можете пользоваться, в любом браузере, ничего не устанавливая. Загружайте и скачивайте файлы, наводите порядок, возвращайте удалённое и передавайте файл тому, кто не входит в семью.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Перейти к странице</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Руководство JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off" spellcheck="false" data-none="Ничего не найдено. Попробуйте другое слово."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Русский</span></summary><div><a href="../files.html" lang="en" hreflang="en">English</a>
+<a href="../de/files.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/files.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/files.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/files.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/files.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/files.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/files.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/files.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/files.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Все страницы</label>
+<nav class="side" aria-label="Руководство">
+<h2>Начало работы</h2>
+<a href="./">Руководство по JhyalOS</a>
+<a href="install.html">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="desktop.html">Рабочий стол</a>
+<h2>Каждый день</h2>
+<a href="shares.html">Общие папки</a>
+<a href="files.html" aria-current="page">Файлы в браузере</a>
+<a href="people.html">Пользователи и группы</a>
+<a href="apps.html">Приложения</a>
+<a href="moving.html">Перенос файлов</a>
+<h2>Хранилище</h2>
+<a href="storage.html">Хранилище</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="snapshots.html">Снимки и старые версии</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<h2>Безопасность</h2>
+<a href="safety.html">Безопасность</a>
+<a href="alerts.html">Уведомления и состояние</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<h2>Уход за NAS</h2>
+<a href="updates.html">Обновления, время и сброс</a>
+<a href="recovery.html">Когда что-то сломалось</a>
+<a href="troubleshooting.html">Устранение неполадок</a>
+<h2>Справка</h2>
+<a href="faq.html">Вопросы, которые задают люди</a>
+<a href="glossary.html">Слова</a>
+<a href="commands.html">Командная строка</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Руководство JhyalOS</a> <span aria-hidden="true">›</span> Каждый день</p>
+
+<h1 id="part-0">Файлы в браузере</h1>
+<p class="lead">Приложение «Файлы» показывает все общие папки, которыми вы можете пользоваться, в любом браузере, ничего не устанавливая. Загружайте и скачивайте файлы, наводите порядок, возвращайте удалённое и передавайте файл тому, кто не входит в семью.</p>
+<figure><img src="../img/files.webp" alt="Файлы: ваши общие папки слева, папка посередине и сведения о выбранном справа." loading="lazy"><figcaption>Файлы: ваши общие папки слева, папка посередине и сведения о выбранном справа.</figcaption></figure>
+<h2 id="finding-your-way"><a class="self" href="#finding-your-way">Как ориентироваться</a></h2>
+<ul><li><b>Общие папки</b> — слева. Щёлкните по одной, чтобы открыть её.</li><li><b>Назад</b>, <b>Вперёд</b> и <b>На уровень выше</b> — вверху, а рядом с ними путь к тому месту, где вы находитесь.</li><li>Показывайте папку <b>списком</b> или <b>значками</b>. Картинки в обоих случаях видны уменьшенными.</li><li><b>Сортируйте</b> по имени, дате, типу или размеру.</li><li><b>Щёлкните</b> по чему-нибудь, чтобы увидеть сведения о нём рядом со списком. <b>Дважды щёлкните</b>, чтобы открыть. <b>Щёлкните правой кнопкой</b>, чтобы увидеть всё, что с этим можно сделать.</li></ul>
+<p>Поле поиска ищет по имени во всей общей папке. Введите две буквы или больше.</p>
+<h2 id="upload-and-download"><a class="self" href="#upload-and-download">Загрузка и скачивание</a></h2>
+<ul><li><b>Загрузка</b>: нажмите <b>Загрузить</b> или перетащите файлы с компьютера в окно. Полоска показывает, как продвигается каждый файл, а кнопка <b>Остановить</b> прекращает загрузку.</li><li><b>Скачивание</b>: выберите файл и нажмите <b>Скачать</b>.</li><li><b>Новая папка</b>, <b>Переименовать</b> и <b>Удалить</b> есть в меню по правой кнопке и вверху.</li></ul>
+<p>Если общая папка открыта вам только для чтения, «Файлы» пишут <b>Только просмотр</b>, а кнопки, которые что-то меняют, убираются.</p>
+<h2 id="deleted-by-mistake"><a class="self" href="#deleted-by-mistake">Удалено по ошибке</a></h2>
+<p>Удаление в «Файлах» происходит не сразу. Файл попадает в <b>Недавно удалённые</b> (внизу слева) на 30 дней.</p>
+<ol><li>Откройте <b>Недавно удалённые</b>. В каждой строке написано, где файл был и кто его удалил, и когда.</li><li>Нажмите <b>Вернуть</b>. Файл снова на прежнем месте.</li></ol>
+<p>Любой, кто может менять общую папку, может вернуть файлы или удалить их навсегда. Через 30 дней они исчезают сами. До тех пор они занимают место; <b>Очистить</b> освобождает его.</p>
+<div class="note warn"><b>Осторожно</b><p>Удаление по сети (из Finder или проводника) не использует «Недавно удалённые». Вернуть такие файлы помогают <a href="snapshots.html">снимки</a>.</p></div>
+<h2 id="see-a-folder-as-it-was"><a class="self" href="#see-a-folder-as-it-was">Папка в прежнем виде</a></h2>
+<p>Если у папки есть <a href="snapshots.html">снимки</a>, «Файлы» могут показать её такой, какой она была в более раннее время.</p>
+<ol><li>Откройте папку и нажмите кнопку с часами, <b>Показать эту общую папку в прежнем состоянии</b>.</li><li>Выберите время. Теперь вы видите папку такой, какой она была тогда. Ничего в ней изменить нельзя.</li><li>Выберите нужное и нажмите <b>Восстановить</b>. Оно копируется рядом с тем, что есть сейчас, с датой в названии, так что ничего не перезаписывается.</li><li><b>Вернуться к текущему</b> возвращает в настоящее.</li></ol>
+<h2 id="share-link"><a class="self" href="#share-link">Передайте файл тому, у кого нет учётной записи</a></h2>
+<ol><li>Выберите файл и нажмите <b>Поделиться ссылкой</b>.</li><li>Укажите, сколько будет работать ссылка, от 1 до 90 дней. Отметьте <b>Также запрашивать пароль</b>, если хотите.</li><li>Нажмите <b>Создать ссылку</b>, затем <b>Копировать</b> и отправьте её.</li></ol>
+<p>Любой, у кого есть ссылка, может скачать этот один файл. Больше он ничего не увидит. В <b>Общие ссылки</b> (внизу слева) перечислены ваши ссылки и сколько раз использована каждая. Отключите ссылку там, и она сразу перестанет работать. Ссылка также перестаёт работать, если вы теряете доступ к общей папке.</p>
+<div class="note note"><b>Полезно знать</b><p>Люди вне вашего дома могут открыть ссылку, только если NAS доступен оттуда, где они находятся. См. <a href="safety.html#use-it-away-from-home">Доступ из-за пределов дома</a>.</p></div>
+<h2 id="keys"><a class="self" href="#keys">Клавиши</a></h2>
+<div class="scroll"><table><thead><tr><th>Клавиша</th><th>Что делает</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>Открывает выбранное</td></tr><tr><td><kbd>Delete</kbd> или <kbd>Cmd</kbd>+<kbd>Backspace</kbd> на Mac</td><td>Удаляет в «Недавно удалённые»</td></tr><tr><td><kbd>Backspace</kbd></td><td>Поднимается на уровень выше</td></tr><tr><td><kbd>F2</kbd></td><td>Переименовывает</td></tr><tr><td>Клавиши со стрелками</td><td>Перемещаются по списку</td></tr></tbody></table></div>
+<h2 id="related"><a class="self" href="#related">См. также</a></h2>
+<ul><li><a href="shares.html">Общие папки</a>: откройте те же папки из Finder, проводника или с телефона.</li><li><a href="snapshots.html">Снимки</a>: как хранятся старые версии и как долго.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="shares.html"><small>Назад</small>Общие папки</a><a class="next" href="people.html"><small>Далее</small>Пользователи и группы</a></div>
+<p class="tell">На этой странице что-то непонятно или неверно? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Сообщите нам</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="На этой странице"><b>На этой странице</b>
+<a href="#finding-your-way">Как ориентироваться</a>
+<a href="#upload-and-download">Загрузка и скачивание</a>
+<a href="#deleted-by-mistake">Удалено по ошибке</a>
+<a href="#see-a-folder-as-it-was">Папка в прежнем виде</a>
+<a href="#share-link">Передайте файл тому, у кого нет учётной записи</a>
+<a href="#keys">Клавиши</a>
+<a href="#related">См. также</a></aside>
+</body>
+</html>

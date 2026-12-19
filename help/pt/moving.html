@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mudança · Guia do JhyalOS</title>
+<title>Trazendo seus arquivos · Guia do JhyalOS</title>
+<meta name="description" content="Traga os seus arquivos de um NAS antigo, de uma unidade USB ou de outro computador. Trazer arquivos, na área de trabalho, copia tudo e depois lê cada arquivo de novo nos dois lados, para ter certeza de que cada um chegou inteiro.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guia"><b>Guia do JhyalOS</b>
-<a href="./">Comece aqui</a>
-<a href="install.html">Instalação</a>
-<a href="setup.html">Configuração inicial</a>
-<a href="shares.html">Pastas compartilhadas</a>
-<a href="moving.html" aria-current="page">Mudança</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenha tudo seguro</a>
-<a href="backup.html">Backup externo</a>
-<a href="network.html">Rede e endereço</a>
-<a href="encryption.html">Pastas criptografadas</a>
-<a href="pools.html">Pools que combinam com as suas unidades</a>
-<a href="updates.html">Atualizações</a>
-<a href="recovery.html">Quando algo quebra</a>
-<a href="commands.html">Linha de comando</a>
-<div class="langs" aria-label="Idiomas"><a href="../moving.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../moving.html" lang="en" hreflang="en">English</a>
 <a href="../de/moving.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/moving.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/moving.html" lang="fr" hreflang="fr">Français</a>
@@ -31,31 +23,85 @@
 <a href="../ne/moving.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/moving.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
 <a href="../ru/moving.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/moving.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="moving-in">Mudança</h1>
-<p>Arquivos de um NAS antigo, de uma unidade USB ou de outro computador são copiados com <b>Trazer arquivos</b>, na área de trabalho. A origem é só lida, nunca alterada, então a cópia antiga fica como está até você ter certeza.</p>
-<h2 id="before-you-start">Antes de começar</h2>
-<ul><li><b>Crie primeiro as pastas compartilhadas</b>, em <b>Armazenamento</b>, como Fotos e Documentos. Os arquivos são copiados para uma delas.</li><li><b>Veja quanto há para copiar.</b> O pool precisa de espaço para tudo, e mais um pouco de sobra.</li><li>Só uma cópia é feita por vez. Uma cópia grande pode levar um dia; enquanto isso, o NAS pode ser usado normalmente.</li></ul>
-<h2 id="from-a-usb-drive">De uma unidade USB</h2>
-<p>Conecte a unidade ao NAS e escolha <b>Unidade USB</b>. É possível ler unidades do Windows (NTFS, exFAT, FAT32), do Mac (APFS, HFS+) e do Linux (ext4, XFS, Btrfs). Uma unidade trancada com senha (BitLocker, FileVault) não pode ser lida: desbloqueie-a no computador dela e copie de lá pela rede.</p>
-<p>Se o Windows não foi desligado corretamente, a unidade pode não abrir. Conecte-a uma vez no Windows e depois remova-a com segurança.</p>
-<h2 id="from-a-synology">De um Synology</h2>
-<p>O jeito mais fácil é pelo compartilhamento de rede que você já usa.</p>
-<ol><li>Escolha <b>Outro computador (SMB)</b>.</li><li>Digite o nome do Synology, como <code>diskstation.local</code>, ou o endereço dele. <b>Painel de Controle</b>, <b>Rede</b> mostra esse endereço.</li><li>Digite a pasta compartilhada, como <code>photo</code> ou <code>home</code>, e o nome e a senha de uma conta no Synology que possa lê-la.</li><li>Marque as pastas a copiar e escolha para onde elas vão.</li></ol>
-<p>Para centenas de milhares de arquivos pequenos, o rsync é mais rápido. No Synology, abra <b>Painel de Controle</b>, <b>Serviços de Arquivo</b>, <b>rsync</b> e ative <b>Ativar serviço rsync</b>. Depois escolha <b>Outro NAS (rsync)</b> aqui, deixe <b>Módulo</b> vazio para ver as pastas compartilhadas e use a mesma conta.</p>
-<p>As miniaturas que o Synology guarda nas pastas <code>@eaDir</code> e as lixeiras dele ficam de fora.</p>
-<h2 id="from-a-truenas">De um TrueNAS</h2>
-<p>Os compartilhamentos de um TrueNAS costumam ser SMB, então escolha <b>Outro computador (SMB)</b> e digite o nome ou o endereço dele, o compartilhamento, e o nome e a senha de um usuário do TrueNAS que possa lê-lo. Se houver um serviço rsync rodando nele, <b>Outro NAS (rsync)</b> também funciona.</p>
+<a href="../zh/moving.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html" aria-current="page">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> No dia a dia</p>
+
+<h1 id="trazendo-seus-arquivos">Trazendo seus arquivos</h1>
+<p class="lead">Traga os seus arquivos de um NAS antigo, de uma unidade USB ou de outro computador. <b>Trazer arquivos</b>, na área de trabalho, copia tudo e depois lê cada arquivo de novo nos dois lados, para ter certeza de que cada um chegou inteiro.</p>
+<p>A origem só é lida, nunca alterada, então a cópia antiga continua como está até você ter certeza.</p>
+<figure><img src="../img/move.webp" alt="Trazer arquivos copia de uma unidade USB, de outro computador ou de outro NAS." loading="lazy"><figcaption>Trazer arquivos copia de uma unidade USB, de outro computador ou de outro NAS.</figcaption></figure>
+<h2 id="before-you-start"><a class="self" href="#before-you-start">Antes de começar</a></h2>
+<ul><li><b>Crie primeiro as pastas compartilhadas</b>, em <b>Armazenamento</b>, como Fotos e Documentos. Os arquivos são copiados para uma delas.</li><li><b>Veja quanto há para copiar.</b> O pool precisa de espaço para tudo, mais um pouco de sobra.</li><li>Uma cópia roda por vez. Uma cópia grande pode levar um dia; o NAS pode ser usado nesse meio-tempo.</li></ul>
+<h2 id="from-a-usb-drive"><a class="self" href="#from-a-usb-drive">De uma unidade USB</a></h2>
+<p>Conecte a unidade ao NAS e escolha <b>Unidade USB</b>. Unidades do Windows (NTFS, exFAT, FAT32), do Mac (APFS, HFS+) e do Linux (ext4, XFS, Btrfs) podem ser lidas. Uma unidade trancada com senha (BitLocker, FileVault) não pode: desbloqueie-a no próprio computador e copie de lá, pela rede.</p>
+<p>Se o Windows não foi desligado corretamente, a unidade pode não abrir. Conecte-a uma vez ao Windows e depois remova-a com segurança.</p>
+<h2 id="from-a-synology"><a class="self" href="#from-a-synology">De um Synology</a></h2>
+<p>O jeito mais fácil é o compartilhamento de rede que você já usa.</p>
+<ol><li>Escolha <b>Outro computador (SMB)</b>.</li><li>Digite o nome do Synology, como <code>diskstation.local</code>, ou o endereço dele. Ele aparece em <b>Painel de Controle</b>, <b>Rede</b>.</li><li>Digite a pasta compartilhada, como <code>photo</code> ou <code>home</code>, e o nome e a senha de uma conta do Synology que possa lê-la.</li><li>Marque as pastas a copiar e escolha para onde elas vão.</li></ol>
+<p>Para centenas de milhares de arquivos pequenos, o rsync é mais rápido. No Synology, abra <b>Painel de Controle</b>, <b>Serviços de Arquivos</b>, <b>rsync</b> e ative <b>Habilitar serviço rsync</b>. Depois, escolha aqui <b>Outro NAS (rsync)</b>, deixe <b>Módulo</b> vazio para ver as pastas compartilhadas e use a mesma conta.</p>
+<p>As miniaturas que o Synology guarda em pastas <code>@eaDir</code> e as lixeiras dele ficam de fora.</p>
+<h2 id="from-a-truenas"><a class="self" href="#from-a-truenas">De um TrueNAS</a></h2>
+<p>Os seus compartilhamentos em um TrueNAS costumam ser compartilhamentos SMB, então escolha <b>Outro computador (SMB)</b> e digite o nome ou o endereço dele, o compartilhamento e o nome e a senha de um usuário do TrueNAS que possa lê-lo. Se você roda um serviço rsync nele, <b>Outro NAS (rsync)</b> também funciona.</p>
 <p>As pastas ocultas de snapshots <code>.zfs</code> ficam de fora.</p>
-<h2 id="from-a-windows-pc-or-a-mac">De um PC com Windows ou de um Mac</h2>
-<p>Primeiro compartilhe a pasta lá. No Windows: clique nela com o botão direito, <b>Propriedades</b>, <b>Compartilhamento</b>. No Mac: <b>Ajustes do Sistema</b>, <b>Geral</b>, <b>Compartilhamento</b>, <b>Compartilhamento de Arquivos</b>, e ative o compartilhamento de arquivos do Windows para a sua conta em <b>Opções</b>. Depois escolha <b>Outro computador (SMB)</b> com o nome do computador e o seu próprio nome e senha.</p>
-<h2 id="while-it-copies-and-after">Durante a cópia, e depois</h2>
-<p>A janela mostra o andamento. <b>Parar</b> interrompe a cópia; <b>Continuar</b>, mais tarde, copia só o que ainda falta, porque os arquivos que já estão aqui com o mesmo tamanho e a mesma data são pulados.</p>
-<p>Quando tudo foi copiado, cada arquivo é lido de novo dos dois lados e comparado. Um arquivo que não está igual, por exemplo porque mudou no NAS antigo nesse meio-tempo, é copiado de novo, e a janela o lista. Então ela mostra <b>Concluído</b>.</p>
-<p>Os arquivos copiados pertencem à pasta compartilhada como tudo o que está nela: quem pode usar o compartilhamento pode usá-los. Links e arquivos especiais ficam de fora.</p>
-<p>A senha do outro computador fica guardada neste NAS só até a cópia terminar, para que ela possa continuar depois de uma parada. <b>Esquecer</b> a remove antes disso.</p>
-<p class="next"><a href="apps.html">Próximo: Apps</a></p>
+<h2 id="from-a-windows-pc-or-a-mac"><a class="self" href="#from-a-windows-pc-or-a-mac">De um PC com Windows ou de um Mac</a></h2>
+<p>Compartilhe antes a pasta lá. No Windows: clique com o botão direito nela, <b>Propriedades</b>, <b>Compartilhamento</b>. No Mac: <b>Ajustes do Sistema</b>, <b>Geral</b>, <b>Compartilhamento</b>, <b>Compartilhamento de Arquivos</b>, e ative o compartilhamento de arquivos do Windows para a sua conta em <b>Opções</b>. Depois, escolha <b>Outro computador (SMB)</b> com o nome do computador e o seu próprio nome e senha.</p>
+<h2 id="moving-your-apps-too"><a class="self" href="#moving-your-apps-too">Trazendo seus apps também</a></h2>
+<p>Apps do umbrelOS, do Unraid ou de um sistema que guarda os apps como arquivos compose podem ser associados aos da loja ou importados. Veja <a href="apps.html#apps-from-another-nas">Apps de outro NAS</a>. Traga primeiro os arquivos e depois os apps.</p>
+<p>Um pool criado pelo TrueNAS ou por outro sistema ZFS não precisa ser copiado: conecte as unidades dele, e <b>Armazenamento</b> oferece trazer o pool para uso.</p>
+<h2 id="while-it-copies-and-after"><a class="self" href="#while-it-copies-and-after">Enquanto copia, e depois</a></h2>
+<p>A janela mostra o andamento. <b>Parar</b> interrompe; <b>Continuar</b> depois copia só o que ainda falta, porque os arquivos que já estão aqui com o mesmo tamanho e a mesma data são pulados.</p>
+<p>Quando tudo estiver copiado, cada arquivo é lido de novo nos dois lados e comparado. Um arquivo que não seja igual, por exemplo porque mudou no NAS antigo nesse meio-tempo, é copiado de novo, e a janela o lista. Depois ela diz <b>Concluído</b>.</p>
+<p>Os arquivos copiados pertencem à pasta compartilhada como todo o resto que há nela: quem pode usar o compartilhamento pode usá-los. Links e arquivos especiais ficam de fora.</p>
+<p>A senha do outro computador fica guardada neste NAS só até a cópia terminar, para que ela possa continuar depois de uma parada. <b>Esquecer</b> a remove antes.</p>
+<h2 id="when-you-are-sure"><a class="self" href="#when-you-are-sure">Quando você tiver certeza</a></h2>
+<p>Mantenha o NAS ou a unidade antigos como estão por algumas semanas. Abra alguns arquivos no NAS novo, confira se os mais recentes estão lá e configure <a href="snapshots.html">snapshots</a> e um <a href="backup.html">backup externo</a>. Só então apague o antigo. Até lá, ele é o melhor backup que você tem.</p>
+<footer>
+<div class="turn"><a class="prev" href="apps.html"><small>Anterior</small>Apps</a><a class="next" href="storage.html"><small>Próximo</small>Armazenamento</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#before-you-start">Antes de começar</a>
+<a href="#from-a-usb-drive">De uma unidade USB</a>
+<a href="#from-a-synology">De um Synology</a>
+<a href="#from-a-truenas">De um TrueNAS</a>
+<a href="#from-a-windows-pc-or-a-mac">De um PC com Windows ou de um Mac</a>
+<a href="#moving-your-apps-too">Trazendo seus apps também</a>
+<a href="#while-it-copies-and-after">Enquanto copia, e depois</a>
+<a href="#when-you-are-sure">Quando você tiver certeza</a></aside>
 </body>
 </html>

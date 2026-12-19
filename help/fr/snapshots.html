@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instantanés et anciennes versions · Guide de JhyalOS</title>
+<meta name="description" content="Un instantané garde en mémoire l’état d’un dossier à un moment précis. Il ne prend presque pas de place au début, et vous permet de récupérer un fichier modifié ou supprimé, ou un dossier entier après que quelque chose a très mal tourné.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Aller à la page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guide de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Chercher dans le guide" aria-label="Chercher dans le guide" autocomplete="off" spellcheck="false" data-none="Rien trouvé. Essayez un autre mot."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Français</span></summary><div><a href="../snapshots.html" lang="en" hreflang="en">English</a>
+<a href="../de/snapshots.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/snapshots.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/snapshots.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/snapshots.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/snapshots.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/snapshots.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/snapshots.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/snapshots.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/snapshots.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Toutes les pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Pour commencer</h2>
+<a href="./">Guide de JhyalOS</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="desktop.html">Le bureau</a>
+<h2>Au quotidien</h2>
+<a href="shares.html">Dossiers partagés</a>
+<a href="files.html">Fichiers dans le navigateur</a>
+<a href="people.html">Utilisateurs et groupes</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Importer ses fichiers</a>
+<h2>Stockage</h2>
+<a href="storage.html">Stockage</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="snapshots.html" aria-current="page">Instantanés et anciennes versions</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<h2>Le garder en sécurité</h2>
+<a href="safety.html">Le garder en sécurité</a>
+<a href="alerts.html">Alertes et état de santé</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<h2>En prendre soin</h2>
+<a href="updates.html">Mises à jour, heure et réinitialisation</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="troubleshooting.html">Dépannage</a>
+<h2>Aide et référence</h2>
+<a href="faq.html">Questions fréquentes</a>
+<a href="glossary.html">Les mots</a>
+<a href="commands.html">Ligne de commande</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guide de JhyalOS</a> <span aria-hidden="true">›</span> Stockage</p>
+
+<h1 id="instantan-s-et-anciennes-versions">Instantanés et anciennes versions</h1>
+<p class="lead">Un instantané garde en mémoire l’état d’un dossier à un moment précis. Il ne prend presque pas de place au début, et vous permet de récupérer un fichier modifié ou supprimé, ou un dossier entier après que quelque chose a très mal tourné.</p>
+<div class="note warn"><b>Attention</b><p>Les instantanés sont sur les mêmes disques que les fichiers. Ils aident après une erreur, pas après un incendie. Pour cela, il vous faut une <a href="backup.html">sauvegarde externe</a>.</p></div>
+<h2 id="turn-them-on"><a class="self" href="#turn-them-on">Les activer</a></h2>
+<ol><li>Dans <b>Stockage</b>, ouvrez <b>Dossiers et instantanés</b>.</li><li>Ouvrez les <b>Paramètres</b> du dossier.</li><li>Indiquez combien d’instantanés <b>toutes les heures</b> et combien <b>quotidiens</b> garder, et enregistrez.</li></ol>
+<div class="note tip"><b>Astuce</b><p>Un bon départ pour un dossier dans lequel vous travaillez : 24 par heure et 30 par jour. Cela fait chaque heure du dernier jour, et chaque jour du dernier mois.</p></div>
+<p><b>Prendre un instantané maintenant</b>, sous les <b>Instantanés</b> du dossier, en prend un à la main, par exemple avant un grand rangement. Les instantanés pris à la main sont conservés jusqu’à ce que vous les supprimiez.</p>
+<p>Un instantané ne prend de la place que pour ce qui a changé depuis : garder des instantanés d’un dossier que vous ne modifiez jamais ne coûte rien. La liste montre ce que contient chacun.</p>
+<div class="note note"><b>Bon à savoir</b><p>Les pools flexibles ne gardent pas d’instantanés. Voyez <a href="pools.html#what-a-flex-pool-gives-up">Ce à quoi renonce un pool flexible</a>.</p></div>
+<h2 id="get-one-file-or-folder-back"><a class="self" href="#get-one-file-or-folder-back">Récupérer un fichier ou un dossier</a></h2>
+<ol><li>Ouvrez le dossier dans <b>Fichiers</b> et appuyez sur le bouton en forme d’horloge.</li><li>Choisissez un moment. Vous voyez le dossier tel qu’il était alors ; rien dedans ne peut être modifié.</li><li>Choisissez ce que vous voulez et appuyez sur <b>Restaurer</b>.</li></ol>
+<p>Cela est copié à côté de ce qui existe maintenant, avec la date dans son nom : rien n’est écrasé. <a href="files.html#see-a-folder-as-it-was">Fichiers dans le navigateur</a> le montre plus en détail.</p>
+<h2 id="put-a-whole-folder-back"><a class="self" href="#put-a-whole-folder-back">Remettre un dossier entier</a></h2>
+<ol><li>Dans <b>Stockage</b>, ouvrez les <b>Instantanés</b> du dossier.</li><li>Choisissez-en un et appuyez sur <b>Revenir</b>.</li><li>Tapez le nom du dossier pour confirmer.</li></ol>
+<div class="note warn"><b>Attention</b><p>Tout ce qui est plus récent que l’instantané est jeté. Copiez d’abord ailleurs ce que vous voulez garder.</p></div>
+<h2 id="locked-snapshots"><a class="self" href="#locked-snapshots">Instantanés verrouillés</a></h2>
+<p>Dans les réglages du dossier, vous pouvez verrouiller ses instantanés quotidiens pendant 7 à 90 jours. Jusque-là, personne ne peut les supprimer : ni vous, ni une app, ni quelqu’un qui a volé un mot de passe. Le dossier et son pool ne peuvent pas non plus être supprimés tant qu’un verrou dure. Les instantanés du dossier peuvent toujours être restaurés.</p>
+<p>C’est votre protection contre les rançongiciels et contre une personne en colère ou négligente qui aurait un mot de passe d’administrateur.</p>
+<p>Un verrou compte selon l’horloge du NAS. Si l’horloge n’est pas réglée via internet, les anciens verrous ne sont pas levés : une mauvaise horloge ne peut donc pas servir à les terminer plus tôt. Une personne devant l’écran du NAS peut lever tous les verrous depuis le <a href="recovery.html#the-recovery-menu">menu de récupération</a>.</p>
+<h2 id="when-many-files-change-at-once"><a class="self" href="#when-many-files-change-at-once">Quand beaucoup de fichiers changent d’un coup</a></h2>
+<p>Un rançongiciel modifie ou renomme beaucoup de fichiers en peu de temps. Toutes les 10 minutes, le NAS compare chaque dossier à son dernier instantané. Quand des centaines de fichiers ont changé, il cesse de supprimer les anciens instantanés de ce dossier, verrouille le dernier bon pendant 30 jours et affiche un avertissement dans <b>Stockage</b>. L’avertissement nomme les apps et les ordinateurs qui utilisent le dossier.</p>
+<ul><li><b>C’était moi</b> : vous l’avez fait exprès, par exemple en triant des photos. Les instantanés reviennent à la normale.</li><li><b>Le restaurer</b> : le dossier revient à l’instantané d’avant. Tapez le nom du dossier pour confirmer.</li></ul>
+<div class="note warn"><b>Attention</b><p>Éteignez l’ordinateur nommé dans l’avertissement avant de restaurer le dossier, sinon il risque de modifier de nouveau les fichiers.</p></div>
+<h2 id="what-protects-against-what"><a class="self" href="#what-protects-against-what">Ce qui protège de quoi</a></h2>
+<div class="scroll"><table><thead><tr><th></th><th>Un disque tombe en panne</th><th>Un fichier supprimé par erreur</th><th>Rançongiciel</th><th>Incendie ou vol</th></tr></thead><tbody><tr><td>Un pool avec protection</td><td>oui</td><td>non</td><td>non</td><td>non</td></tr><tr><td>Supprimés récemment, dans Fichiers</td><td>non</td><td>oui, pendant 30 jours</td><td>non</td><td>non</td></tr><tr><td>Instantanés</td><td>non</td><td>oui</td><td>oui, avec des instantanés verrouillés</td><td>non</td></tr><tr><td><a href="backup.html">Sauvegarde externe</a></td><td>oui</td><td>oui</td><td>oui</td><td>oui</td></tr></tbody></table></div>
+<p>Utilisez les quatre. Ils couvrent des mauvais jours différents.</p>
+<footer>
+<div class="turn"><a class="prev" href="pools.html"><small>Précédent</small>Des pools adaptés à vos disques</a><a class="next" href="encryption.html"><small>Suivant</small>Dossiers chiffrés</a></div>
+<p class="tell">Quelque chose de flou ou de faux sur cette page ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Dites-le-nous</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Sur cette page"><b>Sur cette page</b>
+<a href="#turn-them-on">Les activer</a>
+<a href="#get-one-file-or-folder-back">Récupérer un fichier ou un dossier</a>
+<a href="#put-a-whole-folder-back">Remettre un dossier entier</a>
+<a href="#locked-snapshots">Instantanés verrouillés</a>
+<a href="#when-many-files-change-at-once">Quand beaucoup de fichiers changent d’un coup</a>
+<a href="#what-protects-against-what">Ce qui protège de quoi</a></aside>
+</body>
+</html>

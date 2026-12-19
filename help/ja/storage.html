@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ストレージ · JhyalOS ガイド</title>
+<meta name="description" content="ストレージでは、ドライブを確認し、プールにまとめ、フォルダーを作り、すべてが健全かを確かめます。このページでは、まず考え方を一度説明し、そのあと、それぞれのやり方を説明します。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html" aria-current="page">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> ストレージ</p>
+
+<h1 id="part-0">ストレージ</h1>
+<p class="lead">ストレージでは、ドライブを確認し、プールにまとめ、フォルダーを作り、すべてが健全かを確かめます。このページでは、まず考え方を一度説明し、そのあと、それぞれのやり方を説明します。</p>
+<figure><img src="../img/storage.webp" alt="ストレージの概要。各プールの使用状況、ドライブ、最後のデータチェックが表示されます。" loading="lazy"><figcaption>ストレージの概要。各プールの使用状況、ドライブ、最後のデータチェックが表示されます。</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">ドライブ、プール、フォルダー</a></h2>
+<ul><li><b>ドライブ</b> は、NAS の中のハードディスクや SSD です。<b>システムドライブ</b> には JhyalOS 自体が入っていて、ファイルとは別になっています。</li><li><b>プール</b> は、そのほかのドライブをまとめてファイルの置き場にするものです。ほとんどの種類のプールは、予備のコピーを十分に持っているので、ドライブが 1 台故障しても何も失いません。</li><li><b>フォルダー</b> はプールの中にあります。Photos、Documents、Backups などです。フォルダーごとに、容量の上限、<a href="snapshots.html">スナップショット</a>、<a href="encryption.html">暗号化</a>を設定できます。</li><li><b>共有フォルダー</b> は、ネットワークに公開したフォルダーです。<a href="shares.html">共有フォルダー</a>をご覧ください。</li></ul>
+<p>ストレージの横には 3 つの項目があります。<b>概要</b>（プール）、<b>ドライブ</b>、<b>フォルダとスナップショット</b> です。警告や実行中の作業は、3 つすべてに表示されます。</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">プールを作る</a></h2>
+<ol><li><b>ストレージ</b> で <b>新規プール</b> を押します。</li><li><code>tank</code> などの名前を付けます。</li><li>使うドライブにチェックを入れます。空のドライブだけが表示されます。</li><li>ファイルの守り方を選びます。ウインドウに、それぞれを選んだときに残る容量が表示されます。</li><li><b>プールを作成</b> を押します。</li></ol>
+<div class="scroll"><table><thead><tr><th>選択肢</th><th>ドライブ数</th><th>故障しても大丈夫な数</th><th>使える容量</th></tr></thead><tbody><tr><td>ミラー</td><td>2 台以上</td><td>1 台を除くすべて</td><td>ドライブ 1 台分</td></tr><tr><td>ドライブ 1 台分の保護</td><td>3 台以上</td><td>1 台</td><td>全ドライブから 1 台分を引いた容量</td></tr><tr><td>ドライブ 2 台分の保護</td><td>4 台以上</td><td>2 台</td><td>全ドライブから 2 台分を引いた容量</td></tr><tr><td>フレックスプール</td><td>2 台以上、容量は自由</td><td>1 台、または 2 台</td><td>全ドライブから、最大のドライブ 1 台または 2 台分を引いた容量</td></tr><tr><td>保護なし</td><td>1 台</td><td>なし</td><td>ドライブ 1 台分</td></tr></tbody></table></div>
+<div class="note warn"><b>注意</b><p>プールを作ると、チェックを入れたドライブの中身は消去されます。すでに何かが入っているドライブには <b>データあり</b> と表示され、ご自分で <b>消去</b> するまでは選択肢に出ません。</p></div>
+<p>どのプールでも、少しだけ（2%）は確保したままにしてあります。いっぱいになったプールでも、ものを削除できるようにするためです。</p>
+<p>容量の異なるドライブ、あとからのドライブの追加、読み取りキャッシュ、ドライブのスリープについては、<a href="pools.html">ドライブに合わせたプール</a>をご覧ください。</p>
+<h2 id="folders"><a class="self" href="#folders">フォルダー</a></h2>
+<figure><img src="../img/folders.webp" alt="フォルダとスナップショット。各フォルダーの使用量と、保持しているスナップショットの数が表示されます。" loading="lazy"><figcaption>フォルダとスナップショット。各フォルダーの使用量と、保持しているスナップショットの数が表示されます。</figcaption></figure>
+<ol><li><b>フォルダとスナップショット</b> を開き、<b>新規フォルダー</b> を押します。</li><li>プールと名前を選びます。</li><li>必要なら <b>容量制限</b> を設定します。そうすると、1 つのフォルダー（たとえばバックアップ）でプールがいっぱいになることを防げます。</li><li>盗まれたドライブから読み取れないようにしたいときは、<b>このフォルダーを暗号化</b> にチェックを入れます。あとから追加することはできません。<a href="encryption.html">暗号化フォルダー</a>をご覧ください。</li><li><b>フォルダーを作成</b> を押します。</li></ol>
+<p>フォルダーの <b>設定</b> には、容量の上限と、保持するスナップショットの数があります。ネットワークに公開するには、<a href="shares.html#share-with-your-family">共有フォルダー</a>に進みます。</p>
+<p>アプリが使っているフォルダーや、ロックされたスナップショットのあるフォルダーは、それらがあるうちは削除できません。</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">ドライブの健康状態</a></h2>
+<figure><img src="../img/drives.webp" alt="ドライブ。NAS 内のすべてのドライブと、その健康状態や用途が表示されます。" loading="lazy"><figcaption>ドライブ。NAS 内のすべてのドライブと、その健康状態や用途が表示されます。</figcaption></figure>
+<p><b>ドライブ</b> には、すべてのドライブのサイズ、種類、温度、健康状態が一覧で表示されます。</p>
+<div class="scroll"><table><thead><tr><th>健康状態</th><th>意味</th><th>対処</th></tr></thead><tbody><tr><td><b>良好</b></td><td>ドライブは問題を報告していません</td><td>何もしなくて大丈夫です</td></tr><tr><td><b>劣化しています</b></td><td>ドライブがエラーを報告し始めています。ファイルはまだ無事です</td><td>今すぐ交換用のドライブを注文し、なるべく早く<a href="pools.html#when-a-drive-fails">交換します</a></td></tr><tr><td><b>故障しかけています</b></td><td>ドライブが、まもなく故障する、またはすでに故障したと報告しています</td><td>すぐに交換します</td></tr><tr><td><b>情報なし</b></td><td>ドライブが自分の状態を報告しません。USB ケースによくあります</td><td>ときどきドライブのチェックを行います</td></tr></tbody></table></div>
+<p>NAS は、夜中のうちに自動で、毎週各ドライブの短いセルフテストを、毎月長いセルフテストを実行します。2 つが同時に動くことはありません。</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">新品や中古のドライブをチェックする</a></h3>
+<p>ドライブにファイルを任せる前に、<b>ドライブをチェック</b> を使うと、全体に書き込んで読み戻します。大きなドライブでは数時間かかり、ドライブの中身は消去されます。合格したドライブには <b>チェックに合格</b> と表示されます。</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">プールの健康状態</a></h2>
+<p>プールは <b>正常</b> か、<b>要確認</b> のどちらかです。<b>要確認</b> は、ドライブが見つからないか故障しかけているものの、ファイルはまだ使える状態です。プールには、どのドライブかが表示され、その横に <b>交換</b> ボタンが表示されます。手順は<a href="pools.html#when-a-drive-fails">ドライブが故障したとき</a>にあります。</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">データチェック</a></h3>
+<p>NAS は 30 日ごとに、プール内のすべてのファイルを読み、予備のコピーと比べます。ドライブ自身が気づかなかった破損が見つかり、予備のコピーから修復されます。プールには、最後のチェックがいつだったか、何が見つかったかが表示されます。<b>今すぐデータをチェック</b> で、手動で開始できます。その間も NAS は使えます。</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">プールがいっぱいになったら</a></h2>
+<p>プールがいっぱいに近づくと、通知が届きます。使用率が 95% を超えると、プールは空きを作るために、予定されたスナップショットのうち古いものを手放します。各フォルダーの最新の 2 つと、手動で取ったすべてのスナップショットは残ります。ご自分で空きを作るには、次のようにします。</p>
+<ul><li><a href="files.html#deleted-by-mistake">ファイル</a>で <b>最近削除した項目</b> を空にする。</li><li><b>フォルダとスナップショット</b> で、古いスナップショットを削除する。</li><li>使っていないアプリを削除する。</li><li><a href="pools.html#adding-drives">ドライブを追加する</a>。</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">別の NAS のプール</a></h2>
+<p>そのドライブをすべてつなぎます。<b>ストレージ</b> がプールを見つけて、<b>別のプールが見つかりました</b> と <b>取り込む</b> を表示します。プールの中身は何も消去されません。JhyalOS で作ったプールでも、TrueNAS などほかの ZFS システムで作ったプールでも使えます。</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">プールを破棄する</a></h2>
+<p><b>破棄</b> を押すと、プールとその中身がすべて削除されます。プールの名前の入力を求められます。アプリのデータやロックされたスナップショットがあるプールは、それらがなくなるまで破棄できません。</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>前へ</small>取り込み</a><a class="next" href="pools.html"><small>次へ</small>ドライブに合わせたプール</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#drives-pools-folders">ドライブ、プール、フォルダー</a>
+<a href="#make-a-pool">プールを作る</a>
+<a href="#folders">フォルダー</a>
+<a href="#drive-health">ドライブの健康状態</a>
+<a href="#pool-health">プールの健康状態</a>
+<a href="#when-a-pool-fills-up">プールがいっぱいになったら</a>
+<a href="#a-pool-from-another-nas">別の NAS のプール</a>
+<a href="#destroy-a-pool">プールを破棄する</a></aside>
+</body>
+</html>

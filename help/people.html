@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People and groups · JhyalOS guide</title>
+<meta name="description" content="Everyone who uses the NAS gets an account of their own: one name and one password, for the desktop in the browser and for shared folders. This page is about adding people, what each may do, and what to do when someone forgets a password.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<script src="search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS guide</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="Nothing found. Try another word."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>English</span></summary><div><a href="people.html" lang="en" hreflang="en" aria-current="true">English</a>
+<a href="de/people.html" lang="de" hreflang="de">Deutsch</a>
+<a href="es/people.html" lang="es" hreflang="es">Español</a>
+<a href="fr/people.html" lang="fr" hreflang="fr">Français</a>
+<a href="hi/people.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="ja/people.html" lang="ja" hreflang="ja">日本語</a>
+<a href="ne/people.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="pt/people.html" lang="pt" hreflang="pt">Português</a>
+<a href="ru/people.html" lang="ru" hreflang="ru">Русский</a>
+<a href="zh/people.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">All pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Get started</h2>
+<a href="./">JhyalOS guide</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="desktop.html">The desktop</a>
+<h2>Every day</h2>
+<a href="shares.html">Shared folders</a>
+<a href="files.html">Files in the browser</a>
+<a href="people.html" aria-current="page">People and groups</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Moving in</a>
+<h2>Storage</h2>
+<a href="storage.html">Storage</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="snapshots.html">Snapshots and old versions</a>
+<a href="encryption.html">Encrypted folders</a>
+<h2>Keep it safe</h2>
+<a href="safety.html">Keep it safe</a>
+<a href="alerts.html">Alerts and health</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<h2>Look after it</h2>
+<a href="updates.html">Updates, time and reset</a>
+<a href="recovery.html">When something breaks</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<h2>Help and reference</h2>
+<a href="faq.html">Questions people ask</a>
+<a href="glossary.html">Words</a>
+<a href="commands.html">Command line</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS guide</a> <span aria-hidden="true">›</span> Every day</p>
+
+<h1 id="people-and-groups">People and groups</h1>
+<p class="lead">Everyone who uses the NAS gets an account of their own: one name and one password, for the desktop in the browser and for shared folders. This page is about adding people, what each may do, and what to do when someone forgets a password.</p>
+<figure><img src="img/people.webp" alt="People lists everyone who can sign in, and the groups they are in." loading="lazy"><figcaption>People lists everyone who can sign in, and the groups they are in.</figcaption></figure>
+<h2 id="who-can-do-what"><a class="self" href="#who-can-do-what">Who can do what</a></h2>
+<div class="scroll"><table><thead><tr><th>Role</th><th>May</th></tr></thead><tbody><tr><td><b>Owner</b></td><td>Everything. There is one owner: the account made in setup. Only the owner can erase the NAS.</td></tr><tr><td><b>Administrator</b></td><td>Change storage, shares, people, apps and settings.</td></tr><tr><td><b>Person</b></td><td>Use the files shared with them and the apps they may open. Cannot change the NAS.</td></tr></tbody></table></div>
+<p>Give most people the ordinary role. An administrator can undo almost anything, but a person who cannot change the NAS cannot break it either.</p>
+<h2 id="add-a-person"><a class="self" href="#add-a-person">Add a person</a></h2>
+<p>There are two ways. <b>Invite</b> is the better one, because you never learn their password.</p>
+<h3 id="invite-them"><a class="self" href="#invite-them">Invite them</a></h3>
+<ol><li>In <b>People</b>, press <b>Invite</b> and type their name.</li><li>Choose how long the link works, up to 30 days, and press <b>Make the link</b>.</li><li>Send the link by message or email. They open it, choose a password, and their account is ready, for the web and for shares.</li></ol>
+<p>The link works once. Until it is used, the person shows in People as <i>Invited</i>, where <b>Take back</b> ends it. The link is not shown again: if it gets lost, take the invite back and make a new one.</p>
+<h3 id="make-the-account-yourself"><a class="self" href="#make-the-account-yourself">Make the account yourself</a></h3>
+<ol><li>In <b>People</b>, press <b>Add a person</b>.</li><li>Type a name and a password, and choose what they may do.</li><li>Tell them the password yourself. They can change it after signing in, under their initial at the top right, with <b>Change password</b>.</li></ol>
+<h2 id="groups"><a class="self" href="#groups">Groups</a></h2>
+<p>A group is a list of people. Give a group access to a share, and everyone in it has that access. When someone new joins the family or the office, you add them to the group once instead of to every share.</p>
+<p>In <b>People</b>, under <b>Groups</b>, press <b>Add a group</b>, name it, and tick who is in it. Removing a group leaves the people; shares that listed the group just stop giving access through it.</p>
+<h2 id="what-a-person-sees"><a class="self" href="#what-a-person-sees">What a person sees</a></h2>
+<p>Someone who is not an administrator signs in to a simpler desktop: <b>Files</b>, with the folders shared with them, and the apps they may open. They reach the same folders from Finder or File Explorer with the same name and password. See <a href="shares.html#open-a-shared-folder">Shared folders</a>.</p>
+<p>Which apps a person may open is set for each app. See <a href="apps.html#one-account-for-every-app">One account for every app</a>.</p>
+<h2 id="a-forgotten-password"><a class="self" href="#a-forgotten-password">A forgotten password</a></h2>
+<ul><li><b>Someone else forgot theirs.</b> In <b>People</b>, press <b>Set password</b> beside their name. They are signed out everywhere and use the new password from then on, for the web and for shares.</li><li><b>They lost the phone for two-step sign-in.</b> In <b>People</b>, turn their two-step sign-in off. They sign in with just the password until they turn it on again.</li><li><b>The owner forgot theirs.</b> Use the <a href="recovery.html#the-recovery-menu">recovery menu</a> on the NAS's own screen. It gives the owner a new password.</li></ul>
+<h2 id="remove-a-person"><a class="self" href="#remove-a-person">Remove a person</a></h2>
+<p>Press <b>Remove</b> beside their name. They can no longer sign in or connect to shares. Files they put in shared folders stay.</p>
+<h2 id="each-person-s-own-settings"><a class="self" href="#each-person-s-own-settings">Each person's own settings</a></h2>
+<p>Under the initial at the top right, everyone can:</p>
+<ul><li>change their password,</li><li>turn on <a href="safety.html#two-step-sign-in">two-step sign-in</a> and add <a href="safety.html#passkeys">passkeys</a>,</li><li>choose colours and a wallpaper in <b>Appearance</b>,</li><li>pick their language, under <b>Settings</b>, <b>Date and time</b>,</li><li>open this guide.</li></ul>
+<h2 id="who-did-what"><a class="self" href="#who-did-what">Who did what</a></h2>
+<p>Every change and every sign-in is written down: who, when, and from which address. <b>Activity</b> shows the list under <b>Changes</b>, and <b>Save as a spreadsheet</b> saves it. It is kept for 90 days. See <a href="alerts.html#activity">Alerts and health</a>.</p>
+<footer>
+<div class="turn"><a class="prev" href="files.html"><small>Before this</small>Files in the browser</a><a class="next" href="apps.html"><small>Next</small>Apps</a></div>
+<p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="On this page"><b>On this page</b>
+<a href="#who-can-do-what">Who can do what</a>
+<a href="#add-a-person">Add a person</a>
+<a href="#groups">Groups</a>
+<a href="#what-a-person-sees">What a person sees</a>
+<a href="#a-forgotten-password">A forgotten password</a>
+<a href="#remove-a-person">Remove a person</a>
+<a href="#each-person-s-own-settings">Each person's own settings</a>
+<a href="#who-did-what">Who did what</a></aside>
+</body>
+</html>

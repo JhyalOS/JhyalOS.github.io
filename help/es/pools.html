@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grupos de almacenamiento a la medida de tus unidades · Guía de JhyalOS</title>
+<title>Grupos que se adaptan a tus unidades · Guía de JhyalOS</title>
+<meta name="description" content="Qué tipo de grupo de almacenamiento elegir según las unidades que tienes, y cómo cambiar un grupo más tarde: sustituir una unidad, añadir unidades, añadir una caché de lectura o dejar que las unidades entren en reposo.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guía"><b>Guía de JhyalOS</b>
-<a href="./">Empieza aquí</a>
-<a href="install.html">Instalar</a>
-<a href="setup.html">Configuración inicial</a>
-<a href="shares.html">Carpetas compartidas</a>
-<a href="moving.html">La mudanza</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenlo seguro</a>
-<a href="backup.html">Copia de seguridad externa</a>
-<a href="network.html">Red y dirección</a>
-<a href="encryption.html">Carpetas cifradas</a>
-<a href="pools.html" aria-current="page">Grupos de almacenamiento a la medida de tus unidades</a>
-<a href="updates.html">Actualizaciones</a>
-<a href="recovery.html">Cuando algo se estropea</a>
-<a href="commands.html">Línea de comandos</a>
-<div class="langs" aria-label="Idiomas"><a href="../pools.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href="../pools.html" lang="en" hreflang="en">English</a>
 <a href="../de/pools.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/pools.html" lang="es" hreflang="es" aria-current="true">Español</a>
 <a href="../fr/pools.html" lang="fr" hreflang="fr">Français</a>
@@ -31,36 +23,88 @@
 <a href="../ne/pools.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/pools.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/pools.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/pools.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="pools-that-fit-your-drives">Grupos de almacenamiento a la medida de tus unidades</h1>
-<p>Un grupo de almacenamiento une varias unidades en un solo lugar para archivos. Esta página trata de unidades de distintos tamaños, de añadir unidades más tarde y de sustituirlas.</p>
-<h2 id="drives-of-different-sizes">Unidades de distintos tamaños</h2>
+<a href="../zh/pools.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html">Archivos en el navegador</a>
+<a href="people.html">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html">Almacenamiento</a>
+<a href="pools.html" aria-current="page">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html">Instantáneas y versiones anteriores</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guía de JhyalOS</a> <span aria-hidden="true">›</span> Almacenamiento</p>
+
+<h1 id="grupos-que-se-adaptan-a-tus-unidades">Grupos que se adaptan a tus unidades</h1>
+<p class="lead">Qué tipo de grupo de almacenamiento elegir según las unidades que tienes, y cómo cambiar un grupo más tarde: sustituir una unidad, añadir unidades, añadir una caché de lectura o dejar que las unidades entren en reposo.</p>
+<p>¿Los grupos de almacenamiento son nuevos para ti? Lee primero <a href="storage.html">Almacenamiento</a>.</p>
+<h2 id="drives-of-different-sizes"><a class="self" href="#drives-of-different-sizes">Unidades de distintos tamaños</a></h2>
 <p>En un espejo, o en un grupo con protección de una o dos unidades, cada unidad cuenta como la más pequeña. Un <b>grupo flexible</b> aprovecha cada unidad por completo, salvo la más grande, que protege a las demás.</p>
-<div class="scroll"><table><tr><th>Tus unidades</th><th>Protección de una unidad</th><th>Grupo flexible</th></tr><tr><td>4 TB, 4 TB, 4 TB</td><td>8 TB</td><td>8 TB</td></tr><tr><td>8 TB, 4 TB, 3 TB</td><td>6 TB</td><td>7 TB</td></tr><tr><td>12 TB, 8 TB, 4 TB, 2 TB</td><td>6 TB</td><td>14 TB</td></tr></table></div>
-<p>Con unidades del mismo tamaño, elige el otro tipo. Ofrece más.</p>
-<h3 id="what-a-flex-pool-gives-up">A qué renuncia un grupo flexible</h3>
+<div class="scroll"><table><thead><tr><th>Tus unidades</th><th>Protección de una unidad</th><th>Grupo flexible</th></tr></thead><tbody><tr><td>4 TB, 4 TB, 4 TB</td><td>8 TB</td><td>8 TB</td></tr><tr><td>8 TB, 4 TB, 3 TB</td><td>6 TB</td><td>7 TB</td></tr><tr><td>12 TB, 8 TB, 4 TB, 2 TB</td><td>6 TB</td><td>14 TB</td></tr></tbody></table></div>
+<div class="note tip"><b>Consejo</b><p>Con unidades del mismo tamaño, elige el otro tipo. Ofrece más: instantáneas, cifrado y protección desde el momento en que se guarda un archivo.</p></div>
+<h3 id="what-a-flex-pool-gives-up"><a class="self" href="#what-a-flex-pool-gives-up">A qué renuncia un grupo flexible</a></h3>
 <ul><li><b>Los archivos nuevos no se protegen al instante.</b> Ocurre cada noche, y después de copiar una gran cantidad. Si una unidad falla antes, se pierden los archivos de esa unidad que sean nuevos o hayan cambiado desde la última vez. Cambiar o eliminar archivos en las otras unidades durante ese tiempo también puede costar archivos de la unidad averiada.</li><li><b>Sin instantáneas</b>, así que no se puede volver a como estaba una carpeta. Tampoco cifrado ni límites de tamaño.</li><li><b>Las apps guardan sus propios datos en otro sitio.</b> Necesitan instantáneas para actualizarse de forma segura. Basta con un SSD pequeño como grupo de almacenamiento propio. Las apps pueden seguir usando las carpetas de un grupo flexible, por ejemplo una colección de películas.</li></ul>
 <p>Por eso es un buen lugar para películas, música, fotos y copias de seguridad, y un mal lugar para la única copia de algo con lo que trabajas a diario.</p>
 <p><b>Almacenamiento</b> muestra cuándo se protegieron los archivos por última vez. <b>Proteger ahora</b> lo hace al momento, por ejemplo después de copiar tus fotos.</p>
-<h3 id="when-it-asks-you-first">Cuando te pregunta primero</h3>
+<h3 id="when-it-asks-you-first"><a class="self" href="#when-it-asks-you-first">Cuando te pregunta primero</a></h3>
 <p>Si la mayoría de los archivos se han eliminado o cambiado desde la última vez, la protección espera y recibes una alerta. Hasta que digas que sí, los archivos antiguos todavía se pueden recuperar. Si no has sido tú, apaga los ordenadores que pueden escribir en el NAS y pide ayuda antes de hacer nada más.</p>
-<h2 id="when-a-drive-fails">Cuando falla una unidad</h2>
-<ol><li>El NAS te avisa. En un grupo flexible, los archivos de esa unidad no están disponibles hasta que se sustituye, y no se puede cambiar nada en el grupo. En los demás grupos todo sigue como antes.</li><li>Pon una unidad nueva que sea al menos igual de grande.</li><li>En <b>Almacenamiento</b>, elige <b>Sustituir</b> junto a la unidad y elige la nueva.</li></ol>
-<p>La reconstrucción tarda horas en unidades grandes. Una unidad que vuelve por sí sola, por ejemplo tras un cable suelto, simplemente se vuelve a usar.</p>
+<h2 id="when-a-drive-fails"><a class="self" href="#when-a-drive-fails">Cuando falla una unidad</a></h2>
+<p>El NAS te lo dice con una alerta, en el escritorio y por <a href="alerts.html">el medio que elegiste</a>. El grupo de almacenamiento dice <b>Requiere atención</b> y nombra la unidad, con su número de serie, para que saques la correcta.</p>
+<ol><li>Mira lo que dice el grupo. En un grupo flexible, los archivos de esa unidad no están disponibles hasta que se sustituye, y no se puede cambiar nada en el grupo. En los demás grupos todo sigue como antes.</li><li>Pon una unidad nueva que sea al menos igual de grande.</li><li>En <b>Almacenamiento</b>, elige <b>Sustituir</b> junto a la unidad y elige la nueva.</li></ol>
+<p>La reconstrucción tarda horas en unidades grandes; el grupo muestra cuánto lleva, y mientras tanto puedes usar el NAS.</p>
+<div class="note warn"><b>Cuidado</b><p>Hasta que termine la reconstrucción, el grupo tiene menos protección de la habitual, o ninguna. No saques otra unidad y deja las copias grandes para más tarde. Una unidad que vuelve por sí sola, por ejemplo tras un cable suelto, simplemente se vuelve a usar.</p></div>
 <p>Tras una reconstrucción, un grupo flexible indica cuántos archivos no se pudieron recuperar y nombra los primeros. Lo que queda de ellos lleva <code>.unrecoverable</code> al final del nombre.</p>
 <p>Puedes sustituir de la misma forma una unidad que todavía funciona, para poner una más grande. En los grupos que no son flexibles, el espacio crece cuando todas las unidades son más grandes.</p>
-<h2 id="adding-drives">Añadir unidades</h2>
+<h2 id="adding-drives"><a class="self" href="#adding-drives">Añadir unidades</a></h2>
 <p>Elige <b>Añadir unidades</b> en el grupo de almacenamiento. Una unidad añadida no se puede quitar, solo sustituir.</p>
-<div class="scroll"><table><tr><th>Grupo de almacenamiento</th><th>Más espacio</th><th>Para soportar un fallo más</th></tr><tr><td>Una unidad</td><td>no es posible</td><td>una unidad, que lo convierte en un espejo</td></tr><tr><td>Espejo</td><td>dos unidades cada vez</td><td>una unidad</td></tr><tr><td>Protección de una o dos unidades</td><td>una unidad cada vez</td><td>no es posible</td></tr><tr><td>Grupo flexible</td><td>una unidad cada vez</td><td>una unidad, una sola vez</td></tr></table></div>
+<div class="scroll"><table><thead><tr><th>Grupo de almacenamiento</th><th>Más espacio</th><th>Para soportar un fallo más</th></tr></thead><tbody><tr><td>Una unidad</td><td>no es posible</td><td>una unidad, que lo convierte en un espejo</td></tr><tr><td>Espejo</td><td>dos unidades cada vez</td><td>una unidad</td></tr><tr><td>Protección de una o dos unidades</td><td>una unidad cada vez</td><td>no es posible</td></tr><tr><td>Grupo flexible</td><td>una unidad cada vez</td><td>una unidad, una sola vez</td></tr></tbody></table></div>
 <p>En un grupo flexible, ninguna unidad puede ser más grande que la que protege a las demás. ¿Tienes una más grande? Haz que <b>sustituya</b> a la que dice &quot;Protege a las demás&quot;. Luego borra la antigua y añádela para archivos.</p>
-<h2 id="drive-sleep-beta">Reposo de unidades (beta)</h2>
+<h2 id="a-read-cache"><a class="self" href="#a-read-cache">Una caché de lectura</a></h2>
+<p>Un grupo de almacenamiento de discos duros puede usar un SSD vacío como caché de lectura. El SSD guarda copias de los archivos que más se leen, para que se abran más rápido. Ayuda sobre todo cuando muchas personas o apps leen los mismos archivos, como las miniaturas de las fotos. No hace más rápido guardar.</p>
+<p>Debajo de las unidades del grupo, elige <b>Añadir un SSD</b>. Se borra todo lo que haya en el SSD. Si el SSD falla o lo quitas con <b>Quitar</b>, no se pierde nada: todos los archivos siguen en el grupo. Un grupo puede tener dos. Los grupos flexibles no pueden tener ninguno.</p>
+<div class="note tip"><b>Consejo</b><p>El NAS también usa su memoria como caché. Más memoria suele ayudar más que un SSD.</p></div>
+<h2 id="drive-sleep-beta"><a class="self" href="#drive-sleep-beta">Reposo de unidades (beta)</a></h2>
 <p>Los discos duros pueden dejar de girar cuando nadie los usa, lo que ahorra energía y ruido. Está desactivado salvo que lo actives: en Almacenamiento, cada grupo de almacenamiento con discos duros tiene <b>Reposo de unidades</b>, con opciones desde tras 10 minutos hasta tras 4 horas.</p>
 <ul><li>Cada vez que se activan tardan unos segundos, y arrancar una unidad la desgasta más que dejarla girando. Conviene para un grupo de archivos que abres pocas veces, como un archivo histórico o copias de seguridad.</li><li>Las apps de un grupo leen y escriben todo el tiempo, así que un grupo con apps rara vez entra en reposo.</li><li>Las comprobaciones de estado del propio NAS no despiertan una unidad en reposo.</li><li>Los SSD y las unidades NVMe no tienen nada que detener, así que se dejan como están.</li><li>El grupo muestra si sus unidades están en reposo y desde cuándo.</li></ul>
 <p>Si las unidades se despiertan una y otra vez, el grupo indica cada vez qué es lo más probable que las haya despertado: una tarea del propio JhyalOS, como una comprobación de datos o una copia de seguridad, una app que escribe o lee sus datos, o una carpeta, con las apps y las carpetas compartidas que la usan y los ordenadores conectados a esas carpetas compartidas en ese momento. Es una buena suposición, no una prueba: también cuentan las lecturas que se responden desde la memoria, aunque no lleguen a una unidad. Las soluciones habituales son mover los datos de una app a otro grupo, o hacer que un ordenador deje de abrir la carpeta compartida por su cuenta.</p>
-<h2 id="moving-to-another-nas">Mudarse a otro NAS</h2>
-<p>Conecta todas las unidades al otro NAS. <b>Almacenamiento</b> encuentra el grupo de almacenamiento y ofrece incorporarlo. Esto funciona con todos los tipos de grupo.</p>
-<p class="next"><a href="updates.html">Siguiente: Actualizaciones</a></p>
+<h2 id="moving-to-another-nas"><a class="self" href="#moving-to-another-nas">Mudarse a otro NAS</a></h2>
+<p>Conecta todas las unidades al otro NAS. <b>Almacenamiento</b> encuentra el grupo de almacenamiento y ofrece incorporarlo. Esto funciona con todos los tipos de grupo. Para recuperar también las personas, las carpetas compartidas y las apps, consulta <a href="recovery.html#the-system-drive-died-or-you-have-a-new-computer">Cuando algo se estropea</a>.</p>
+<footer>
+<div class="turn"><a class="prev" href="storage.html"><small>Anterior</small>Almacenamiento</a><a class="next" href="snapshots.html"><small>Siguiente</small>Instantáneas y versiones anteriores</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="En esta página"><b>En esta página</b>
+<a href="#drives-of-different-sizes">Unidades de distintos tamaños</a>
+<a href="#when-a-drive-fails">Cuando falla una unidad</a>
+<a href="#adding-drives">Añadir unidades</a>
+<a href="#a-read-cache">Una caché de lectura</a>
+<a href="#drive-sleep-beta">Reposo de unidades (beta)</a>
+<a href="#moving-to-another-nas">Mudarse a otro NAS</a></aside>
 </body>
 </html>

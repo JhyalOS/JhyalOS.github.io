@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Уведомления и состояние · Руководство JhyalOS</title>
+<meta name="description" content="NAS следит за собой сам: за дисками, пулами, резервными копиями, питанием и многим другим. Когда что-то требует вашего внимания, он говорит, что не так, в безопасности ли ваши файлы и что делать дальше. Эта страница о том, как сделать так, чтобы такое сообщение дошло до вас, и как читать, как дела у NAS.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Перейти к странице</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Руководство JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off" spellcheck="false" data-none="Ничего не найдено. Попробуйте другое слово."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Русский</span></summary><div><a href="../alerts.html" lang="en" hreflang="en">English</a>
+<a href="../de/alerts.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/alerts.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/alerts.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/alerts.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/alerts.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/alerts.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/alerts.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/alerts.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/alerts.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Все страницы</label>
+<nav class="side" aria-label="Руководство">
+<h2>Начало работы</h2>
+<a href="./">Руководство по JhyalOS</a>
+<a href="install.html">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="desktop.html">Рабочий стол</a>
+<h2>Каждый день</h2>
+<a href="shares.html">Общие папки</a>
+<a href="files.html">Файлы в браузере</a>
+<a href="people.html">Пользователи и группы</a>
+<a href="apps.html">Приложения</a>
+<a href="moving.html">Перенос файлов</a>
+<h2>Хранилище</h2>
+<a href="storage.html">Хранилище</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="snapshots.html">Снимки и старые версии</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<h2>Безопасность</h2>
+<a href="safety.html">Безопасность</a>
+<a href="alerts.html" aria-current="page">Уведомления и состояние</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<h2>Уход за NAS</h2>
+<a href="updates.html">Обновления, время и сброс</a>
+<a href="recovery.html">Когда что-то сломалось</a>
+<a href="troubleshooting.html">Устранение неполадок</a>
+<h2>Справка</h2>
+<a href="faq.html">Вопросы, которые задают люди</a>
+<a href="glossary.html">Слова</a>
+<a href="commands.html">Командная строка</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Руководство JhyalOS</a> <span aria-hidden="true">›</span> Безопасность</p>
+
+<h1 id="part-0">Уведомления и состояние</h1>
+<p class="lead">NAS следит за собой сам: за дисками, пулами, резервными копиями, питанием и многим другим. Когда что-то требует вашего внимания, он говорит, что не так, в безопасности ли ваши файлы и что делать дальше. Эта страница о том, как сделать так, чтобы такое сообщение дошло до вас, и как читать, как дела у NAS.</p>
+<figure><img src="../img/alerts.webp" alt="Настройки, «Уведомления»: способы, которыми NAS связывается с вами, и прошлые уведомления." loading="lazy"><figcaption>Настройки, «Уведомления»: способы, которыми NAS связывается с вами, и прошлые уведомления.</figcaption></figure>
+<h2 id="where-alerts-show"><a class="self" href="#where-alerts-show">Где показываются уведомления</a></h2>
+<ul><li><b>Колокольчик</b> на верхней панели считает, что требует внимания прямо сейчас, и перечисляет это со временем, когда каждое началось.</li><li><b>Виджет «Состояние»</b> на рабочем столе пишет <b>Всё работает</b> или сколько вещей требуют внимания.</li><li><b>Сообщение</b> всплывает в правом верхнем углу, когда происходит что-то новое.</li><li><b>Ваш телефон или почтовый ящик</b>, когда вы настроите один из способов ниже. Это самое важное: никто не заглядывает в свой NAS каждый день.</li></ul>
+<p>Уведомление исчезает само, когда причина устранена.</p>
+<h2 id="choose-how-alerts-reach-you"><a class="self" href="#choose-how-alerts-reach-you">Выберите, как уведомления дойдут до вас</a></h2>
+<p>В <b>Настройки</b>, затем <b>Уведомления</b> нажмите <b>Добавить способ связи</b>.</p>
+<div class="scroll"><table><thead><tr><th>Способ</th><th>Подходит для</th><th>Что нужно</th></tr></thead><tbody><tr><td><b>Уведомление на телефон</b></td><td>Большинства людей</td><td>Бесплатное приложение ntfy. Учётная запись не нужна</td></tr><tr><td><b>Эл. почта</b></td><td>Почтового ящика, который вы читаете каждый день</td><td>Данные сервера исходящей почты вашего провайдера</td></tr><tr><td><b>Webhook</b></td><td>Home Assistant, чатов и скриптов</td><td>Адрес, который принимает сообщения</td></tr></tbody></table></div>
+<p>Для каждого способа вы выбираете, <b>какие уведомления</b> он получает: только срочные, срочные и предупреждения или все. Затем <b>Сохранить и отправить тест</b>: тестовое сообщение уходит сразу. Если оно не пришло, на странице написано, на чём споткнулась последняя попытка.</p>
+<h3 id="to-your-phone-with-ntfy"><a class="self" href="#to-your-phone-with-ntfy">На телефон, через ntfy</a></h3>
+<ol><li>Установите на телефон приложение <b>ntfy</b>.</li><li>В <b>Настройки</b>, <b>Уведомления</b> выберите <b>Уведомление на телефон</b>. NAS предложит тему — длинное название, которое трудно угадать.</li><li>В приложении подпишитесь на эту тему.</li><li>Нажмите <b>Сохранить и отправить тест</b>. Телефон должен завибрировать через несколько секунд.</li></ol>
+<div class="note warn"><b>Осторожно</b><p>Любой, кто знает тему, может читать ваши уведомления, поэтому оставьте длинную тему, которую предложил NAS.</p></div>
+<h3 id="by-email"><a class="self" href="#by-email">По электронной почте</a></h3>
+<p>Выберите <b>Эл. почта</b> и укажите, куда отправлять, сервер исходящей почты вашего провайдера (провайдер называет это SMTP) и имя пользователя и пароль для него. Многие провайдеры требуют здесь <i>пароль приложения</i>, а не обычный: ищите его в настройках безопасности вашей почтовой учётной записи.</p>
+<h2 id="keep-reaching-you"><a class="self" href="#keep-reaching-you">Что NAS делает, чтобы всё равно до вас достучаться</a></h2>
+<ul><li>То, что не удалось отправить, пробуется снова в течение недели, поэтому уведомления, возникшие, когда не было интернета, всё равно придут.</li><li><b>Еженедельное приветствие</b> показывает, что путь всё ещё работает. Если приветствие перестало приходить, проверьте NAS.</li><li>Способ, который не работает уже сутки, сам становится уведомлением, показываемым на рабочем столе.</li><li><b>Прошлые уведомления</b> хранятся год, в <b>Настройки</b>, <b>Уведомления</b>.</li></ul>
+<h2 id="what-alerts-mean"><a class="self" href="#what-alerts-mean">Что означают уведомления</a></h2>
+<div class="scroll"><table><thead><tr><th>Уведомление</th><th>Ваши файлы</th><th>Что делать</th></tr></thead><tbody><tr><td>Диск изнашивается</td><td>В безопасности</td><td>Закажите замену и <a href="pools.html#when-a-drive-fails">замените диск</a> в ближайшее время</td></tr><tr><td>Диск вышел из строя, пул требует внимания</td><td>В безопасности, пока у пула осталась защита</td><td><a href="pools.html#when-a-drive-fails">Замените диск</a> сейчас</td></tr><tr><td>Проверка данных нашла повреждения</td><td>Пул сообщает, что не удалось исправить</td><td>Откройте <b>Хранилище</b>; замените диск, на котором есть ошибки</td></tr><tr><td>Пул заполняется</td><td>В безопасности</td><td><a href="storage.html#when-a-pool-fills-up">Освободите место</a> или добавьте диски</td></tr><tr><td>Системный диск заполнен</td><td>В безопасности</td><td>Создайте файл для поддержки и <a href="recovery.html#ask-for-help">попросите помощи</a></td></tr><tr><td>Сразу изменилось много файлов</td><td>Последний хороший снимок заблокирован</td><td><a href="snapshots.html#when-many-files-change-at-once">Решите</a>: это были вы?</td></tr><tr><td>Резервная копия вне дома не выполнялась три дня</td><td>Недавно копии не было</td><td>Откройте <b>Настройки</b>, <b>Резервное копирование</b> и посмотрите почему</td></tr><tr><td>Адрес заблокирован</td><td>В безопасности</td><td>Ничего, если это были не вы. См. <a href="safety.html#wrong-passwords">Неверные пароли</a></td></tr><tr><td>UPS работает от батареи</td><td>В безопасности; NAS выключится по порядку</td><td>Ничего. См. <a href="safety.html#a-power-cut">Отключение электричества</a></td></tr><tr><td>Обновление не удалось</td><td>В безопасности; NAS вернулся к прежнему</td><td>Прочитайте, что было не так, в разделе <a href="updates.html#when-an-update-does-not-work">Обновления</a></td></tr><tr><td>Способ отправки уведомлений перестал работать</td><td>В безопасности</td><td>Исправьте или замените его в <b>Настройки</b>, <b>Уведомления</b></td></tr></tbody></table></div>
+<h2 id="what-the-nas-checks-by-itself"><a class="self" href="#what-the-nas-checks-by-itself">Что NAS проверяет сам</a></h2>
+<div class="scroll"><table><thead><tr><th>Когда</th><th>Что</th></tr></thead><tbody><tr><td>Постоянно</td><td>Состояние дисков, состояние пулов, насколько всё заполнено, температуры</td></tr><tr><td>Каждые 10 минут</td><td>Не изменилось ли сразу много файлов в какой-нибудь папке</td></tr><tr><td>Каждую ночь</td><td>Обновления безопасности, копии данных каждого приложения, резервная копия вне дома</td></tr><tr><td>Каждую неделю</td><td>Короткая самопроверка каждого диска, проверка резервной копии вне дома</td></tr><tr><td>Каждый месяц</td><td>Длинная самопроверка каждого диска и проверка данных каждого пула</td></tr></tbody></table></div>
+<p>Проверки идут в предутренние часы и никогда не идут на двух дисках одновременно.</p>
+<h2 id="activity"><a class="self" href="#activity">Действия</a></h2>
+<figure><img src="../img/activity.webp" alt="Действия: насколько занят NAS, приложения, использующие больше всего памяти, недавние задачи и изменения." loading="lazy"><figcaption>Действия: насколько занят NAS, приложения, использующие больше всего памяти, недавние задачи и изменения.</figcaption></figure>
+<p>Приложение <b>Действия</b> показывает:</p>
+<ul><li><b>Процессор, память и сеть</b>, для каждого — график за последние минуты.</li><li><b>Больше всего памяти сейчас</b>: какие приложения её используют и предел каждого.</li><li><b>Недавние задачи</b>: работа, которую NAS сделал или делает, например создание пула, установка приложения или обновление, с пометкой, ждёт ли она, выполняется, завершена или не удалась.</li><li><b>Изменения</b>: каждое изменение и вход, с указанием кто, когда и с какого адреса. Хранятся 90 дней. <b>Сохранить как таблицу</b> сохраняет список.</li></ul>
+<div class="note tip"><b>Совет</b><p>Интересно, почему NAS тормозит? Сначала откройте «Действия». Приложение, использующее всю свою память, или идущая проверка данных обычно всё объясняют.</p></div>
+<footer>
+<div class="turn"><a class="prev" href="safety.html"><small>Назад</small>Безопасность</a><a class="next" href="backup.html"><small>Далее</small>Резервная копия вне дома</a></div>
+<p class="tell">На этой странице что-то непонятно или неверно? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Сообщите нам</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="На этой странице"><b>На этой странице</b>
+<a href="#where-alerts-show">Где показываются уведомления</a>
+<a href="#choose-how-alerts-reach-you">Выберите, как уведомления дойдут до вас</a>
+<a href="#keep-reaching-you">Что NAS делает, чтобы всё равно до вас достучаться</a>
+<a href="#what-alerts-mean">Что означают уведомления</a>
+<a href="#what-the-nas-checks-by-itself">Что NAS проверяет сам</a>
+<a href="#activity">Действия</a></aside>
+</body>
+</html>

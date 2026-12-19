@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meldungen und Zustand · JhyalOS-Anleitung</title>
+<meta name="description" content="Das NAS beobachtet sich selbst: Laufwerke, Pools, Backups, Strom und mehr. Wenn es dich braucht, sagt es, was nicht stimmt, ob deine Dateien sicher sind und was du als Nächstes tun sollst. Diese Seite handelt davon, dass diese Nachricht dich erreicht, und davon, wie du liest, wie es dem NAS geht.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../alerts.html" lang="en" hreflang="en">English</a>
+<a href="../de/alerts.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/alerts.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/alerts.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/alerts.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/alerts.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/alerts.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/alerts.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/alerts.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/alerts.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html" aria-current="page">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Sicher halten</p>
+
+<h1 id="meldungen-und-zustand">Meldungen und Zustand</h1>
+<p class="lead">Das NAS beobachtet sich selbst: Laufwerke, Pools, Backups, Strom und mehr. Wenn es dich braucht, sagt es, was nicht stimmt, ob deine Dateien sicher sind und was du als Nächstes tun sollst. Diese Seite handelt davon, dass diese Nachricht dich erreicht, und davon, wie du liest, wie es dem NAS geht.</p>
+<figure><img src="../img/alerts.webp" alt="Einstellungen, Meldungen: die Wege, auf denen das NAS dich erreicht, und frühere Meldungen." loading="lazy"><figcaption>Einstellungen, Meldungen: die Wege, auf denen das NAS dich erreicht, und frühere Meldungen.</figcaption></figure>
+<h2 id="where-alerts-show"><a class="self" href="#where-alerts-show">Wo Meldungen erscheinen</a></h2>
+<ul><li><b>Die Glocke</b> in der oberen Leiste zählt, was gerade Aufmerksamkeit braucht, und listet es mit dem Zeitpunkt auf, seit dem es besteht.</li><li><b>Das Widget „Zustand“</b> auf dem Schreibtisch sagt <b>Alles funktioniert</b> oder wie viele Dinge Aufmerksamkeit brauchen.</li><li><b>Eine Notiz</b> erscheint oben rechts, wenn etwas Neues passiert.</li><li><b>Dein Telefon oder Posteingang</b>, sobald du unten einen Weg einrichtest. Das ist der, auf den es ankommt: Niemand sieht jeden Tag nach seinem NAS.</li></ul>
+<p>Eine Meldung verschwindet von selbst, wenn behoben ist, was sie ausgelöst hat.</p>
+<h2 id="choose-how-alerts-reach-you"><a class="self" href="#choose-how-alerts-reach-you">Wähle, wie dich Meldungen erreichen</a></h2>
+<p>Drücke in <b>Einstellungen</b>, dann <b>Meldungen</b>, auf <b>Benachrichtigungsweg hinzufügen</b>.</p>
+<div class="scroll"><table><thead><tr><th>Weg</th><th>Gut für</th><th>Du brauchst</th></tr></thead><tbody><tr><td><b>Mitteilung aufs Telefon</b></td><td>Die meisten Leute</td><td>Die kostenlose ntfy-App. Kein Konto nötig</td></tr><tr><td><b>E-Mail</b></td><td>Einen Posteingang, den du jeden Tag liest</td><td>Die Angaben zum Postausgangsserver deines Mail-Anbieters</td></tr><tr><td><b>Webhook</b></td><td>Home Assistant, Chat-Dienste und Skripte</td><td>Eine Adresse, die Nachrichten annimmt</td></tr></tbody></table></div>
+<p>Für jeden Weg wählst du, <b>welche Meldungen</b> er bekommt: nur dringende, dringende und Warnungen oder alle. Drücke dann <b>Speichern und Test senden</b>: Eine Testnachricht geht sofort raus. Kommt sie nicht an, sagt die Seite, woran der letzte Versuch gescheitert ist.</p>
+<h3 id="to-your-phone-with-ntfy"><a class="self" href="#to-your-phone-with-ntfy">Auf dein Telefon, mit ntfy</a></h3>
+<ol><li>Installiere die App <b>ntfy</b> auf deinem Telefon.</li><li>Wähle in <b>Einstellungen</b>, <b>Meldungen</b> die <b>Mitteilung aufs Telefon</b>. Das NAS schlägt ein Thema vor, einen langen Namen, der schwer zu erraten ist.</li><li>Abonniere in der App dieses Thema.</li><li>Drücke <b>Speichern und Test senden</b>. Dein Telefon sollte innerhalb von Sekunden brummen.</li></ol>
+<div class="note warn"><b>Vorsicht</b><p>Jeder, der das Thema kennt, kann deine Meldungen lesen, also behalte das lange, das das NAS vorschlägt.</p></div>
+<h3 id="by-email"><a class="self" href="#by-email">Per E-Mail</a></h3>
+<p>Wähle <b>E-Mail</b> und fülle aus, wohin sie gehen soll, den Postausgangsserver deines Anbieters (dein Anbieter nennt ihn SMTP) und den Benutzernamen und das Passwort dafür. Viele Anbieter wollen hier ein <i>App-Passwort</i>, nicht dein gewohntes: Such es in den Sicherheitseinstellungen deines Mail-Kontos.</p>
+<h2 id="keep-reaching-you"><a class="self" href="#keep-reaching-you">Was das NAS tut, um dich weiter zu erreichen</a></h2>
+<ul><li>Was nicht gesendet werden kann, wird eine Woche lang erneut versucht, sodass Meldungen aus einer Zeit ohne Internet trotzdem ankommen.</li><li><b>Ein wöchentliches Hallo</b> zeigt, dass der Weg noch funktioniert. Bleibt das Hallo aus, sieh nach dem NAS.</li><li>Ein Weg, der einen Tag lang gescheitert ist, ist selbst eine Meldung und wird auf dem Schreibtisch angezeigt.</li><li><b>Frühere Meldungen</b> werden ein Jahr lang aufbewahrt, unter <b>Einstellungen</b>, <b>Meldungen</b>.</li></ul>
+<h2 id="what-alerts-mean"><a class="self" href="#what-alerts-mean">Was Meldungen bedeuten</a></h2>
+<div class="scroll"><table><thead><tr><th>Meldung</th><th>Deine Dateien</th><th>Was zu tun ist</th></tr></thead><tbody><tr><td>Ein Laufwerk verschleißt</td><td>Sicher</td><td>Bestelle Ersatz und <a href="pools.html#when-a-drive-fails">ersetze es</a> bald</td></tr><tr><td>Ein Laufwerk ist ausgefallen, der Pool braucht Aufmerksamkeit</td><td>Sicher, solange der Pool noch Schutz hat</td><td><a href="pools.html#when-a-drive-fails">Ersetze das Laufwerk</a> jetzt</td></tr><tr><td>Eine Datenprüfung hat Schäden gefunden</td><td>Der Pool sagt, was nicht repariert werden konnte</td><td>Öffne <b>Speicher</b>; ersetze das Laufwerk mit Fehlern</td></tr><tr><td>Ein Pool füllt sich</td><td>Sicher</td><td><a href="storage.html#when-a-pool-fills-up">Schaffe Platz</a> oder füge Laufwerke hinzu</td></tr><tr><td>Das Systemlaufwerk ist voll</td><td>Sicher</td><td>Erstelle eine Supportdatei und <a href="recovery.html#ask-for-help">hol dir Hilfe</a></td></tr><tr><td>Viele Dateien haben sich auf einmal geändert</td><td>Der letzte gute Snapshot ist gesperrt</td><td><a href="snapshots.html#when-many-files-change-at-once">Entscheide</a>: Warst du das?</td></tr><tr><td>Das externe Backup lief drei Tage lang nicht</td><td>In letzter Zeit nicht gesichert</td><td>Öffne <b>Einstellungen</b>, <b>Backup</b> und sieh nach, warum</td></tr><tr><td>Eine Adresse wurde gesperrt</td><td>Sicher</td><td>Nichts, außer du warst es. Siehe <a href="safety.html#wrong-passwords">Falsche Passwörter</a></td></tr><tr><td>Die UPS läuft auf Akku</td><td>Sicher; das NAS fährt geordnet herunter</td><td>Nichts. Siehe <a href="safety.html#a-power-cut">Ein Stromausfall</a></td></tr><tr><td>Ein Update hat nicht funktioniert</td><td>Sicher; das NAS ist zurückgegangen</td><td>Lies, was nicht stimmte, unter <a href="updates.html#when-an-update-does-not-work">Updates</a></td></tr><tr><td>Ein Weg, Meldungen zu senden, funktioniert nicht mehr</td><td>Sicher</td><td>Repariere oder ersetze ihn, in <b>Einstellungen</b>, <b>Meldungen</b></td></tr></tbody></table></div>
+<h2 id="what-the-nas-checks-by-itself"><a class="self" href="#what-the-nas-checks-by-itself">Was das NAS von selbst prüft</a></h2>
+<div class="scroll"><table><thead><tr><th>Wann</th><th>Was</th></tr></thead><tbody><tr><td>Die ganze Zeit</td><td>Zustand der Laufwerke, Zustand der Pools, wie voll alles ist, Temperaturen</td></tr><tr><td>Alle 10 Minuten</td><td>Ob sich in einem Ordner viele Dateien auf einmal geändert haben</td></tr><tr><td>Jede Nacht</td><td>Sicherheitsupdates, Kopien der Daten jeder App, das externe Backup</td></tr><tr><td>Jede Woche</td><td>Ein kurzer Selbsttest jedes Laufwerks, eine Prüfung des externen Backups</td></tr><tr><td>Jeden Monat</td><td>Ein langer Selbsttest jedes Laufwerks und eine Datenprüfung jedes Pools</td></tr></tbody></table></div>
+<p>Prüfungen laufen in den frühen Morgenstunden, nie zwei gleichzeitig auf den Laufwerken.</p>
+<h2 id="activity"><a class="self" href="#activity">Aktivität</a></h2>
+<figure><img src="../img/activity.webp" alt="Aktivität: wie ausgelastet das NAS ist, die Apps mit dem größten Speicherbedarf, letzte Aufgaben und Änderungen." loading="lazy"><figcaption>Aktivität: wie ausgelastet das NAS ist, die Apps mit dem größten Speicherbedarf, letzte Aufgaben und Änderungen.</figcaption></figure>
+<p>Die App <b>Aktivität</b> zeigt:</p>
+<ul><li><b>Prozessor, Arbeitsspeicher und Netzwerk</b>, jeweils mit einem Verlauf der letzten Minuten.</li><li><b>Brauchen gerade am meisten Speicher</b>: die Apps, die das tun, und das Limit jeder einzelnen.</li><li><b>Letzte Aufgaben</b>: Arbeit, die das NAS erledigt hat oder erledigt, etwa einen Pool aufbauen, eine App oder ein Update installieren, mit dem Stand, ob sie wartet, läuft, fertig ist oder fehlgeschlagen ist.</li><li><b>Änderungen</b>: jede Änderung und Anmeldung, mit wer, wann und von welcher Adresse. 90 Tage lang aufbewahrt. <b>Als Tabelle speichern</b> speichert die Liste.</li></ul>
+<div class="note tip"><b>Tipp</b><p>Du fragst dich, warum das NAS langsam ist? Öffne zuerst „Aktivität“. Eine App, die ihren ganzen Arbeitsspeicher nutzt, oder eine laufende Datenprüfung erklärt es meist.</p></div>
+<footer>
+<div class="turn"><a class="prev" href="safety.html"><small>Davor</small>Sicher halten</a><a class="next" href="backup.html"><small>Weiter</small>Externes Backup</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#where-alerts-show">Wo Meldungen erscheinen</a>
+<a href="#choose-how-alerts-reach-you">Wähle, wie dich Meldungen erreichen</a>
+<a href="#keep-reaching-you">Was das NAS tut, um dich weiter zu erreichen</a>
+<a href="#what-alerts-mean">Was Meldungen bedeuten</a>
+<a href="#what-the-nas-checks-by-itself">Was das NAS von selbst prüft</a>
+<a href="#activity">Aktivität</a></aside>
+</body>
+</html>

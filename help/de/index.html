@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hier anfangen · JhyalOS-Anleitung</title>
+<title>JhyalOS-Anleitung</title>
+<meta name="description" content="Alles über die Einrichtung deines NAS und das Leben damit, in einfachen Worten. Neu hier? Folge der ersten Stunde weiter unten. Du suchst nur eine Sache? Nutze die Suche oben oder such dir ein Thema aus.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Anleitung"><b>JhyalOS-Anleitung</b>
-<a href="./" aria-current="page">Hier anfangen</a>
-<a href="install.html">Installieren</a>
-<a href="setup.html">Ersteinrichtung</a>
-<a href="shares.html">Freigegebene Ordner</a>
-<a href="moving.html">Einziehen</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Sicher halten</a>
-<a href="backup.html">Externes Backup</a>
-<a href="network.html">Netzwerk und Adresse</a>
-<a href="encryption.html">Verschlüsselte Ordner</a>
-<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
-<a href="updates.html">Updates</a>
-<a href="recovery.html">Wenn etwas kaputtgeht</a>
-<a href="commands.html">Befehlszeile</a>
-<div class="langs" aria-label="Sprachen"><a href=".././" lang="en" hreflang="en">English</a>
+<body class="home">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href=".././" lang="en" hreflang="en">English</a>
 <a href="../de/./" lang="de" hreflang="de" aria-current="true">Deutsch</a>
 <a href="../es/./" lang="es" hreflang="es">Español</a>
 <a href="../fr/./" lang="fr" hreflang="fr">Français</a>
@@ -31,19 +23,84 @@
 <a href="../ne/./" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/./" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/./" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/./" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="start-here">Hier anfangen</h1>
-<p>JhyalOS macht aus einem PC oder einem Raspberry Pi ein NAS: einen kleinen Computer, der die Dateien deiner Familie aufbewahrt, sie mit allen Geräten im Haus teilt und Apps für Fotos, Filme und mehr ausführt. Du verwaltest es im Browser, in einfachen Worten.</p>
-<h2 id="what-you-need">Was du brauchst</h2>
-<ul><li>Einen 64-Bit-PC oder einen Raspberry Pi 4 oder 5 mit mindestens 2 GB Arbeitsspeicher. 4 GB oder mehr sind besser, wenn du Apps nutzen willst.</li><li>Ein kleines Laufwerk für das System. Am besten eine SSD. SD-Karten und USB-Sticks funktionieren, nutzen sich aber ab.</li><li>Ein oder mehrere weitere Laufwerke für deine Dateien. Zwei gleich große sind ein guter Anfang: Dann kann eines ausfallen, ohne dass etwas verloren geht. Laufwerke <a href="pools.html">unterschiedlicher Größe</a> funktionieren auch.</li><li>Ein Netzwerkkabel zu deinem Router.</li></ul>
-<p class="note">JhyalOS ist jung und kommt ohne Garantie. Bewahre von allem, was du nicht verlieren darfst, eine weitere Kopie auf. Ein NAS schützt dich vor einem kaputten Laufwerk, nicht vor Feuer, Diebstahl oder deinen eigenen Fehlern.</p>
-<h2 id="the-first-hour">Die erste Stunde</h2>
-<ol><li><a href="install.html">Installiere es</a> und öffne die angezeigte Adresse in einem Browser.</li><li><a href="setup.html">Beantworte die Fragen der Einrichtung</a>. Schreib dir den Wiederherstellungsschlüssel auf, wenn er angezeigt wird.</li><li><a href="shares.html">Öffne deinen freigegebenen Ordner</a> auf deinem Computer und kopiere etwas hinein.</li><li><a href="apps.html">Füge eine App hinzu</a>, etwa Immich für deine Fotos.</li><li><a href="safety.html">Mach es sicher</a>: Vertraue dem Zertifikat des NAS und schalte die Anmeldung in zwei Schritten ein.</li></ol>
-<h2 id="around-the-desktop">Rund um den Schreibtisch</h2>
-<p>Das NAS öffnet sich als Schreibtisch, mit deinen Apps links und Widgets rechts.</p>
-<ul><li><b>Suchen.</b> Drücke Ctrl+K, auf einem Mac Cmd+K, oder klicke auf die Lupe in der oberen Leiste. Die Suche findet Apps, Einstellungen, Aktionen wie einen Neustart und Apps im App Store.</li><li><b>Fenster.</b> Zieh ein Fenster an seiner Titelleiste. Lass es am linken oder rechten Rand los, damit es diese Bildschirmhälfte füllt, in einer Ecke für ein Viertel oder auf der oberen Leiste für den ganzen Bildschirm. Zieh an einem Rand, um die Größe zu ändern. Ein Rechtsklick auf die Titelleiste bietet dieselben Möglichkeiten.</li><li><b>Rechtsklick auf den Schreibtisch</b>, um Fenster nebeneinander oder überlappend anzuordnen, den Schreibtisch anzuzeigen, das Hintergrundbild zu ändern, die Widgets zu bearbeiten oder den Bildschirm zu sperren. Mit einem Rechtsklick auf ein Symbol blendest du es aus.</li><li><b>Widgets.</b> Mit „Widgets bearbeiten“ wählst du, welche Widgets erscheinen, etwa Prozessor und Arbeitsspeicher, Netzwerk, Temperaturen, Backups, die UPS und deine Apps. Zieh sie in die Reihenfolge, die dir gefällt. „Erste Schritte“ zeigt, was noch einzurichten ist, und verschwindet, wenn alles erledigt ist.</li><li><b>Notizen.</b> Wenn etwas deine Aufmerksamkeit braucht oder eine Arbeit, die du gestartet hast, fertig ist, erscheint oben rechts eine Notiz. Die Glocke zeigt alles, was Aufmerksamkeit braucht, und seit wann.</li><li><b>Darstellung</b>, im Menü unter deinem Anfangsbuchstaben, ändert die Farben und das Hintergrundbild. Das wird in dem Browser gespeichert, den du benutzt, sodass jeder Computer seine eigene Darstellung haben kann.</li><li><b>Bildschirm sperren</b>, im selben Menü, wenn du weggehst. Beim Sperren wird dieser Browser abgemeldet, sodass er zum Öffnen dein Passwort oder einen Passkey braucht. Deine Fenster kommen dahin zurück, wo sie waren. Unter „Darstellung“ kann der Bildschirm auch nach einigen Minuten ohne Aktivität gesperrt werden.</li></ul>
-<p class="next"><a href="install.html">Weiter: Installieren</a></p>
+<a href="../zh/./" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./" aria-current="page">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+
+
+<h1 id="jhyalos-anleitung">JhyalOS-Anleitung</h1>
+<p class="lead">Alles über die Einrichtung deines NAS und das Leben damit, in einfachen Worten. Neu hier? Folge der ersten Stunde weiter unten. Du suchst nur eine Sache? Nutze die Suche oben oder such dir ein Thema aus.</p>
+<figure><img src="../img/desktop.webp" alt="Der JhyalOS-Schreibtisch: deine Apps links, ein Fenster in der Mitte und rechts Widgets für Zustand, Speicher und Laufwerke." loading="lazy"><figcaption>Der JhyalOS-Schreibtisch: deine Apps links, ein Fenster in der Mitte und rechts Widgets für Zustand, Speicher und Laufwerke.</figcaption></figure>
+<h2 id="what-jhyalos-is"><a class="self" href="#what-jhyalos-is">Was JhyalOS ist</a></h2>
+<p>JhyalOS macht aus einem PC oder einem Raspberry Pi ein NAS: einen kleinen Computer, der immer läuft, die Dateien deiner Familie auf eigenen Laufwerken aufbewahrt, sie mit allen Geräten im Haus teilt und Apps für Fotos, Filme, Dokumente und mehr ausführt. Du verwaltest es auf einem Schreibtisch im Browser. Bei uns wird nichts gespeichert, und ein Konto bei uns brauchst du nicht.</p>
+<h2 id="the-first-hour"><a class="self" href="#the-first-hour">Die erste Stunde</a></h2>
+<ol><li><b><a href="#what-you-need">Prüfe, was du brauchst</a></b>, gleich weiter unten.</li><li><b><a href="install.html">Installiere es</a></b> und öffne die angezeigte Adresse in einem Browser auf deinem Computer oder Telefon.</li><li><b><a href="setup.html">Beantworte die Fragen der Einrichtung</a>.</b> Nur das Konto ist Pflicht. Schreib dir den Wiederherstellungsschlüssel auf, wenn er angezeigt wird.</li><li><b><a href="shares.html">Öffne deinen freigegebenen Ordner</a></b> auf deinem Computer und kopiere etwas hinein.</li><li><b><a href="apps.html">Füge eine App hinzu</a></b>, etwa Immich für deine Fotos oder Jellyfin für Filme.</li><li><b><a href="safety.html">Mach es sicher</a></b>: Vertraue dem Zertifikat des NAS, schalte die Anmeldung in zwei Schritten ein und wähle, <a href="alerts.html">wie dich Meldungen erreichen</a>.</li></ol>
+<div class="note tip"><b>Tipp</b><p>Das Widget <b>Erste Schritte</b> auf dem Schreibtisch zeigt dieselbe Liste und hakt ab, was erledigt ist.</p></div>
+<h2 id="what-you-need"><a class="self" href="#what-you-need">Was du brauchst</a></h2>
+<ul><li><b>Einen Computer dafür.</b> Einen 64-Bit-PC oder einen Raspberry Pi 4 oder 5 mit mindestens 2 GB Arbeitsspeicher. 4 GB oder mehr sind besser, wenn du Apps nutzen willst.</li><li><b>Ein kleines Laufwerk für das System.</b> Am besten eine SSD. SD-Karten und USB-Sticks funktionieren, nutzen sich aber ab.</li><li><b>Ein oder mehrere weitere Laufwerke für deine Dateien.</b> Zwei gleich große sind ein guter Anfang: Dann kann eines ausfallen, ohne dass etwas verloren geht. Laufwerke <a href="pools.html">unterschiedlicher Größe</a> funktionieren auch.</li><li><b>Ein Netzwerkkabel</b> zu deinem Router. Ein Kabel ist schneller und stabiler als WLAN, und ein NAS braucht beides.</li></ul>
+<div class="note warn"><b>Vorsicht</b><p>JhyalOS ist jung und kommt ohne Garantie. Es wurde in virtuellen Maschinen getestet und sucht Leute, die es auf echten ausprobieren. Bewahre von allem, was du nicht verlieren darfst, eine weitere Kopie auf. Ein NAS schützt dich vor einem kaputten Laufwerk, nicht vor Feuer, Diebstahl oder deinen eigenen Fehlern. Dafür siehe <a href="backup.html">Externes Backup</a>.</p></div>
+<section class="topics"><h2>Erste Schritte</h2><div class="cards"><a class="card" href="install.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/></svg><b>Installieren</b><span>Bring JhyalOS auf einen PC oder einen Raspberry Pi. Es dauert etwa eine halbe Stunde, meist wartest du nur.</span></a>
+<a class="card" href="setup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><b>Ersteinrichtung</b><span>Ein paar Fragen, und dein NAS ist bereit. Nur das Konto ist Pflicht; alles andere kannst du mit Später erledigen überspringen und vom Schreibtisch aus nachholen.</span></a>
+<a class="card" href="desktop.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4zM9 20h6M12 16v4"/></svg><b>Der Schreibtisch</b><span>Das NAS öffnet sich als Schreibtisch in deinem Browser: Apps als Symbole, Fenster, die du verschieben kannst, und Widgets, die zeigen, wie es dem NAS geht. Diese Seite führt dich herum.</span></a></div></section>
+<section class="topics"><h2>Im Alltag</h2><div class="cards"><a class="card" href="shares.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg><b>Freigegebene Ordner</b><span>Ein freigegebener Ordner ist ein Ordner auf dem NAS, der sich auf deinem Computer, Telefon oder Fernseher öffnet wie jeder andere Ordner. Diese Seite zeigt, wie du einen von jeder Art Gerät aus öffnest und wie du einen mit deiner Familie teilst.</span></a>
+<a class="card" href="files.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5"/></svg><b>Dateien im Browser</b><span>Die App „Dateien“ zeigt jeden freigegebenen Ordner, den du nutzen darfst, in jedem Browser, ohne dass etwas zu installieren ist. Hochladen, herunterladen, aufräumen, Gelöschtes zurückholen und eine Datei an jemanden außerhalb der Familie weitergeben.</span></a>
+<a class="card" href="people.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5.5M17 14.5a6 6 0 0 1 4 5.5"/></svg><b>Personen und Gruppen</b><span>Jeder, der das NAS nutzt, bekommt ein eigenes Konto: einen Namen und ein Passwort, für den Schreibtisch im Browser und für freigegebene Ordner. Diese Seite handelt davon, wie du Personen hinzufügst, was jede darf und was zu tun ist, wenn jemand ein Passwort vergisst.</span></a>
+<a class="card" href="apps.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><b>Apps</b><span>Der App Store hat Apps für Fotos, Filme, Musik, Dokumente, Passwörter und mehr. Such dir eine aus, drücke Installieren und öffne sie. JhyalOS hält jede App an ihrem eigenen Platz, aktualisiert sie sicher und sichert ihre Daten.</span></a>
+<a class="card" href="moving.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h13m0 0l-4-4m4 4l-4 4M20 5v14"/></svg><b>Umzug</b><span>Hol deine Dateien von einem alten NAS, einem USB-Laufwerk oder einem anderen Computer herüber. Dateien übernehmen auf dem Schreibtisch kopiert sie und liest dann jede Datei auf beiden Seiten noch einmal, um sicherzugehen, dass jede vollständig angekommen ist.</span></a></div></section>
+<section class="topics"><h2>Speicher</h2><div class="cards"><a class="card" href="storage.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v4H4zM4 14h16v4H4zM7 8h.01M7 16h.01"/></svg><b>Speicher</b><span>Im Speicher siehst du deine Laufwerke, fasst sie zu Pools zusammen, erstellst Ordner und prüfst, ob alles in Ordnung ist. Diese Seite erklärt die Begriffe einmal und dann, wie du jedes Ding machst.</span></a>
+<a class="card" href="pools.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c4.4 0 8 1.1 8 2.5v11c0 1.4-3.6 2.5-8 2.5s-8-1.1-8-2.5v-11C4 5.100 7.600 4 12 4zM4 6.5C4 7.900 7.600 9 12 9s8-1.100 8-2.500M4 12c0 1.400 3.600 2.500 8 2.500s8-1.100 8-2.500"/></svg><b>Pools, die zu deinen Laufwerken passen</b><span>Welche Art von Pool du für die Laufwerke wählst, die du hast, und wie du einen Pool später änderst: ein Laufwerk ersetzen, Laufwerke hinzufügen, einen Lese-Cache hinzufügen oder die Laufwerke schlafen lassen.</span></a>
+<a class="card" href="snapshots.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2M4.500 12a7.500 7.500 0 1 0 2.200-5.300M4 4v4h4"/></svg><b>Snapshots und alte Versionen</b><span>Ein Snapshot merkt sich, wie ein Ordner zu einem Zeitpunkt aussah. Anfangs kostet er fast keinen Platz und lässt dich eine Datei zurückholen, die du geändert oder gelöscht hast, oder einen ganzen Ordner, nachdem etwas gründlich schiefgegangen ist.</span></a>
+<a class="card" href="encryption.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z"/></svg><b>Verschlüsselte Ordner</b><span>Ein verschlüsselter Ordner lässt sich nicht von einem Laufwerk lesen, das gestohlen, verkauft oder zur Reparatur eingeschickt wurde. Nutze einen für Unterlagen, Briefe und alles, was ein Fremder nicht lesen soll.</span></a></div></section>
+<section class="topics"><h2>Sicher halten</h2><div class="cards"><a class="card" href="safety.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/></svg><b>Sicher halten</b><span>Fünf Dinge machen ein NAS für zu Hause sicher: eine Verbindung, die niemand mitlesen kann, ein zweiter Schritt bei der Anmeldung, ein Weg von außen, der nichts zum Internet hin öffnet, ein Plan für Stromausfälle und ein Backup. Diese Seite behandelt die ersten vier.</span></a>
+<a class="card" href="alerts.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.500 2h-15zM10 21h4"/></svg><b>Meldungen und Zustand</b><span>Das NAS beobachtet sich selbst: Laufwerke, Pools, Backups, Strom und mehr. Wenn es dich braucht, sagt es, was nicht stimmt, ob deine Dateien sicher sind und was du als Nächstes tun sollst. Diese Seite handelt davon, dass diese Nachricht dich erreicht, und davon, wie du liest, wie es dem NAS geht.</span></a>
+<a class="card" href="backup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.500-7.970A5.500 5.500 0 0 1 17.300 9 4.500 4.500 0 0 1 17 18M12 12v8m0-8l-3 3m3-3l3 3"/></svg><b>Externes Backup</b><span>Eine Kopie von allem in einem anderen Gebäude: Online-Speicher, ein Computer im Haus eines Freundes oder ein zweites JhyalOS-NAS. Verschlüsselt, bevor sie dein Zuhause verlässt.</span></a>
+<a class="card" href="network.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v6M5 21v-4h14v4M12 9v4M5 17v-4h14v4M10 3h4v0"/></svg><b>Netzwerk und Adresse</b><span>Eine feste Adresse, zwei Anschlüsse als einer, getrennte Netzwerke und eine eigene Webadresse. Die meisten Haushalte brauchen nichts davon: Das NAS funktioniert, sobald sein Kabel steckt.</span></a></div></section>
+<section class="topics"><h2>Pflegen</h2><div class="cards"><a class="card" href="updates.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 12-4.900L19 9M19 4v5h-5M19 12a7 7 0 0 1-12 4.900L5 15M5 20v-5h5"/></svg><b>Updates, Uhrzeit und Zurücksetzen</b><span>Neue Versionen von JhyalOS und wie sich eine misslungene selbst rückgängig macht. Außerdem auf dieser Seite: die Uhr und der Ein-/Ausschaltplan, Einstellungen zurücksetzen und das NAS löschen, bevor du es weggibst.</span></a>
+<a class="card" href="recovery.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM5.600 5.600l3.600 3.600M14.800 14.800l3.600 3.600M18.400 5.600l-3.600 3.600M9.200 14.800l-3.600 3.600"/></svg><b>Wenn etwas kaputtgeht</b><span>Ein Laufwerk ist ausgefallen, das Systemlaufwerk ist gestorben, das ganze NAS ist weg oder du bist ausgesperrt. Für jeden Fall gibt es einen Weg zurück. Atme zuerst durch: In den meisten dieser Fälle sind deine Dateien noch sicher.</span></a>
+<a class="card" href="troubleshooting.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 5.500a4.500 4.500 0 0 0-5.800 5.800L3 17l4 4 5.700-5.700a4.500 4.500 0 0 0 5.800-5.800l-3 3-2.500-.500-.500-2.500z"/></svg><b>Fehlerbehebung</b><span>Häufige Probleme und was hilft, die wahrscheinlichste Ursache zuerst. Steht deines nicht hier, hol dir Hilfe mit einer Supportdatei.</span></a></div></section>
+<section class="topics"><h2>Hilfe und Nachschlagen</h2><div class="cards"><a class="card" href="faq.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.700.300-1 .900-1 1.700M12 17h.010"/></svg><b>Fragen, die Leute stellen</b><span>Kurze Antworten, mit einem Link zur langen.</span></a>
+<a class="card" href="glossary.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg><b>Wörter</b><span>JhyalOS nutzt einfache Wörter. Hier ist jedes, mit dem technischen Namen, den du vielleicht von woanders kennst.</span></a>
+<a class="card" href="commands.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM8 10l3 2-3 2M13 14h3"/></svg><b>Befehlszeile</b><span>Für Leute, die ein Terminal mögen. Nichts hier wird gebraucht, um das NAS zu nutzen: Alles, was die Webseite kann, geht auch mit jhyal, auf dem NAS oder von einem anderen Computer aus.</span></a></div></section>
+<h2 id="words-you-will-meet"><a class="self" href="#words-you-will-meet">Wörter, denen du begegnest</a></h2>
+<ul><li>Ein <b>Laufwerk</b> ist eine Festplatte oder SSD im NAS.</li><li>Ein <b>Pool</b> fasst Laufwerke zu einem Ort für Dateien zusammen, sodass eines davon ausfallen darf.</li><li>Ein <b>Ordner</b> liegt auf einem Pool. Eine <b>Freigabe</b> ist ein Ordner, den Leute über das Netzwerk öffnen können.</li><li>Ein <b>Snapshot</b> merkt sich, wie ein Ordner zu einem Zeitpunkt aussah, damit du dahin zurückkehren kannst.</li></ul>
+<p>Das <a href="glossary.html">Glossar</a> enthält den Rest, mit dem technischen Namen neben jedem einfachen.</p>
+<footer>
+<div class="turn"><span></span><a class="next" href="install.html"><small>Weiter</small>Installieren</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
 </main>
+
 </body>
 </html>

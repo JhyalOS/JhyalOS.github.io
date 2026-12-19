@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>केही बिग्रिँदा · JhyalOS गाइड</title>
+<meta name="description" content="एउटा ड्राइभ बिग्रियो, सिस्टम ड्राइभ बिग्रियो, पूरै NAS नै रहेन, वा तपाईं बाहिर पर्नुभयो। हरेकबाट फर्कने बाटो छ। पहिले एक पटक लामो सास लिनुहोस्: यीमध्ये धेरैजसोमा तपाईंका फाइल अझै सुरक्षित छन्।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
-<a href="./">यहाँबाट सुरु गर्नुहोस्</a>
-<a href="install.html">इन्स्टल गर्नुहोस्</a>
-<a href="setup.html">पहिलो पटकको सेटअप</a>
-<a href="shares.html">साझा फोल्डरहरू</a>
-<a href="moving.html">सरेर आउनुहोस्</a>
-<a href="apps.html">एपहरू</a>
-<a href="safety.html">सुरक्षित राख्नुहोस्</a>
-<a href="backup.html">अर्को ठाउँमा ब्याकअप</a>
-<a href="network.html">नेटवर्क र ठेगाना</a>
-<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
-<a href="pools.html">तपाईंका ड्राइभहरू सुहाउने पूलहरू</a>
-<a href="updates.html">अपडेटहरू</a>
-<a href="recovery.html" aria-current="page">केही बिग्रिँदा</a>
-<a href="commands.html">कमान्ड लाइन</a>
-<div class="langs" aria-label="भाषाहरू"><a href="../recovery.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">सिधै पृष्ठमा जानुहोस्</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइडमा खोज्नुहोस्" aria-label="गाइडमा खोज्नुहोस्" autocomplete="off" spellcheck="false" data-none="केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>नेपाली</span></summary><div><a href="../recovery.html" lang="en" hreflang="en">English</a>
 <a href="../de/recovery.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/recovery.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/recovery.html" lang="fr" hreflang="fr">Français</a>
@@ -31,27 +23,74 @@
 <a href="../ne/recovery.html" lang="ne" hreflang="ne" aria-current="true">नेपाली</a>
 <a href="../pt/recovery.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/recovery.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/recovery.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="when-something-breaks">केही बिग्रिँदा</h1>
-<h2 id="a-drive-failed">ड्राइभ बिग्रियो</h2>
-<p>NAS ले कुन ड्राइभ भनेर, त्यसको सिरियल नम्बरसहित बताउँछ। पूलले &quot;ध्यान चाहिन्छ&quot; भनिरहेसम्म तपाईंका फाइलहरूले काम गरिरहन्छन्।</p>
-<ol><li>NAS बन्द गर्नुहोस्, त्यो ड्राइभ निकाल्नुहोस्, र कम्तीमा उही साइजको नयाँ ड्राइभ राख्नुहोस्।</li><li><b>भण्डारण</b> मा पूल खोल्नुहोस् र हराएको ड्राइभको छेउमा <b>फेर्नुहोस्</b> थिच्नुहोस्।</li><li>सकिँदासम्म पर्खनुहोस्। यसमा घण्टौँ लाग्न सक्छ, र त्यसबेला पनि NAS ले काम गर्छ।</li></ol>
-<h2 id="the-system-drive-died-or-you-have-a-new-computer">सिस्टम ड्राइभ बिग्रियो, वा तपाईंसँग नयाँ कम्प्युटर छ</h2>
+<a href="../zh/recovery.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सबै पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>सुरु गर्नुहोस्</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इन्स्टल गर्नुहोस्</a>
+<a href="setup.html">पहिलो पटकको सेटअप</a>
+<a href="desktop.html">डेस्कटप</a>
+<h2>दैनिक प्रयोग</h2>
+<a href="shares.html">साझा फोल्डरहरू</a>
+<a href="files.html">ब्राउजरमा फाइलहरू</a>
+<a href="people.html">प्रयोगकर्ता र समूहहरू</a>
+<a href="apps.html">एपहरू</a>
+<a href="moving.html">सरेर आउनुहोस्</a>
+<h2>भण्डारण</h2>
+<a href="storage.html">भण्डारण</a>
+<a href="pools.html">तपाईंका ड्राइभ सुहाउने पूलहरू</a>
+<a href="snapshots.html">स्न्यापसट र पुराना संस्करणहरू</a>
+<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
+<h2>सुरक्षित राख्नुहोस्</h2>
+<a href="safety.html">सुरक्षित राख्नुहोस्</a>
+<a href="alerts.html">चेतावनी र स्वास्थ्य</a>
+<a href="backup.html">अर्कै ठाउँमा ब्याकअप</a>
+<a href="network.html">नेटवर्क र ठेगाना</a>
+<h2>हेरचाह</h2>
+<a href="updates.html">अपडेट, समय र रिसेट</a>
+<a href="recovery.html" aria-current="page">केही बिग्रिँदा</a>
+<a href="troubleshooting.html">समस्या समाधान</a>
+<h2>मद्दत र सन्दर्भ</h2>
+<a href="faq.html">मान्छेहरूले सोध्ने प्रश्नहरू</a>
+<a href="glossary.html">शब्दहरू</a>
+<a href="commands.html">कमान्ड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> हेरचाह</p>
+
+<h1 id="part-0">केही बिग्रिँदा</h1>
+<p class="lead">एउटा ड्राइभ बिग्रियो, सिस्टम ड्राइभ बिग्रियो, पूरै NAS नै रहेन, वा तपाईं बाहिर पर्नुभयो। हरेकबाट फर्कने बाटो छ। पहिले एक पटक लामो सास लिनुहोस्: यीमध्ये धेरैजसोमा तपाईंका फाइल अझै सुरक्षित छन्।</p>
+<div class="scroll"><table><thead><tr><th>के भयो</th><th>तपाईंका फाइल</th><th>कहाँ जाने</th></tr></thead><tbody><tr><td>पूलको एउटा ड्राइभ बिग्रियो</td><td>सुरक्षित, पूलमा सुरक्षा छ भने</td><td><a href="#a-drive-failed">ड्राइभ बिग्रियो</a></td></tr><tr><td>सिस्टम ड्राइभ बिग्रियो, वा कम्प्युटर नै बिग्रियो</td><td>सुरक्षित, पूलमा</td><td><a href="#the-system-drive-died-or-you-have-a-new-computer">सिस्टम ड्राइभ बिग्रियो</a></td></tr><tr><td>NAS र सबै ड्राइभ नै छैनन्</td><td>तपाईंको अर्कै ठाउँको ब्याकअपमा, छ भने</td><td><a href="#the-nas-and-all-its-drives-are-gone">सबै गयो</a></td></tr><tr><td>तपाईं साइन इन गर्न सक्नुहुन्न, वा NAS सम्म पुग्न सक्नुहुन्न</td><td>सुरक्षित</td><td><a href="#the-recovery-menu">रिकभरी मेनु</a></td></tr><tr><td>फाइलहरू मेटिए वा बदलिए</td><td>स्न्यापसट वा हालै मेटाइएकामा</td><td><a href="snapshots.html">स्न्यापसटहरू</a></td></tr><tr><td>अपडेट बिग्रियो</td><td>सुरक्षित</td><td><a href="updates.html#when-an-update-does-not-work">अपडेटहरू</a></td></tr><tr><td>अलि सानो कुरा</td><td></td><td><a href="troubleshooting.html">समस्या समाधान</a></td></tr></tbody></table></div>
+<h2 id="a-drive-failed"><a class="self" href="#a-drive-failed">ड्राइभ बिग्रियो</a></h2>
+<p>NAS ले कुन ड्राइभ हो भनेर तपाईंलाई भन्छ, त्यसको सिरियल नम्बरसहित। पूलले &quot;ध्यान चाहिन्छ&quot; भनुन्जेल तपाईंका फाइल अझै चल्छन्।</p>
+<ol><li>NAS बन्द गर्नुहोस्, त्यो ड्राइभ झिक्नुहोस्, र कम्तीमा उत्तिकै साइजको नयाँ राख्नुहोस्।</li><li><b>भण्डारण</b> मा पूल खोल्नुहोस् र हराएको ड्राइभको छेउको <b>फेर्नुहोस्</b> थिच्नुहोस्।</li><li>काम नसकिएसम्म पर्खनुहोस्। यसलाई घण्टौं लाग्न सक्छ, र त्यतिन्जेल NAS चलिरहन्छ।</li></ol>
+<h2 id="the-system-drive-died-or-you-have-a-new-computer"><a class="self" href="#the-system-drive-died-or-you-have-a-new-computer">सिस्टम ड्राइभ बिग्रियो, वा तपाईंसँग नयाँ कम्प्युटर छ</a></h2>
 <p>तपाईंका फाइल र सेटिङहरू पूलमा छन्।</p>
-<ol><li>नयाँ सिस्टम ड्राइभमा JhyalOS राख्नुहोस्, र पुरानो NAS का <b>सबै</b> ड्राइभहरू जोड्नुहोस्।</li><li>यसलाई ब्राउजरमा खोल्नुहोस् र <b>ड्राइभहरूबाट NAS फर्काउनुहोस्</b> छान्नुहोस्।</li><li>आफ्नो रिकभरी कुञ्जी टाइप गर्नुहोस्।</li></ol>
-<p>प्रयोगकर्ता, पासवर्ड, साझा फोल्डर, समूह, एप र NAS को नाम र प्रमाणपत्र फर्किन्छन्। नेटवर्क सेटिङहरू फर्किँदैनन्, किनभने नयाँ कम्प्युटर अर्कै नेटवर्कमा हुन सक्छ।</p>
-<p>इन्क्रिप्ट गरिएका फोल्डरहरू, तपाईंले <b>भण्डारण</b> मा <a href="encryption.html#the-recovery-key-for-folders">तिनको आफ्नै रिकभरी कुञ्जी</a> ले एक पटक ताल्चा नखोलेसम्म, ताल्चा लागेरै रहन्छन्। तपाईंको आफ्नै वेब ठेगाना पनि घरको नयाँ ठेगानासहित फर्किन्छ।</p>
-<p class="note">तपाईंसँग रिकभरी कुञ्जी छैन भने, NAS लाई नयाँ जस्तै सेटअप गर्नुहोस्। सेटअपका बेला त्यसको पूल, त्यसमा भएका सबै फाइलसहित, देखाइन्छ। त्यसपछि प्रयोगकर्ता र साझा फोल्डरहरू फेरि बनाउनुहोस्।</p>
-<h2 id="the-nas-and-all-its-drives-are-gone">NAS र त्यसका सबै ड्राइभहरू नै छैनन्</h2>
-<p>तपाईंसँग <a href="backup.html#bring-back-a-whole-nas">अर्को ठाउँमा ब्याकअप</a> थियो भने, त्यसमा भएका सबै कुरा नयाँ NAS मा फर्किन सक्छन्।</p>
-<h2 id="the-recovery-menu">रिकभरी मेनु</h2>
-<p>डिस्क इमेजमा, NAS मा जोडिएको स्क्रिनले एउटा मेनु देखाउँछ। तपाईं आफैंले इन्स्टल गर्नुभएको सिस्टममा, साइन इन गरेर <code>sudo jhyal console</code> चलाउनुहोस्। यसले गर्न सक्छ:</p>
-<ul><li>मालिकलाई नयाँ पासवर्ड दिन, र उहाँको दुई-चरण साइन इन बन्द गर्न,</li><li>नेटवर्कलाई फेरि स्वचालितमा राख्न,</li><li>रोकिएका ठेगानाहरूलाई फेरि भित्र आउन दिन,</li><li>USB स्टिकमा सहयोग फाइल सेभ गर्न,</li><li>पछिल्लो अपडेट उल्टाउन,</li><li>सेटिङहरू रिसेट गर्न, वा सबै कुरा मेटाउन (<a href="updates.html#reset-settings-keep-files">रिसेट र मेटाउने</a> हेर्नुहोस्),</li><li>पुनः सुरु वा बन्द गर्न।</li></ul>
-<p>NAS छुन सक्ने जो कोहीले पनि यो गर्न सक्छ। यसलाई भरोसा लाग्ने ठाउँमा राख्नुहोस्।</p>
-<h2 id="ask-for-help">सहयोग माग्नुहोस्</h2>
-<p><b>सेटिङहरू</b>, त्यसपछि <b>यो NAS</b> मा सहयोग फाइल बनाउनुहोस्। तपाईंले हेर्नुअघि नै नाम, ठेगाना, पासवर्ड र फाइलका नामहरू बदलिन्छन्। यसलाई पढ्नुहोस्, त्यसपछि आफ्नो प्रश्नसँग थप्नुहोस्।</p>
-<p class="next"><a href="commands.html">अर्को: कमान्ड लाइन</a></p>
+<ol><li>नयाँ सिस्टम ड्राइभमा JhyalOS राख्नुहोस्, र पुरानो NAS का <b>सबै</b> ड्राइभ जोड्नुहोस्।</li><li>त्यसलाई ब्राउजरमा खोल्नुहोस् र <b>ड्राइभहरूबाट NAS फर्काउनुहोस्</b> छान्नुहोस्।</li><li>आफ्नो रिकभरी कुञ्जी टाइप गर्नुहोस्।</li></ol>
+<p>प्रयोगकर्ता, पासवर्ड, साझा फोल्डर, समूह, एपहरू र NAS को नाम र प्रमाणपत्र फर्किन्छन्। नेटवर्कका सेटिङ फर्कँदैनन्, किनभने नयाँ कम्प्युटर अर्कै नेटवर्कमा हुन सक्छ।</p>
+<p>इन्क्रिप्ट गरिएका फोल्डरमा, तपाईंले <b>भण्डारण</b> मा <a href="encryption.html#the-recovery-key-for-folders">तिनको आफ्नै रिकभरी कुञ्जी</a> ले एक पटक ताल्चा नखोलेसम्म, ताल्चा लागिरहन्छ। आफ्नै वेब ठेगाना पनि फर्किन्छ, घरको नयाँ ठेगानासहित।</p>
+<div class="note tip"><b>सुझाव</b><p>तपाईंसँग रिकभरी कुञ्जी छैन भने NAS लाई नयाँ रूपमा सेटअप गर्नुहोस्। सेटअपकै बेला त्यसको पूल देखाइन्छ, त्यसमा भएका सबै फाइलसहित। त्यसपछि तपाईंले प्रयोगकर्ता र साझा फोल्डरहरू फेरि बनाउनुपर्छ।</p></div>
+<h2 id="the-nas-and-all-its-drives-are-gone"><a class="self" href="#the-nas-and-all-its-drives-are-gone">NAS र त्यसका सबै ड्राइभहरू नै छैनन्</a></h2>
+<p>तपाईंसँग <a href="backup.html#bring-back-a-whole-nas">अर्कै ठाउँमा ब्याकअप</a> थियो भने त्यसमा भएको सबै कुरा नयाँ NAS मा फर्कन सक्छ।</p>
+<h2 id="the-recovery-menu"><a class="self" href="#the-recovery-menu">रिकभरी मेनु</a></h2>
+<p>डिस्क इमेजबाट बनेको NAS मा जोडिएको स्क्रिनले एउटा मेनु देखाउँछ। तपाईंले आफैं इन्स्टल गरेको सिस्टममा साइन इन गरेर <code>sudo jhyal console</code> चलाउनुहोस्। यसले यी गर्न सक्छ:</p>
+<ul><li>मालिकलाई नयाँ पासवर्ड दिन, र उहाँको दुई-चरण साइन इन बन्द गर्न,</li><li>नेटवर्कलाई फेरि स्वचालित बनाउन,</li><li>रोकिएका ठेगानालाई फेरि भित्र आउन दिन,</li><li>सहायता फाइललाई USB स्टिकमा सुरक्षित गर्न,</li><li>पछिल्लो अपडेट उल्टाउन,</li><li><a href="snapshots.html#locked-snapshots">ताल्चा लगाइएका स्न्यापसटहरू</a> को ताल्चा खोल्न, ताकि ती मेटाउन सकियोस्,</li><li>सेटिङहरू रिसेट गर्न, वा सबै कुरा मेटाउन (<a href="updates.html#reset-settings-keep-files">रिसेट र मेटाउने</a> हेर्नुहोस्),</li><li>पुनः सुरु गर्न वा बन्द गर्न।</li></ul>
+<p>NAS लाई छुन सक्ने जोसुकैले पनि यो गर्न सक्छ। यसलाई आफूले भरोसा गर्ने ठाउँमा राख्नुहोस्।</p>
+<h2 id="ask-for-help"><a class="self" href="#ask-for-help">सहयोग माग्नुहोस्</a></h2>
+<p><b>सेटिङहरू</b>, त्यसपछि <b>यो NAS</b> मा एउटा सहायता फाइल बनाउनुहोस्। यसमा संस्करणहरू, हार्डवेयर, तपाईंका पूलको बनावट र हालका लगहरू हुन्छन्। नाम, ठेगाना, सिरियल नम्बर, पासवर्ड र फाइलका नामहरू तपाईंले देख्नुअघि नै नक्कली नामले फेरिएका हुन्छन्। त्यसलाई पढ्नुहोस्, अनि <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">प्रोजेक्टको पेज</a> मा आफ्नो प्रश्नसँगै राख्नुहोस्।</p>
+<p>सुरक्षासम्बन्धी समस्या गोप्य रूपमा रिपोर्ट गरिन्छन्: <a href="https://github.com/JhyalOS/JhyalOS/security/advisories/new" rel="noreferrer">सुरक्षा पेज</a> हेर्नुहोस्।</p>
+<footer>
+<div class="turn"><a class="prev" href="updates.html"><small>यसअघि</small>अपडेट, समय र रिसेट</a><a class="next" href="troubleshooting.html"><small>अर्को</small>समस्या समाधान</a></div>
+<p class="tell">यस पृष्ठमा केही अस्पष्ट वा गलत छ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हामीलाई भन्नुहोस्</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="यस पृष्ठमा"><b>यस पृष्ठमा</b>
+<a href="#a-drive-failed">ड्राइभ बिग्रियो</a>
+<a href="#the-system-drive-died-or-you-have-a-new-computer">सिस्टम ड्राइभ बिग्रियो, वा तपाईंसँग नयाँ कम्प्युटर छ</a>
+<a href="#the-nas-and-all-its-drives-are-gone">NAS र त्यसका सबै ड्राइभहरू नै छैनन्</a>
+<a href="#the-recovery-menu">रिकभरी मेनु</a>
+<a href="#ask-for-help">सहयोग माग्नुहोस्</a></aside>
 </body>
 </html>

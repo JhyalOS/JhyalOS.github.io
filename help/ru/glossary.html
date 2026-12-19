@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слова · Руководство JhyalOS</title>
+<meta name="description" content="JhyalOS использует простые слова. Вот каждое из них вместе с техническим названием, которое вы могли встречать в других местах.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Перейти к странице</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Руководство JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off" spellcheck="false" data-none="Ничего не найдено. Попробуйте другое слово."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Русский</span></summary><div><a href="../glossary.html" lang="en" hreflang="en">English</a>
+<a href="../de/glossary.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/glossary.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/glossary.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/glossary.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/glossary.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/glossary.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/glossary.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/glossary.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/glossary.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Все страницы</label>
+<nav class="side" aria-label="Руководство">
+<h2>Начало работы</h2>
+<a href="./">Руководство по JhyalOS</a>
+<a href="install.html">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="desktop.html">Рабочий стол</a>
+<h2>Каждый день</h2>
+<a href="shares.html">Общие папки</a>
+<a href="files.html">Файлы в браузере</a>
+<a href="people.html">Пользователи и группы</a>
+<a href="apps.html">Приложения</a>
+<a href="moving.html">Перенос файлов</a>
+<h2>Хранилище</h2>
+<a href="storage.html">Хранилище</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="snapshots.html">Снимки и старые версии</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<h2>Безопасность</h2>
+<a href="safety.html">Безопасность</a>
+<a href="alerts.html">Уведомления и состояние</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<h2>Уход за NAS</h2>
+<a href="updates.html">Обновления, время и сброс</a>
+<a href="recovery.html">Когда что-то сломалось</a>
+<a href="troubleshooting.html">Устранение неполадок</a>
+<h2>Справка</h2>
+<a href="faq.html">Вопросы, которые задают люди</a>
+<a href="glossary.html" aria-current="page">Слова</a>
+<a href="commands.html">Командная строка</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Руководство JhyalOS</a> <span aria-hidden="true">›</span> Справка</p>
+
+<h1 id="part-0">Слова</h1>
+<p class="lead">JhyalOS использует простые слова. Вот каждое из них вместе с техническим названием, которое вы могли встречать в других местах.</p>
+<div class="scroll"><table><thead><tr><th>JhyalOS говорит</th><th>Также называется</th><th>Что это</th></tr></thead><tbody><tr><td><b>NAS</b></td><td>Network-attached storage, home server</td><td>Небольшой компьютер, который всегда включён и хранит файлы для всех домашних устройств</td></tr><tr><td><b>Диск</b></td><td>Disk, HDD, SSD, NVMe</td><td>То, на чём хранятся файлы</td></tr><tr><td><b>Системный диск</b></td><td>Boot drive</td><td>Диск, на котором стоит сам JhyalOS, отдельно от ваших файлов</td></tr><tr><td><b>Пул</b></td><td>Storage pool, volume, array, zpool</td><td>Диски, объединённые в одно место для файлов</td></tr><tr><td><b>Зеркало</b></td><td>RAID 1</td><td>Каждый диск хранит одно и то же; могут выйти из строя все, кроме одного</td></tr><tr><td><b>Защита от отказа одного диска</b></td><td>RAID 5, RAIDZ1</td><td>Один диск может выйти из строя</td></tr><tr><td><b>Защита от отказа двух дисков</b></td><td>RAID 6, RAIDZ2</td><td>Два диска могут выйти из строя</td></tr><tr><td><b>Гибкий пул</b></td><td>SnapRAID with mergerfs</td><td>Пул из дисков разного размера, защищаемый по расписанию</td></tr><tr><td><b>Без защиты</b></td><td>Single drive, stripe</td><td>Любой отказ приводит к потере того, что есть на этом диске</td></tr><tr><td><b>Папка</b></td><td>Dataset</td><td>Место в пуле со своим пределом размера, снимками и шифрованием</td></tr><tr><td><b>Общая папка</b></td><td>SMB share, network drive</td><td>Папка, которая открывается по сети</td></tr><tr><td><b>Снимок</b></td><td></td><td>Какой была папка в определённый момент, чтобы к этому можно было вернуться</td></tr><tr><td><b>Заблокированный снимок</b></td><td>Immutable snapshot, hold</td><td>Снимок, который никто не может удалить до назначенного дня</td></tr><tr><td><b>Проверка данных</b></td><td>Scrub</td><td>Чтение каждого файла, чтобы найти и исправить скрытые повреждения</td></tr><tr><td><b>Перестроение</b></td><td>Resilver</td><td>Заполнение нового диска после замены другого</td></tr><tr><td><b>Состояние диска</b></td><td>SMART</td><td>Что диск сообщает о себе</td></tr><tr><td><b>Кэш чтения</b></td><td>L2ARC</td><td>SSD, который хранит копии часто читаемых файлов</td></tr><tr><td><b>Сон дисков</b></td><td>Spin-down</td><td>Жёсткие диски перестают вращаться, когда ими не пользуются</td></tr><tr><td><b>Зашифрованная папка</b></td><td>Encryption at rest</td><td>Папка, которую нельзя прочитать с украденного диска</td></tr><tr><td><b>Ключ восстановления</b></td><td></td><td>Ключ, открывающий защищённые копии ваших настроек и вашу резервную копию вне дома</td></tr><tr><td><b>Резервная копия вне дома</b></td><td>Cloud backup</td><td>Зашифрованная копия всего в другом здании</td></tr><tr><td><b>Копии на другом NAS</b></td><td>Replication</td><td>Папки, отправленные на второй NAS с JhyalOS</td></tr><tr><td><b>Приложение</b></td><td>Container, Docker app</td><td>Программа, которая работает на NAS на своём собственном месте</td></tr><tr><td><b>Compose-файл</b></td><td>docker-compose.yml</td><td>Текстовый файл, описывающий приложение</td></tr><tr><td><b>Приложения сообщества</b></td><td>Third-party catalogue</td><td>Приложения, которые перечисляют другие люди, нами не проверенные</td></tr><tr><td><b>Владелец</b></td><td>Root, admin</td><td>Учётная запись, созданная при настройке, которой разрешено всё</td></tr><tr><td><b>Двухэтапный вход</b></td><td>Two-factor authentication, 2FA, TOTP</td><td>Код с вашего телефона в дополнение к паролю</td></tr><tr><td><b>Ключ доступа</b></td><td>WebAuthn, FIDO2</td><td>Вход по отпечатку пальца, лицу или PIN-коду вместо пароля</td></tr><tr><td><b>Сертификат</b></td><td>TLS certificate, CA</td><td>То, что позволяет браузеру понять, что он конфиденциально общается с вашим NAS</td></tr><tr><td><b>Безопасный адрес</b></td><td>https</td><td>Адрес, который начинается с <code>https://</code></td></tr><tr><td><b>Удалённый доступ</b></td><td>VPN, Tailscale</td><td>Доступ к NAS вне дома без открытия его в интернет</td></tr><tr><td><b>Постоянный адрес</b></td><td>Static IP</td><td>Адрес, который не меняется</td></tr><tr><td><b>Объединить порты</b></td><td>Link aggregation, bonding, LACP</td><td>Два сетевых порта, работающих как один</td></tr><tr><td><b>Отдельная сеть</b></td><td>VLAN</td><td>Часть домашней сети, обособленная и имеющая собственный номер</td></tr><tr><td><b>Сетевой диск через веб</b></td><td>WebDAV</td><td>Файлы по https для устройств без обычного общего доступа к файлам</td></tr><tr><td><b>UPS</b></td><td>Uninterruptible power supply</td><td>Батарея между розеткой и NAS</td></tr><tr><td><b>Уведомление</b></td><td>Notification</td><td>Сообщение о том, что нужно ваше внимание</td></tr><tr><td><b>Меню восстановления</b></td><td>Console, rescue mode</td><td>Меню на собственном экране NAS, на случай когда веб-страница недоступна</td></tr><tr><td><b>Файл для поддержки</b></td><td>Support bundle, diagnostics</td><td>Файл для сообщения об ошибке, в котором личные данные заменены</td></tr><tr><td><b>Бикрам Самбат</b></td><td>BS, विक्रम संवत्</td><td>Календарь Непала как вариант для дат</td></tr></tbody></table></div>
+<footer>
+<div class="turn"><a class="prev" href="faq.html"><small>Назад</small>Вопросы, которые задают люди</a><a class="next" href="commands.html"><small>Далее</small>Командная строка</a></div>
+<p class="tell">На этой странице что-то непонятно или неверно? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Сообщите нам</a></p>
+</footer>
+</main>
+
+</body>
+</html>

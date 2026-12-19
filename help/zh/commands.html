@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>命令行 · JhyalOS 指南</title>
+<meta name="description" content="给喜欢终端的人。这里的一切都不是使用 NAS 所必需的：网页能做的所有事情，也都可以用 jhyal 完成，在 NAS 上或从另一台电脑上都可以。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="指南"><b>JhyalOS 指南</b>
-<a href="./">从这里开始</a>
-<a href="install.html">安装</a>
-<a href="setup.html">首次设置</a>
-<a href="shares.html">共享文件夹</a>
-<a href="moving.html">搬家</a>
-<a href="apps.html">应用</a>
-<a href="safety.html">保护好它</a>
-<a href="backup.html">异地备份</a>
-<a href="network.html">网络和地址</a>
-<a href="encryption.html">加密文件夹</a>
-<a href="pools.html">适合你硬盘的存储池</a>
-<a href="updates.html">更新</a>
-<a href="recovery.html">出问题时</a>
-<a href="commands.html" aria-current="page">命令行</a>
-<div class="langs" aria-label="语言"><a href="../commands.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../commands.html" lang="en" hreflang="en">English</a>
 <a href="../de/commands.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/commands.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/commands.html" lang="fr" hreflang="fr">Français</a>
@@ -31,30 +23,61 @@
 <a href="../ne/commands.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/commands.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/commands.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/commands.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
-<main>
-<h1 id="command-line">命令行</h1>
-<p>网页能做的所有事情，也都可以用 <code>jhyal</code> 完成，在 NAS 上或从另一台电脑上都可以。</p>
+<a href="../zh/commands.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html" aria-current="page">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 帮助与参考</p>
+
+<h1 id="part-0">命令行</h1>
+<p class="lead">给喜欢终端的人。这里的一切都不是使用 NAS 所必需的：网页能做的所有事情，也都可以用 <code>jhyal</code> 完成，在 NAS 上或从另一台电脑上都可以。</p>
 <pre><code>jhyal login NAME
-jhyal drives
-jhyal pools
-jhyal alerts
-jhyal updates
-jhyal network
-jhyal backup
-jhyal backup copies
-jhyal domain
-jhyal encryption
-jhyal restart
 jhyal -h</code></pre>
+<div class="scroll"><table><thead><tr><th>命令</th><th>显示或执行</th></tr></thead><tbody><tr><td><code>jhyal drives</code>, <code>jhyal pools</code></td><td>硬盘和存储池，以及它们的健康状况</td></tr><tr><td><code>jhyal alerts</code>, <code>jhyal alerts history</code></td><td>现在需要注意的事项，以及过往提醒</td></tr><tr><td><code>jhyal users</code>, <code>jhyal groups</code>, <code>jhyal shares</code></td><td>用户、群组和共享文件夹</td></tr><tr><td><code>jhyal apps</code>, <code>jhyal apps store</code></td><td>这台 NAS 上的应用，以及商店里的应用</td></tr><tr><td><code>jhyal app install ID</code>, <code>start</code>, <code>stop</code>, <code>restart</code>, <code>update</code>, <code>rollback</code>, <code>logs</code>, <code>remove</code></td><td>照看一个应用</td></tr><tr><td><code>jhyal updates</code>, <code>jhyal updates undo</code></td><td>系统更新，以及回退</td></tr><tr><td><code>jhyal network</code>, <code>jhyal remote</code>, <code>jhyal domain</code></td><td>网络、远程访问和你自己的网址</td></tr><tr><td><code>jhyal backup</code>, <code>jhyal backup copies</code></td><td>异地备份，以及保存在另一台 NAS 上的副本</td></tr><tr><td><code>jhyal encryption</code></td><td>加密文件夹</td></tr><tr><td><code>jhyal notify</code>, <code>jhyal security</code>, <code>jhyal two-step</code></td><td>提醒、被封锁的地址和两步验证登录</td></tr><tr><td><code>jhyal audit</code></td><td>谁更改了什么</td></tr><tr><td><code>jhyal support</code></td><td>一个支持文件</td></tr><tr><td><code>jhyal restart</code>, <code>jhyal shutdown</code></td><td>重新启动或关机</td></tr><tr><td><code>sudo jhyal console</code></td><td><a href="recovery.html#the-recovery-menu">恢复菜单</a></td></tr></tbody></table></div>
+<p><code>jhyal -h</code> 会列出所有命令，<code>jhyal COMMAND -h</code> 会说明其中一个。</p>
 <p>从另一台电脑使用时，请加上地址：<code>jhyal -url http://attic.local login NAME</code>。它会记住地址和登录信息。</p>
 <p>加上 <code>-json</code> 可以得到其他程序能读取的结果。</p>
-<h2 id="where-things-are">东西都在哪里</h2>
-<div class="scroll"><table><tr><th>位置</th><th>内容</th></tr><tr><td><code>/mnt/pools</code></td><td>你的存储池和文件</td></tr><tr><td><code>/var/lib/jhyal</code></td><td>用户、共享文件夹、应用及其他设置</td></tr><tr><td><code>/etc/jhyal</code></td><td>证书、名称、网络，以及加密文件夹的解锁方式</td></tr><tr><td>每个存储池上的 <code>.jhyal</code></td><td>设置的加密副本</td></tr></table></div>
+<h2 id="where-things-are"><a class="self" href="#where-things-are">东西都在哪里</a></h2>
+<div class="scroll"><table><thead><tr><th>位置</th><th>内容</th></tr></thead><tbody><tr><td><code>/mnt/pools</code></td><td>你的存储池和文件</td></tr><tr><td><code>/var/lib/jhyal</code></td><td>用户、共享文件夹、应用及其他设置</td></tr><tr><td><code>/etc/jhyal</code></td><td>证书、名称、网络，以及加密文件夹的解锁方式</td></tr><tr><td>每个存储池上的 <code>.jhyal</code></td><td>设置的加锁副本</td></tr></tbody></table></div>
 <p>用 <code>journalctl -u jhyald -u jhyal-agent</code> 查看 JhyalOS 正在做什么。</p>
-<h2 id="for-your-own-programs">供你自己的程序使用</h2>
-<p>网页和 <code>jhyal</code> 都使用 NAS 位于 <code>/api/v1</code> 的 API，它在 JhyalOS 源代码的 <code>api/openapi.yaml</code> 中有说明。版本 1 已冻结：以后的版本可能会增加内容，但不会删除、重命名任何为版本 1 编写的程序所使用的内容，也不会新增必填项。请忽略你不认识的字段，并预期选项列表中会出现新的值。每个版本都会经过一项测试，对照 <code>api/v1.yaml</code>（即当初承诺的 API）进行检查。</p>
-
+<h2 id="for-your-own-programs"><a class="self" href="#for-your-own-programs">给你自己的程序</a></h2>
+<p>网页和 <code>jhyal</code> 都使用 NAS 在 <code>/api/v1</code> 的 API，它在 JhyalOS 源代码的 <code>api/openapi.yaml</code> 中有说明。第 1 版是冻结的：以后的版本可能会增加内容，但不会删除、重命名，也不会新增要求任何为第 1 版编写的程序所用的东西。请忽略你不认识的字段，并预期选项列表中会出现新的值。每个版本发布前，都会有一项测试对照 <code>api/v1.yaml</code>（也就是当初承诺的那个 API）进行检查。</p>
+<footer>
+<div class="turn"><a class="prev" href="glossary.html"><small>上一页</small>词汇表</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
 </main>
+
 </body>
 </html>

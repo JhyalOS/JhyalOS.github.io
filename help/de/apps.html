@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apps · JhyalOS-Anleitung</title>
+<meta name="description" content="Der App Store hat Apps für Fotos, Filme, Musik, Dokumente, Passwörter und mehr. Such dir eine aus, drücke Installieren und öffne sie. JhyalOS hält jede App an ihrem eigenen Platz, aktualisiert sie sicher und sichert ihre Daten.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Anleitung"><b>JhyalOS-Anleitung</b>
-<a href="./">Hier anfangen</a>
-<a href="install.html">Installieren</a>
-<a href="setup.html">Ersteinrichtung</a>
-<a href="shares.html">Freigegebene Ordner</a>
-<a href="moving.html">Einziehen</a>
-<a href="apps.html" aria-current="page">Apps</a>
-<a href="safety.html">Sicher halten</a>
-<a href="backup.html">Externes Backup</a>
-<a href="network.html">Netzwerk und Adresse</a>
-<a href="encryption.html">Verschlüsselte Ordner</a>
-<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
-<a href="updates.html">Updates</a>
-<a href="recovery.html">Wenn etwas kaputtgeht</a>
-<a href="commands.html">Befehlszeile</a>
-<div class="langs" aria-label="Sprachen"><a href="../apps.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../apps.html" lang="en" hreflang="en">English</a>
 <a href="../de/apps.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
 <a href="../es/apps.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/apps.html" lang="fr" hreflang="fr">Français</a>
@@ -31,38 +23,113 @@
 <a href="../ne/apps.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/apps.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/apps.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/apps.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
+<a href="../zh/apps.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html" aria-current="page">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Im Alltag</p>
+
 <h1 id="apps">Apps</h1>
-<p>Der App Store hat Apps für Fotos, Filme, Musik, Dokumente, Passwörter und mehr. Wähle eine aus, drücke „Installieren“ und öffne sie. Jede App bekommt ihre eigene Adresse, etwa <code>http://immich.attic.local</code>.</p>
-<ul><li>Apps sehen nur die Ordner, die du ihnen gibst.</li><li>Braucht eine App mehr Rechte als üblich, sagt das NAS das und fragt vorher.</li><li>Jede App hat ein Limit für den Arbeitsspeicher, sodass eine App nicht alles andere ausbremsen kann.</li><li>Ein Update lässt sich rückgängig machen, solange die vorige Version aufbewahrt wird. Startet eine App nach einem Update nicht, kehrt das NAS von selbst zurück.</li><li>Wenn du eine App entfernst, werden ihre Daten 30 Tage lang aufbewahrt.</li></ul>
-<p>Apps, die du installierst, erscheinen auch auf dem Schreibtisch, für alle, die sie öffnen dürfen.</p>
-<h2 id="one-account-for-every-app">Ein Konto für alle Apps</h2>
-<p>Viele Apps können den Namen und das Passwort verwenden, die die Leute schon auf dem NAS haben, sodass niemand ein zweites Konto braucht. Drücke in der App-Liste <b>Verwalten</b> und sieh unter <b>Anmeldung</b> nach:</p>
-<ul><li><b>JhyalOS-Konto verwenden.</b> Bei Apps, die das von sich aus können, etwa Mealie, Paperless-ngx, Komga, Miniflux und Open WebUI, ist es von Anfang an eingeschaltet; ihre eigenen Konten funktionieren weiter. Manche, etwa Immich, Audiobookshelf und Forgejo, wollen es in ihrer eigenen Einstellungsseite eingetragen haben: Schalte es ein, speichere und öffne <b>Verwalten</b> erneut, um die drei Werte zu sehen und wohin sie gehören. Navidrome übernimmt den Namen der Person, die sich am NAS angemeldet hat.</li><li><b>Vor dem Öffnen nach dem JhyalOS-Konto fragen.</b> Für eine App ohne eigene Anmeldung, etwa Stirling PDF oder IT Tools, oder eine, die du der Familie vorbehalten willst. Niemand sieht die App, bevor er sich hier angemeldet hat. Die App öffnet sich dann nur unter ihrem Namen, etwa <code>http://stirling-pdf.attic.local</code>, und die meisten Telefon-Apps kommen nicht durch, also lass es aus bei Apps, die du über eine Telefon-App nutzt.</li><li><b>Wer sie öffnen darf.</b> Alle mit einem Konto oder nur die Personen und Gruppen, die du ankreuzt. Administratoren dürfen es immer. Das hält andere aus Apps heraus, die das JhyalOS-Konto oder die vorgeschaltete Anmeldung nutzen; die eigenen Konten einer App sind Sache der App.</li></ul>
-<p>Wer sich vom NAS abmeldet, schließt damit auch die Apps, die hinter seiner Anmeldung liegen. Leute in der Gruppe <code>admins</code> auf dem NAS und alle, die es betreiben, kommen in den Apps als Administratoren an, wo die App das erlaubt.</p>
-<p>Dafür müssen App-Namen wie <code>immich.attic.local</code> funktionieren. Wenn deine eigene Webadresse eingerichtet ist, nutzen die Apps sie.</p>
-<h2 id="groups-of-apps">Gruppen von Apps</h2>
-<p>Leg Apps, die zusammengehören, in eine Gruppe, etwa Medien oder Downloads: Drücke <b>Verwalten</b>, gib unter <b>Gruppe</b> den Namen der Gruppe ein und speichere. Die App-Liste zeigt dann jede Gruppe mit der Zahl ihrer laufenden Apps, und <b>Alle starten</b>, <b>Alle stoppen</b> und <b>Alle aktualisieren</b> für die ganze Gruppe. Eine App, bei der das nicht geht, etwa weil es nichts Neueres gibt, bleibt, wie sie ist.</p>
-<h2 id="sending-an-app-through-a-vpn">Eine App durch ein VPN leiten</h2>
-<p>Manche Apps, etwa eine Download-App, sollen nicht über deine Heimadresse ins Netz gehen. Richte das VPN einmal ein: Drücke in „Apps“ <b>VPN</b>, wähle deinen Anbieter und füge die Angaben aus seiner WireGuard-Konfigurationsdatei ein (oder den OpenVPN-Benutzernamen und das Passwort). Neben jeder App, die es nutzt, läuft dann Gluetun.</p>
-<p>Kreuze danach in <b>Verwalten</b> der App <b>Datenverkehr dieser App durch das VPN leiten</b> an.</p>
-<ul><li>Fällt das VPN aus, hat die App überhaupt keine Verbindung. Sie weicht nie auf deine Heimverbindung aus.</li><li>Die Seite der App öffnet sich zu Hause weiterhin unter derselben Adresse wie vorher.</li><li><b>Verwalten</b> zeigt, ob das VPN verbunden ist und von welcher Adresse die App zu kommen scheint.</li><li>Vorerst können nur Apps aus einem einzigen Container durch das VPN gehen.</li></ul>
-<h2 id="apps-from-another-nas">Apps von einem anderen NAS</h2>
+<p class="lead">Der App Store hat Apps für Fotos, Filme, Musik, Dokumente, Passwörter und mehr. Such dir eine aus, drücke Installieren und öffne sie. JhyalOS hält jede App an ihrem eigenen Platz, aktualisiert sie sicher und sichert ihre Daten.</p>
+<figure><img src="../img/apps.webp" alt="Apps: Entdecken zeigt den Store nach Kategorien; Auf diesem NAS listet auf, was installiert ist." loading="lazy"><figcaption>Apps: Entdecken zeigt den Store nach Kategorien; Auf diesem NAS listet auf, was installiert ist.</figcaption></figure>
+<h2 id="install-an-app"><a class="self" href="#install-an-app">Eine App installieren</a></h2>
+<ol><li>Öffne <b>Apps</b> und wähle <b>Entdecken</b>. Stöbere in einer Kategorie oder tippe in das Suchfeld.</li><li>Drücke bei der gewünschten App auf <b>Installieren</b>.</li><li>Wähle den Pool, der die Daten der App aufbewahrt, und die freigegebenen Ordner, die die App nutzen darf, zum Beispiel deinen Fotos-Ordner für eine Foto-App. Eine App sieht nur die Ordner, die du ihr hier gibst.</li><li>Wenn die App mehr Rechte braucht als eine gewöhnliche App, sagt das NAS genau, was und warum, und installiert sie erst, nachdem du per Haken zugestimmt hast.</li><li>Drücke <b>Installieren</b>. Große Apps brauchen ein paar Minuten zum Herunterladen und Starten.</li><li>Drücke <b>Öffnen</b>. Die App liegt jetzt auch auf dem Schreibtisch, für alle, die sie öffnen dürfen.</li></ol>
+<p>Jede App bekommt ihre eigene Adresse, etwa <code>http://immich.attic.local</code>. Wo solche Namen auf einem Gerät nicht funktionieren, nutzt die App-Liste stattdessen die Adresse des NAS mit einer Portnummer.</p>
+<div class="note note"><b>Gut zu wissen</b><p>Passwörter, die eine App braucht, werden bei der Installation erzeugt und auf ihrer Seite unter <b>Bei der Installation für dich erstellt</b> angezeigt.</p></div>
+<h2 id="good-apps-to-start-with"><a class="self" href="#good-apps-to-start-with">Gute Apps für den Anfang</a></h2>
+<div class="scroll"><table><thead><tr><th>Wofür</th><th>App</th></tr></thead><tbody><tr><td>Fotos von jedem Telefon an einem Ort</td><td>Immich</td></tr><tr><td>Filme und Serien auf dem Fernseher</td><td>Jellyfin</td></tr><tr><td>Musik</td><td>Navidrome</td></tr><tr><td>Eingescannte Briefe und Rechnungen, die du durchsuchen kannst</td><td>Paperless-ngx</td></tr><tr><td>Passwörter für die Familie</td><td>Vaultwarden</td></tr><tr><td>Rezepte</td><td>Mealie</td></tr><tr><td>Das Smart Home</td><td>Home Assistant</td></tr></tbody></table></div>
+<p>Der Store hat mehr als 70 Apps, und jede wurde auf einem Test-NAS installiert und geöffnet, bevor sie aufgenommen wurde.</p>
+<h2 id="how-jhyalos-keeps-apps-in-their-place"><a class="self" href="#how-jhyalos-keeps-apps-in-their-place">Wie JhyalOS Apps an ihrem Platz hält</a></h2>
+<ul><li><b>Apps sehen nur die Ordner, die du ihnen gibst</b>, schreibgeschützt, solange die App nicht schreiben muss. Nicht den Rest des Pools und nicht andere Apps.</li><li><b>Braucht eine App mehr Rechte als üblich</b>, sagt das NAS es und fragt zuerst. Volle Kontrolle über das NAS wird nie vergeben.</li><li><b>Jede App hat ein Limit für den Arbeitsspeicher</b>, damit eine App nicht alles ausbremst. Eine App, die ihr Limit erreicht, wird neu gestartet; das NAS nicht. Erhöhe es unter <b>Verwalten</b>, wenn eine App mehr braucht.</li><li><b>Ein Update lässt sich rückgängig machen.</b> Siehe unten.</li><li><b>Entfernst du eine App, bleiben ihre Daten 30 Tage erhalten.</b></li><li><b>Jede Nacht bewahrt das NAS eine Kopie der Daten jeder App auf</b>, für 7 Nächte. Siehe <a href="#copies-of-an-app-s-data">Kopien der Daten einer App</a>.</li></ul>
+<h2 id="look-after-an-app"><a class="self" href="#look-after-an-app">Eine App pflegen</a></h2>
+<p><b>Auf diesem NAS</b> listet deine Apps auf und zeigt, wie es jeder geht: <b>Läuft</b>, <b>Wird gestartet</b>, <b>Gestört</b> oder <b>Gestoppt</b>. Für jede App gibt es:</p>
+<ul><li><b>Öffnen</b> öffnet ihre Seite.</li><li><b>Starten</b>, <b>Stoppen</b> und <b>Neu starten</b> tun, was sie sagen.</li><li><b>Protokolle</b> zeigt die letzten Zeilen, die jeder Teil der App geschrieben hat. Schau zuerst hier nach, wenn eine App sich seltsam verhält.</li><li><b>Verwalten</b> enthält alles andere: die Ordner, die sie nutzen kann, ihr Speicherlimit, wer sie öffnen darf, ihre Gruppe, das VPN und Kopien ihrer Daten.</li></ul>
+<h2 id="updates"><a class="self" href="#updates">Updates</a></h2>
+<p>Einmal am Tag fragt das NAS, ob es für jede App eine neuere Version gibt; <b>Nach Updates suchen</b> fragt sofort. Eine App mit etwas Neuerem zeigt <b>Update verfügbar</b>.</p>
+<ol><li>Drücke <b>Aktualisieren</b>. Die neue Version wird geholt, während die alte weiterläuft.</li><li>Das NAS erstellt einen Snapshot der Daten der App und startet dann die neue Version.</li><li>Startet die neue Version nicht oder antwortet ihre Seite nicht mehr, kommt die alte Version mit ihren Daten von selbst zurück.</li></ol>
+<p>Danach setzt <b>Letztes Update widerrufen</b> 7 Tage lang die App und ihre Daten so zurück, wie sie vor dem Update waren. Eine App wechselt nie von selbst die Version: Sie zu starten, ein Limit zu ändern oder sie zurückzuholen behält die Version, die sie hat.</p>
+<h2 id="remove-an-app"><a class="self" href="#remove-an-app">Eine App entfernen</a></h2>
+<p>Drücke <b>Verwalten</b>, dann <b>Entfernen</b>. Die Daten der App bleiben 30 Tage unter <b>Zuletzt entfernt</b>, wo <b>Zurückholen</b> sie mit denselben Daten, Ordnern und Passwörtern wiederherstellt. <b>Jetzt löschen</b> verlangt, dass du den Namen der App eintippst.</p>
+<p>Dateien in freigegebenen Ordnern werden durch das Entfernen einer App nie angerührt.</p>
+<h2 id="if-an-app-does-not-open"><a class="self" href="#if-an-app-does-not-open">Wenn eine App sich nicht öffnet</a></h2>
+<ol><li><b>Warte.</b> Große Apps brauchen beim ersten Start ein paar Minuten. Die Liste zeigt in der Zwischenzeit <b>Wird gestartet</b>.</li><li><b>Drücke Protokolle</b>, um zu sehen, was die App sagt.</li><li><b>Wartet auf einen gesperrten Ordner</b> bedeutet, dass die App einen <a href="encryption.html">verschlüsselten Ordner</a> nutzt, der zuerst entsperrt werden muss.</li><li><b>Gestört</b> länger als ein paar Minuten: Drücke <b>Neu starten</b>. Hat es nach einem Update begonnen, drücke <b>Letztes Update widerrufen</b>.</li><li>Wenn Namen wie <code>immich.attic.local</code> auf einem Gerät nicht funktionieren, öffne die App aus der App-Liste, die eine Adresse nutzt, die dort funktioniert.</li></ol>
+<h2 id="copies-of-an-app-s-data"><a class="self" href="#copies-of-an-app-s-data">Kopien der Daten einer App</a></h2>
+<p>Öffne die Einstellungen der App und wähle <b>Kopien ihrer Daten</b>. Das NAS erstellt jede Nacht zwischen 3 und 5 Uhr eine Kopie und behält die letzten 7. Drücke <b>Jetzt Kopie erstellen</b>, bevor du in der App etwas Riskantes ausprobierst. Die App hält einen Moment an, während eine Kopie erstellt wird, damit ihre Datenbank nicht halb geschrieben erwischt wird.</p>
+<p><b>Zurückholen</b> setzt die Daten der App so zurück, wie sie in dieser Kopie waren. Was die App seitdem gespeichert hat, geht verloren, deshalb tippst du zur Bestätigung den Namen der App ein. Die App behält ihre Version: Um auch zur früheren Version zurückzukehren, mach zuerst das Update rückgängig.</p>
+<p>Die Kopien liegen im selben Pool wie die App. Um sie auch woanders aufzubewahren, richte ein <a href="backup.html">externes Backup</a> ein.</p>
+<h2 id="one-account-for-every-app"><a class="self" href="#one-account-for-every-app">Ein Konto für alle Apps</a></h2>
+<p>Viele Apps können den Namen und das Passwort nutzen, die Leute schon auf dem NAS haben, sodass niemand ein zweites Konto braucht. Drücke in der App-Liste auf <b>Verwalten</b> und sieh unter <b>Anmeldung</b> nach:</p>
+<ul><li><b>JhyalOS-Konto verwenden.</b> Apps, die das selbst können, etwa Mealie, Paperless-ngx, Komga, Miniflux und Open WebUI, haben es von Anfang an eingeschaltet; ihre eigenen Konten funktionieren weiter. Manche, etwa Immich, Audiobookshelf und Forgejo, wollen, dass du es auf ihrer eigenen Einstellungsseite einträgst: Schalte es ein, speichere und öffne <b>Verwalten</b> erneut, um die drei Werte zu sehen und wohin sie gehören. Navidrome übernimmt den Namen dessen, der sich am NAS angemeldet hat.</li><li><b>Vor dem Öffnen nach dem JhyalOS-Konto fragen.</b> Für eine App ohne eigene Anmeldung, etwa Stirling PDF oder IT Tools, oder eine, die du auf die Familie beschränken willst. Niemand sieht die App, bevor er sich hier angemeldet hat. Die App öffnet sich dann nur unter ihrem Namen, etwa <code>http://stirling-pdf.attic.local</code>, und die meisten Telefon-Apps kommen nicht durch, also lass es bei Apps aus, die du von einer Telefon-App aus nutzt.</li><li><b>Wer sie öffnen darf.</b> Alle mit einem Konto oder nur die Personen und Gruppen, bei denen du einen Haken setzt. Administratoren dürfen immer. Das hält andere aus Apps heraus, die das JhyalOS-Konto oder die vorgeschaltete Anmeldung nutzen; die eigenen Konten einer App sind Sache der App.</li></ul>
+<p>Wenn du dich vom NAS abmeldest, werden auch die Apps geschlossen, die hinter seiner Anmeldung liegen. Personen in der Gruppe <code>admins</code> auf dem NAS und alle, die es betreiben, kommen in den Apps als Administratoren an, wo die App das zulässt.</p>
+<p>Dazu müssen App-Namen wie <code>immich.attic.local</code> funktionieren. Ist deine eigene Webadresse eingerichtet, nutzen die Apps sie.</p>
+<h2 id="groups-of-apps"><a class="self" href="#groups-of-apps">Gruppen von Apps</a></h2>
+<p>Fass Apps, die zusammengehören, in einer Gruppe zusammen, etwa Medien oder Downloads: Drücke <b>Verwalten</b>, gib unter <b>Gruppe</b> den Namen der Gruppe ein und speichere. Die App-Liste zeigt dann jede Gruppe mit der Zahl ihrer laufenden Apps sowie <b>Alle starten</b>, <b>Alle stoppen</b> und <b>Alle aktualisieren</b> für die ganze Gruppe. Eine App, bei der das nicht geht, etwa weil es nichts Neueres gibt, bleibt, wie sie ist.</p>
+<h2 id="sending-an-app-through-a-vpn"><a class="self" href="#sending-an-app-through-a-vpn">Eine App über ein VPN schicken</a></h2>
+<p>Manche Apps, etwa eine Download-App, sollten nicht von deiner Heimadresse aus ins Netz gehen. Richte das VPN einmal ein: Drücke in „Apps“ auf <b>VPN</b>, wähle deinen Anbieter und füge die Angaben aus seiner WireGuard-Konfigurationsdatei ein (oder den OpenVPN-Benutzernamen und das Passwort). Es führt Gluetun neben jeder App aus, die es nutzt.</p>
+<p>Setz dann in <b>Verwalten</b> der App einen Haken bei <b>Datenverkehr dieser App durch das VPN leiten</b>.</p>
+<ul><li>Bricht das VPN ab, hat die App gar keine Verbindung. Sie fällt nie auf deine Heimverbindung zurück.</li><li>Die Seite der App öffnet sich zu Hause weiterhin, unter derselben Adresse wie zuvor.</li><li><b>Verwalten</b> zeigt, ob das VPN verbunden ist, und die Adresse, von der die App zu kommen scheint.</li><li>Vorerst können nur Apps, die aus einem einzigen Container bestehen, durch das VPN gehen.</li></ul>
+<h2 id="apps-from-another-nas"><a class="self" href="#apps-from-another-nas">Apps von einem anderen NAS</a></h2>
 <p>Du kommst von einem anderen NAS-System? Drücke in „Apps“ unter <b>Entdecken</b> auf <b>Von einem anderen NAS</b> und wähle den Ordner, in dem es seine Apps aufbewahrt:</p>
 <ul><li>Ein System, das jede App als Compose-Datei in einem eigenen Ordner speichert: dieser Apps-Ordner.</li><li>umbrelOS: der Ordner <code>app-data</code>.</li><li>Unraid: <code>templates-user</code> in den Docker-Einstellungen auf dem Flash-Laufwerk, eine <code>.xml</code>-Datei pro App.</li></ul>
-<p>Kopiere den Ordner zuerst auf deinen Computer oder öffne ihn über das Netzwerk. Gelesen werden nur die Dateien, die die Apps beschreiben, und auf dem alten System wird nichts verändert.</p>
-<p>Für jede gefundene App sagt das NAS, ob der Store sie hat. Eine Store-App ist auf JhyalOS getestet, also installiere sie von dort. Alles andere öffnet sich in <b>Aus Compose-Datei hinzufügen</b>, wobei die App-Ordner des alten Systems (etwa <code>/DATA/AppData/...</code> oder <code>/mnt/user/appdata/...</code>) zu eigenen Ordnern der App werden und jede Änderung angezeigt wird.</p>
-<p>App-Daten werden dabei nicht kopiert. Hol die alten App-Ordner zuerst mit <b>Dateien übernehmen</b> herüber und wähle dann diesen Ordner, wenn die App nach einem fragt, oder kopiere die Dateien in den eigenen Ordner der App.</p>
-<h2 id="community-apps">Community-Apps</h2>
-<p>Andere Leute pflegen Kataloge mit Apps für JhyalOS. Drücke in „Apps“ unter <b>Entdecken</b> auf <b>Community-Apps</b> und gib die Adresse des Katalogs ein: einen https-Link zu einer .tar.gz-Datei mit einem Ordner pro App, etwa den Download-Link eines GitHub-Repositorys.</p>
-<ul><li>Das NAS prüft jede App genauso wie die aus dem Store: was sie verlangt, ihre Ordner, ihre Rechte, ihr Logo. Eine App, die die Prüfung nicht besteht, wird ausgelassen, und der Dialog sagt, warum.</li><li>Die Apps erscheinen im Store mit der Markierung <b>Community, nicht von uns getestet</b>. Beim Installieren musst du ankreuzen, dass du das weißt.</li><li>Einmal installiert, bekommt eine Community-App alles, was eine Store-App bekommt: Updates mit vorherigem Snapshot, Zurückkehren und einen Platz in Backups.</li><li>Der Katalog wird einmal am Tag neu geladen. <b>Nicht mehr verwenden</b> nimmt seine Apps aus dem Store; bereits installierte bleiben.</li></ul>
+<p>Kopiere den Ordner zuerst auf deinen Computer oder öffne ihn über das Netzwerk. Es werden nur die Dateien gelesen, die die Apps beschreiben, und auf dem alten System wird nichts geändert.</p>
+<p>Für jede gefundene App sagt das NAS, ob der Store sie hat. Eine Store-App ist auf JhyalOS getestet, installiere sie also von dort. Alles andere öffnet sich in <b>Aus Compose-Datei hinzufügen</b>, wobei die App-Ordner des alten Systems (etwa <code>/DATA/AppData/...</code> oder <code>/mnt/user/appdata/...</code>) in eigene Ordner der App umgewandelt werden und jede Änderung angezeigt wird.</p>
+<p>App-Daten werden dadurch nicht kopiert. Hol zuerst die alten App-Ordner mit <b>Dateien übernehmen</b> herüber und wähle dann diesen Ordner, wenn die App nach einem fragt, oder kopiere die Dateien in den eigenen Ordner der App.</p>
+<h2 id="community-apps"><a class="self" href="#community-apps">Community-Apps</a></h2>
+<p>Andere Leute pflegen Kataloge mit Apps für JhyalOS. Drücke in „Apps“ unter <b>Entdecken</b> auf <b>Community-Apps</b> und gib die Adresse des Katalogs an: einen https-Link auf eine .tar.gz-Datei mit einem Ordner pro App, etwa den Download-Link eines GitHub-Repositorys.</p>
+<ul><li>Das NAS prüft jede App genauso wie die des Stores: was sie verlangt, ihre Ordner, ihre Rechte, ihr Logo. Eine App, die nicht besteht, wird weggelassen, und der Dialog sagt, warum.</li><li>Die Apps erscheinen im Store mit dem Vermerk <b>Community, nicht von uns getestet</b>. Beim Installieren musst du per Haken bestätigen, dass du das weißt.</li><li>Einmal installiert, bekommt eine Community-App alles, was eine Store-App bekommt: Updates mit vorherigem Snapshot, Zurückgehen und einen Platz in Backups.</li><li>Der Katalog wird einmal am Tag neu geholt. <b>Nicht mehr verwenden</b> nimmt seine Apps aus dem Store; bereits installierte bleiben.</li></ul>
 <p>Wie du eine App für einen Community-Katalog schreibst, steht in <code>apps/README.md</code>.</p>
-<h2 id="your-own-apps">Deine eigenen Apps</h2>
-<p>Wenn du Docker kennst, nimmt <b>Aus Compose-Datei hinzufügen</b> deine eigenen auf. Sie werden zuerst geprüft, und du siehst, was sie tun dürften.</p>
-<h2 id="the-app-s-page-does-not-open">Die Seite der App öffnet sich nicht</h2>
-<p>Drücke <b>Protokolle</b>, um zu sehen, was sie meldet. Große Apps brauchen beim ersten Start einige Minuten. Wenn Namen wie <code>immich.attic.local</code> auf einem Gerät nicht funktionieren, nutzt die App-Liste die Adresse des NAS mit einer Nummer dahinter.</p>
-<p class="next"><a href="safety.html">Weiter: Sicher halten</a></p>
+<h2 id="your-own-apps"><a class="self" href="#your-own-apps">Deine eigenen Apps</a></h2>
+<p>Wenn du Docker kennst, nimmt <b>Aus Compose-Datei hinzufügen</b> deine eigene auf. Sie wird zuerst geprüft, und du siehst, was sie tun dürfte.</p>
+<footer>
+<div class="turn"><a class="prev" href="people.html"><small>Davor</small>Personen und Gruppen</a><a class="next" href="moving.html"><small>Weiter</small>Umzug</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#install-an-app">Eine App installieren</a>
+<a href="#good-apps-to-start-with">Gute Apps für den Anfang</a>
+<a href="#how-jhyalos-keeps-apps-in-their-place">Wie JhyalOS Apps an ihrem Platz hält</a>
+<a href="#look-after-an-app">Eine App pflegen</a>
+<a href="#updates">Updates</a>
+<a href="#remove-an-app">Eine App entfernen</a>
+<a href="#if-an-app-does-not-open">Wenn eine App sich nicht öffnet</a>
+<a href="#copies-of-an-app-s-data">Kopien der Daten einer App</a>
+<a href="#one-account-for-every-app">Ein Konto für alle Apps</a>
+<a href="#groups-of-apps">Gruppen von Apps</a>
+<a href="#sending-an-app-through-a-vpn">Eine App über ein VPN schicken</a>
+<a href="#apps-from-another-nas">Apps von einem anderen NAS</a>
+<a href="#community-apps">Community-Apps</a>
+<a href="#your-own-apps">Deine eigenen Apps</a></aside>
 </body>
 </html>

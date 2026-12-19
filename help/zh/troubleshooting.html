@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>故障排除 · JhyalOS 指南</title>
+<meta name="description" content="常见问题以及解决办法，最可能的原因排在最前面。如果你的问题不在这里，请附上支持文件寻求帮助。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../troubleshooting.html" lang="en" hreflang="en">English</a>
+<a href="../de/troubleshooting.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/troubleshooting.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/troubleshooting.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/troubleshooting.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/troubleshooting.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/troubleshooting.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/troubleshooting.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/troubleshooting.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/troubleshooting.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html" aria-current="page">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 维护</p>
+
+<h1 id="part-0">故障排除</h1>
+<p class="lead">常见问题以及解决办法，最可能的原因排在最前面。如果你的问题不在这里，请附上支持文件<a href="recovery.html#ask-for-help">寻求帮助</a>。</p>
+<h2 id="i-cannot-find-the-nas"><a class="self" href="#i-cannot-find-the-nas">我找不到 NAS</a></h2>
+<ol><li><b>它开着吗？网线插好了吗？</b> 网口旁边的指示灯应该在闪烁。</li><li><b>试试数字地址。</b> 连着屏幕时，NAS 会显示它的地址。否则，请在路由器的设备列表中找一个叫 <code>jhyal</code> 或你给它起的名称的设备，然后打开 <code>http://</code> 加上那个地址。</li><li>**以 <code>.local</code> 结尾的名称并非处处可用。** 有些 Android 手机、有些 Linux 电脑和有些公司的笔记本电脑无法解析它们。数字地址永远有效。</li><li><b>两者在同一个网络上吗？</b> 用移动数据的手机，或者连在访客 Wi-Fi 上的手机，看不到 NAS。</li><li><b>你更改过网络设置吗？</b> 如果不确认，它们会在一分钟后自行撤销。如果这没有帮助，请在<a href="recovery.html#the-recovery-menu">恢复菜单</a>中把网络恢复为自动。</li></ol>
+<div class="note tip"><b>提示</b><p>NAS 也始终会在 8080 端口上响应，例如 <code>http://192.168.1.20:8080</code>。如果通常的地址显示的是别的东西，请把它当作回来的路。</p></div>
+<h2 id="the-browser-says-not-secure"><a class="self" href="#the-browser-says-not-secure">浏览器显示“不安全”</a></h2>
+<p>在设备信任你的 NAS 之前，这是正常的。每台设备只需两分钟：请参阅<a href="safety.html#trust-the-nas-s-certificate">信任 NAS 的证书</a>。</p>
+<h2 id="i-cannot-sign-in"><a class="self" href="#i-cannot-sign-in">我无法登录</a></h2>
+<ul><li><b>密码错误。</b> 管理员可以在<b>用户</b>中设置新密码。所有者请使用<a href="recovery.html#the-recovery-menu">恢复菜单</a>。</li><li><b>页面说这个地址被封锁了。</b> 你的设备输错的次数太多。请等 15 分钟，或者让管理员从另一台设备在<b>设置</b>的<b>安全</b>中按<b>解除封锁</b>。</li><li><b>手机上的验证码被拒绝。</b> 请检查手机的时钟是否正确；验证码取决于它。或者使用你的一个恢复码。</li><li><b>手机丢了。</b> 请参阅<a href="safety.html#two-step-sign-in">两步验证登录</a>。</li></ul>
+<h2 id="a-shared-folder-does-not-open"><a class="self" href="#a-shared-folder-does-not-open">共享文件夹打不开</a></h2>
+<ul><li><b>Windows 一直要求输入密码。</b> 把名称输入成 <code>attic\yourname</code>，在反斜杠前面写上你的 NAS 的名称。</li><li><b>新用户连不上。</b> 刚被添加、却从未登录过网页的人，可能需要先在那里登录一次。</li><li><b>“拒绝访问”。</b> 你不在那个共享文件夹的名单上。管理员可以在<b>共享文件夹</b>中更改。</li><li><b>输错密码之后就不能用了。</b> 设备的地址会被封锁一段时间。请看上面。</li><li><b>共享文件夹不见了。</b> 如果它的文件夹是加密的并且已锁定，共享文件夹在<a href="encryption.html#unlock-and-lock-by-hand">解锁</a>之前无法使用。</li></ul>
+<h2 id="copies-are-slow"><a class="self" href="#copies-are-slow">复制很慢</a></h2>
+<ul><li><b>Wi-Fi 是常见的原因。</b> 试试从一台用网线连接的电脑做同样的复制。</li><li><b>网线或端口只有 100 兆。</b> 千兆网络的复制速度约为每秒 110 MB；一根旧网线会把它降到 11。请换一根网线，并换一个路由器上没有标注 100 的端口。</li><li><b>NAS 正忙。</b> 重建或数据检查会让一切变慢。<b>存储</b>会显示是否正在进行。</li><li><b>成千上万个小文件</b>总是比几个大文件慢。</li></ul>
+<p><code>speed.sh</code> 可以准确地测量你的 NAS。请参阅<a href="install.html#measure-it">测一测速度</a>。</p>
+<h2 id="an-app-does-not-open"><a class="self" href="#an-app-does-not-open">应用打不开</a></h2>
+<p>请参阅<a href="apps.html#if-an-app-does-not-open">如果应用打不开</a>。简单说：安装后等几分钟，然后看<b>日志</b>。</p>
+<h2 id="a-pool-says-needs-attention"><a class="self" href="#a-pool-says-needs-attention">存储池显示“需要注意”</a></h2>
+<p>有硬盘丢失或即将损坏。你的文件仍然可用。打开<b>存储</b>看看是哪块硬盘，然后按<a href="pools.html#when-a-drive-fails">硬盘损坏时</a>操作。</p>
+<p>如果硬盘只是线松了，请关掉 NAS，把线插紧，再开机：回来的硬盘会直接被重新使用。</p>
+<h2 id="the-pool-is-full"><a class="self" href="#the-pool-is-full">存储池满了</a></h2>
+<p>请参阅<a href="storage.html#when-a-pool-fills-up">存储池满了</a>。只要快照还保留着这些文件，删除文件就不会腾出空间：也请删除旧快照。</p>
+<h2 id="the-drives-never-sleep"><a class="self" href="#the-drives-never-sleep">硬盘一直不休眠</a></h2>
+<p>存储池每次都会说明最可能是什么唤醒了它们。请参阅<a href="pools.html#drive-sleep-beta">硬盘休眠</a>。</p>
+<h2 id="no-alerts-arrive"><a class="self" href="#no-alerts-arrive">收不到提醒</a></h2>
+<p>打开<b>设置</b>中的<b>提醒</b>。每种方式都会显示它上次发送东西的时间，或者上一次尝试是在哪一步失败的。请再按一次<b>保存并发送测试</b>。对于电子邮件，大多数失败是因为在需要应用专用密码的地方用了普通密码。</p>
+<h2 id="the-nas-does-not-start-after-an-update"><a class="self" href="#the-nas-does-not-start-after-an-update">更新之后 NAS 无法启动</a></h2>
+<p>请等一刻钟。用磁盘映像安装的 NAS 会尝试三次新版本，然后自己退回到之前的版本。请参阅<a href="updates.html#when-an-update-does-not-work">更新没有成功时</a>。</p>
+<h2 id="the-clock-is-wrong"><a class="self" href="#the-clock-is-wrong">时钟不对</a></h2>
+<p><b>设置</b>中的<b>日期与时间</b>：选择你的时区，并保持<b>通过互联网设置时间</b>开启。时钟不对也会让两步验证的验证码失败。</p>
+<h2 id="i-changed-something"><a class="self" href="#i-changed-something">我改了些东西，现在什么都不能用了</a></h2>
+<p><b>设置</b>中<b>更新与重置</b>里的<b>重置设置</b>，会把网络、远程访问、提醒和安全恢复成设置之后的样子，同时保留文件、用户、共享文件夹和应用。它在 7 天之内可以撤销。请参阅<a href="updates.html#reset-settings-keep-files">重置设置，保留文件</a>。</p>
+<p>如果你完全打不开网页，NAS 自己屏幕上的<a href="recovery.html#the-recovery-menu">恢复菜单</a>可以做同样的事。</p>
+<footer>
+<div class="turn"><a class="prev" href="recovery.html"><small>上一页</small>出问题时</a><a class="next" href="faq.html"><small>下一页</small>常见问题</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#i-cannot-find-the-nas">我找不到 NAS</a>
+<a href="#the-browser-says-not-secure">浏览器显示“不安全”</a>
+<a href="#i-cannot-sign-in">我无法登录</a>
+<a href="#a-shared-folder-does-not-open">共享文件夹打不开</a>
+<a href="#copies-are-slow">复制很慢</a>
+<a href="#an-app-does-not-open">应用打不开</a>
+<a href="#a-pool-says-needs-attention">存储池显示“需要注意”</a>
+<a href="#the-pool-is-full">存储池满了</a>
+<a href="#the-drives-never-sleep">硬盘一直不休眠</a>
+<a href="#no-alerts-arrive">收不到提醒</a>
+<a href="#the-nas-does-not-start-after-an-update">更新之后 NAS 无法启动</a>
+<a href="#the-clock-is-wrong">时钟不对</a>
+<a href="#i-changed-something">我改了些东西，现在什么都不能用了</a></aside>
+</body>
+</html>

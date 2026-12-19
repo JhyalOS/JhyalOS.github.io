@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>समस्या सुलझाना · JhyalOS गाइड</title>
+<meta name="description" content="आम समस्याएं और उन्हें क्या ठीक करता है, सबसे संभावित वजह पहले। अगर आपकी यहां नहीं है, तो सहायता फ़ाइल के साथ मदद मांगें।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">सीधे पृष्ठ पर जाएं</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइड में खोजें" aria-label="गाइड में खोजें" autocomplete="off" spellcheck="false" data-none="कुछ नहीं मिला। कोई और शब्द आज़माएं।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>हिन्दी</span></summary><div><a href="../troubleshooting.html" lang="en" hreflang="en">English</a>
+<a href="../de/troubleshooting.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/troubleshooting.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/troubleshooting.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/troubleshooting.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a>
+<a href="../ja/troubleshooting.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/troubleshooting.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/troubleshooting.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/troubleshooting.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/troubleshooting.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सभी पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>शुरू करें</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="desktop.html">डेस्कटॉप</a>
+<h2>रोज़ का काम</h2>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="files.html">ब्राउज़र में फ़ाइलें</a>
+<a href="people.html">लोग और ग्रुप</a>
+<a href="apps.html">ऐप्स</a>
+<a href="moving.html">फ़ाइलें लाना</a>
+<h2>स्टोरेज</h2>
+<a href="storage.html">स्टोरेज</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="snapshots.html">स्नैपशॉट और पुराने संस्करण</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<h2>सुरक्षित रखें</h2>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="alerts.html">अलर्ट और सेहत</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<h2>देखभाल</h2>
+<a href="updates.html">अपडेट, समय और रीसेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="troubleshooting.html" aria-current="page">समस्या सुलझाना</a>
+<h2>मदद और संदर्भ</h2>
+<a href="faq.html">लोग जो सवाल पूछते हैं</a>
+<a href="glossary.html">शब्द</a>
+<a href="commands.html">कमांड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> देखभाल</p>
+
+<h1 id="part-0">समस्या सुलझाना</h1>
+<p class="lead">आम समस्याएं और उन्हें क्या ठीक करता है, सबसे संभावित वजह पहले। अगर आपकी यहां नहीं है, तो सहायता फ़ाइल के साथ <a href="recovery.html#ask-for-help">मदद मांगें</a>।</p>
+<h2 id="i-cannot-find-the-nas"><a class="self" href="#i-cannot-find-the-nas">मुझे NAS नहीं मिल रहा</a></h2>
+<ol><li><b>क्या यह चालू है, और केबल लगी है?</b> नेटवर्क पोर्ट की बत्तियां टिमटिमानी चाहिए।</li><li><b>अंकों वाला पता आज़माएं।</b> स्क्रीन जुड़ी हो तो NAS अपना पता दिखाता है। नहीं तो अपने राउटर की डिवाइस सूची में <code>jhyal</code> या आपके दिए नाम वाला कोई डिवाइस ढूंढें, और <code>http://</code> के बाद वह पता खोलें।</li><li>**<code>.local</code> पर खत्म होने वाले नाम हर जगह नहीं चलते।** कुछ Android फ़ोन, कुछ Linux कंप्यूटर और कुछ कंपनी के लैपटॉप उन्हें ढूंढ नहीं पाते। अंकों वाला पता हमेशा चलता है।</li><li><b>क्या दोनों एक ही नेटवर्क पर हैं?</b> मोबाइल डेटा पर या मेहमानों के Wi-Fi पर कोई फ़ोन NAS को नहीं देख सकता।</li><li><b>क्या आपने नेटवर्क सेटिंग्स बदली थीं?</b> पुष्टि न करने पर वे एक मिनट बाद खुद पलट जाती हैं। अगर इससे मदद नहीं मिली, तो <a href="recovery.html#the-recovery-menu">रिकवरी मेन्यू</a> में नेटवर्क को वापस अपने-आप चलने वाला बना दें।</li></ol>
+<div class="note tip"><b>सुझाव</b><p>NAS हमेशा पोर्ट 8080 पर भी जवाब देता है, जैसे <code>http://192.168.1.20:8080</code>। अगर आम पता कुछ और दिखाए, तो इसे वापस अंदर आने का रास्ता मानें।</p></div>
+<h2 id="the-browser-says-not-secure"><a class="self" href="#the-browser-says-not-secure">ब्राउज़र &quot;सुरक्षित नहीं&quot; कहता है</a></h2>
+<p>जब तक डिवाइस आपके NAS पर भरोसा नहीं करता, यह अपेक्षित है। हर डिवाइस पर इसमें दो मिनट लगते हैं: <a href="safety.html#trust-the-nas-s-certificate">NAS के सर्टिफ़िकेट पर भरोसा करें</a> देखें।</p>
+<h2 id="i-cannot-sign-in"><a class="self" href="#i-cannot-sign-in">मैं साइन इन नहीं कर पा रहा</a></h2>
+<ul><li><b>गलत पासवर्ड।</b> एडमिनिस्ट्रेटर <b>लोग</b> में नया सेट कर सकता है। मालिक के लिए, <a href="recovery.html#the-recovery-menu">रिकवरी मेन्यू</a> इस्तेमाल करें।</li><li><b>पेज कहता है कि पता ब्लॉक है।</b> आपके डिवाइस से बहुत ज़्यादा गलत कोशिशें हुईं। 15 मिनट इंतज़ार करें, या किसी दूसरे डिवाइस से एडमिनिस्ट्रेटर से <b>सेटिंग्स</b>, <b>सुरक्षा</b> में <b>अनब्लॉक करें</b> दबवाएं।</li><li><b>फ़ोन का कोड ठुकराया जा रहा है।</b> जांचें कि फ़ोन की घड़ी सही है; कोड उसी पर निर्भर करते हैं। या अपने रिकवरी कोड में से एक इस्तेमाल करें।</li><li><b>फ़ोन खो गया।</b> <a href="safety.html#two-step-sign-in">दो-चरण साइन इन</a> देखें।</li></ul>
+<h2 id="a-shared-folder-does-not-open"><a class="self" href="#a-shared-folder-does-not-open">शेयर किया गया फ़ोल्डर नहीं खुलता</a></h2>
+<ul><li><b>Windows बार-बार पासवर्ड मांगता है।</b> नाम को <code>attic\yourname</code> की तरह टाइप करें, बैकस्लैश से पहले अपने NAS के नाम के साथ।</li><li><b>नया व्यक्ति कनेक्ट नहीं हो पाता।</b> जिसे जोड़ा गया पर जिसने वेब पेज पर कभी साइन इन नहीं किया, उसे हो सकता है पहले वहां एक बार साइन इन करना पड़े।</li><li><b>&quot;Access denied.&quot;</b> आप उस शेयर की सूची में नहीं हैं। एडमिनिस्ट्रेटर इसे <b>शेयर</b> में बदलता है।</li><li><b>गलत पासवर्ड के बाद यह चलना बंद हो गया।</b> डिवाइस का पता कुछ देर के लिए ब्लॉक है। ऊपर देखें।</li><li><b>शेयर चला गया।</b> अगर उसका फ़ोल्डर एन्क्रिप्ट किया हुआ और लॉक है, तो शेयर तब तक दूर रहते हैं जब तक उसे <a href="encryption.html#unlock-and-lock-by-hand">अनलॉक</a> न किया जाए।</li></ul>
+<h2 id="copies-are-slow"><a class="self" href="#copies-are-slow">कॉपी धीमी है</a></h2>
+<ul><li><b>Wi-Fi आम वजह है।</b> वही कॉपी केबल वाले किसी कंप्यूटर से आज़माएं।</li><li><b>100 मेगाबिट पर कोई केबल या पोर्ट।</b> एक गीगाबिट नेटवर्क लगभग 110 MB प्रति सेकंड पर कॉपी करता है; पुरानी केबल उसे 11 कर देती है। दूसरी केबल आज़माएं, और राउटर का ऐसा पोर्ट जिस पर 100 लिखा न हो।</li><li><b>NAS व्यस्त है।</b> दोबारा बनना या डेटा जांच सब कुछ धीमा कर देती है। <b>स्टोरेज</b> दिखाता है कि कोई चल रही है या नहीं।</li><li><b>हज़ारों छोटी फ़ाइलें</b> हमेशा कुछ बड़ी फ़ाइलों से धीमी होती हैं।</li></ul>
+<p><code>speed.sh</code> आपके NAS को ठीक से नापता है। <a href="install.html#measure-it">इसे नापें</a> देखें।</p>
+<h2 id="an-app-does-not-open"><a class="self" href="#an-app-does-not-open">कोई ऐप नहीं खुलता</a></h2>
+<p><a href="apps.html#if-an-app-does-not-open">अगर कोई ऐप न खुले</a> देखें। संक्षेप में: इंस्टॉल के बाद कुछ मिनट इंतज़ार करें, फिर <b>लॉग</b> देखें।</p>
+<h2 id="a-pool-says-needs-attention"><a class="self" href="#a-pool-says-needs-attention">पूल &quot;ध्यान देने की ज़रूरत है&quot; कहता है</a></h2>
+<p>कोई ड्राइव गायब है या खराब हो रही है। आपकी फ़ाइलें अब भी चलती हैं। कौन सी ड्राइव है यह देखने के लिए <b>स्टोरेज</b> खोलें, फिर <a href="pools.html#when-a-drive-fails">जब कोई ड्राइव खराब हो</a> का पालन करें।</p>
+<p>अगर ड्राइव की बस केबल ढीली है, तो NAS बंद करें, केबल अच्छी तरह लगाएं, और उसे चालू करें: जो ड्राइव लौट आती है, उसे बस फिर इस्तेमाल कर लिया जाता है।</p>
+<h2 id="the-pool-is-full"><a class="self" href="#the-pool-is-full">पूल भर गया है</a></h2>
+<p><a href="storage.html#when-a-pool-fills-up">जब पूल भर जाए</a> देखें। फ़ाइलें हटाने से जगह तब तक खाली नहीं होती जब तक स्नैपशॉट उन्हें थामे हैं: पुराने स्नैपशॉट भी हटाएं।</p>
+<h2 id="the-drives-never-sleep"><a class="self" href="#the-drives-never-sleep">ड्राइव कभी नहीं सोतीं</a></h2>
+<p>पूल हर बार बताता है कि सबसे ज़्यादा संभावना किसने उन्हें जगाया। <a href="pools.html#drive-sleep-beta">ड्राइव स्लीप</a> देखें।</p>
+<h2 id="no-alerts-arrive"><a class="self" href="#no-alerts-arrive">कोई अलर्ट नहीं आता</a></h2>
+<p><b>सेटिंग्स</b>, <b>अलर्ट</b> खोलें। हर तरीका दिखाता है कि उसने आखिरी बार कब कुछ भेजा, या आखिरी कोशिश किस वजह से नाकाम हुई। <b>सहेजें और टेस्ट भेजें</b> फिर दबाएं। ईमेल के लिए, ज़्यादातर नाकामियां इसलिए होती हैं कि जहां ऐप पासवर्ड चाहिए वहां सामान्य पासवर्ड है।</p>
+<h2 id="the-nas-does-not-start-after-an-update"><a class="self" href="#the-nas-does-not-start-after-an-update">अपडेट के बाद NAS शुरू नहीं होता</a></h2>
+<p>पंद्रह मिनट इंतज़ार करें। डिस्क इमेज वाला NAS नए संस्करण को तीन बार आज़माता है, फिर अपने-आप पहले वाले पर लौट जाता है। <a href="updates.html#when-an-update-does-not-work">जब कोई अपडेट काम न करे</a> देखें।</p>
+<h2 id="the-clock-is-wrong"><a class="self" href="#the-clock-is-wrong">घड़ी गलत है</a></h2>
+<p><b>सेटिंग्स</b>, <b>तारीख और समय</b>: अपना टाइम ज़ोन चुनें, और <b>इंटरनेट से समय सेट करें</b> चालू रखें। गलत घड़ी से दो-चरण के कोड भी नाकाम होते हैं।</p>
+<h2 id="i-changed-something"><a class="self" href="#i-changed-something">मैंने कुछ बदला और अब कुछ नहीं चलता</a></h2>
+<p><b>सेटिंग्स</b>, <b>अपडेट और रीसेट</b>, <b>सेटिंग्स रीसेट करें</b> नेटवर्क, रिमोट एक्सेस, अलर्ट और सुरक्षा को वैसा कर देता है जैसा सेटअप के बाद था, और फ़ाइलें, लोग, शेयर और ऐप्स रखता है। इसे 7 दिन तक पलटा जा सकता है। <a href="updates.html#reset-settings-keep-files">सेटिंग्स रीसेट करें, फ़ाइलें रखें</a> देखें।</p>
+<p>अगर आप वेब पेज तक बिल्कुल नहीं पहुंच पा रहे, तो NAS की अपनी स्क्रीन पर <a href="recovery.html#the-recovery-menu">रिकवरी मेन्यू</a> वही कर सकता है।</p>
+<footer>
+<div class="turn"><a class="prev" href="recovery.html"><small>इससे पहले</small>जब कुछ खराब हो जाए</a><a class="next" href="faq.html"><small>आगे</small>लोग जो सवाल पूछते हैं</a></div>
+<p class="tell">इस पृष्ठ पर कुछ अस्पष्ट या गलत है? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हमें बताएं</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="इस पृष्ठ पर"><b>इस पृष्ठ पर</b>
+<a href="#i-cannot-find-the-nas">मुझे NAS नहीं मिल रहा</a>
+<a href="#the-browser-says-not-secure">ब्राउज़र &quot;सुरक्षित नहीं&quot; कहता है</a>
+<a href="#i-cannot-sign-in">मैं साइन इन नहीं कर पा रहा</a>
+<a href="#a-shared-folder-does-not-open">शेयर किया गया फ़ोल्डर नहीं खुलता</a>
+<a href="#copies-are-slow">कॉपी धीमी है</a>
+<a href="#an-app-does-not-open">कोई ऐप नहीं खुलता</a>
+<a href="#a-pool-says-needs-attention">पूल &quot;ध्यान देने की ज़रूरत है&quot; कहता है</a>
+<a href="#the-pool-is-full">पूल भर गया है</a>
+<a href="#the-drives-never-sleep">ड्राइव कभी नहीं सोतीं</a>
+<a href="#no-alerts-arrive">कोई अलर्ट नहीं आता</a>
+<a href="#the-nas-does-not-start-after-an-update">अपडेट के बाद NAS शुरू नहीं होता</a>
+<a href="#the-clock-is-wrong">घड़ी गलत है</a>
+<a href="#i-changed-something">मैंने कुछ बदला और अब कुछ नहीं चलता</a></aside>
+</body>
+</html>

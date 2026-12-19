@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用户和群组 · JhyalOS 指南</title>
+<meta name="description" content="每个使用 NAS 的人都有自己的账户：一个名称、一个密码，既用于浏览器中的桌面，也用于共享文件夹。本页讲如何添加用户、每个人可以做什么，以及有人忘记密码时该怎么办。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../people.html" lang="en" hreflang="en">English</a>
+<a href="../de/people.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/people.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/people.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/people.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/people.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/people.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/people.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/people.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/people.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html" aria-current="page">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 日常使用</p>
+
+<h1 id="part-0">用户和群组</h1>
+<p class="lead">每个使用 NAS 的人都有自己的账户：一个名称、一个密码，既用于浏览器中的桌面，也用于共享文件夹。本页讲如何添加用户、每个人可以做什么，以及有人忘记密码时该怎么办。</p>
+<figure><img src="../img/people.webp" alt="“用户”列出所有可以登录的人，以及他们所在的群组。" loading="lazy"><figcaption>“用户”列出所有可以登录的人，以及他们所在的群组。</figcaption></figure>
+<h2 id="who-can-do-what"><a class="self" href="#who-can-do-what">谁能做什么</a></h2>
+<div class="scroll"><table><thead><tr><th>角色</th><th>可以</th></tr></thead><tbody><tr><td><b>所有者</b></td><td>一切。所有者只有一位：就是在设置时创建的那个账户。只有所有者可以抹掉 NAS。</td></tr><tr><td><b>管理员</b></td><td>更改存储、共享文件夹、用户、应用和设置。</td></tr><tr><td><b>普通用户</b></td><td>使用别人共享给他们的文件，以及他们可以打开的应用。不能更改 NAS。</td></tr></tbody></table></div>
+<p>大多数人请设为普通用户。管理员几乎可以撤销任何操作，但一个不能更改 NAS 的人，同样也不可能把它弄坏。</p>
+<h2 id="add-a-person"><a class="self" href="#add-a-person">添加用户</a></h2>
+<p>有两种方式。<b>邀请</b>更好，因为你永远不会知道他们的密码。</p>
+<h3 id="invite-them"><a class="self" href="#invite-them">邀请他们</a></h3>
+<ol><li>在<b>用户</b>中，按<b>邀请</b>，并输入他们的名称。</li><li>选择链接的有效时间，最长 30 天，然后按<b>生成链接</b>。</li><li>通过消息或电子邮件把链接发给他们。他们打开链接，选择一个密码，账户就准备好了，网页和共享文件夹都能用。</li></ol>
+<p>链接只能使用一次。在使用之前，这个人在“用户”中显示为*已邀请*，在那里按<b>撤回</b>就能让链接失效。链接不会再次显示：如果弄丢了，请撤回这份邀请，再生成一个新的。</p>
+<h3 id="make-the-account-yourself"><a class="self" href="#make-the-account-yourself">自己创建账户</a></h3>
+<ol><li>在<b>用户</b>中，按<b>添加用户</b>。</li><li>输入名称和密码，并选择他们可以做什么。</li><li>亲自把密码告诉他们。他们登录后可以自己更改，方法是点右上角的名字首字母，选择<b>更改密码</b>。</li></ol>
+<h2 id="groups"><a class="self" href="#groups">群组</a></h2>
+<p>群组就是一份用户名单。给一个群组授予某个共享文件夹的权限，群组里的每个人就都有了这项权限。家里或办公室来了新人时，你只需把他们加进群组一次，不必逐个共享文件夹去添加。</p>
+<p>在<b>用户</b>的<b>群组</b>下，按<b>添加群组</b>，给它起个名字，并勾选其中有哪些人。删除一个群组不会影响这些人；列出该群组的共享文件夹，只是不再通过这个群组授予权限。</p>
+<h2 id="what-a-person-sees"><a class="self" href="#what-a-person-sees">用户看到什么</a></h2>
+<p>不是管理员的人登录后，看到的是更简洁的桌面：<b>文件</b>，里面是共享给他们的文件夹，以及他们可以打开的应用。他们可以用同样的名称和密码，在访达或文件资源管理器中访问同样的文件夹。请参阅<a href="shares.html#open-a-shared-folder">共享文件夹</a>。</p>
+<p>每个用户可以打开哪些应用，是针对每个应用分别设置的。请参阅<a href="apps.html#one-account-for-every-app">一个账户通用所有应用</a>。</p>
+<h2 id="a-forgotten-password"><a class="self" href="#a-forgotten-password">忘记密码</a></h2>
+<ul><li><b>别人忘记了密码。</b> 在<b>用户</b>中，按他们名字旁边的<b>设置密码</b>。他们会在所有地方退出登录，从此使用新密码，网页和共享文件夹都一样。</li><li><b>他们丢了用于两步验证登录的手机。</b> 在<b>用户</b>中，关闭他们的两步验证登录。在他们重新开启之前，只用密码就能登录。</li><li><b>所有者忘记了密码。</b> 请使用 NAS 自己屏幕上的<a href="recovery.html#the-recovery-menu">恢复菜单</a>。它会给所有者一个新密码。</li></ul>
+<h2 id="remove-a-person"><a class="self" href="#remove-a-person">移除用户</a></h2>
+<p>按他们名字旁边的<b>移除</b>。他们就不能再登录，也不能再连接共享文件夹。他们放进共享文件夹的文件会保留。</p>
+<h2 id="each-person-s-own-settings"><a class="self" href="#each-person-s-own-settings">每个人自己的设置</a></h2>
+<p>在右上角名字首字母下的菜单里，每个人都可以：</p>
+<ul><li>更改自己的密码，</li><li>开启<a href="safety.html#two-step-sign-in">两步验证登录</a>，并添加<a href="safety.html#passkeys">通行密钥</a>，</li><li>在<b>外观</b>中选择颜色和墙纸，</li><li>在<b>设置</b>的<b>日期与时间</b>下选择自己的语言，</li><li>打开本指南。</li></ul>
+<h2 id="who-did-what"><a class="self" href="#who-did-what">谁做了什么</a></h2>
+<p>每一次更改和每一次登录都会被记录下来：谁、什么时候、从哪个地址。<b>活动</b>在<b>更改记录</b>下显示这份列表，<b>导出为电子表格</b>可以把它保存下来。记录会保留 90 天。请参阅<a href="alerts.html#activity">提醒与健康状况</a>。</p>
+<footer>
+<div class="turn"><a class="prev" href="files.html"><small>上一页</small>浏览器中的文件</a><a class="next" href="apps.html"><small>下一页</small>应用</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#who-can-do-what">谁能做什么</a>
+<a href="#add-a-person">添加用户</a>
+<a href="#groups">群组</a>
+<a href="#what-a-person-sees">用户看到什么</a>
+<a href="#a-forgotten-password">忘记密码</a>
+<a href="#remove-a-person">移除用户</a>
+<a href="#each-person-s-own-settings">每个人自己的设置</a>
+<a href="#who-did-what">谁做了什么</a></aside>
+</body>
+</html>

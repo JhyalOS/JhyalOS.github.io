@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Network and address · JhyalOS guide</title>
+<meta name="description" content="A fixed address, two ports as one, separate networks, and a web address of your own. Most homes need none of this: the NAS works as soon as its cable is in.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="guide.css">
+<script src="search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guide"><b>JhyalOS guide</b>
-<a href="./">Start here</a>
-<a href="install.html">Install</a>
-<a href="setup.html">First-time setup</a>
-<a href="shares.html">Shared folders</a>
-<a href="moving.html">Moving in</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Keep it safe</a>
-<a href="backup.html">Off-site backup</a>
-<a href="network.html" aria-current="page">Network and address</a>
-<a href="encryption.html">Encrypted folders</a>
-<a href="pools.html">Pools that fit your drives</a>
-<a href="updates.html">Updates</a>
-<a href="recovery.html">When something breaks</a>
-<a href="commands.html">Command line</a>
-<div class="langs" aria-label="Languages"><a href="network.html" lang="en" hreflang="en" aria-current="true">English</a>
+<body class="page">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS guide</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="Nothing found. Try another word."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>English</span></summary><div><a href="network.html" lang="en" hreflang="en" aria-current="true">English</a>
 <a href="de/network.html" lang="de" hreflang="de">Deutsch</a>
 <a href="es/network.html" lang="es" hreflang="es">Español</a>
 <a href="fr/network.html" lang="fr" hreflang="fr">Français</a>
@@ -31,26 +23,72 @@
 <a href="ne/network.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="pt/network.html" lang="pt" hreflang="pt">Português</a>
 <a href="ru/network.html" lang="ru" hreflang="ru">Русский</a>
-<a href="zh/network.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
+<a href="zh/network.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">All pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Get started</h2>
+<a href="./">JhyalOS guide</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="desktop.html">The desktop</a>
+<h2>Every day</h2>
+<a href="shares.html">Shared folders</a>
+<a href="files.html">Files in the browser</a>
+<a href="people.html">People and groups</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Moving in</a>
+<h2>Storage</h2>
+<a href="storage.html">Storage</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="snapshots.html">Snapshots and old versions</a>
+<a href="encryption.html">Encrypted folders</a>
+<h2>Keep it safe</h2>
+<a href="safety.html">Keep it safe</a>
+<a href="alerts.html">Alerts and health</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html" aria-current="page">Network and address</a>
+<h2>Look after it</h2>
+<a href="updates.html">Updates, time and reset</a>
+<a href="recovery.html">When something breaks</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<h2>Help and reference</h2>
+<a href="faq.html">Questions people ask</a>
+<a href="glossary.html">Words</a>
+<a href="commands.html">Command line</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS guide</a> <span aria-hidden="true">›</span> Keep it safe</p>
+
 <h1 id="network-and-address">Network and address</h1>
-<p>All of this is in <b>Settings</b>, then <b>Network</b>. Every change to a port is undone after a minute unless you say that it works, so you cannot lock yourself out. On Raspberry Pi OS the network is run by NetworkManager, and is changed with <code>sudo nmtui</code> instead.</p>
-<h2 id="a-fixed-address">A fixed address</h2>
+<p class="lead">A fixed address, two ports as one, separate networks, and a web address of your own. Most homes need none of this: the NAS works as soon as its cable is in.</p>
+<p>All of this is in <b>Settings</b>, then <b>Network</b>.</p>
+<div class="note tip"><b>Tip</b><p>Every change to a port is tried first: the page counts down a minute and asks <b>Does it still work?</b> Press <b>It works, keep it</b>. If you cannot, because the NAS is no longer reachable, the old settings come back by themselves. You cannot lock yourself out.</p></div>
+<p>On Raspberry Pi OS the network is run by NetworkManager, and is changed with <code>sudo nmtui</code> instead.</p>
+<h2 id="a-fixed-address"><a class="self" href="#a-fixed-address">A fixed address</a></h2>
 <p>Open the port and choose <b>Fixed</b>. Pick an address outside the range your router hands out, or tell the router to keep it for the NAS.</p>
-<h2 id="two-network-ports-as-one">Two network ports as one</h2>
+<h2 id="two-network-ports-as-one"><a class="self" href="#two-network-ports-as-one">Two network ports as one</a></h2>
 <p>If the NAS has two or more ports, <b>Join ports</b> makes one of them.</p>
-<div class="scroll"><table><tr><th>Choice</th><th>What it needs</th><th>What you get</th></tr><tr><td>Failover</td><td>nothing</td><td>the NAS stays reachable when a cable or port fails</td></tr><tr><td>Faster with a managed switch</td><td>a switch with LACP, with the ports set up as a group</td><td>all ports at once, for several devices</td></tr><tr><td>Balance without switch setup</td><td>nothing</td><td>devices are spread over the ports</td></tr></table></div>
+<div class="scroll"><table><thead><tr><th>Choice</th><th>What it needs</th><th>What you get</th></tr></thead><tbody><tr><td>Failover</td><td>nothing</td><td>the NAS stays reachable when a cable or port fails</td></tr><tr><td>Faster with a managed switch</td><td>a switch with LACP, with the ports set up as a group</td><td>all ports at once, for several devices</td></tr><tr><td>Balance without switch setup</td><td>nothing</td><td>devices are spread over the ports</td></tr></tbody></table></div>
 <p>One device copying one file is not faster with any of these. For that you need a faster port, such as 2.5 gigabit, on both ends.</p>
-<h2 id="separate-networks">Separate networks</h2>
+<h2 id="separate-networks"><a class="self" href="#separate-networks">Separate networks</a></h2>
 <p>Some homes split the network in parts, for example one for cameras, with a number for each (a VLAN). <b>Add a separate network</b> gives the NAS an address in such a part. Your router or switch has to send that number to the NAS's port. The NAS does not pass anything on between the networks.</p>
-<h2 id="your-own-web-address">Your own web address</h2>
+<h2 id="your-own-web-address"><a class="self" href="#your-own-web-address">Your own web address</a></h2>
 <p>With a domain of your own you reach the NAS at an address like <code>https://home.example.com</code> and apps at <code>https://jellyfin.home.example.com</code>. Browsers trust the certificate already, so nothing has to be set up on each device.</p>
 <p>You need:</p>
 <ol><li>A domain whose DNS is at Cloudflare, deSEC or DigitalOcean, or a free name from DuckDNS.</li><li>A token from that company which may change the domain's DNS. The page says where to find it. Limit it to this one domain if you can.</li></ol>
 <p>Then press <b>Set up</b>, and pick a name under your domain. The NAS refuses a name that already leads to a website. It sets the DNS records and gets a certificate from Let's Encrypt, and renews it by itself.</p>
 <ul><li>Nothing is opened to the internet. The name leads to the NAS's address at home, and works only there.</li><li>The name and the NAS's home address can be looked up by anyone, and the name is listed in public certificate logs.</li><li>If the name does not open at home, your router may hide public names that lead to home addresses. Look for <b>DNS rebind protection</b> in the router and add your domain as an exception.</li></ul>
 <p>To reach the NAS from outside, use <a href="safety.html#use-it-away-from-home">remote access</a>. If HTTPS certificates are turned on in your Tailscale account, the NAS gets one for its Tailscale name too.</p>
-<p class="next"><a href="encryption.html">Next: Encrypted folders</a></p>
+<footer>
+<div class="turn"><a class="prev" href="backup.html"><small>Before this</small>Off-site backup</a><a class="next" href="updates.html"><small>Next</small>Updates, time and reset</a></div>
+<p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="On this page"><b>On this page</b>
+<a href="#a-fixed-address">A fixed address</a>
+<a href="#two-network-ports-as-one">Two network ports as one</a>
+<a href="#separate-networks">Separate networks</a>
+<a href="#your-own-web-address">Your own web address</a></aside>
 </body>
 </html>

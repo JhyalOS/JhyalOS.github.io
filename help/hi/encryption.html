@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>एन्क्रिप्ट किए गए फ़ोल्डर · JhyalOS गाइड</title>
+<meta name="description" content="एन्क्रिप्ट किया गया फ़ोल्डर किसी ऐसी ड्राइव से नहीं पढ़ा जा सकता जो चोरी हो गई, बेच दी गई या मरम्मत के लिए भेजी गई। कागज़ात, चिट्ठियों और ऐसी किसी भी चीज़ के लिए इसे इस्तेमाल करें जिसे कोई अजनबी पढ़े यह आप नहीं चाहेंगे।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
-<a href="./">यहां से शुरू करें</a>
-<a href="install.html">इंस्टॉल करें</a>
-<a href="setup.html">पहली बार की सेटअप</a>
-<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
-<a href="moving.html">अपनी फ़ाइलें लाना</a>
-<a href="apps.html">ऐप्स</a>
-<a href="safety.html">इसे सुरक्षित रखें</a>
-<a href="backup.html">ऑफ़-साइट बैकअप</a>
-<a href="network.html">नेटवर्क और पता</a>
-<a href="encryption.html" aria-current="page">एन्क्रिप्ट किए गए फ़ोल्डर</a>
-<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
-<a href="updates.html">अपडेट</a>
-<a href="recovery.html">जब कुछ खराब हो जाए</a>
-<a href="commands.html">कमांड लाइन</a>
-<div class="langs" aria-label="भाषाएं"><a href="../encryption.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">सीधे पृष्ठ पर जाएं</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइड में खोजें" aria-label="गाइड में खोजें" autocomplete="off" spellcheck="false" data-none="कुछ नहीं मिला। कोई और शब्द आज़माएं।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>हिन्दी</span></summary><div><a href="../encryption.html" lang="en" hreflang="en">English</a>
 <a href="../de/encryption.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/encryption.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/encryption.html" lang="fr" hreflang="fr">Français</a>
@@ -31,21 +23,71 @@
 <a href="../ne/encryption.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/encryption.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/encryption.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="encrypted-folders">एन्क्रिप्ट किए गए फ़ोल्डर</h1>
-<p>एन्क्रिप्ट किया गया फ़ोल्डर किसी ऐसी ड्राइव से नहीं पढ़ा जा सकता जो चोरी हो गई, बेच दी गई या मरम्मत के लिए भेजी गई। फ़ोल्डर बनाते समय, सेटअप में या <b>स्टोरेज</b> में, <b>इस फ़ोल्डर को एन्क्रिप्ट करें</b> पर टिक करें। पहले से मौजूद फ़ोल्डर को बाद में एन्क्रिप्ट नहीं किया जा सकता: एक नया बनाएं और फ़ाइलें उसमें ले जाएं।</p>
-<h2 id="how-it-unlocks">यह कैसे अनलॉक होता है</h2>
-<p>आप एक बार चुनते हैं, सभी एन्क्रिप्ट किए गए फ़ोल्डरों के लिए।</p>
-<div class="scroll"><table><tr><th>विकल्प</th><th>रीस्टार्ट के बाद</th><th>अगर कोई पूरा NAS ले जाए</th></tr><tr><td>अपने-आप अनलॉक करें</td><td>अपने-आप खुल जाता है</td><td>वे इसे चालू कर सकते हैं, और फ़ोल्डर खुल जाते हैं। साइन इन के लिए उन्हें फिर भी पासवर्ड चाहिए।</td></tr><tr><td>मुझसे पूछें</td><td>जब तक आप पासफ़्रेज़ टाइप न करें, लॉक रहता है</td><td>फ़ाइलें लॉक रहती हैं</td></tr><tr><td>USB स्टिक पर कुंजी</td><td>स्टिक लगी रहने तक खुला रहता है</td><td>फ़ाइलें लॉक रहती हैं, अगर स्टिक कहीं और है</td></tr></table></div>
-<p><b>अपने-आप अनलॉक करें</b> कुंजी को कंप्यूटर की सुरक्षा चिप (TPM) में रखता है, अगर उसमें एक है। तब कुंजी सिस्टम ड्राइव से नहीं पढ़ी जा सकती। चिप के बिना कुंजी सिस्टम ड्राइव पर एक फ़ाइल होती है, और जिसके पास वह ड्राइव है वह इसे इस्तेमाल कर सकता है।</p>
-<p>जब तक फ़ोल्डर लॉक रहते हैं, उनके शेयर उपलब्ध नहीं होते और उन्हें इस्तेमाल करने वाले ऐप्स इंतज़ार करते हैं। अनलॉक करने पर वे फिर से शुरू हो जाते हैं।</p>
-<h2 id="the-recovery-key-for-folders">फ़ोल्डरों की रिकवरी कुंजी</h2>
-<p>पहली बार आपको एक रिकवरी कुंजी मिलती है। यह <a href="setup.html#the-recovery-key">सेटिंग्स की रिकवरी कुंजी</a> जैसी नहीं है, और अगर सिस्टम ड्राइव खराब हो जाए तो आपको दोनों चाहिए। इसे प्रिंट कर लें या किसी पासवर्ड मैनेजर में रखें।</p>
-<p class="note">पासफ़्रेज़, स्टिक, चिप या इस कुंजी के बिना कोई भी फ़ोल्डर नहीं खोल सकता। इसका कोई दूसरा रास्ता नहीं है। NAS रिकवरी कुंजी नहीं रखता, पर फ़ोल्डर खुले हों तो <b>स्टोरेज</b> एक नई कुंजी बना सकता है।</p>
-<h2 id="what-it-does-not-do">यह क्या नहीं करता</h2>
-<ul><li>फ़ोल्डर खुला हो, तब यह मदद नहीं करता। जो भी शेयर में साइन इन कर सकता है, वह इसे पढ़ सकता है।</li><li>जिसके पास ड्राइव हैं, उससे पूल में फ़ोल्डरों के नाम, आकार और फ़ाइलों की संख्या छिपी नहीं रहती।</li><li>ऐप्स जो अपने लिए रखते हैं, जैसे किसी फ़ोटो ऐप का डेटाबेस और प्रीव्यू, वह एन्क्रिप्ट नहीं होता। सिर्फ़ वे फ़ोल्डर होते हैं जो आप उन्हें देते हैं।</li></ul>
-<p class="next"><a href="pools.html">आगे: आपकी ड्राइव के हिसाब से पूल</a></p>
+<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सभी पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>शुरू करें</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="desktop.html">डेस्कटॉप</a>
+<h2>रोज़ का काम</h2>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="files.html">ब्राउज़र में फ़ाइलें</a>
+<a href="people.html">लोग और ग्रुप</a>
+<a href="apps.html">ऐप्स</a>
+<a href="moving.html">फ़ाइलें लाना</a>
+<h2>स्टोरेज</h2>
+<a href="storage.html">स्टोरेज</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="snapshots.html">स्नैपशॉट और पुराने संस्करण</a>
+<a href="encryption.html" aria-current="page">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<h2>सुरक्षित रखें</h2>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="alerts.html">अलर्ट और सेहत</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<h2>देखभाल</h2>
+<a href="updates.html">अपडेट, समय और रीसेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="troubleshooting.html">समस्या सुलझाना</a>
+<h2>मदद और संदर्भ</h2>
+<a href="faq.html">लोग जो सवाल पूछते हैं</a>
+<a href="glossary.html">शब्द</a>
+<a href="commands.html">कमांड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> स्टोरेज</p>
+
+<h1 id="part-0">एन्क्रिप्ट किए गए फ़ोल्डर</h1>
+<p class="lead">एन्क्रिप्ट किया गया फ़ोल्डर किसी ऐसी ड्राइव से नहीं पढ़ा जा सकता जो चोरी हो गई, बेच दी गई या मरम्मत के लिए भेजी गई। कागज़ात, चिट्ठियों और ऐसी किसी भी चीज़ के लिए इसे इस्तेमाल करें जिसे कोई अजनबी पढ़े यह आप नहीं चाहेंगे।</p>
+<h2 id="make-an-encrypted-folder"><a class="self" href="#make-an-encrypted-folder">एन्क्रिप्ट किया हुआ फ़ोल्डर बनाएं</a></h2>
+<p>फ़ोल्डर बनाते समय, सेटअप में या <b>स्टोरेज</b> में, <b>इस फ़ोल्डर को एन्क्रिप्ट करें</b> पर टिक करें। पहली बार NAS पूछता है कि एन्क्रिप्ट किए हुए फ़ोल्डर कैसे अनलॉक हों, और उनकी रिकवरी कुंजी दिखाता है।</p>
+<div class="note note"><b>जानने योग्य</b><p>पहले से मौजूद फ़ोल्डर को बाद में एन्क्रिप्ट नहीं किया जा सकता: एक नया एन्क्रिप्ट किया हुआ बनाएं और फ़ाइलें उसमें ले जाएं।</p></div>
+<p>फ़्लेक्स पूल एन्क्रिप्ट किए हुए फ़ोल्डर नहीं रख सकते।</p>
+<h2 id="how-it-unlocks"><a class="self" href="#how-it-unlocks">यह कैसे अनलॉक होता है</a></h2>
+<p>आप सभी एन्क्रिप्ट किए हुए फ़ोल्डरों के लिए एक बार चुनते हैं।</p>
+<div class="scroll"><table><thead><tr><th>विकल्प</th><th>रीस्टार्ट के बाद</th><th>अगर कोई पूरा NAS ले जाए</th></tr></thead><tbody><tr><td>अपने-आप अनलॉक करें</td><td>अपने-आप खुल जाता है</td><td>वे इसे चालू कर सकते हैं, और फ़ोल्डर खुल जाते हैं। साइन इन करने के लिए उन्हें फिर भी पासवर्ड चाहिए।</td></tr><tr><td>मुझसे पूछें</td><td>तब तक लॉक रहता है जब तक आप पासफ़्रेज़ टाइप न करें</td><td>फ़ाइलें लॉक रहती हैं</td></tr><tr><td>USB स्टिक पर कुंजी</td><td>स्टिक लगी हो तब तक खुला रहता है</td><td>फ़ाइलें लॉक रहती हैं, अगर स्टिक कहीं और है</td></tr></tbody></table></div>
+<p><b>अपने-आप अनलॉक करें</b> कुंजी को कंप्यूटर की सुरक्षा चिप (TPM) में रखता है, अगर उसमें हो। तब कुंजी सिस्टम ड्राइव से नहीं पढ़ी जा सकती। चिप के बिना कुंजी सिस्टम ड्राइव की एक फ़ाइल होती है, और जिसके पास वह ड्राइव है वह उसे इस्तेमाल कर सकता है।</p>
+<p>जब फ़ोल्डर लॉक होते हैं, उनके शेयर दूर रहते हैं और जो ऐप्स उन्हें इस्तेमाल करते हैं वे इंतज़ार करते हैं। आपके अनलॉक करने पर वे फिर शुरू हो जाते हैं।</p>
+<h2 id="unlock-and-lock-by-hand"><a class="self" href="#unlock-and-lock-by-hand">हाथ से अनलॉक और लॉक करें</a></h2>
+<p>जब फ़ोल्डर लॉक होते हैं, तो <b>स्टोरेज</b> <b>एन्क्रिप्ट किए गए फ़ोल्डर लॉक हैं</b> दिखाता है, एक <b>अनलॉक करें</b> बटन के साथ: पासफ़्रेज़ टाइप करें, स्टिक लगाएं, या <b>इसके बजाय रिकवरी कुंजी इस्तेमाल करें</b> चुनें। <b>अभी लॉक करें</b> उन्हें तुरंत फिर लॉक कर देता है, जैसे NAS के घर से बाहर जाने से पहले।</p>
+<h2 id="the-recovery-key-for-folders"><a class="self" href="#the-recovery-key-for-folders">फ़ोल्डरों की रिकवरी कुंजी</a></h2>
+<p>आपको पहली बार एक रिकवरी कुंजी मिलती है। यह <a href="setup.html#the-recovery-key">सेटिंग्स की रिकवरी कुंजी</a> जैसी नहीं है, और अगर सिस्टम ड्राइव खराब हो जाए तो आपको दोनों चाहिए। इसे प्रिंट करें या पासवर्ड मैनेजर में रखें।</p>
+<div class="note warn"><b>सावधान</b><p>पासफ़्रेज़, स्टिक, चिप या इस कुंजी के बिना कोई भी फ़ोल्डर नहीं खोल सकता। इसका कोई तोड़ नहीं है। NAS रिकवरी कुंजी नहीं रखता, पर जब फ़ोल्डर खुले हों तब <b>स्टोरेज</b> एक नई बना सकता है।</p></div>
+<h2 id="what-it-does-not-do"><a class="self" href="#what-it-does-not-do">यह क्या नहीं करता</a></h2>
+<ul><li>जब तक फ़ोल्डर खुला है, यह मदद नहीं करता। जो भी शेयर में साइन इन कर सकता है, वह उसे पढ़ सकता है।</li><li>जिसके पास ड्राइव हैं, उससे फ़ोल्डरों के नाम, आकार और पूल में फ़ाइलों की संख्या छिपी नहीं रहती।</li><li>ऐप्स अपने लिए जो रखते हैं, जैसे फ़ोटो ऐप का डेटाबेस और प्रीव्यू, वह एन्क्रिप्ट नहीं होता। सिर्फ़ वे फ़ोल्डर होते हैं जो आप उन्हें देते हैं।</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="snapshots.html"><small>इससे पहले</small>स्नैपशॉट और पुराने संस्करण</a><a class="next" href="safety.html"><small>आगे</small>इसे सुरक्षित रखें</a></div>
+<p class="tell">इस पृष्ठ पर कुछ अस्पष्ट या गलत है? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हमें बताएं</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="इस पृष्ठ पर"><b>इस पृष्ठ पर</b>
+<a href="#make-an-encrypted-folder">एन्क्रिप्ट किया हुआ फ़ोल्डर बनाएं</a>
+<a href="#how-it-unlocks">यह कैसे अनलॉक होता है</a>
+<a href="#unlock-and-lock-by-hand">हाथ से अनलॉक और लॉक करें</a>
+<a href="#the-recovery-key-for-folders">फ़ोल्डरों की रिकवरी कुंजी</a>
+<a href="#what-it-does-not-do">यह क्या नहीं करता</a></aside>
 </body>
 </html>

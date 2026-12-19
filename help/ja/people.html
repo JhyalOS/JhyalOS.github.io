@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ユーザーとグループ · JhyalOS ガイド</title>
+<meta name="description" content="NAS を使う人には、それぞれ自分のアカウントがあります。ユーザー名とパスワードが 1 組で、ブラウザーのデスクトップにも共有フォルダーにも使えます。このページでは、ユーザーの追加、それぞれができること、パスワードを忘れたときの対処を説明します。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../people.html" lang="en" hreflang="en">English</a>
+<a href="../de/people.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/people.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/people.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/people.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/people.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/people.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/people.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/people.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/people.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html" aria-current="page">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> 毎日の使い方</p>
+
+<h1 id="part-0">ユーザーとグループ</h1>
+<p class="lead">NAS を使う人には、それぞれ自分のアカウントがあります。ユーザー名とパスワードが 1 組で、ブラウザーのデスクトップにも共有フォルダーにも使えます。このページでは、ユーザーの追加、それぞれができること、パスワードを忘れたときの対処を説明します。</p>
+<figure><img src="../img/people.webp" alt="ユーザーの画面には、サインインできる全員と、所属するグループが表示されます。" loading="lazy"><figcaption>ユーザーの画面には、サインインできる全員と、所属するグループが表示されます。</figcaption></figure>
+<h2 id="who-can-do-what"><a class="self" href="#who-can-do-what">誰が何をできるか</a></h2>
+<div class="scroll"><table><thead><tr><th>役割</th><th>できること</th></tr></thead><tbody><tr><td><b>オーナー</b></td><td>すべて。オーナーは 1 人だけで、セットアップで作ったアカウントです。NAS を消去できるのはオーナーだけです。</td></tr><tr><td><b>管理者</b></td><td>ストレージ、共有フォルダー、ユーザー、アプリ、設定の変更。</td></tr><tr><td><b>一般ユーザー</b></td><td>共有されているファイルと、開く権限のあるアプリを使うこと。NAS の設定は変更できません。</td></tr></tbody></table></div>
+<p>ほとんどの人には、一般ユーザーの役割を与えてください。管理者はほとんどのことを元に戻せますが、NAS を変更できない一般ユーザーは、NAS を壊すこともできません。</p>
+<h2 id="add-a-person"><a class="self" href="#add-a-person">ユーザーを追加する</a></h2>
+<p>方法は 2 つあります。<b>招待</b> のほうがおすすめです。ご本人のパスワードを知らずにすむからです。</p>
+<h3 id="invite-them"><a class="self" href="#invite-them">招待する</a></h3>
+<ol><li><b>ユーザー</b> で <b>招待</b> を押し、名前を入力します。</li><li>リンクの有効期間を、最長 30 日の範囲で選び、<b>リンクを作成</b> を押します。</li><li>リンクをメッセージかメールで送ります。ご本人がリンクを開いてパスワードを決めると、ウェブでも共有フォルダーでも使えるアカウントができあがります。</li></ol>
+<p>リンクは 1 回だけ使えます。使われるまでは、ユーザーの一覧に <i>招待中</i> と表示され、<b>取り消す</b> で無効にできます。リンクは二度と表示されません。なくした場合は、招待を取り消して、新しく作ってください。</p>
+<h3 id="make-the-account-yourself"><a class="self" href="#make-the-account-yourself">自分でアカウントを作る</a></h3>
+<ol><li><b>ユーザー</b> で <b>ユーザーを追加</b> を押します。</li><li>名前とパスワードを入力し、できることを選びます。</li><li>パスワードは、ご自分でご本人に伝えてください。ご本人はサインイン後に、右上のイニシャルの下にある <b>パスワードを変更</b> で変更できます。</li></ol>
+<h2 id="groups"><a class="self" href="#groups">グループ</a></h2>
+<p>グループは、ユーザーの一覧です。共有フォルダーへのアクセスをグループに与えると、そのメンバー全員が同じアクセスを持ちます。家族や職場に新しい人が加わったときは、すべての共有フォルダーに追加する代わりに、グループに一度追加するだけですみます。</p>
+<p><b>ユーザー</b> の <b>グループ</b> で <b>グループを追加</b> を押し、名前を付けて、メンバーにチェックを入れます。グループを削除しても、ユーザーはそのまま残ります。そのグループを一覧に入れていた共有フォルダーは、グループ経由でのアクセスを与えなくなるだけです。</p>
+<h2 id="what-a-person-sees"><a class="self" href="#what-a-person-sees">ユーザーに見える画面</a></h2>
+<p>管理者でない人は、もっとシンプルなデスクトップにサインインします。共有されているフォルダーのある <b>ファイル</b> と、開く権限のあるアプリが表示されます。同じ名前とパスワードで、Finder やエクスプローラーからも同じフォルダーを開けます。<a href="shares.html#open-a-shared-folder">共有フォルダー</a>をご覧ください。</p>
+<p>どのアプリを開けるかは、アプリごとに設定します。<a href="apps.html#one-account-for-every-app">すべてのアプリを 1 つのアカウントで</a>をご覧ください。</p>
+<h2 id="a-forgotten-password"><a class="self" href="#a-forgotten-password">パスワードを忘れたとき</a></h2>
+<ul><li><b>ほかの人が忘れたとき。</b> <b>ユーザー</b> で、その人の名前の横の <b>パスワードを設定</b> を押します。その人はすべての機器からサインアウトされ、以降は新しいパスワードを、ウェブでも共有フォルダーでも使います。</li><li><b>2 段階認証用のスマートフォンをなくしたとき。</b> <b>ユーザー</b> で、その人の 2 段階認証をオフにします。ふたたびオンにするまでは、パスワードだけでサインインします。</li><li><b>オーナーが忘れたとき。</b> NAS 本体の画面で<a href="recovery.html#the-recovery-menu">復旧メニュー</a>を使います。オーナーに新しいパスワードが発行されます。</li></ul>
+<h2 id="remove-a-person"><a class="self" href="#remove-a-person">ユーザーを削除する</a></h2>
+<p>名前の横の <b>削除</b> を押します。そのユーザーはサインインも、共有フォルダーへの接続もできなくなります。共有フォルダーに入れたファイルは残ります。</p>
+<h2 id="each-person-s-own-settings"><a class="self" href="#each-person-s-own-settings">ユーザーごとの設定</a></h2>
+<p>右上のイニシャルの下で、誰でも次のことができます。</p>
+<ul><li>パスワードを変更する。</li><li><a href="safety.html#two-step-sign-in">2 段階認証</a>をオンにして、<a href="safety.html#passkeys">パスキー</a>を追加する。</li><li><b>外観</b> で色と壁紙を選ぶ。</li><li>言語を選ぶ（<b>設定</b> の <b>日付と時刻</b>）。</li><li>このガイドを開く。</li></ul>
+<h2 id="who-did-what"><a class="self" href="#who-did-what">誰が何をしたか</a></h2>
+<p>すべての変更とサインインが、誰が、いつ、どのアドレスから行ったかとともに記録されます。<b>アクティビティ</b> の <b>変更履歴</b> に一覧が表示され、<b>スプレッドシートとして保存</b> で保存できます。記録は 90 日間残ります。<a href="alerts.html#activity">通知と健康状態</a>をご覧ください。</p>
+<footer>
+<div class="turn"><a class="prev" href="files.html"><small>前へ</small>ブラウザーでファイルを使う</a><a class="next" href="apps.html"><small>次へ</small>アプリ</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#who-can-do-what">誰が何をできるか</a>
+<a href="#add-a-person">ユーザーを追加する</a>
+<a href="#groups">グループ</a>
+<a href="#what-a-person-sees">ユーザーに見える画面</a>
+<a href="#a-forgotten-password">パスワードを忘れたとき</a>
+<a href="#remove-a-person">ユーザーを削除する</a>
+<a href="#each-person-s-own-settings">ユーザーごとの設定</a>
+<a href="#who-did-what">誰が何をしたか</a></aside>
+</body>
+</html>

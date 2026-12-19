@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>はじめに · JhyalOS ガイド</title>
+<title>JhyalOS ガイド</title>
+<meta name="description" content="NAS のセットアップから毎日の使い方まで、わかりやすい言葉で説明します。はじめての方は、下の「最初の 1 時間」の順に進めてください。知りたいことが決まっているときは、上の検索を使うか、トピックから選んでください。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
-<a href="./" aria-current="page">はじめに</a>
-<a href="install.html">インストール</a>
-<a href="setup.html">初期セットアップ</a>
-<a href="shares.html">共有フォルダー</a>
-<a href="moving.html">引っ越し</a>
-<a href="apps.html">アプリ</a>
-<a href="safety.html">安全に使う</a>
-<a href="backup.html">オフサイトバックアップ</a>
-<a href="network.html">ネットワークとアドレス</a>
-<a href="encryption.html">暗号化フォルダー</a>
-<a href="pools.html">ドライブに合ったプール</a>
-<a href="updates.html">アップデート</a>
-<a href="recovery.html">問題が起きたとき</a>
-<a href="commands.html">コマンドライン</a>
-<div class="langs" aria-label="言語"><a href=".././" lang="en" hreflang="en">English</a>
+<body class="home">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href=".././" lang="en" hreflang="en">English</a>
 <a href="../de/./" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/./" lang="es" hreflang="es">Español</a>
 <a href="../fr/./" lang="fr" hreflang="fr">Français</a>
@@ -31,19 +23,84 @@
 <a href="../ne/./" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/./" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/./" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/./" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="start-here">はじめに</h1>
-<p>JhyalOS は、PC や Raspberry Pi を NAS に変えます。NAS とは、家族のファイルを保管し、家にあるすべてのデバイスと共有し、写真や映画などのアプリを動かす小さなコンピューターです。管理はブラウザーから、わかりやすい言葉で行えます。</p>
-<h2 id="what-you-need">必要なもの</h2>
-<ul><li>64 ビットの PC、または Raspberry Pi 4 か 5 で、メモリが 2 GB 以上あるもの。アプリを使うなら 4 GB 以上がおすすめです。</li><li>システム用の小さなドライブ。SSD が最適です。SD カードや USB メモリでも動きますが、消耗していきます。</li><li>ファイル用のドライブを 1 台以上。同じ容量のドライブ 2 台から始めるのがおすすめです。そうすれば 1 台が故障しても何も失いません。<a href="pools.html">容量の異なるドライブ</a>も使えます。</li><li>ルーターにつなぐネットワークケーブル。</li></ul>
-<p class="note">JhyalOS はまだ新しく、保証はありません。失いたくないものは、必ず別の場所にもコピーを置いてください。NAS が守ってくれるのはドライブの故障からであり、火事や盗難、自分の操作ミスからではありません。</p>
-<h2 id="the-first-hour">最初の 1 時間</h2>
-<ol><li><a href="install.html">インストール</a>して、表示されたアドレスをブラウザーで開きます。</li><li><a href="setup.html">セットアップの質問に答えます</a>。復旧キーが表示されたら書き留めてください。</li><li>コンピューターで<a href="shares.html">共有フォルダーを開き</a>、何かコピーしてみます。</li><li>写真用の Immich などの<a href="apps.html">アプリを追加します</a>。</li><li><a href="safety.html">安全に使えるようにします</a>。NAS の証明書を信頼し、2 段階認証をオンにします。</li></ol>
-<h2 id="around-the-desktop">デスクトップの使い方</h2>
-<p>NAS はデスクトップとして開きます。左側にアプリ、右側にウィジェットが並びます。</p>
-<ul><li><b>検索</b>。Ctrl+K（Mac では Cmd+K）を押すか、上部バーの虫めがねをクリックします。アプリ、設定、再起動などの操作、ストアのアプリが見つかります。</li><li><b>ウインドウ</b>。タイトルバーをドラッグしてウインドウを動かします。左右の端に置くと画面の半分、隅に置くと 4 分の 1、上部バーに置くと画面いっぱいに広がります。端を引っ張るとサイズを変えられます。タイトルバーを右クリックしても同じ操作を選べます。</li><li><b>デスクトップを右クリック</b>すると、ウインドウを並べたり重ねたり、デスクトップを表示したり、壁紙を変えたり、ウィジェットを編集したり、画面をロックしたりできます。アイコンを右クリックすると非表示にできます。</li><li><b>ウィジェット</b>。プロセッサーとメモリ、ネットワーク、温度、バックアップ、UPS、アプリなど、表示するウィジェットを「ウィジェットを編集」で選びます。ドラッグして好きな順に並べられます。「はじめに」には、まだ設定が残っている項目が表示され、すべて終わると消えます。</li><li><b>お知らせ</b>。対応が必要なことがあったときや、始めた作業が終わったときには、右上にお知らせが表示されます。ベルには、対応が必要なものすべてと、それがいつからなのかが表示されます。</li><li><b>外観</b>は、イニシャルの下のメニューにあり、色と壁紙を変えられます。これは使っているブラウザーに保存されるので、コンピューターごとに別の設定にできます。</li><li><b>画面をロック</b>は同じメニューにあります。席を離れるときに使ってください。ロックするとそのブラウザーはサインアウトされ、再び開くにはパスワードかパスキーが必要です。ウインドウは元の場所に戻ります。「外観」で、何も操作しない時間が数分続いたら自動でロックするように設定できます。</li></ul>
-<p class="next"><a href="install.html">次へ: インストール</a></p>
+<a href="../zh/./" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./" aria-current="page">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+
+
+<h1 id="jhyalos">JhyalOS ガイド</h1>
+<p class="lead">NAS のセットアップから毎日の使い方まで、わかりやすい言葉で説明します。はじめての方は、下の「最初の 1 時間」の順に進めてください。知りたいことが決まっているときは、上の検索を使うか、トピックから選んでください。</p>
+<figure><img src="../img/desktop.webp" alt="JhyalOS のデスクトップ。左にアプリ、中央にウインドウ、右に健康状態・ストレージ・ドライブのウィジェットが並んでいます。" loading="lazy"><figcaption>JhyalOS のデスクトップ。左にアプリ、中央にウインドウ、右に健康状態・ストレージ・ドライブのウィジェットが並んでいます。</figcaption></figure>
+<h2 id="what-jhyalos-is"><a class="self" href="#what-jhyalos-is">JhyalOS とは</a></h2>
+<p>JhyalOS は、PC や Raspberry Pi を NAS に変えます。NAS とは、電源を入れたままにしておく小さなコンピューターのことです。家族のファイルを専用のドライブに保管し、家にあるすべてのデバイスと共有し、写真や映画、書類などのアプリも動かします。管理はブラウザー上のデスクトップから行います。データが私たちのところに送られることはなく、私たちのアカウントも必要ありません。</p>
+<h2 id="the-first-hour"><a class="self" href="#the-first-hour">最初の 1 時間</a></h2>
+<ol><li><b><a href="#what-you-need">必要なものを確認します</a></b>。この少し下にあります。</li><li><b><a href="install.html">インストール</a></b> して、表示されたアドレスをコンピューターやスマートフォンのブラウザーで開きます。</li><li><b><a href="setup.html">セットアップの質問に答えます</a></b>。必須なのはアカウントだけです。復旧キーが表示されたら書き留めてください。</li><li>コンピューターから <b><a href="shares.html">共有フォルダーを開き</a></b>、何かコピーしてみます。</li><li><b><a href="apps.html">アプリを追加します</a></b>。写真なら Immich、映画なら Jellyfin などがあります。</li><li><b><a href="safety.html">安全に使えるようにします</a></b>。NAS の証明書を信頼し、2 段階認証をオンにして、<a href="alerts.html">通知の届け方</a>を選びます。</li></ol>
+<div class="note tip"><b>ヒント</b><p>デスクトップの <b>はじめに</b> ウィジェットには同じ一覧が表示され、終わった項目にはチェックが付きます。</p></div>
+<h2 id="what-you-need"><a class="self" href="#what-you-need">必要なもの</a></h2>
+<ul><li><b>NAS にするコンピューター。</b> 64 ビットの PC、または Raspberry Pi 4 か 5 で、メモリが 2 GB 以上あるもの。アプリを使うなら 4 GB 以上がおすすめです。</li><li><b>システム用の小さなドライブ。</b> SSD が最適です。SD カードや USB メモリでも動きますが、消耗していきます。</li><li><b>ファイル用のドライブ 1 台以上。</b> 同じ容量のドライブ 2 台から始めるのがおすすめです。そうすれば 1 台が故障しても何も失いません。<a href="pools.html">容量の異なるドライブ</a>も使えます。</li><li><b>ルーターにつなぐネットワークケーブル。</b> ケーブルのほうが Wi-Fi より速く安定します。NAS には速さも安定も大切です。</li></ul>
+<div class="note warn"><b>注意</b><p>JhyalOS はまだ新しく、保証はありません。仮想マシンでは試していますが、実機で試してくださる方を探しています。失いたくないものは、必ず別の場所にもコピーを置いてください。NAS が守ってくれるのはドライブの故障からであり、火事や盗難、自分の操作ミスからではありません。それには<a href="backup.html">オフサイトバックアップ</a>を使います。</p></div>
+<section class="topics"><h2>はじめに</h2><div class="cards"><a class="card" href="install.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/></svg><b>インストール</b><span>PC や Raspberry Pi に JhyalOS を入れます。所要時間は約 30 分で、ほとんどは待ち時間です。</span></a>
+<a class="card" href="setup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><b>はじめてのセットアップ</b><span>いくつか質問に答えるだけで、NAS が使えるようになります。必須なのはアカウントだけです。ほかの質問は 後で行う で飛ばして、あとでデスクトップから設定できます。</span></a>
+<a class="card" href="desktop.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4zM9 20h6M12 16v4"/></svg><b>デスクトップ</b><span>NAS は、ブラウザーの中のデスクトップとして開きます。アプリはアイコンで並び、ウインドウは動かせて、ウィジェットが NAS の様子を見せてくれます。このページでは、その見方を案内します。</span></a></div></section>
+<section class="topics"><h2>毎日の使い方</h2><div class="cards"><a class="card" href="shares.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg><b>共有フォルダー</b><span>共有フォルダーは、NAS の中にあるフォルダーで、コンピューターやスマートフォン、テレビから、ふつうのフォルダーと同じように開けます。このページでは、機器の種類ごとに共有フォルダーを開く方法と、家族に共有する方法を説明します。</span></a>
+<a class="card" href="files.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5"/></svg><b>ブラウザーでファイルを使う</b><span>ファイルアプリには、使える共有フォルダーがすべて表示されます。どのブラウザーでも、何もインストールせずに使えます。アップロードやダウンロード、整理、削除したものの復元、家族以外の人へのファイルの受け渡しができます。</span></a>
+<a class="card" href="people.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5.5M17 14.5a6 6 0 0 1 4 5.5"/></svg><b>ユーザーとグループ</b><span>NAS を使う人には、それぞれ自分のアカウントがあります。ユーザー名とパスワードが 1 組で、ブラウザーのデスクトップにも共有フォルダーにも使えます。このページでは、ユーザーの追加、それぞれができること、パスワードを忘れたときの対処を説明します。</span></a>
+<a class="card" href="apps.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><b>アプリ</b><span>アプリストアには、写真、映画、音楽、書類、パスワードなどのアプリがそろっています。1 つ選んでインストールを押し、開くだけです。JhyalOS はアプリごとに専用の場所を用意し、安全にアップデートし、データのバックアップも取ります。</span></a>
+<a class="card" href="moving.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h13m0 0l-4-4m4 4l-4 4M20 5v14"/></svg><b>取り込み</b><span>古い NAS、USB ドライブ、別のコンピューターからファイルを取り込みます。デスクトップの ファイルを取り込む でコピーしたあと、両側のすべてのファイルをもう一度読み直して、1 つ残らず欠けずに届いたことを確かめます。</span></a></div></section>
+<section class="topics"><h2>ストレージ</h2><div class="cards"><a class="card" href="storage.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v4H4zM4 14h16v4H4zM7 8h.01M7 16h.01"/></svg><b>ストレージ</b><span>ストレージでは、ドライブを確認し、プールにまとめ、フォルダーを作り、すべてが健全かを確かめます。このページでは、まず考え方を一度説明し、そのあと、それぞれのやり方を説明します。</span></a>
+<a class="card" href="pools.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c4.4 0 8 1.1 8 2.5v11c0 1.4-3.6 2.5-8 2.5s-8-1.1-8-2.5v-11C4 5.100 7.600 4 12 4zM4 6.5C4 7.900 7.600 9 12 9s8-1.100 8-2.500M4 12c0 1.400 3.600 2.500 8 2.500s8-1.100 8-2.500"/></svg><b>ドライブに合わせたプール</b><span>お手持ちのドライブに合うプールの種類の選び方と、あとからプールを変える方法を説明します。ドライブの交換、追加、読み取りキャッシュの追加、ドライブのスリープです。</span></a>
+<a class="card" href="snapshots.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2M4.500 12a7.500 7.500 0 1 0 2.200-5.300M4 4v4h4"/></svg><b>スナップショットと古いバージョン</b><span>スナップショットは、ある時点のフォルダーの状態を記録します。最初はほとんど容量を使わず、変更したり削除したりしたファイルや、何か大きな問題が起きたあとのフォルダー全体を取り戻せます。</span></a>
+<a class="card" href="encryption.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z"/></svg><b>暗号化フォルダー</b><span>暗号化フォルダーは、盗まれたり、売られたり、修理に出されたりしたドライブからは読み取れません。書類や手紙など、知らない人に読まれたくないものに使ってください。</span></a></div></section>
+<section class="topics"><h2>安全に保つ</h2><div class="cards"><a class="card" href="safety.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/></svg><b>安全に使う</b><span>家庭用の NAS を安全に使うには、5 つのことが大切です。誰にも読まれない接続、サインイン時の 2 つ目のステップ、インターネットに何も開かない外からの入り口、停電への備え、そしてバックアップです。このページでは、最初の 4 つを説明します。</span></a>
+<a class="card" href="alerts.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.500 2h-15zM10 21h4"/></svg><b>通知と健康状態</b><span>NAS は、ドライブ、プール、バックアップ、電源などを自分で見守っています。対応が必要なときは、何が問題か、ファイルは無事か、次に何をすればよいかを伝えます。このページでは、その連絡がきちんと届くようにする方法と、NAS の状態の見方を説明します。</span></a>
+<a class="card" href="backup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.500-7.970A5.500 5.500 0 0 1 17.300 9 4.500 4.500 0 0 1 17 18M12 12v8m0-8l-3 3m3-3l3 3"/></svg><b>オフサイトバックアップ</b><span>すべてのコピーを、別の建物に置きます。オンラインストレージ、友人の家のコンピューター、2 台目の JhyalOS NAS などです。家から出る前に暗号化されます。</span></a>
+<a class="card" href="network.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v6M5 21v-4h14v4M12 9v4M5 17v-4h14v4M10 3h4v0"/></svg><b>ネットワークとアドレス</b><span>固定アドレス、2 つのポートを 1 つにする設定、分けたネットワーク、ご自分の Web アドレスについて説明します。ほとんどの家庭では、どれも必要ありません。NAS は、ケーブルをつなげばすぐに使えます。</span></a></div></section>
+<section class="topics"><h2>手入れ</h2><div class="cards"><a class="card" href="updates.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 12-4.900L19 9M19 4v5h-5M19 12a7 7 0 0 1-12 4.900L5 15M5 20v-5h5"/></svg><b>アップデート、時刻、リセット</b><span>JhyalOS の新しいバージョンと、不具合のあるものが自分で元に戻る仕組みを説明します。そのほか、時計と電源スケジュール、設定を元に戻すこと、手放す前に NAS を消去することも説明します。</span></a>
+<a class="card" href="recovery.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM5.600 5.600l3.600 3.600M14.800 14.800l3.600 3.600M18.400 5.600l-3.600 3.600M9.200 14.800l-3.600 3.600"/></svg><b>困ったとき</b><span>ドライブの故障、システムドライブの故障、NAS 全体の紛失、サインインできない状態など、どの場合にも、元に戻す方法があります。まず深呼吸をしてください。これらのほとんどでは、ファイルはまだ無事です。</span></a>
+<a class="card" href="troubleshooting.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 5.500a4.500 4.500 0 0 0-5.800 5.800L3 17l4 4 5.700-5.700a4.500 4.500 0 0 0 5.800-5.800l-3 3-2.500-.500-.500-2.500z"/></svg><b>トラブルシューティング</b><span>よくある問題と、その直し方です。可能性の高い原因から順に並べています。ここにない場合は、サポート用のファイルを添えて、助けを求めてください。</span></a></div></section>
+<section class="topics"><h2>ヘルプと資料</h2><div class="cards"><a class="card" href="faq.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.700.300-1 .900-1 1.700M12 17h.010"/></svg><b>よくある質問</b><span>短い答えと、くわしい説明へのリンクです。</span></a>
+<a class="card" href="glossary.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg><b>用語集</b><span>JhyalOS では、わかりやすい言葉を使っています。ここでは、その 1 つ 1 つに、ほかの場所で目にするかもしれない専門的な名前を添えています。</span></a>
+<a class="card" href="commands.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM8 10l3 2-3 2M13 14h3"/></svg><b>コマンドライン</b><span>ターミナルが好きな方向けです。NAS を使うのに、ここにあるものは何も必要ありません。Web ページでできることは、すべて jhyal でも、NAS 上や別のコンピューターから行えます。</span></a></div></section>
+<h2 id="words-you-will-meet"><a class="self" href="#words-you-will-meet">出てくる言葉</a></h2>
+<ul><li><b>ドライブ</b> は、NAS の中にあるハードディスクや SSD のことです。</li><li><b>プール</b> は、複数のドライブをまとめてファイルの置き場にするものです。1 台が故障しても大丈夫なようにできます。</li><li><b>フォルダー</b> はプールの中にあります。<b>共有フォルダー</b> は、ネットワーク越しに開けるようにしたフォルダーです。</li><li><b>スナップショット</b> は、ある時点のフォルダーの状態を記録します。あとでその状態に戻せます。</li></ul>
+<p>そのほかの言葉は<a href="glossary.html">用語集</a>にあります。わかりやすい言葉の横に、専門的な名前も載せています。</p>
+<footer>
+<div class="turn"><span></span><a class="next" href="install.html"><small>次へ</small>インストール</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
 </main>
+
 </body>
 </html>

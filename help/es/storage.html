@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almacenamiento · Guía de JhyalOS</title>
+<meta name="description" content="Almacenamiento es donde ves tus unidades, las unes en grupos de almacenamiento, creas carpetas y compruebas que todo está sano. Esta página explica las ideas una vez y luego cómo hacer cada cosa.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es" aria-current="true">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html">Archivos en el navegador</a>
+<a href="people.html">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html" aria-current="page">Almacenamiento</a>
+<a href="pools.html">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html">Instantáneas y versiones anteriores</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guía de JhyalOS</a> <span aria-hidden="true">›</span> Almacenamiento</p>
+
+<h1 id="almacenamiento">Almacenamiento</h1>
+<p class="lead">Almacenamiento es donde ves tus unidades, las unes en grupos de almacenamiento, creas carpetas y compruebas que todo está sano. Esta página explica las ideas una vez y luego cómo hacer cada cosa.</p>
+<figure><img src="../img/storage.webp" alt="Almacenamiento, Resumen: cada grupo de almacenamiento con lo lleno que está, sus unidades y su última comprobación de datos." loading="lazy"><figcaption>Almacenamiento, Resumen: cada grupo de almacenamiento con lo lleno que está, sus unidades y su última comprobación de datos.</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">Unidades, grupos de almacenamiento, carpetas</a></h2>
+<ul><li>Una <b>unidad</b> es un disco duro o un SSD del NAS. La <b>unidad del sistema</b> contiene el propio JhyalOS y se mantiene aparte de tus archivos.</li><li>Un <b>grupo de almacenamiento</b> une las demás unidades en un solo lugar para archivos. La mayoría de los tipos de grupo guardan una copia de repuesto suficiente para que una unidad pueda fallar sin que pierdas nada.</li><li>Una <b>carpeta</b> vive en un grupo de almacenamiento: Fotos, Documentos, Copias de seguridad. Cada carpeta puede tener su propio límite de tamaño, sus propias <a href="snapshots.html">instantáneas</a> y su propio <a href="encryption.html">cifrado</a>.</li><li>Una <b>carpeta compartida</b> es una carpeta puesta en la red. Consulta <a href="shares.html">Carpetas compartidas</a>.</li></ul>
+<p>Almacenamiento tiene tres secciones a un lado: <b>Resumen</b> (los grupos de almacenamiento), <b>Unidades</b> y <b>Carpetas e instantáneas</b>. Los avisos y el trabajo en curso aparecen en las tres.</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">Crear un grupo de almacenamiento</a></h2>
+<ol><li>En <b>Almacenamiento</b>, pulsa <b>Nuevo grupo de almacenamiento</b>.</li><li>Ponle un nombre, como <code>tank</code>.</li><li>Marca las unidades que quieres usar. Solo se ofrecen las unidades vacías.</li><li>Elige cómo protege el grupo tus archivos. La ventana muestra cuánto espacio deja cada opción.</li><li>Pulsa <b>Crear grupo de almacenamiento</b>.</li></ol>
+<div class="scroll"><table><thead><tr><th>Opción</th><th>Unidades</th><th>Qué puede fallar</th><th>Espacio para archivos</th></tr></thead><tbody><tr><td>Espejo</td><td>2 o más</td><td>todas menos una unidad</td><td>el tamaño de una unidad</td></tr><tr><td>Protección de una unidad</td><td>3 o más</td><td>una unidad</td><td>todas las unidades menos una</td></tr><tr><td>Protección de dos unidades</td><td>4 o más</td><td>dos unidades</td><td>todas las unidades menos dos</td></tr><tr><td>Grupo flexible</td><td>2 o más, de cualquier tamaño</td><td>una unidad, o dos</td><td>todas las unidades menos la más grande o las dos más grandes</td></tr><tr><td>Sin protección</td><td>1</td><td>nada</td><td>el tamaño de la unidad</td></tr></tbody></table></div>
+<div class="note warn"><b>Cuidado</b><p>Al crear un grupo de almacenamiento se borran las unidades que marques. Una unidad que ya contiene algo muestra <b>Tiene datos</b> y no se ofrece hasta que la <b>Borres</b> tú mismo.</p></div>
+<p>Una pequeña parte de cada grupo de almacenamiento, el 2 %, se reserva para que un grupo lleno aún pueda eliminar cosas.</p>
+<p>Para unidades de distintos tamaños, añadir unidades más tarde, una caché de lectura y el reposo de unidades, consulta <a href="pools.html">Grupos que se adaptan a tus unidades</a>.</p>
+<h2 id="folders"><a class="self" href="#folders">Carpetas</a></h2>
+<figure><img src="../img/folders.webp" alt="Carpetas e instantáneas: cada carpeta con lo que contiene y cuántas instantáneas conserva." loading="lazy"><figcaption>Carpetas e instantáneas: cada carpeta con lo que contiene y cuántas instantáneas conserva.</figcaption></figure>
+<ol><li>Abre <b>Carpetas e instantáneas</b> y pulsa <b>Nueva carpeta</b>.</li><li>Elige el grupo de almacenamiento y un nombre.</li><li>Si quieres, ponle un <b>límite de tamaño</b>, para que una sola carpeta (las copias de seguridad, por ejemplo) no pueda llenar el grupo.</li><li>Marca <b>Cifrar esta carpeta</b> si debe ser ilegible en una unidad robada. Esto no se puede añadir después. Consulta <a href="encryption.html">Carpetas cifradas</a>.</li><li>Pulsa <b>Crear carpeta</b>.</li></ol>
+<p>Los <b>Ajustes</b> de una carpeta incluyen su límite de tamaño y cuántas instantáneas conservar. Para ponerla en la red, ve a <a href="shares.html#share-with-your-family">Carpetas compartidas</a>.</p>
+<p>Una carpeta que usa una app, o una con instantáneas bloqueadas, no se puede eliminar mientras tanto.</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">Estado de las unidades</a></h2>
+<figure><img src="../img/drives.webp" alt="Unidades: todas las unidades del NAS, con su estado y para qué se usan." loading="lazy"><figcaption>Unidades: todas las unidades del NAS, con su estado y para qué se usan.</figcaption></figure>
+<p><b>Unidades</b> lista cada unidad con su tamaño, tipo, temperatura y estado:</p>
+<div class="scroll"><table><thead><tr><th>Estado</th><th>Significa</th><th>Qué hacer</th></tr></thead><tbody><tr><td><b>Buena</b></td><td>La unidad no informa de ningún problema</td><td>Nada</td></tr><tr><td><b>Desgastándose</b></td><td>La unidad ha empezado a informar de errores. Tus archivos siguen a salvo</td><td>Encarga una de repuesto ya, y <a href="pools.html#when-a-drive-fails">sustitúyela</a> pronto</td></tr><tr><td><b>Fallando</b></td><td>La unidad espera fallar, o ya ha fallado</td><td>Sustitúyela ya</td></tr><tr><td><b>Sin informe</b></td><td>La unidad no dice cómo está. Es habitual en las cajas USB</td><td>Haz una comprobación de la unidad de vez en cuando</td></tr></tbody></table></div>
+<p>Por sí solo, de madrugada, el NAS hace una prueba rápida de cada unidad cada semana y una larga cada mes, nunca dos a la vez.</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">Comprobar una unidad nueva o usada</a></h3>
+<p>Antes de confiar archivos a una unidad, <b>Comprobar unidad</b> escribe en toda ella y la vuelve a leer. Tarda horas en una unidad grande, y borra la unidad. Una unidad que lo pasa muestra <b>Ha superado la comprobación</b>.</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">Estado de los grupos de almacenamiento</a></h2>
+<p>Un grupo de almacenamiento está <b>En buen estado</b>, o <b>Requiere atención</b>: falta una unidad o está fallando, pero tus archivos siguen funcionando. Entonces el grupo muestra qué unidad, y un botón <b>Sustituir</b> a su lado. <a href="pools.html#when-a-drive-fails">Cuando falla una unidad</a> tiene los pasos.</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">Comprobaciones de datos</a></h3>
+<p>Cada 30 días, el NAS lee todos los archivos de un grupo de almacenamiento y los compara con su copia de repuesto. Los daños que una unidad no notó por sí sola se encuentran y se reparan desde la copia de repuesto. El grupo muestra cuándo fue la última comprobación y qué encontró. <b>Comprobar datos ahora</b> inicia una a mano; mientras tanto puedes usar el NAS.</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">Cuando un grupo de almacenamiento se llena</a></h2>
+<p>Recibes una alerta cuando un grupo se va llenando. Por encima del 95 %, un grupo renuncia a sus instantáneas programadas más antiguas para hacer sitio, y conserva las dos más recientes de cada carpeta y todas las instantáneas tomadas a mano. Para hacer sitio tú mismo:</p>
+<ul><li>vacía <b>Eliminados recientemente</b> en <a href="files.html#deleted-by-mistake">Archivos</a>,</li><li>elimina instantáneas antiguas en <b>Carpetas e instantáneas</b>,</li><li>quita las apps que no uses, o</li><li><a href="pools.html#adding-drives">añade unidades</a>.</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">Un grupo de almacenamiento de otro NAS</a></h2>
+<p>Conecta todas sus unidades. <b>Almacenamiento</b> encuentra el grupo y muestra <b>Se ha encontrado otro grupo de almacenamiento</b> con <b>Incorporarlo</b>. No se borra nada de él. Esto funciona con grupos creados por JhyalOS y por otros sistemas ZFS como TrueNAS.</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">Eliminar un grupo de almacenamiento</a></h2>
+<p><b>Eliminar</b> borra el grupo y todo lo que contiene, y te pide que escribas su nombre. Un grupo que contiene datos de apps o instantáneas bloqueadas no se puede eliminar hasta que ya no estén.</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>Anterior</small>Traer tus archivos</a><a class="next" href="pools.html"><small>Siguiente</small>Grupos que se adaptan a tus unidades</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="En esta página"><b>En esta página</b>
+<a href="#drives-pools-folders">Unidades, grupos de almacenamiento, carpetas</a>
+<a href="#make-a-pool">Crear un grupo de almacenamiento</a>
+<a href="#folders">Carpetas</a>
+<a href="#drive-health">Estado de las unidades</a>
+<a href="#pool-health">Estado de los grupos de almacenamiento</a>
+<a href="#when-a-pool-fills-up">Cuando un grupo de almacenamiento se llena</a>
+<a href="#a-pool-from-another-nas">Un grupo de almacenamiento de otro NAS</a>
+<a href="#destroy-a-pool">Eliminar un grupo de almacenamiento</a></aside>
+</body>
+</html>

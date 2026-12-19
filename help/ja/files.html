@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブラウザーでファイルを使う · JhyalOS ガイド</title>
+<meta name="description" content="ファイルアプリには、使える共有フォルダーがすべて表示されます。どのブラウザーでも、何もインストールせずに使えます。アップロードやダウンロード、整理、削除したものの復元、家族以外の人へのファイルの受け渡しができます。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../files.html" lang="en" hreflang="en">English</a>
+<a href="../de/files.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/files.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/files.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/files.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/files.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/files.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/files.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/files.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/files.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html" aria-current="page">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> 毎日の使い方</p>
+
+<h1 id="part-0">ブラウザーでファイルを使う</h1>
+<p class="lead">ファイルアプリには、使える共有フォルダーがすべて表示されます。どのブラウザーでも、何もインストールせずに使えます。アップロードやダウンロード、整理、削除したものの復元、家族以外の人へのファイルの受け渡しができます。</p>
+<figure><img src="../img/files.webp" alt="ファイル。左に共有フォルダー、中央にフォルダー、右に選んだものの詳細が表示されます。" loading="lazy"><figcaption>ファイル。左に共有フォルダー、中央にフォルダー、右に選んだものの詳細が表示されます。</figcaption></figure>
+<h2 id="finding-your-way"><a class="self" href="#finding-your-way">操作の基本</a></h2>
+<ul><li><b>共有フォルダー</b> は左側に並んでいます。クリックすると開きます。</li><li>上に <b>戻る</b>、<b>進む</b>、<b>1 つ上のフォルダー</b> があり、その隣に今いる場所のパスが表示されます。</li><li>フォルダーの表示は、<b>リスト</b> と <b>アイコン</b> で切り替えられます。画像はどちらでも小さく表示されます。</li><li>名前、日付、種類、サイズで <b>並べ替え</b> られます。</li><li><b>クリック</b> すると、リストの横に詳細が表示されます。<b>ダブルクリック</b> で開きます。<b>右クリック</b> で、できる操作がすべて表示されます。</li></ul>
+<p>検索ボックスは、共有フォルダー全体を名前で探します。2 文字以上入力してください。</p>
+<h2 id="upload-and-download"><a class="self" href="#upload-and-download">アップロードとダウンロード</a></h2>
+<ul><li><b>アップロード</b>: <b>アップロード</b> を押すか、コンピューターからウインドウにファイルをドラッグします。バーに進み具合が表示され、<b>停止</b> で止められます。</li><li><b>ダウンロード</b>: ファイルを選んで <b>ダウンロード</b> を押します。</li><li><b>新規フォルダー</b>、<b>名前を変更</b>、<b>削除</b> は、右クリックのメニューと上部にあります。</li></ul>
+<p>共有フォルダーが読み取り専用のときは、ファイルに <b>閲覧のみ（変更はできません）</b> と表示され、変更するボタンは表示されません。</p>
+<h2 id="deleted-by-mistake"><a class="self" href="#deleted-by-mistake">間違って削除したとき</a></h2>
+<p>ファイルでの削除は、すぐには削除されません。ファイルは 30 日間、左下の <b>最近削除した項目</b> に移ります。</p>
+<ol><li><b>最近削除した項目</b> を開きます。各行に、ファイルがあった場所と、誰がいつ削除したかが表示されます。</li><li><b>元に戻す</b> を押します。ファイルが元の場所に戻ります。</li></ol>
+<p>共有フォルダーを変更できる人なら誰でも、元に戻したり、完全に削除したりできます。30 日たつと自動的に消えます。それまでは容量を使い続けます。<b>今すぐ空にする</b> で容量を空けられます。</p>
+<div class="note warn"><b>注意</b><p>ネットワーク越し（Finder やエクスプローラー）での削除では、「最近削除した項目」は使われません。そうした削除を元に戻せるのは、<a href="snapshots.html">スナップショット</a>です。</p></div>
+<h2 id="see-a-folder-as-it-was"><a class="self" href="#see-a-folder-as-it-was">以前のフォルダーの状態を見る</a></h2>
+<p>フォルダーに<a href="snapshots.html">スナップショット</a>があれば、ファイルでそのフォルダーの以前の状態を表示できます。</p>
+<ol><li>フォルダーを開き、時計のボタン <b>この共有フォルダーの以前の状態を表示</b> を押します。</li><li>日時を選びます。その時点のフォルダーが表示されます。中のものは変更できません。</li><li>必要なものを選んで <b>復元</b> を選びます。今ある内容の隣に、名前に日付を付けてコピーされるので、何も上書きされません。</li><li><b>現在に戻る</b> で現在の状態に戻ります。</li></ol>
+<h2 id="share-link"><a class="self" href="#share-link">アカウントのない人にファイルを渡す</a></h2>
+<ol><li>ファイルを選んで <b>リンクで共有</b> を選びます。</li><li>リンクを有効にする期間を、1 日から 90 日の間で決めます。必要なら <b>パスワードも求める</b> にチェックを入れます。</li><li><b>リンクを作成</b> を押し、<b>コピー</b> を押して、送ります。</li></ol>
+<p>リンクを知っている人は、そのファイル 1 つだけをダウンロードできます。ほかのものは見えません。左下の <b>共有リンク</b> には、作ったリンクと、それぞれが何回使われたかが表示されます。そこで停止すると、リンクはすぐに使えなくなります。共有フォルダーへのアクセスを失ったときも、リンクは使えなくなります。</p>
+<div class="note note"><b>知っておくと便利</b><p>家の外の人がリンクを開けるのは、その人のいる場所から NAS に届く場合だけです。<a href="safety.html#use-it-away-from-home">外出先で使う</a>をご覧ください。</p></div>
+<h2 id="keys"><a class="self" href="#keys">キー操作</a></h2>
+<div class="scroll"><table><thead><tr><th>キー</th><th>動作</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>選んだものを開く</td></tr><tr><td><kbd>Delete</kbd>（Mac では <kbd>Cmd</kbd>+<kbd>Backspace</kbd>）</td><td>削除して、最近削除した項目に移す</td></tr><tr><td><kbd>Backspace</kbd></td><td>1 つ上のフォルダーに移動する</td></tr><tr><td><kbd>F2</kbd></td><td>名前を変更する</td></tr><tr><td>矢印キー</td><td>リスト内を移動する</td></tr></tbody></table></div>
+<h2 id="related"><a class="self" href="#related">関連ページ</a></h2>
+<ul><li><a href="shares.html">共有フォルダー</a>: Finder、エクスプローラー、スマートフォンから同じフォルダーを開きます。</li><li><a href="snapshots.html">スナップショット</a>: 古い版がどのように、どのくらいの期間保存されるかを説明します。</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="shares.html"><small>前へ</small>共有フォルダー</a><a class="next" href="people.html"><small>次へ</small>ユーザーとグループ</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#finding-your-way">操作の基本</a>
+<a href="#upload-and-download">アップロードとダウンロード</a>
+<a href="#deleted-by-mistake">間違って削除したとき</a>
+<a href="#see-a-folder-as-it-was">以前のフォルダーの状態を見る</a>
+<a href="#share-link">アカウントのない人にファイルを渡す</a>
+<a href="#keys">キー操作</a>
+<a href="#related">関連ページ</a></aside>
+</body>
+</html>

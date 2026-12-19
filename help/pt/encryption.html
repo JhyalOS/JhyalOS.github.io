@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pastas criptografadas · Guia do JhyalOS</title>
+<meta name="description" content="Uma pasta criptografada não pode ser lida a partir de uma unidade roubada, vendida ou enviada para conserto. Use uma para papéis, cartas e tudo o que você não gostaria que um estranho lesse.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guia"><b>Guia do JhyalOS</b>
-<a href="./">Comece aqui</a>
-<a href="install.html">Instalação</a>
-<a href="setup.html">Configuração inicial</a>
-<a href="shares.html">Pastas compartilhadas</a>
-<a href="moving.html">Mudança</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenha tudo seguro</a>
-<a href="backup.html">Backup externo</a>
-<a href="network.html">Rede e endereço</a>
-<a href="encryption.html" aria-current="page">Pastas criptografadas</a>
-<a href="pools.html">Pools que combinam com as suas unidades</a>
-<a href="updates.html">Atualizações</a>
-<a href="recovery.html">Quando algo quebra</a>
-<a href="commands.html">Linha de comando</a>
-<div class="langs" aria-label="Idiomas"><a href="../encryption.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../encryption.html" lang="en" hreflang="en">English</a>
 <a href="../de/encryption.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/encryption.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/encryption.html" lang="fr" hreflang="fr">Français</a>
@@ -31,21 +23,71 @@
 <a href="../ne/encryption.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/encryption.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
 <a href="../ru/encryption.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="encrypted-folders">Pastas criptografadas</h1>
-<p>Uma pasta criptografada não pode ser lida a partir de uma unidade que foi roubada, vendida ou mandada para conserto. Marque <b>Criptografar esta pasta</b> ao criá-la, na configuração inicial ou em <b>Armazenamento</b>. Uma pasta que já existe não pode ser criptografada depois: crie uma nova e mova os arquivos.</p>
-<h2 id="how-it-unlocks">Como ela é desbloqueada</h2>
+<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html" aria-current="page">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> Armazenamento</p>
+
+<h1 id="pastas-criptografadas">Pastas criptografadas</h1>
+<p class="lead">Uma pasta criptografada não pode ser lida a partir de uma unidade roubada, vendida ou enviada para conserto. Use uma para papéis, cartas e tudo o que você não gostaria que um estranho lesse.</p>
+<h2 id="make-an-encrypted-folder"><a class="self" href="#make-an-encrypted-folder">Criar uma pasta criptografada</a></h2>
+<p>Marque <b>Criptografar esta pasta</b> quando criar a pasta, na configuração ou em <b>Armazenamento</b>. Na primeira vez, o NAS pergunta como as pastas criptografadas devem ser desbloqueadas e mostra a chave de recuperação delas.</p>
+<div class="note note"><b>Bom saber</b><p>Uma pasta que já existe não pode ser criptografada depois: crie uma nova pasta criptografada e mova os arquivos para ela.</p></div>
+<p>Os pools flexíveis não podem guardar pastas criptografadas.</p>
+<h2 id="how-it-unlocks"><a class="self" href="#how-it-unlocks">Como ela é desbloqueada</a></h2>
 <p>Você escolhe uma vez, para todas as pastas criptografadas.</p>
-<div class="scroll"><table><tr><th>Opção</th><th>Depois de reiniciar</th><th>Se alguém levar o NAS inteiro</th></tr><tr><td>Desbloquear automaticamente</td><td>abre sozinha</td><td>a pessoa consegue ligá-lo, e as pastas abrem. Ela ainda precisa de uma senha para entrar.</td></tr><tr><td>Perguntar</td><td>fica bloqueada até você digitar uma frase secreta</td><td>os arquivos continuam bloqueados</td></tr><tr><td>Chave em um pen drive</td><td>abre enquanto o pen drive estiver conectado</td><td>os arquivos continuam bloqueados, se o pen drive estiver em outro lugar</td></tr></table></div>
-<p><b>Desbloquear automaticamente</b> guarda a chave no chip de segurança do computador (TPM), se ele tiver um. Assim, a chave não pode ser lida a partir da unidade do sistema. Sem o chip, a chave é um arquivo na unidade do sistema, e qualquer pessoa que tiver essa unidade pode usá-la.</p>
-<p>Enquanto as pastas estão bloqueadas, os compartilhamentos delas ficam indisponíveis e os apps que as usam aguardam. Eles voltam a funcionar quando você desbloqueia.</p>
-<h2 id="the-recovery-key-for-folders">A chave de recuperação das pastas</h2>
+<div class="scroll"><table><thead><tr><th>Escolha</th><th>Depois de reiniciar</th><th>Se alguém levar o NAS inteiro</th></tr></thead><tbody><tr><td>Desbloquear automaticamente</td><td>abre sozinha</td><td>a pessoa pode iniciá-lo, e as pastas abrem. Ela ainda precisa de uma senha para entrar.</td></tr><tr><td>Perguntar</td><td>fica bloqueada até você digitar uma frase secreta</td><td>os arquivos continuam bloqueados</td></tr><tr><td>Chave em um pen drive</td><td>abre enquanto o pen drive estiver conectado</td><td>os arquivos continuam bloqueados, se o pen drive estiver em outro lugar</td></tr></tbody></table></div>
+<p><b>Desbloquear automaticamente</b> guarda a chave no chip de segurança do computador (TPM), se ele tiver um. Assim, a chave não pode ser lida a partir da unidade do sistema. Sem um chip, a chave é um arquivo na unidade do sistema, e quem tiver essa unidade pode usá-la.</p>
+<p>Enquanto as pastas estão bloqueadas, os compartilhamentos delas ficam indisponíveis e os apps que as usam aguardam. Eles voltam a iniciar quando você desbloqueia.</p>
+<h2 id="unlock-and-lock-by-hand"><a class="self" href="#unlock-and-lock-by-hand">Desbloquear e bloquear à mão</a></h2>
+<p>Quando as pastas estão bloqueadas, <b>Armazenamento</b> mostra <b>As pastas criptografadas estão bloqueadas</b> com um botão <b>Desbloquear</b>: digite a frase secreta, conecte o pen drive ou escolha <b>Usar a chave de recuperação</b>. <b>Bloquear agora</b> bloqueia as pastas de novo na hora, por exemplo antes de o NAS sair de casa.</p>
+<h2 id="the-recovery-key-for-folders"><a class="self" href="#the-recovery-key-for-folders">A chave de recuperação das pastas</a></h2>
 <p>Você recebe uma chave de recuperação na primeira vez. Ela não é a mesma que a <a href="setup.html#the-recovery-key">chave de recuperação das configurações</a>, e você precisa das duas se a unidade do sistema morrer. Imprima-a ou guarde-a em um gerenciador de senhas.</p>
-<p class="note">Ninguém consegue abrir as pastas sem a frase secreta, o pen drive, o chip ou esta chave. Não há como contornar isso. O NAS não guarda a chave de recuperação, mas <b>Armazenamento</b> pode criar uma nova enquanto as pastas estiverem abertas.</p>
-<h2 id="what-it-does-not-do">O que ela não faz</h2>
-<ul><li>Ela não ajuda enquanto a pasta está aberta. Quem consegue entrar no compartilhamento consegue lê-la.</li><li>Os nomes das pastas, os tamanhos e o número de arquivos em um pool não ficam escondidos de quem tem as unidades.</li><li>O que os apps guardam para si, como o banco de dados e as miniaturas de um app de fotos, não é criptografado. Só as pastas que você der a eles são.</li></ul>
-<p class="next"><a href="pools.html">Próximo: Pools que combinam com as suas unidades</a></p>
+<div class="note warn"><b>Cuidado</b><p>Ninguém consegue abrir as pastas sem a frase secreta, o pen drive, o chip ou esta chave. Não há como contornar isso. O NAS não guarda a chave de recuperação, mas <b>Armazenamento</b> pode criar uma nova enquanto as pastas estão abertas.</p></div>
+<h2 id="what-it-does-not-do"><a class="self" href="#what-it-does-not-do">O que ela não faz</a></h2>
+<ul><li>Ela não ajuda enquanto a pasta está aberta. Quem puder entrar no compartilhamento pode lê-la.</li><li>Os nomes das pastas, os tamanhos e o número de arquivos em um pool não ficam ocultos de quem tem as unidades.</li><li>O que os apps guardam para si, como o banco de dados e as prévias de um app de fotos, não é criptografado. Só as pastas que você dá a eles são.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="snapshots.html"><small>Anterior</small>Snapshots e versões antigas</a><a class="next" href="safety.html"><small>Próximo</small>Mantenha tudo seguro</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#make-an-encrypted-folder">Criar uma pasta criptografada</a>
+<a href="#how-it-unlocks">Como ela é desbloqueada</a>
+<a href="#unlock-and-lock-by-hand">Desbloquear e bloquear à mão</a>
+<a href="#the-recovery-key-for-folders">A chave de recuperação das pastas</a>
+<a href="#what-it-does-not-do">O que ela não faz</a></aside>
 </body>
 </html>

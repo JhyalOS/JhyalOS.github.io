@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スナップショットと古いバージョン · JhyalOS ガイド</title>
+<meta name="description" content="スナップショットは、ある時点のフォルダーの状態を記録します。最初はほとんど容量を使わず、変更したり削除したりしたファイルや、何か大きな問題が起きたあとのフォルダー全体を取り戻せます。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../snapshots.html" lang="en" hreflang="en">English</a>
+<a href="../de/snapshots.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/snapshots.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/snapshots.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/snapshots.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/snapshots.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/snapshots.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/snapshots.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/snapshots.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/snapshots.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html" aria-current="page">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> ストレージ</p>
+
+<h1 id="part-0">スナップショットと古いバージョン</h1>
+<p class="lead">スナップショットは、ある時点のフォルダーの状態を記録します。最初はほとんど容量を使わず、変更したり削除したりしたファイルや、何か大きな問題が起きたあとのフォルダー全体を取り戻せます。</p>
+<div class="note warn"><b>注意</b><p>スナップショットは、ファイルと同じドライブにあります。間違いのあとには役立ちますが、火事には役立ちません。それには<a href="backup.html">オフサイトバックアップ</a>が必要です。</p></div>
+<h2 id="turn-them-on"><a class="self" href="#turn-them-on">オンにする</a></h2>
+<ol><li><b>ストレージ</b> で <b>フォルダとスナップショット</b> を開きます。</li><li>フォルダーの <b>設定</b> を開きます。</li><li>保持する <b>毎時</b> と <b>毎日</b> のスナップショットの数を決めて、保存します。</li></ol>
+<div class="note tip"><b>ヒント</b><p>作業するフォルダーの始めどきの目安は、毎時 24 個、毎日 30 個です。直近 1 日の毎時間と、直近 1 か月の毎日が残ります。</p></div>
+<p>フォルダーの <b>スナップショット</b> の <b>今すぐスナップショットを作成</b> で、手動で 1 つ作れます。大きな整理の前などに使ってください。手動で作ったスナップショットは、ご自分で削除するまで保管されます。</p>
+<p>スナップショットは、その後に変わった分の容量だけを使います。変更のないフォルダーなら、スナップショットを持っても容量はかかりません。一覧には、それぞれの容量が表示されます。</p>
+<div class="note note"><b>知っておくと便利</b><p>フレックスプールは、スナップショットを保持しません。<a href="pools.html#what-a-flex-pool-gives-up">フレックスプールでできないこと</a>をご覧ください。</p></div>
+<h2 id="get-one-file-or-folder-back"><a class="self" href="#get-one-file-or-folder-back">ファイルやフォルダーを 1 つ取り戻す</a></h2>
+<ol><li><b>ファイル</b> でフォルダーを開き、時計のボタンを押します。</li><li>日時を選びます。その時点のフォルダーが表示されます。中のものは変更できません。</li><li>必要なものを選んで <b>復元</b> を選びます。</li></ol>
+<p>今ある内容の隣に、名前に日付を付けてコピーされるので、何も上書きされません。詳しくは、<a href="files.html#see-a-folder-as-it-was">ブラウザーでファイルを使う</a>で説明しています。</p>
+<h2 id="put-a-whole-folder-back"><a class="self" href="#put-a-whole-folder-back">フォルダー全体を元に戻す</a></h2>
+<ol><li><b>ストレージ</b> で、フォルダーの <b>スナップショット</b> を開きます。</li><li>1 つ選んで <b>この時点に戻す</b> を押します。</li><li>確認のために、フォルダーの名前を入力します。</li></ol>
+<div class="note warn"><b>注意</b><p>スナップショットより新しいものは、すべて捨てられます。残したいものは、先にほかの場所にコピーしてください。</p></div>
+<h2 id="locked-snapshots"><a class="self" href="#locked-snapshots">ロックされたスナップショット</a></h2>
+<p>フォルダーの設定で、毎日のスナップショットを 7 日から 90 日の間ロックできます。その間は、誰もそれを削除できません。ご自分も、アプリも、パスワードを盗んだ人もです。ロックが続いている間は、フォルダーもそのプールも削除できません。フォルダーのスナップショットを元に戻すことは、できます。</p>
+<p>これは、ランサムウェアや、管理者のパスワードを持つ怒った人、不注意な人に対する備えになります。</p>
+<p>ロックは、NAS の時計で数えます。時計がインターネットから設定されていないと、古いロックは解除されません。そのため、時計が間違っていても、ロックを早く終わらせることはできません。NAS 本体の画面のところにいる人は、<a href="recovery.html#the-recovery-menu">復旧メニュー</a>ですべてのロックを解除できます。</p>
+<h2 id="when-many-files-change-at-once"><a class="self" href="#when-many-files-change-at-once">多くのファイルが一度に変わったとき</a></h2>
+<p>ランサムウェアは、短い時間に多くのファイルを書き換えたり、名前を変えたりします。NAS は 10 分ごとに、各フォルダーを最後のスナップショットと比べます。数百のファイルが変わっていると、そのフォルダーの古いスナップショットの削除を止め、最後の正常なスナップショットを 30 日間ロックして、<b>ストレージ</b> に警告を表示します。警告には、そのフォルダーを使うアプリとコンピューターが示されます。</p>
+<ul><li><b>自分で行った</b>: ご自分で意図して行った場合です。たとえば、写真を整理したときです。スナップショットは通常の動作に戻ります。</li><li><b>元に戻す</b>: フォルダーが、その前のスナップショットの状態に戻ります。確認のために、フォルダーの名前を入力します。</li></ul>
+<div class="note warn"><b>注意</b><p>フォルダーを元に戻す前に、警告に出ているコンピューターの電源を切ってください。そうしないと、またファイルを変更されるおそれがあります。</p></div>
+<h2 id="what-protects-against-what"><a class="self" href="#what-protects-against-what">何が何から守るか</a></h2>
+<div class="scroll"><table><thead><tr><th></th><th>ドライブの故障</th><th>間違って削除したファイル</th><th>ランサムウェア</th><th>火事や盗難</th></tr></thead><tbody><tr><td>保護のあるプール</td><td>はい</td><td>いいえ</td><td>いいえ</td><td>いいえ</td></tr><tr><td>ファイルの最近削除した項目</td><td>いいえ</td><td>はい（30 日間）</td><td>いいえ</td><td>いいえ</td></tr><tr><td>スナップショット</td><td>いいえ</td><td>はい</td><td>はい（ロックされたスナップショットの場合）</td><td>いいえ</td></tr><tr><td><a href="backup.html">オフサイトバックアップ</a></td><td>はい</td><td>はい</td><td>はい</td><td>はい</td></tr></tbody></table></div>
+<p>4 つすべてを使ってください。それぞれ、別の困った日に役立ちます。</p>
+<footer>
+<div class="turn"><a class="prev" href="pools.html"><small>前へ</small>ドライブに合わせたプール</a><a class="next" href="encryption.html"><small>次へ</small>暗号化フォルダー</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#turn-them-on">オンにする</a>
+<a href="#get-one-file-or-folder-back">ファイルやフォルダーを 1 つ取り戻す</a>
+<a href="#put-a-whole-folder-back">フォルダー全体を元に戻す</a>
+<a href="#locked-snapshots">ロックされたスナップショット</a>
+<a href="#when-many-files-change-at-once">多くのファイルが一度に変わったとき</a>
+<a href="#what-protects-against-what">何が何から守るか</a></aside>
+</body>
+</html>

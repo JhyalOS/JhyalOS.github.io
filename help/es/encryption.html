@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carpetas cifradas · Guía de JhyalOS</title>
+<meta name="description" content="Una carpeta cifrada no se puede leer desde una unidad robada, vendida o enviada a reparar. Úsala para papeles, cartas y cualquier cosa que no quisieras que leyera un desconocido.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guía"><b>Guía de JhyalOS</b>
-<a href="./">Empieza aquí</a>
-<a href="install.html">Instalar</a>
-<a href="setup.html">Configuración inicial</a>
-<a href="shares.html">Carpetas compartidas</a>
-<a href="moving.html">La mudanza</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenlo seguro</a>
-<a href="backup.html">Copia de seguridad externa</a>
-<a href="network.html">Red y dirección</a>
-<a href="encryption.html" aria-current="page">Carpetas cifradas</a>
-<a href="pools.html">Grupos de almacenamiento a la medida de tus unidades</a>
-<a href="updates.html">Actualizaciones</a>
-<a href="recovery.html">Cuando algo se estropea</a>
-<a href="commands.html">Línea de comandos</a>
-<div class="langs" aria-label="Idiomas"><a href="../encryption.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href="../encryption.html" lang="en" hreflang="en">English</a>
 <a href="../de/encryption.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/encryption.html" lang="es" hreflang="es" aria-current="true">Español</a>
 <a href="../fr/encryption.html" lang="fr" hreflang="fr">Français</a>
@@ -31,21 +23,71 @@
 <a href="../ne/encryption.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/encryption.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/encryption.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="encrypted-folders">Carpetas cifradas</h1>
-<p>Una carpeta cifrada no se puede leer desde una unidad robada, vendida o enviada a reparar. Marca <b>Cifrar esta carpeta</b> al crearla, en la configuración inicial o en <b>Almacenamiento</b>. Una carpeta que ya existe no se puede cifrar después: crea una nueva y mueve los archivos.</p>
-<h2 id="how-it-unlocks">Cómo se desbloquea</h2>
+<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html">Archivos en el navegador</a>
+<a href="people.html">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html">Almacenamiento</a>
+<a href="pools.html">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html">Instantáneas y versiones anteriores</a>
+<a href="encryption.html" aria-current="page">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guía de JhyalOS</a> <span aria-hidden="true">›</span> Almacenamiento</p>
+
+<h1 id="carpetas-cifradas">Carpetas cifradas</h1>
+<p class="lead">Una carpeta cifrada no se puede leer desde una unidad robada, vendida o enviada a reparar. Úsala para papeles, cartas y cualquier cosa que no quisieras que leyera un desconocido.</p>
+<h2 id="make-an-encrypted-folder"><a class="self" href="#make-an-encrypted-folder">Crear una carpeta cifrada</a></h2>
+<p>Marca <b>Cifrar esta carpeta</b> al crearla, en la configuración inicial o en <b>Almacenamiento</b>. La primera vez, el NAS pregunta cómo deben desbloquearse las carpetas cifradas y muestra su clave de recuperación.</p>
+<div class="note note"><b>Conviene saber</b><p>Una carpeta que ya existe no se puede cifrar después: crea una nueva cifrada y mueve los archivos a ella.</p></div>
+<p>Los grupos flexibles no pueden contener carpetas cifradas.</p>
+<h2 id="how-it-unlocks"><a class="self" href="#how-it-unlocks">Cómo se desbloquea</a></h2>
 <p>Lo eliges una vez, para todas las carpetas cifradas.</p>
-<div class="scroll"><table><tr><th>Opción</th><th>Tras un reinicio</th><th>Si alguien se lleva el NAS entero</th></tr><tr><td>Desbloquear automáticamente</td><td>se abre sola</td><td>puede arrancarlo, y las carpetas se abren. Aun así necesita una contraseña para iniciar sesión.</td></tr><tr><td>Preguntarme</td><td>sigue bloqueada hasta que escribes una frase de contraseña</td><td>los archivos siguen bloqueados</td></tr><tr><td>Clave en una memoria USB</td><td>se abre mientras la memoria está conectada</td><td>los archivos siguen bloqueados, si la memoria está en otro sitio</td></tr></table></div>
+<div class="scroll"><table><thead><tr><th>Opción</th><th>Tras un reinicio</th><th>Si alguien se lleva el NAS entero</th></tr></thead><tbody><tr><td>Desbloquear automáticamente</td><td>se abre sola</td><td>puede arrancarlo, y las carpetas se abren. Aun así necesita una contraseña para iniciar sesión.</td></tr><tr><td>Preguntarme</td><td>sigue bloqueada hasta que escribes una frase de contraseña</td><td>los archivos siguen bloqueados</td></tr><tr><td>Clave en una memoria USB</td><td>se abre mientras la memoria está conectada</td><td>los archivos siguen bloqueados, si la memoria está en otro sitio</td></tr></tbody></table></div>
 <p><b>Desbloquear automáticamente</b> guarda la clave en el chip de seguridad del ordenador (TPM), si tiene uno. Así la clave no se puede leer desde la unidad del sistema. Sin chip, la clave es un archivo en la unidad del sistema, y cualquiera que tenga esa unidad puede usarla.</p>
 <p>Mientras las carpetas están bloqueadas, sus carpetas compartidas no están disponibles y las apps que las usan esperan. Vuelven a arrancar cuando las desbloqueas.</p>
-<h2 id="the-recovery-key-for-folders">La clave de recuperación de las carpetas</h2>
+<h2 id="unlock-and-lock-by-hand"><a class="self" href="#unlock-and-lock-by-hand">Desbloquear y bloquear a mano</a></h2>
+<p>Cuando las carpetas están bloqueadas, <b>Almacenamiento</b> muestra <b>Las carpetas cifradas están bloqueadas</b> con un botón <b>Desbloquear</b>: escribe la frase de contraseña, conecta la memoria USB o elige <b>Usar la clave de recuperación</b>. <b>Bloquear ahora</b> las vuelve a bloquear al instante, por ejemplo antes de que el NAS salga de casa.</p>
+<h2 id="the-recovery-key-for-folders"><a class="self" href="#the-recovery-key-for-folders">La clave de recuperación de las carpetas</a></h2>
 <p>Recibes una clave de recuperación la primera vez. No es la misma que la <a href="setup.html#the-recovery-key">clave de recuperación de los ajustes</a>, y necesitas las dos si la unidad del sistema se estropea. Imprímela o guárdala en un gestor de contraseñas.</p>
-<p class="note">Nadie puede abrir las carpetas sin la frase de contraseña, la memoria USB, el chip o esta clave. No hay forma de saltárselo. El NAS no guarda la clave de recuperación, pero <b>Almacenamiento</b> puede crear una nueva mientras las carpetas están abiertas.</p>
-<h2 id="what-it-does-not-do">Lo que no hace</h2>
+<div class="note warn"><b>Cuidado</b><p>Nadie puede abrir las carpetas sin la frase de contraseña, la memoria USB, el chip o esta clave. No hay forma de saltárselo. El NAS no guarda la clave de recuperación, pero <b>Almacenamiento</b> puede crear una nueva mientras las carpetas están abiertas.</p></div>
+<h2 id="what-it-does-not-do"><a class="self" href="#what-it-does-not-do">Lo que no hace</a></h2>
 <ul><li>No ayuda mientras la carpeta está abierta. Quien pueda iniciar sesión en la carpeta compartida puede leerla.</li><li>Los nombres de las carpetas, sus tamaños y el número de archivos de un grupo de almacenamiento no se ocultan a quien tenga las unidades.</li><li>Lo que las apps guardan para sí mismas, como la base de datos y las vistas previas de una app de fotos, no se cifra. Solo se cifran las carpetas que les das.</li></ul>
-<p class="next"><a href="pools.html">Siguiente: Grupos de almacenamiento a la medida de tus unidades</a></p>
+<footer>
+<div class="turn"><a class="prev" href="snapshots.html"><small>Anterior</small>Instantáneas y versiones anteriores</a><a class="next" href="safety.html"><small>Siguiente</small>Mantenlo seguro</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="En esta página"><b>En esta página</b>
+<a href="#make-an-encrypted-folder">Crear una carpeta cifrada</a>
+<a href="#how-it-unlocks">Cómo se desbloquea</a>
+<a href="#unlock-and-lock-by-hand">Desbloquear y bloquear a mano</a>
+<a href="#the-recovery-key-for-folders">La clave de recuperación de las carpetas</a>
+<a href="#what-it-does-not-do">Lo que no hace</a></aside>
 </body>
 </html>

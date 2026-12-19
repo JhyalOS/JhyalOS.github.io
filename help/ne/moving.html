@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>सरेर आउनुहोस् · JhyalOS गाइड</title>
+<meta name="description" content="आफ्ना फाइलहरू पुरानो NAS, USB ड्राइभ वा अर्को कम्प्युटरबाट ल्याउनुहोस्। डेस्कटपको फाइलहरू भित्र ल्याउनुहोस् ले तिनलाई कपी गर्छ, अनि हरेक फाइल पूरै आइपुग्यो भनेर पक्का गर्न दुवैतिर हरेक फाइल फेरि पढ्छ।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
-<a href="./">यहाँबाट सुरु गर्नुहोस्</a>
-<a href="install.html">इन्स्टल गर्नुहोस्</a>
-<a href="setup.html">पहिलो पटकको सेटअप</a>
-<a href="shares.html">साझा फोल्डरहरू</a>
-<a href="moving.html" aria-current="page">सरेर आउनुहोस्</a>
-<a href="apps.html">एपहरू</a>
-<a href="safety.html">सुरक्षित राख्नुहोस्</a>
-<a href="backup.html">अर्को ठाउँमा ब्याकअप</a>
-<a href="network.html">नेटवर्क र ठेगाना</a>
-<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
-<a href="pools.html">तपाईंका ड्राइभहरू सुहाउने पूलहरू</a>
-<a href="updates.html">अपडेटहरू</a>
-<a href="recovery.html">केही बिग्रिँदा</a>
-<a href="commands.html">कमान्ड लाइन</a>
-<div class="langs" aria-label="भाषाहरू"><a href="../moving.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">सिधै पृष्ठमा जानुहोस्</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइडमा खोज्नुहोस्" aria-label="गाइडमा खोज्नुहोस्" autocomplete="off" spellcheck="false" data-none="केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>नेपाली</span></summary><div><a href="../moving.html" lang="en" hreflang="en">English</a>
 <a href="../de/moving.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/moving.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/moving.html" lang="fr" hreflang="fr">Français</a>
@@ -31,31 +23,85 @@
 <a href="../ne/moving.html" lang="ne" hreflang="ne" aria-current="true">नेपाली</a>
 <a href="../pt/moving.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/moving.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/moving.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="moving-in">सरेर आउनुहोस्</h1>
-<p>पुरानो NAS, USB ड्राइभ वा अर्को कम्प्युटरका फाइलहरू डेस्कटपको <b>फाइलहरू भित्र ल्याउनुहोस्</b> बाट प्रतिलिपि गरिन्छन्। स्रोतलाई पढिन्छ मात्र, कहिल्यै बदलिँदैन, त्यसैले तपाईं ढुक्क नहुँदासम्म पुरानो प्रतिलिपि जस्ताको तस्तै रहन्छ।</p>
-<h2 id="before-you-start">सुरु गर्नुअघि</h2>
-<ul><li><b>पहिले साझा फोल्डरहरू बनाउनुहोस्</b>, <b>भण्डारण</b> भित्र, जस्तै Photos र Documents। फाइलहरू तीमध्ये कुनै एउटामा प्रतिलिपि हुन्छन्।</li><li><b>कति छ भनेर हेर्नुहोस्।</b> पूलमा ती सबैका लागि ठाउँ चाहिन्छ, साथै केही बढी पनि।</li><li>एक पटकमा एउटा मात्र प्रतिलिपि चल्छ। ठूलोमा एक दिन लाग्न सक्छ; त्यसबेला पनि NAS प्रयोग गर्न सकिन्छ।</li></ul>
-<h2 id="from-a-usb-drive">USB ड्राइभबाट</h2>
-<p>ड्राइभ NAS मा जोड्नुहोस् र <b>USB ड्राइभ</b> छान्नुहोस्। Windows (NTFS, exFAT, FAT32), Mac (APFS, HFS+) र Linux (ext4, XFS, Btrfs) का ड्राइभहरू पढ्न सकिन्छ। पासवर्डले ताल्चा लगाइएको ड्राइभ (BitLocker, FileVault) पढ्न सकिँदैन: त्यसको सट्टा आफ्नै कम्प्युटरमा ताल्चा खोलेर त्यहाँबाट नेटवर्कमार्फत प्रतिलिपि गर्नुहोस्।</p>
-<p>Windows राम्ररी बन्द गरिएको थिएन भने ड्राइभ नखुल्न सक्छ। यसलाई एक पटक Windows मा जोड्नुहोस्, त्यसपछि सुरक्षित रूपमा निकाल्नुहोस्।</p>
-<h2 id="from-a-synology">Synology बाट</h2>
-<p>सबैभन्दा सजिलो तरिका भनेको तपाईंले पहिले नै प्रयोग गरिरहेको नेटवर्क साझा फोल्डर हो।</p>
-<ol><li><b>अर्को कम्प्युटर (SMB)</b> छान्नुहोस्।</li><li>Synology को नाम, जस्तै <code>diskstation.local</code>, वा त्यसको ठेगाना टाइप गर्नुहोस्। <b>Control Panel</b>, <b>Network</b> ले यो देखाउँछ।</li><li>साझा फोल्डर, जस्तै <code>photo</code> वा <code>home</code>, र त्यो पढ्न पाउने Synology को खाताको नाम र पासवर्ड टाइप गर्नुहोस्।</li><li>प्रतिलिपि गर्ने फोल्डरहरूमा टिक लगाउनुहोस्, र ती कहाँ जाने भनेर रोज्नुहोस्।</li></ol>
-<p>लाखौँ साना फाइलहरूका लागि rsync छिटो हुन्छ। Synology मा <b>Control Panel</b>, <b>File Services</b>, <b>rsync</b> खोल्नुहोस् र <b>Enable rsync service</b> खोल्नुहोस्। त्यसपछि यहाँ <b>अर्को NAS (rsync)</b> छान्नुहोस्, साझा फोल्डरहरू हेर्न <b>मोड्युल</b> खाली छाड्नुहोस्, र उही खाता प्रयोग गर्नुहोस्।</p>
-<p>Synology ले <code>@eaDir</code> फोल्डरहरूमा राख्ने थम्बनेलहरू र त्यसका रिसाइकल बिनहरू छाडिन्छन्।</p>
-<h2 id="from-a-truenas">TrueNAS बाट</h2>
-<p>TrueNAS मा तपाईंका साझा फोल्डरहरू प्रायः SMB साझा फोल्डर हुन्छन्, त्यसैले <b>अर्को कम्प्युटर (SMB)</b> छान्नुहोस् र त्यसको नाम वा ठेगाना, साझा फोल्डर, र त्यो पढ्न पाउने TrueNAS प्रयोगकर्ताको नाम र पासवर्ड टाइप गर्नुहोस्। त्यसमा rsync सेवा चलाउनुहुन्छ भने, <b>अर्को NAS (rsync)</b> ले पनि काम गर्छ।</p>
+<a href="../zh/moving.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सबै पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>सुरु गर्नुहोस्</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इन्स्टल गर्नुहोस्</a>
+<a href="setup.html">पहिलो पटकको सेटअप</a>
+<a href="desktop.html">डेस्कटप</a>
+<h2>दैनिक प्रयोग</h2>
+<a href="shares.html">साझा फोल्डरहरू</a>
+<a href="files.html">ब्राउजरमा फाइलहरू</a>
+<a href="people.html">प्रयोगकर्ता र समूहहरू</a>
+<a href="apps.html">एपहरू</a>
+<a href="moving.html" aria-current="page">सरेर आउनुहोस्</a>
+<h2>भण्डारण</h2>
+<a href="storage.html">भण्डारण</a>
+<a href="pools.html">तपाईंका ड्राइभ सुहाउने पूलहरू</a>
+<a href="snapshots.html">स्न्यापसट र पुराना संस्करणहरू</a>
+<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
+<h2>सुरक्षित राख्नुहोस्</h2>
+<a href="safety.html">सुरक्षित राख्नुहोस्</a>
+<a href="alerts.html">चेतावनी र स्वास्थ्य</a>
+<a href="backup.html">अर्कै ठाउँमा ब्याकअप</a>
+<a href="network.html">नेटवर्क र ठेगाना</a>
+<h2>हेरचाह</h2>
+<a href="updates.html">अपडेट, समय र रिसेट</a>
+<a href="recovery.html">केही बिग्रिँदा</a>
+<a href="troubleshooting.html">समस्या समाधान</a>
+<h2>मद्दत र सन्दर्भ</h2>
+<a href="faq.html">मान्छेहरूले सोध्ने प्रश्नहरू</a>
+<a href="glossary.html">शब्दहरू</a>
+<a href="commands.html">कमान्ड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> दैनिक प्रयोग</p>
+
+<h1 id="part-0">सरेर आउनुहोस्</h1>
+<p class="lead">आफ्ना फाइलहरू पुरानो NAS, USB ड्राइभ वा अर्को कम्प्युटरबाट ल्याउनुहोस्। डेस्कटपको <b>फाइलहरू भित्र ल्याउनुहोस्</b> ले तिनलाई कपी गर्छ, अनि हरेक फाइल पूरै आइपुग्यो भनेर पक्का गर्न दुवैतिर हरेक फाइल फेरि पढ्छ।</p>
+<p>स्रोतलाई पढिन्छ मात्र, कहिल्यै बदलिँदैन, त्यसैले तपाईं ढुक्क नभएसम्म पुरानो प्रतिलिपि जस्ताको तस्तै रहन्छ।</p>
+<figure><img src="../img/move.webp" alt="फाइलहरू भित्र ल्याउनुहोस् ले USB ड्राइभ, अर्को कम्प्युटर वा अर्को NAS बाट कपी गर्छ।" loading="lazy"><figcaption>फाइलहरू भित्र ल्याउनुहोस् ले USB ड्राइभ, अर्को कम्प्युटर वा अर्को NAS बाट कपी गर्छ।</figcaption></figure>
+<h2 id="before-you-start"><a class="self" href="#before-you-start">सुरु गर्नुअघि</a></h2>
+<ul><li><b>पहिले साझा फोल्डरहरू बनाउनुहोस्</b>, <b>भण्डारण</b> मा, जस्तै Photos र Documents। फाइलहरू तीमध्ये एउटामा कपी हुन्छन्।</li><li><b>कति धेरै छ, हेर्नुहोस्।</b> पूलमा त्यो सबैका लागि ठाउँ चाहिन्छ, र अलिकति बढी पनि।</li><li>एक पटकमा एउटै कपी चल्छ। ठूलो कपीलाई एक दिन लाग्न सक्छ; त्यतिन्जेल NAS प्रयोग गर्न सकिन्छ।</li></ul>
+<h2 id="from-a-usb-drive"><a class="self" href="#from-a-usb-drive">USB ड्राइभबाट</a></h2>
+<p>ड्राइभलाई NAS मा जोड्नुहोस् र <b>USB ड्राइभ</b> छान्नुहोस्। Windows (NTFS, exFAT, FAT32), Mac (APFS, HFS+) र Linux (ext4, XFS, Btrfs) का ड्राइभ पढ्न सकिन्छ। पासवर्डले ताल्चा लगाइएको ड्राइभ (BitLocker, FileVault) पढ्न सकिँदैन: त्यसको ताल्चा आफ्नै कम्प्युटरमा खोल्नुहोस् र बरु त्यहीँबाट नेटवर्कमार्फत कपी गर्नुहोस्।</p>
+<p>Windows राम्ररी बन्द नगरिएको भए ड्राइभ नखुल्न सक्छ। त्यसलाई एक पटक Windows मा जोड्नुहोस्, अनि सुरक्षित तरिकाले निकाल्नुहोस्।</p>
+<h2 id="from-a-synology"><a class="self" href="#from-a-synology">Synology बाट</a></h2>
+<p>सबैभन्दा सजिलो बाटो तपाईंले पहिल्यै प्रयोग गरिरहेको नेटवर्कको साझा फोल्डर हो।</p>
+<ol><li><b>अर्को कम्प्युटर (SMB)</b> छान्नुहोस्।</li><li>Synology को नाम, जस्तै <code>diskstation.local</code>, वा त्यसको ठेगाना टाइप गर्नुहोस्। त्यो <b>Control Panel</b>, <b>Network</b> मा देखिन्छ।</li><li>साझा फोल्डर, जस्तै <code>photo</code> वा <code>home</code>, र त्यसलाई पढ्न पाउने Synology को कुनै खाताको नाम र पासवर्ड टाइप गर्नुहोस्।</li><li>कपी गर्ने फोल्डरहरूमा टिक लगाउनुहोस्, र ती कहाँ जाने भनेर छान्नुहोस्।</li></ol>
+<p>लाखौं साना फाइलका लागि rsync छिटो हुन्छ। Synology मा <b>Control Panel</b>, <b>File Services</b>, <b>rsync</b> खोल्नुहोस् र <b>Enable rsync service</b> खोल्नुहोस्। अनि यहाँ <b>अर्को NAS (rsync)</b> छान्नुहोस्, साझा फोल्डरहरू हेर्न <b>मोड्युल</b> खाली छाड्नुहोस्, र उही खाता प्रयोग गर्नुहोस्।</p>
+<p>Synology ले <code>@eaDir</code> फोल्डरमा राख्ने साना तस्बिरहरू र त्यसका रिसाइकल बिनहरू छाडिन्छन्।</p>
+<h2 id="from-a-truenas"><a class="self" href="#from-a-truenas">TrueNAS बाट</a></h2>
+<p>TrueNAS मा तपाईंका साझा फोल्डर प्रायः SMB का हुन्छन्, त्यसैले <b>अर्को कम्प्युटर (SMB)</b> छान्नुहोस् र त्यसको नाम वा ठेगाना, साझा फोल्डर, र त्यसलाई पढ्न पाउने TrueNAS प्रयोगकर्ताको नाम र पासवर्ड टाइप गर्नुहोस्। त्यसमा rsync सेवा चलाउनुहुन्छ भने <b>अर्को NAS (rsync)</b> ले पनि काम गर्छ।</p>
 <p>लुकेका <code>.zfs</code> स्न्यापसट फोल्डरहरू छाडिन्छन्।</p>
-<h2 id="from-a-windows-pc-or-a-mac">Windows PC वा Mac बाट</h2>
-<p>पहिले त्यहाँ फोल्डर साझा गर्नुहोस्। Windows मा: त्यसमा दायाँ-क्लिक गर्नुहोस्, <b>Properties</b>, <b>Sharing</b>। Mac मा: <b>System Settings</b>, <b>General</b>, <b>Sharing</b>, <b>File Sharing</b>, र <b>Options</b> भित्र आफ्नो खाताका लागि Windows file sharing खोल्नुहोस्। त्यसपछि कम्प्युटरको नाम र आफ्नै नाम र पासवर्डसहित <b>अर्को कम्प्युटर (SMB)</b> छान्नुहोस्।</p>
-<h2 id="while-it-copies-and-after">प्रतिलिपि हुँदा, र त्यसपछि</h2>
-<p>विन्डोले कहाँसम्म पुग्यो देखाउँछ। <b>रोक्नुहोस्</b> ले यसलाई रोक्छ; पछि <b>अगाडि बढ्नुहोस्</b> ले बाँकी कुरा मात्र प्रतिलिपि गर्छ, किनभने यहाँ पहिले नै उही साइज र मितिसहित भएका फाइलहरू छाडिन्छन्।</p>
-<p>सबै प्रतिलिपि भएपछि, हरेक फाइल दुवैतिर फेरि पढेर दाँजिन्छ। उस्तै नभएको फाइल, जस्तै बीचमा पुरानो NAS मा बदलिएको कारण, फेरि प्रतिलिपि हुन्छ, र विन्डोले त्यसको सूची देखाउँछ। त्यसपछि यसले <b>सकियो</b> भन्छ।</p>
-<p>प्रतिलिपि भएका फाइलहरू साझा फोल्डरका अरू सबै कुराजस्तै त्यसैका हुन्: साझा फोल्डर प्रयोग गर्न पाउने जो कोहीले तिनलाई प्रयोग गर्न सक्छ। लिङ्क र विशेष फाइलहरू छाडिन्छन्।</p>
-<p>अर्को कम्प्युटरको पासवर्ड प्रतिलिपि नसकिँदासम्म मात्र यो NAS मा राखिन्छ, ताकि रोकिएपछि पनि यो अगाडि बढ्न सकोस्। <b>बिर्सनुहोस्</b> ले यसलाई अझ छिट्टै हटाउँछ।</p>
-<p class="next"><a href="apps.html">अर्को: एपहरू</a></p>
+<h2 id="from-a-windows-pc-or-a-mac"><a class="self" href="#from-a-windows-pc-or-a-mac">Windows PC वा Mac बाट</a></h2>
+<p>पहिले त्यहाँ फोल्डर साझा गर्नुहोस्। Windows मा: त्यसमा राइट-क्लिक गर्नुहोस्, <b>Properties</b>, <b>Sharing</b>। Mac मा: <b>System Settings</b>, <b>General</b>, <b>Sharing</b>, <b>File Sharing</b>, र <b>Options</b> मुनि आफ्नो खाताका लागि Windows file sharing खोल्नुहोस्। अनि कम्प्युटरको नाम र आफ्नै नाम र पासवर्डसहित <b>अर्को कम्प्युटर (SMB)</b> छान्नुहोस्।</p>
+<h2 id="moving-your-apps-too"><a class="self" href="#moving-your-apps-too">आफ्ना एपहरू पनि सार्ने</a></h2>
+<p>umbrelOS, Unraid वा एपहरूलाई compose फाइलको रूपमा राख्ने सिस्टमका एपहरूलाई स्टोरका एपसँग मिलाउन वा भित्र ल्याउन सकिन्छ। <a href="apps.html#apps-from-another-nas">अर्को NAS का एपहरू</a> हेर्नुहोस्। पहिले फाइलहरू ल्याउनुहोस्, अनि एपहरू।</p>
+<p>TrueNAS वा अर्को ZFS सिस्टमले बनाएको पूललाई कपी गर्नै पर्दैन: त्यसका ड्राइभहरू जोड्नुहोस्, र <b>भण्डारण</b> ले पूललाई भित्र ल्याउने प्रस्ताव गर्छ।</p>
+<h2 id="while-it-copies-and-after"><a class="self" href="#while-it-copies-and-after">कपी हुँदै गर्दा, र त्यसपछि</a></h2>
+<p>विन्डोले काम कति पुग्यो भनेर देखाउँछ। <b>रोक्नुहोस्</b> ले त्यसलाई रोक्छ; पछि <b>अगाडि बढ्नुहोस्</b> ले बाँकी रहेका मात्र कपी गर्छ, किनभने उही साइज र मितिसहित यहाँ पहिल्यै भएका फाइलहरू छाडिन्छन्।</p>
+<p>सबै कपी भएपछि हरेक फाइल दुवैतिर फेरि पढेर दाँजिन्छ। नमिलेको फाइल, जस्तै बीचमा पुरानो NAS मा बदलिएको फाइल, फेरि कपी गरिन्छ, र विन्डोले त्यसलाई सूचीमा देखाउँछ। त्यसपछि यसले <b>सकियो</b> भन्छ।</p>
+<p>कपी भएका फाइलहरू साझा फोल्डरका अरू सबै कुराजस्तै त्यही फोल्डरका हुन्छन्: जसले साझा फोल्डर प्रयोग गर्न पाउँछ, उसले तिनलाई प्रयोग गर्न पाउँछ। लिङ्क र विशेष फाइलहरू छाडिन्छन्।</p>
+<p>अर्को कम्प्युटरको पासवर्ड यो NAS मा कपी नसकिएसम्म मात्र राखिन्छ, ताकि रोकिएपछि यो फेरि अगाडि बढ्न सकोस्। <b>बिर्सनुहोस्</b> ले त्यसलाई अझ चाँडै हटाउँछ।</p>
+<h2 id="when-you-are-sure"><a class="self" href="#when-you-are-sure">तपाईं ढुक्क भएपछि</a></h2>
+<p>पुरानो NAS वा ड्राइभलाई केही हप्ता जस्ताको तस्तै राख्नुहोस्। नयाँ NAS मा केही फाइल खोलेर हेर्नुहोस्, सबैभन्दा नयाँ फाइलहरू छन् कि जाँच्नुहोस्, र <a href="snapshots.html">स्न्यापसटहरू</a> र <a href="backup.html">अर्कै ठाउँमा ब्याकअप</a> सेटअप गर्नुहोस्। त्यसपछि मात्र पुरानो मेटाउनुहोस्। त्यतिन्जेल त्यही तपाईंको सबैभन्दा राम्रो ब्याकअप हो।</p>
+<footer>
+<div class="turn"><a class="prev" href="apps.html"><small>यसअघि</small>एपहरू</a><a class="next" href="storage.html"><small>अर्को</small>भण्डारण</a></div>
+<p class="tell">यस पृष्ठमा केही अस्पष्ट वा गलत छ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हामीलाई भन्नुहोस्</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="यस पृष्ठमा"><b>यस पृष्ठमा</b>
+<a href="#before-you-start">सुरु गर्नुअघि</a>
+<a href="#from-a-usb-drive">USB ड्राइभबाट</a>
+<a href="#from-a-synology">Synology बाट</a>
+<a href="#from-a-truenas">TrueNAS बाट</a>
+<a href="#from-a-windows-pc-or-a-mac">Windows PC वा Mac बाट</a>
+<a href="#moving-your-apps-too">आफ्ना एपहरू पनि सार्ने</a>
+<a href="#while-it-copies-and-after">कपी हुँदै गर्दा, र त्यसपछि</a>
+<a href="#when-you-are-sure">तपाईं ढुक्क भएपछि</a></aside>
 </body>
 </html>

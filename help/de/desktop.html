@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der Schreibtisch · JhyalOS-Anleitung</title>
+<meta name="description" content="Das NAS öffnet sich als Schreibtisch in deinem Browser: Apps als Symbole, Fenster, die du verschieben kannst, und Widgets, die zeigen, wie es dem NAS geht. Diese Seite führt dich herum.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../desktop.html" lang="en" hreflang="en">English</a>
+<a href="../de/desktop.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/desktop.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/desktop.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/desktop.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/desktop.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/desktop.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/desktop.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/desktop.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/desktop.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html" aria-current="page">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Erste Schritte</p>
+
+<h1 id="der-schreibtisch">Der Schreibtisch</h1>
+<p class="lead">Das NAS öffnet sich als Schreibtisch in deinem Browser: Apps als Symbole, Fenster, die du verschieben kannst, und Widgets, die zeigen, wie es dem NAS geht. Diese Seite führt dich herum.</p>
+<figure><img src="../img/desktop.webp" alt="Der Schreibtisch. Symbole links, Widgets rechts, oben die obere Leiste und unten das Dock." loading="lazy"><figcaption>Der Schreibtisch. Symbole links, Widgets rechts, oben die obere Leiste und unten das Dock.</figcaption></figure>
+<h2 id="what-is-where"><a class="self" href="#what-is-where">Was wo ist</a></h2>
+<ul><li><b>Die obere Leiste.</b> Die Jhyal-Taste links öffnet alle Apps. Daneben steht der Name des Fensters im Vordergrund. In der Mitte ist die Suche. Rechts sind die Glocke, mit allem, was Aufmerksamkeit braucht, die Uhr und dein Anfangsbuchstabe, der dein eigenes Menü öffnet.</li><li><b>Symbole</b>, links. Doppelklick auf eines öffnet es. Apps, die du installierst, erscheinen auch hier, für alle, die sie öffnen dürfen.</li><li><b>Widgets</b>, rechts. Zustand, Speicher, Laufwerke und mehr, immer auf dem neuesten Stand.</li><li><b>Das Dock</b>, unten. Seine erste Taste öffnet alle Apps; die anderen sind die Apps, die du geöffnet hast oder oft benutzt.</li></ul>
+<h2 id="the-apps-that-come-with-it"><a class="self" href="#the-apps-that-come-with-it">Die mitgelieferten Apps</a></h2>
+<div class="scroll"><table><thead><tr><th>App</th><th>Wofür sie da ist</th></tr></thead><tbody><tr><td><b>Dateien</b></td><td>Deine freigegebenen Ordner im Browser: hochladen, herunterladen, umbenennen, wiederherstellen. Siehe <a href="files.html">Dateien</a>.</td></tr><tr><td><b>Apps</b></td><td>Der App Store und die Apps auf diesem NAS. Siehe <a href="apps.html">Apps</a>.</td></tr><tr><td><b>Speicher</b></td><td>Laufwerke, Pools, Ordner und Snapshots. Siehe <a href="storage.html">Speicher</a>.</td></tr><tr><td><b>Freigaben</b></td><td>Welche Ordner im Netzwerk sind und wer sie nutzen darf. Siehe <a href="shares.html">Freigegebene Ordner</a>.</td></tr><tr><td><b>Personen</b></td><td>Konten und Gruppen. Siehe <a href="people.html">Personen und Gruppen</a>.</td></tr><tr><td><b>Aktivität</b></td><td>Wie ausgelastet das NAS ist, woran es arbeitet und wer was geändert hat. Siehe <a href="alerts.html#activity">Meldungen und Zustand</a>.</td></tr><tr><td><b>Einstellungen</b></td><td>Alles andere, in Bereichen, mit einer Suche.</td></tr><tr><td><b>Dateien übernehmen</b></td><td>Kopiert Dateien von einem alten NAS, einem USB-Laufwerk oder einem anderen Computer. Siehe <a href="moving.html">Umzug</a>.</td></tr></tbody></table></div>
+<figure><img src="../img/settings.webp" alt="Einstellungen: alle Bereiche in Gruppen, mit einer Suche oben." loading="lazy"><figcaption>Einstellungen: alle Bereiche in Gruppen, mit einer Suche oben.</figcaption></figure>
+<p>Wer kein Administrator ist, sieht „Dateien“ und die Apps, die er öffnen darf.</p>
+<h2 id="search"><a class="self" href="#search">Suche</a></h2>
+<p>Drücke <kbd>Ctrl</kbd>+<kbd>K</kbd>, auf einem Mac <kbd>Cmd</kbd>+<kbd>K</kbd>, oder klicke auf das Suchfeld in der oberen Leiste. Sie findet Apps, Einstellungen, Aktionen wie einen Neustart und Apps im App Store. Tippe ein paar Buchstaben und drücke <kbd>Enter</kbd>.</p>
+<figure><img src="../img/search.webp" alt="Die Suche findet Apps, Einstellungen und Aktionen schon nach ein paar Buchstaben." loading="lazy"><figcaption>Die Suche findet Apps, Einstellungen und Aktionen schon nach ein paar Buchstaben.</figcaption></figure>
+<div class="note tip"><b>Tipp</b><p>Du musst dir nicht merken, wo eine Einstellung liegt. Tippe, was du willst, etwa „Hintergrundbild“, „Neustart“ oder „E-Mail“, und die Suche bringt dich hin.</p></div>
+<h2 id="windows"><a class="self" href="#windows">Fenster</a></h2>
+<ul><li><b>Verschiebe</b> ein Fenster an seiner Titelleiste.</li><li><b>Einrasten</b>: Lass es am linken oder rechten Rand los, damit es diese Bildschirmhälfte füllt, in einer Ecke für ein Viertel oder auf der oberen Leiste für den ganzen Bildschirm.</li><li><b>Ändere die Größe</b>, indem du an einem Rand oder einer Ecke ziehst.</li><li><b>Rechtsklick auf eine Titelleiste</b> bietet dieselben Möglichkeiten und bringt ein Fenster auf seine eigene Größe zurück.</li><li><b>Rechtsklick auf den Schreibtisch</b>, um Fenster nebeneinander oder überlappend anzuordnen oder den Schreibtisch anzuzeigen.</li></ul>
+<p>Fenster werden gemerkt: Wenn du zurückkommst, sind sie dort, wo du sie gelassen hast.</p>
+<h2 id="widgets"><a class="self" href="#widgets">Widgets</a></h2>
+<p>Klicke mit der rechten Maustaste auf den Schreibtisch und wähle <b>Widgets bearbeiten</b>, um zu bestimmen, welche erscheinen. Zieh sie in die Reihenfolge, die dir gefällt.</p>
+<div class="scroll"><table><thead><tr><th>Widget</th><th>Zeigt</th></tr></thead><tbody><tr><td>Datum und Uhrzeit</td><td>Die Uhrzeit und das heutige Datum</td></tr><tr><td>Erste Schritte</td><td>Was noch einzurichten ist. Es verschwindet, wenn alles erledigt ist</td></tr><tr><td>Zustand</td><td>Alles, was deine Aufmerksamkeit braucht</td></tr><tr><td>Speicher</td><td>Wie voll das NAS ist</td></tr><tr><td>System</td><td>Prozessor und Arbeitsspeicher in den letzten fünf Minuten</td></tr><tr><td>Laufwerke</td><td>Jedes Laufwerk, seinen Zustand und seine Wärme</td></tr><tr><td>Backups</td><td>Wann das externe Backup zuletzt funktioniert hat</td></tr><tr><td>Temperaturen</td><td>Der Prozessor und jedes Laufwerk</td></tr><tr><td>Netzwerk</td><td>Wie schnell Daten hereinkommen und hinausgehen</td></tr><tr><td>Stromversorgung</td><td>Der Akku der UPS, falls es eine gibt</td></tr><tr><td>Apps</td><td>Ob jede App läuft</td></tr></tbody></table></div>
+<h2 id="the-bell-and-notes"><a class="self" href="#the-bell-and-notes">Die Glocke und Notizen</a></h2>
+<p>Wenn etwas deine Aufmerksamkeit braucht oder eine Arbeit, die du gestartet hast, fertig ist, erscheint oben rechts eine Notiz. Die Glocke listet alles auf, was Aufmerksamkeit braucht, und seit wann. Jede Meldung sagt, was nicht stimmt, ob deine Dateien sicher sind und was du als Nächstes tun sollst. Siehe <a href="alerts.html">Meldungen und Zustand</a>.</p>
+<h2 id="make-it-yours"><a class="self" href="#make-it-yours">Mach ihn zu deinem</a></h2>
+<p><b>Darstellung</b>, im Menü unter deinem Anfangsbuchstaben, ändert die Farben und das Hintergrundbild. Es gibt neun ruhige Designs, von Nilo Raat (blaue Nacht, mit dem JhyalOS startet) bis Nilo Din (blauer Tag), und sieben Hintergrundbilder: drei Gitter und vier Bergszenen. Ein neues NAS startet mit den Bergen im Mondlicht.</p>
+<figure><img src="../img/appearance.webp" alt="Darstellung: neun Designs und sieben Hintergrundbilder." loading="lazy"><figcaption>Darstellung: neun Designs und sieben Hintergrundbilder.</figcaption></figure>
+<p>Das wird in dem Browser gespeichert, den du benutzt, sodass jeder Computer und jede Person ihr eigenes haben kann.</p>
+<p>Klicke mit der rechten Maustaste auf ein Symbol, um es vom Schreibtisch auszublenden. Klicke mit der rechten Maustaste auf den Schreibtisch und wähle <b>Alle Symbole anzeigen</b>, um sie zurückzuholen.</p>
+<h2 id="lock-the-screen"><a class="self" href="#lock-the-screen">Bildschirm sperren</a></h2>
+<p>Wähle <b>Bildschirm sperren</b> im Menü unter deinem Anfangsbuchstaben, wenn du weggehst. Beim Sperren wird dieser Browser abgemeldet, sodass er zum Öffnen dein Passwort oder einen Passkey braucht. Deine Fenster kommen dahin zurück, wo sie waren. Unter <b>Darstellung</b> kann der Bildschirm auch nach einigen Minuten ohne Aktivität gesperrt werden.</p>
+<h2 id="on-a-phone"><a class="self" href="#on-a-phone">Auf einem Telefon</a></h2>
+<p>Öffne dieselbe Adresse auf einem Telefon. Der Schreibtisch wird zu einer Spalte, und Apps füllen den Bildschirm. Alles funktioniert; nichts muss installiert werden.</p>
+<figure><img src="../img/phone.webp" alt="Auf einem Telefon wird der Schreibtisch zu einer Spalte." loading="lazy"><figcaption>Auf einem Telefon wird der Schreibtisch zu einer Spalte.</figcaption></figure>
+<h2 id="help"><a class="self" href="#help">Hilfe</a></h2>
+<p><b>Anleitung öffnen</b>, im Menü unter deinem Anfangsbuchstaben und unter <b>Einstellungen</b>, <b>Dieses NAS</b>, öffnet diese Anleitung in deiner Sprache. Eine Kopie liegt auf dem NAS, sie funktioniert also ohne Internet.</p>
+<footer>
+<div class="turn"><a class="prev" href="setup.html"><small>Davor</small>Ersteinrichtung</a><a class="next" href="shares.html"><small>Weiter</small>Freigegebene Ordner</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#what-is-where">Was wo ist</a>
+<a href="#the-apps-that-come-with-it">Die mitgelieferten Apps</a>
+<a href="#search">Suche</a>
+<a href="#windows">Fenster</a>
+<a href="#widgets">Widgets</a>
+<a href="#the-bell-and-notes">Die Glocke und Notizen</a>
+<a href="#make-it-yours">Mach ihn zu deinem</a>
+<a href="#lock-the-screen">Bildschirm sperren</a>
+<a href="#on-a-phone">Auf einem Telefon</a>
+<a href="#help">Hilfe</a></aside>
+</body>
+</html>

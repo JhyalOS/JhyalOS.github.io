@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>साझा फोल्डरहरू · JhyalOS गाइड</title>
+<meta name="description" content="साझा फोल्डर भनेको NAS मा भएको फोल्डर हो, जुन तपाईंको कम्प्युटर, फोन वा टिभीमा अरू फोल्डरजस्तै खुल्छ। यो पेजले हरेक किसिमको उपकरणबाट त्यसलाई कसरी खोल्ने, र परिवारसँग कसरी साझा गर्ने भनेर देखाउँछ।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
-<a href="./">यहाँबाट सुरु गर्नुहोस्</a>
-<a href="install.html">इन्स्टल गर्नुहोस्</a>
-<a href="setup.html">पहिलो पटकको सेटअप</a>
-<a href="shares.html" aria-current="page">साझा फोल्डरहरू</a>
-<a href="moving.html">सरेर आउनुहोस्</a>
-<a href="apps.html">एपहरू</a>
-<a href="safety.html">सुरक्षित राख्नुहोस्</a>
-<a href="backup.html">अर्को ठाउँमा ब्याकअप</a>
-<a href="network.html">नेटवर्क र ठेगाना</a>
-<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
-<a href="pools.html">तपाईंका ड्राइभहरू सुहाउने पूलहरू</a>
-<a href="updates.html">अपडेटहरू</a>
-<a href="recovery.html">केही बिग्रिँदा</a>
-<a href="commands.html">कमान्ड लाइन</a>
-<div class="langs" aria-label="भाषाहरू"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">सिधै पृष्ठमा जानुहोस्</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइडमा खोज्नुहोस्" aria-label="गाइडमा खोज्नुहोस्" autocomplete="off" spellcheck="false" data-none="केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>नेपाली</span></summary><div><a href="../shares.html" lang="en" hreflang="en">English</a>
 <a href="../de/shares.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/shares.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/shares.html" lang="fr" hreflang="fr">Français</a>
@@ -31,44 +23,101 @@
 <a href="../ne/shares.html" lang="ne" hreflang="ne" aria-current="true">नेपाली</a>
 <a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="shared-folders">साझा फोल्डरहरू</h1>
-<h2 id="open-a-shared-folder">साझा फोल्डर खोल्नुहोस्</h2>
-<p>NAS मा भएको आफ्नो नाम र पासवर्डले साइन इन गर्नुहोस्।</p>
-<ul><li><b>Windows</b>: File Explorer को ठेगाना पट्टीमा <code>\\attic\Shared</code> टाइप गर्नुहोस्। आफ्नो NAS को नाम र आफ्नो फोल्डरको नाम प्रयोग गर्नुहोस्।</li><li><b>Mac</b>: Finder मा Go, त्यसपछि Connect to Server छान्नुहोस्, र <code>smb://attic.local/Shared</code> टाइप गर्नुहोस्।</li><li><b>Linux</b>: फाइल म्यानेजरमा <code>smb://attic.local/Shared</code> खोल्नुहोस्।</li><li><b>iPhone र iPad</b>: Files एपमा तीनवटा थोप्लामा ट्याप गर्नुहोस्, त्यसपछि Connect to Server।</li><li><b>Android</b>: नेटवर्क फोल्डर (SMB) खोल्न सक्ने फाइल म्यानेजर प्रयोग गर्नुहोस्।</li><li><b>जुनसुकै ब्राउजर</b>: NAS को आफ्नै डेस्कटपमा रहेको फाइलहरू एप।</li></ul>
-<p>दुवैतिर एकभन्दा बढी नेटवर्क पोर्ट भए, वा कामलाई धेरै लाइनमा बाँड्न सक्ने छिटो पोर्ट भए प्रतिलिपि छिटो हुन्छ: Windows 10 र 11, र नयाँ Mac हरूले त्यसबेला एकैचोटि धेरै जडान प्रयोग गर्छन् (SMB multichannel)। केही खोल्नु पर्दैन। साझा फोल्डरहरू बदलिँदा NAS ले तिनलाई आफ्नो हरेक पोर्ट कति छिटो छ भनेर बताउँछ।</p>
-<h2 id="share-with-your-family">परिवारसँग साझा गर्नुहोस्</h2>
-<ol><li><b>प्रयोगकर्ताहरू</b> मा एक जना व्यक्ति थप्नुहोस्। उहाँले पछि आफ्नो पासवर्ड बदल्न सक्नुहुन्छ।</li><li><b>भण्डारण</b> मा एउटा फोल्डर बनाउनुहोस्।</li><li><b>साझा फोल्डरहरू</b> मा फोल्डर साझा गर्नुहोस् र कसले पढ्न सक्छ र कसले बदल्न सक्छ भनेर रोज्नुहोस्। सूचीमा नभएको व्यक्तिले भित्र के छ भनेर देख्दा पनि देख्दैन।</li></ol>
-<p>एउटै मान्छेहरूले धेरै फोल्डर प्रयोग गर्दा समूहहरूले समय बचाउँछन्।</p>
-<h3 id="let-them-pick-their-own-password">उहाँहरूलाई आफ्नै पासवर्ड रोज्न दिनुहोस्</h3>
-<p>कसैका लागि पासवर्ड आफैं बनाउनुको सट्टा, <b>प्रयोगकर्ताहरू</b> मा <b>निमन्त्रणा</b> छान्नुहोस् र उहाँको नाम टाइप गर्नुहोस्। तपाईंले म्यासेज वा इमेलबाट पठाउने एउटा लिङ्क पाउनुहुन्छ। उहाँले त्यो खोलेर पासवर्ड रोजेपछि, वेब र साझा फोल्डर दुवैका लागि खाता तयार हुन्छ। लिङ्कले एक पटक मात्र, बढीमा 30 दिनसम्म काम गर्छ। प्रयोग नभएसम्म यो प्रयोगकर्ताहरू मा *निमन्त्रणा गरिएको* भनेर देखिन्छ, जहाँबाट तपाईं यसलाई फिर्ता लिन सक्नुहुन्छ।</p>
-<h2 id="back-up-a-mac-to-the-nas">Mac लाई NAS मा ब्याकअप गर्नुहोस्</h2>
-<p><b>साझा फोल्डरहरू</b> मा साझा फोल्डर खोल्नुहोस् र <b>Mac हरूले यहाँ Time Machine बाट ब्याकअप गर्न सक्छन्</b> मा टिक लगाउनुहोस्। Mac मा System Settings, त्यसपछि General, त्यसपछि Time Machine खोल्नुहोस्, र ब्याकअप डिस्क थप्नुहोस्: साझा फोल्डर सूचीमा हुन्छ। साझा फोल्डर बदल्न पाउने व्यक्तिका रूपमा साइन इन गर्नुहोस्।</p>
-<p>Time Machine ले जति ठाउँ पायो सबै भर्छ, त्यसैले पहिले <b>भण्डारण</b> मा फोल्डरलाई साइजको सीमा दिनुहोस्।</p>
-<h2 id="a-network-drive-over-the-web">वेबमार्फत नेटवर्क ड्राइभ</h2>
-<p>फोन र केही कम्प्युटरहरूले साधारण फाइल साझेदारी प्रयोग गर्न सक्दैनन्। तिनका लागि <b>सेटिङहरू</b>, <b>फाइल सेवाहरू</b> मा <b>वेबमार्फत नेटवर्क ड्राइभ</b> (WebDAV) खोल्नुहोस्। ठेगाना <code>https://</code> र तपाईंको NAS को नाम, त्यसपछि <code>/dav/</code> हो, जस्तै <code>https://attic.local/dav/</code>। मान्छेहरू आफ्नै नाम र पासवर्डले साइन इन गर्छन् र आफ्ना साझा फोल्डरहरू मात्र देख्छन्।</p>
-<ul><li><b>Mac</b>: Finder मा Go, त्यसपछि Connect to Server छान्नुहोस्, र ठेगाना टाइप गर्नुहोस्।</li><li><b>Windows</b>: File Explorer मा This PC मा दायाँ-क्लिक गर्नुहोस्, Add a network location छान्नुहोस्, र ठेगाना टाइप गर्नुहोस्।</li><li><b>फोनहरू</b>: धेरै फाइल एपहरूले WebDAV ठेगाना खोल्न सक्छन्।</li></ul>
-<p>यसले https मा मात्र काम गर्छ, त्यसैले उपकरणले NAS मा भरोसा गर्नुपर्छ। यसले कोड माग्न सक्दैन, त्यसैले दुई-चरणमा साइन इन गर्ने मान्छेहरूलाई भित्र पस्न दिँदैन। <a href="safety.html#use-it-away-from-home">घरबाहिर प्रयोग गर्नुहोस्</a> हेर्नुहोस्।</p>
-<p>Secure copy (SFTP), FTP र rsync अहिलेसम्म JhyalOS को भाग होइनन्।</p>
-<h2 id="usb-drives">USB ड्राइभहरू</h2>
-<p><b>सेटिङहरू</b>, <b>बाहिरी ड्राइभहरू</b> ले जोडिएका कुराहरू देखाउँछ। <b>फाइलहरू भित्र ल्याउनुहोस्</b> ले ड्राइभबाट NAS मा प्रतिलिपि गर्छ। ड्राइभ निकाल्नुअघि <b>निकाल्नुहोस्</b> थिच्नुहोस् र त्यो सूचीबाट नहटेसम्म पर्खनुहोस्।</p>
-<h2 id="files-in-the-browser">ब्राउजरमा फाइलहरू</h2>
-<p><b>फाइलहरू</b> एपले तपाईं सूचीमा भएका सबै साझा फोल्डर देखाउँछ। फोल्डरहरू बायाँतिर तल-तल हुन्छन्। फोल्डरलाई सूची वा आइकनका रूपमा देखाउन, र नाम, मिति, प्रकार वा साइजअनुसार मिलाउन सकिन्छ। सूचीको छेउमा विवरण हेर्न कुनै कुरामा क्लिक गर्नुहोस्। खोल्न डबल-क्लिक गर्नुहोस्। त्यससँग गर्न सकिने सबै कुराका लागि दायाँ-क्लिक गर्नुहोस्।</p>
-<p>खोज बाकसले पूरै साझा फोल्डरमा नामअनुसार खोज्छ। दुई वा बढी अक्षर टाइप गर्नुहोस्।</p>
-<h3 id="deleted-by-mistake">गल्तीले मेटियो</h3>
-<p>फाइलहरू मा मेटाउँदा तुरुन्तै मेटिँदैन। फाइल 30 दिनका लागि <b>हालै मेटाइएका</b> (तल बायाँ) मा जान्छ। साझा फोल्डर बदल्न पाउने जो कोहीले त्यहाँबाट फिर्ता राख्न, वा सधैँका लागि मेटाउन सक्छ। 30 दिनपछि यो आफैं हट्छ। त्यसबेलासम्म यसले ठाउँ ओगटिरहन्छ।</p>
-<p>नेटवर्कबाट (Finder वा File Explorer बाट) मेटाउँदा हालै मेटाइएका प्रयोग हुँदैन। तिनलाई स्न्यापसटहरूले फर्काउँछन्।</p>
-<h3 id="give-a-file-to-someone-without-an-account">खाता नभएको व्यक्तिलाई फाइल दिनुहोस्</h3>
-<p>फाइल छान्नुहोस् र <b>लिङ्क साझा गर्नुहोस्</b> रोज्नुहोस्। लिङ्कले 1 देखि 90 दिनसम्म कति दिन काम गर्ने भन्नुहोस्, र चाहनुहुन्छ भने पासवर्ड थप्नुहोस्। लिङ्क भएको जो कोहीले त्यो एउटा फाइल डाउनलोड गर्न सक्छ। उनीहरूले अरू केही देख्दैनन्। तल बायाँको <b>साझा लिङ्कहरू</b> ले तपाईंका लिङ्कहरू र हरेक कति पटक प्रयोग भयो देखाउँछ। त्यहाँ कुनै लिङ्क रोक्नुभयो भने त्यसले तुरुन्तै काम गर्न छाड्छ। तपाईंले साझा फोल्डरमा पहुँच गुमाउनुभयो भने पनि लिङ्कले काम गर्न छाड्छ।</p>
-<p>घरबाहिरका मान्छेहरूले NAS इन्टरनेटबाट पुग्न सकिने भए मात्र लिङ्क खोल्न सक्छन्। <a href="safety.html#use-it-away-from-home">घरबाहिर प्रयोग गर्नुहोस्</a> हेर्नुहोस्।</p>
-<h2 id="get-an-old-version-back">पुरानो संस्करण फिर्ता ल्याउनुहोस्</h2>
-<p>NAS ले फोल्डरको हरेक घण्टा र हरेक दिन स्न्यापसट लिन सक्छ। कतिवटा राख्ने भन्न <b>भण्डारण</b> मा फोल्डरको सेटिङ खोल्नुहोस्।</p>
-<p>एउटा फाइल वा फोल्डर फिर्ता ल्याउन, <b>फाइलहरू</b> मा त्यसको फोल्डर खोल्नुहोस् र घडीको बटन थिच्नुहोस्। एउटा समय छान्नुहोस्। अब तपाईं फोल्डरलाई त्यसबेला जस्तो थियो त्यस्तै देख्नुहुन्छ। त्यसभित्र केही बदल्न सकिँदैन। चाहिएको कुरा छान्नुहोस् र <b>फिर्ता ल्याउनुहोस्</b> रोज्नुहोस्। यो अहिले भएको कुराको छेउमा, नाममा मिति राखेर प्रतिलिपि हुन्छ, त्यसैले केही पनि माथिबाट लेखिँदैन।</p>
-<p>पूरै फोल्डरलाई पहिले जस्तै बनाउन, <b>भण्डारण</b> मा <b>स्न्यापसटहरू</b> खोल्नुहोस् र एउटा छान्नुहोस्। स्न्यापसटभन्दा नयाँ सबै कुरा फ्याँकिन्छ, त्यसैले राख्न चाहेको कुरा पहिले प्रतिलिपि गर्नुहोस्।</p>
-<p>फ्लेक्स पूलहरूले स्न्यापसट राख्दैनन्।</p>
-<p class="note">स्न्यापसटहरू फाइलहरूकै ड्राइभमा हुन्छन्। यिनले गल्तीपछि सघाउँछन्, आगलागीपछि होइन।</p>
-<p class="next"><a href="moving.html">अर्को: सरेर आउनुहोस्</a></p>
+<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सबै पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>सुरु गर्नुहोस्</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इन्स्टल गर्नुहोस्</a>
+<a href="setup.html">पहिलो पटकको सेटअप</a>
+<a href="desktop.html">डेस्कटप</a>
+<h2>दैनिक प्रयोग</h2>
+<a href="shares.html" aria-current="page">साझा फोल्डरहरू</a>
+<a href="files.html">ब्राउजरमा फाइलहरू</a>
+<a href="people.html">प्रयोगकर्ता र समूहहरू</a>
+<a href="apps.html">एपहरू</a>
+<a href="moving.html">सरेर आउनुहोस्</a>
+<h2>भण्डारण</h2>
+<a href="storage.html">भण्डारण</a>
+<a href="pools.html">तपाईंका ड्राइभ सुहाउने पूलहरू</a>
+<a href="snapshots.html">स्न्यापसट र पुराना संस्करणहरू</a>
+<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
+<h2>सुरक्षित राख्नुहोस्</h2>
+<a href="safety.html">सुरक्षित राख्नुहोस्</a>
+<a href="alerts.html">चेतावनी र स्वास्थ्य</a>
+<a href="backup.html">अर्कै ठाउँमा ब्याकअप</a>
+<a href="network.html">नेटवर्क र ठेगाना</a>
+<h2>हेरचाह</h2>
+<a href="updates.html">अपडेट, समय र रिसेट</a>
+<a href="recovery.html">केही बिग्रिँदा</a>
+<a href="troubleshooting.html">समस्या समाधान</a>
+<h2>मद्दत र सन्दर्भ</h2>
+<a href="faq.html">मान्छेहरूले सोध्ने प्रश्नहरू</a>
+<a href="glossary.html">शब्दहरू</a>
+<a href="commands.html">कमान्ड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> दैनिक प्रयोग</p>
+
+<h1 id="part-0">साझा फोल्डरहरू</h1>
+<p class="lead">साझा फोल्डर भनेको NAS मा भएको फोल्डर हो, जुन तपाईंको कम्प्युटर, फोन वा टिभीमा अरू फोल्डरजस्तै खुल्छ। यो पेजले हरेक किसिमको उपकरणबाट त्यसलाई कसरी खोल्ने, र परिवारसँग कसरी साझा गर्ने भनेर देखाउँछ।</p>
+<figure><img src="../img/shares.webp" alt="साझा फोल्डरहरूमा नेटवर्कमा भएका हरेक फोल्डर र तिनलाई कसले प्रयोग गर्न पाउँछ भन्ने देखिन्छ।" loading="lazy"><figcaption>साझा फोल्डरहरूमा नेटवर्कमा भएका हरेक फोल्डर र तिनलाई कसले प्रयोग गर्न पाउँछ भन्ने देखिन्छ।</figcaption></figure>
+<h2 id="open-a-shared-folder"><a class="self" href="#open-a-shared-folder">साझा फोल्डर खोल्नुहोस्</a></h2>
+<p>तपाईं NAS को आफ्नो नाम र पासवर्डले साइन इन गर्नुहुन्छ। उदाहरणहरूमा NAS को नाम <code>attic</code> र फोल्डरको नाम <code>Shared</code> छ: तिनको ठाउँमा आफ्नो NAS को नाम र आफ्नो फोल्डरको नाम राख्नुहोस्।</p>
+<h3 id="windows"><a class="self" href="#windows">Windows</a></h3>
+<ol><li>File Explorer खोल्नुहोस्।</li><li>ठेगाना पट्टीमा <code>\\attic\Shared</code> टाइप गरेर <kbd>Enter</kbd> थिच्नुहोस्।</li><li>आफ्नो नाम र पासवर्ड टाइप गर्नुहोस्। कम्प्युटर तपाईंकै हो भने <b>Remember my credentials</b> मा टिक लगाउनुहोस्।</li></ol>
+<p>यसलाई <b>This PC</b> मुनि राखिराख्न, फोल्डरमा राइट-क्लिक गरेर <b>Map network drive</b> छान्नुहोस्।</p>
+<h3 id="mac"><a class="self" href="#mac">Mac</a></h3>
+<ol><li>Finder मा <b>Go</b>, त्यसपछि <b>Connect to Server</b> छान्नुहोस् (<kbd>Cmd</kbd>+<kbd>K</kbd>)।</li><li><code>smb://attic.local/Shared</code> टाइप गरेर <b>Connect</b> थिच्नुहोस्।</li><li><b>Registered User</b> छान्नुहोस् र आफ्नो नाम र पासवर्ड टाइप गर्नुहोस्।</li></ol>
+<h3 id="linux"><a class="self" href="#linux">Linux</a></h3>
+<p>फाइल म्यानेजरमा <code>smb://attic.local/Shared</code> खोल्नुहोस्, र साइन इन गर्नुहोस्।</p>
+<h3 id="iphone-and-ipad"><a class="self" href="#iphone-and-ipad">iPhone र iPad</a></h3>
+<ol><li><b>Files</b> एप खोल्नुहोस्।</li><li>माथिका तीन थोप्लामा ट्याप गर्नुहोस्, त्यसपछि <b>Connect to Server</b>।</li><li><code>smb://attic.local</code> टाइप गर्नुहोस् र registered user को रूपमा साइन इन गर्नुहोस्।</li></ol>
+<h3 id="android"><a class="self" href="#android">Android</a></h3>
+<p>नेटवर्क फोल्डर (SMB) खोल्न सक्ने फाइल म्यानेजर प्रयोग गर्नुहोस्। NAS को नाम वा ठेगाना, आफ्नो नाम र पासवर्ड राखेर एउटा नेटवर्क ठाउँ थप्नुहोस्।</p>
+<h3 id="any-browser"><a class="self" href="#any-browser">जुनसुकै ब्राउजर</a></h3>
+<p>NAS को आफ्नै डेस्कटपमा भएको <a href="files.html">फाइलहरू एप</a> ले यिनै फोल्डर देखाउँछ, केही सेटअप नगरी।</p>
+<div class="note tip"><b>सुझाव</b><p><code>attic.local</code> नाम खुलेन भने त्यसको सट्टा अङ्कवाला ठेगाना प्रयोग गर्नुहोस्, जस्तै <code>smb://192.168.1.20/Shared</code>। त्यो <b>सेटिङहरू</b>, <b>नेटवर्क</b> मा देखिन्छ।</p></div>
+<h2 id="share-with-your-family"><a class="self" href="#share-with-your-family">परिवारसँग साझा गर्नुहोस्</a></h2>
+<ol><li><b>प्रयोगकर्ताहरू</b> मा <a href="people.html#add-a-person">प्रयोगकर्ता थप्नुहोस्</a>, वा उहाँहरूलाई निमन्त्रणा पठाउनुहोस्, ताकि उहाँहरूले आफ्नै पासवर्ड छान्नुहोस्।</li><li><b>भण्डारण</b> मा <a href="storage.html#folders">एउटा फोल्डर बनाउनुहोस्</a>, जस्तै Photos।</li><li><b>साझा फोल्डरहरू</b> मा <b>फोल्डर साझा गर्नुहोस्</b> थिच्नुहोस्, फोल्डर छान्नुहोस्, र हरेक प्रयोगकर्ता वा समूहका लागि छान्नुहोस्: <b>पहुँच छैन</b>, <b>पढ्ने</b>, वा <b>पढ्ने र लेख्ने</b>।</li></ol>
+<p>सूचीमा नभएको मान्छेले भित्र के छ भनेर पनि देख्दैन। कुनै व्यक्तिको आफ्नै लाइनले उसका समूहका लाइनलाई जित्छ, त्यसैले तपाईं पूरै समूहलाई भित्र आउन दिएर पनि एक जनालाई पढ्न मात्र दिन सक्नुहुन्छ।</p>
+<div class="note tip"><b>सुझाव</b><p>उही मान्छेहरूले धेरै फोल्डर प्रयोग गर्छन् भने समूहले समय बचाउँछ। एक पटक <code>family</code> नामको समूह बनाउनुहोस्, र समूहलाई नै पहुँच दिनुहोस्।</p></div>
+<p>साझा फोल्डरको हरेक फाइल त्यो फोल्डरकै हुन्छ, त्यसलाई त्यहाँ राख्ने मान्छेको होइन। जसले साझा फोल्डर बदल्न पाउँछ, उसले त्यसभित्रको सबै कुरा बदल्न पाउँछ, त्यसैले अरू कसैको फाइलमा कसैले &quot;permission denied&quot; भोग्नु पर्दैन।</p>
+<h2 id="back-up-a-mac-to-the-nas"><a class="self" href="#back-up-a-mac-to-the-nas">Mac लाई NAS मा ब्याकअप गर्नुहोस्</a></h2>
+<ol><li><b>भण्डारण</b> मा ब्याकअपका लागि एउटा फोल्डर बनाउनुहोस् र त्यसलाई आकार सीमा दिनुहोस्। Time Machine ले जति ठाउँ पायो त्यति नै भर्छ।</li><li><b>साझा फोल्डरहरू</b> मा त्यो फोल्डर साझा गर्नुहोस्, त्यसलाई खोल्नुहोस् र <b>Mac हरूले यहाँ Time Machine बाट ब्याकअप गर्न सक्छन्</b> मा टिक लगाउनुहोस्।</li><li>Mac मा <b>System Settings</b>, त्यसपछि <b>General</b>, त्यसपछि <b>Time Machine</b> खोल्नुहोस्, र एउटा ब्याकअप डिस्क थप्नुहोस्: साझा फोल्डर सूचीमै हुन्छ।</li><li>त्यो साझा फोल्डर बदल्न पाउने कसैको नामबाट साइन इन गर्नुहोस्।</li></ol>
+<h2 id="back-up-a-windows-pc-to-the-nas"><a class="self" href="#back-up-a-windows-pc-to-the-nas">Windows PC लाई NAS मा ब्याकअप गर्नुहोस्</a></h2>
+<p>Windows ले <b>File History</b> बाट तपाईंका फाइलका प्रतिलिपि साझा फोल्डरमा राख्न सक्छ: Control Panel खोल्नुहोस्, <b>File History</b>, त्यसपछि <b>Select drive</b>, त्यसपछि <b>Add network location</b> छान्नुहोस्, र साझा फोल्डर टाइप गर्नुहोस्, जस्तै <code>\\attic\Backups</code>।</p>
+<h2 id="a-network-drive-over-the-web"><a class="self" href="#a-network-drive-over-the-web">वेबमार्फत नेटवर्क ड्राइभ</a></h2>
+<p>फोन र केही कम्प्युटरले साधारण फाइल साझेदारी प्रयोग गर्न सक्दैनन्। तिनका लागि <b>सेटिङहरू</b>, <b>फाइल सेवाहरू</b> मा <b>वेबमार्फत नेटवर्क ड्राइभ</b> (WebDAV) खोल्नुहोस्। ठेगाना <code>https://</code> र तपाईंको NAS को नाम, त्यसपछि <code>/dav/</code> हुन्छ, जस्तै <code>https://attic.local/dav/</code>। मान्छेहरू आफ्नै नाम र पासवर्डले साइन इन गर्छन् र आफ्ना साझा फोल्डर मात्र देख्छन्।</p>
+<ul><li><b>Mac</b>: Finder मा <b>Go</b>, त्यसपछि <b>Connect to Server</b> छान्नुहोस्, र ठेगाना टाइप गर्नुहोस्।</li><li><b>Windows</b>: File Explorer मा <b>This PC</b> मा राइट-क्लिक गर्नुहोस्, <b>Add a network location</b> छान्नुहोस्, र ठेगाना टाइप गर्नुहोस्।</li><li><b>फोन</b>: धेरै फाइल एपले WebDAV ठेगाना खोल्न सक्छन्।</li></ul>
+<p>यो https बाट मात्र चल्छ, त्यसैले उपकरणले <a href="safety.html#trust-the-nas-s-certificate">NAS मा भरोसा गरेको</a> हुनुपर्छ। यसले कोड माग्न सक्दैन, त्यसैले दुई चरणमा साइन इन गर्ने मान्छेलाई यसले भित्र आउन दिँदैन।</p>
+<h2 id="nfs"><a class="self" href="#nfs">Linux कम्प्युटर र मिडिया प्लेयरका लागि (NFS)</a></h2>
+<p>साझा फोल्डरलाई NFS बाट पनि दिन सकिन्छ, जुन केही मिडिया प्लेयर र Linux कम्प्युटरलाई बढी मन पर्छ। NFS मा नाम वा पासवर्ड हुँदैन, त्यसैले तपाईंले नखोलेसम्म यो बन्द रहन्छ, र कहिल्यै सबैका लागि खुला हुँदैन: <b>साझा फोल्डरहरू</b> मा साझा फोल्डर खोल्नुहोस्, <b>NFS मार्फत पनि दिनुहोस्</b> मा टिक लगाउनुहोस्, र अनुमति पाउने कम्प्युटरहरू ठेगानाअनुसार लेख्नुहोस्। <b>यी कम्प्युटरले फाइलहरू बदल्न पनि सक्छन्</b> मा चाहिनेका लागि मात्र टिक लगाउनुहोस्।</p>
+<h2 id="usb-drives"><a class="self" href="#usb-drives">USB ड्राइभहरू</a></h2>
+<p><b>सेटिङहरू</b>, <b>बाहिरी ड्राइभहरू</b> मा के-के जोडिएको छ भन्ने देखिन्छ। <b>फाइलहरू भित्र ल्याउनुहोस्</b> ले ड्राइभबाट NAS मा कपी गर्छ। ड्राइभ झिक्नुअघि <b>निकाल्नुहोस्</b> थिच्नुहोस् र त्यो सूचीबाट नहटेसम्म पर्खनुहोस्।</p>
+<h2 id="faster-copies"><a class="self" href="#faster-copies">अझ छिटो कपी</a></h2>
+<p>दुवैतिर एकभन्दा बढी नेटवर्क पोर्ट छन्, वा कामलाई धेरै लाइनमा बाँड्न सक्ने छिटो पोर्ट छ भने कपी छिटो हुन्छ: Windows 10 र 11, र हालका Mac हरूले त्यसो भए एकैचोटि धेरै जडान प्रयोग गर्छन् (SMB multichannel)। केही खोल्नु पर्दैन।</p>
+<h2 id="what-is-not-there-yet"><a class="self" href="#what-is-not-there-yet">अहिलेसम्म के छैन</a></h2>
+<p>NAS भित्र Secure copy (SFTP), FTP र rsync अहिलेसम्म JhyalOS मा छैनन्। ठाउँको सीमा फोल्डरअनुसार हुन्छ, व्यक्तिअनुसार होइन।</p>
+<h2 id="if-it-does-not-work"><a class="self" href="#if-it-does-not-work">चलेन भने</a></h2>
+<ul><li><b>Windows ले घरीघरी पासवर्ड माग्छ।</b> नाम <code>attic\yourname</code> जसरी टाइप गर्नुहोस्, ताकि Windows ले PC को आफ्नै खाताको नाम नचलाओस्।</li><li><b>&quot;Access denied.&quot;</b> तपाईं साझा फोल्डरको सूचीमा हुनुहुन्न, वा पढ्न मात्र पाउनुहुन्छ। प्रशासकले यो <b>साझा फोल्डरहरू</b> मा बदल्छन्।</li><li><b>पहिले चल्थ्यो, अहिले केहीले जवाफ दिँदैन।</b> धेरै पटक गलत पासवर्ड हालेपछि उपकरणको ठेगाना केही बेरका लागि रोकिन्छ। <a href="safety.html#wrong-passwords">गलत पासवर्डहरू</a> हेर्नुहोस्।</li></ul>
+<p>थप कुरा <a href="troubleshooting.html">समस्या समाधान</a> मा छ।</p>
+<footer>
+<div class="turn"><a class="prev" href="desktop.html"><small>यसअघि</small>डेस्कटप</a><a class="next" href="files.html"><small>अर्को</small>ब्राउजरमा फाइलहरू</a></div>
+<p class="tell">यस पृष्ठमा केही अस्पष्ट वा गलत छ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हामीलाई भन्नुहोस्</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="यस पृष्ठमा"><b>यस पृष्ठमा</b>
+<a href="#open-a-shared-folder">साझा फोल्डर खोल्नुहोस्</a>
+<a href="#share-with-your-family">परिवारसँग साझा गर्नुहोस्</a>
+<a href="#back-up-a-mac-to-the-nas">Mac लाई NAS मा ब्याकअप गर्नुहोस्</a>
+<a href="#back-up-a-windows-pc-to-the-nas">Windows PC लाई NAS मा ब्याकअप गर्नुहोस्</a>
+<a href="#a-network-drive-over-the-web">वेबमार्फत नेटवर्क ड्राइभ</a>
+<a href="#nfs">Linux कम्प्युटर र मिडिया प्लेयरका लागि (NFS)</a>
+<a href="#usb-drives">USB ड्राइभहरू</a>
+<a href="#faster-copies">अझ छिटो कपी</a>
+<a href="#what-is-not-there-yet">अहिलेसम्म के छैन</a>
+<a href="#if-it-does-not-work">चलेन भने</a></aside>
 </body>
 </html>

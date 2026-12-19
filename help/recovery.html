@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>When something breaks · JhyalOS guide</title>
+<meta name="description" content="A drive failed, the system drive died, the whole NAS is gone, or you are locked out. Each has a way back. Take a breath first: in most of these, your files are still safe.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="guide.css">
+<script src="search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guide"><b>JhyalOS guide</b>
-<a href="./">Start here</a>
-<a href="install.html">Install</a>
-<a href="setup.html">First-time setup</a>
-<a href="shares.html">Shared folders</a>
-<a href="moving.html">Moving in</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Keep it safe</a>
-<a href="backup.html">Off-site backup</a>
-<a href="network.html">Network and address</a>
-<a href="encryption.html">Encrypted folders</a>
-<a href="pools.html">Pools that fit your drives</a>
-<a href="updates.html">Updates</a>
-<a href="recovery.html" aria-current="page">When something breaks</a>
-<a href="commands.html">Command line</a>
-<div class="langs" aria-label="Languages"><a href="recovery.html" lang="en" hreflang="en" aria-current="true">English</a>
+<body class="page">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS guide</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="Nothing found. Try another word."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>English</span></summary><div><a href="recovery.html" lang="en" hreflang="en" aria-current="true">English</a>
 <a href="de/recovery.html" lang="de" hreflang="de">Deutsch</a>
 <a href="es/recovery.html" lang="es" hreflang="es">Español</a>
 <a href="fr/recovery.html" lang="fr" hreflang="fr">Français</a>
@@ -31,27 +23,74 @@
 <a href="ne/recovery.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="pt/recovery.html" lang="pt" hreflang="pt">Português</a>
 <a href="ru/recovery.html" lang="ru" hreflang="ru">Русский</a>
-<a href="zh/recovery.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
+<a href="zh/recovery.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">All pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Get started</h2>
+<a href="./">JhyalOS guide</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="desktop.html">The desktop</a>
+<h2>Every day</h2>
+<a href="shares.html">Shared folders</a>
+<a href="files.html">Files in the browser</a>
+<a href="people.html">People and groups</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Moving in</a>
+<h2>Storage</h2>
+<a href="storage.html">Storage</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="snapshots.html">Snapshots and old versions</a>
+<a href="encryption.html">Encrypted folders</a>
+<h2>Keep it safe</h2>
+<a href="safety.html">Keep it safe</a>
+<a href="alerts.html">Alerts and health</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<h2>Look after it</h2>
+<a href="updates.html">Updates, time and reset</a>
+<a href="recovery.html" aria-current="page">When something breaks</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<h2>Help and reference</h2>
+<a href="faq.html">Questions people ask</a>
+<a href="glossary.html">Words</a>
+<a href="commands.html">Command line</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS guide</a> <span aria-hidden="true">›</span> Look after it</p>
+
 <h1 id="when-something-breaks">When something breaks</h1>
-<h2 id="a-drive-failed">A drive failed</h2>
+<p class="lead">A drive failed, the system drive died, the whole NAS is gone, or you are locked out. Each has a way back. Take a breath first: in most of these, your files are still safe.</p>
+<div class="scroll"><table><thead><tr><th>What happened</th><th>Your files</th><th>Go to</th></tr></thead><tbody><tr><td>A drive in a pool failed</td><td>Safe, if the pool has protection</td><td><a href="#a-drive-failed">A drive failed</a></td></tr><tr><td>The system drive died, or the computer did</td><td>Safe, on the pool</td><td><a href="#the-system-drive-died-or-you-have-a-new-computer">The system drive died</a></td></tr><tr><td>The NAS and all drives are gone</td><td>In your off-site backup, if you have one</td><td><a href="#the-nas-and-all-its-drives-are-gone">All gone</a></td></tr><tr><td>You cannot sign in, or cannot reach it</td><td>Safe</td><td><a href="#the-recovery-menu">The recovery menu</a></td></tr><tr><td>Files were deleted or changed</td><td>In snapshots or Recently deleted</td><td><a href="snapshots.html">Snapshots</a></td></tr><tr><td>An update went wrong</td><td>Safe</td><td><a href="updates.html#when-an-update-does-not-work">Updates</a></td></tr><tr><td>Something smaller</td><td></td><td><a href="troubleshooting.html">Troubleshooting</a></td></tr></tbody></table></div>
+<h2 id="a-drive-failed"><a class="self" href="#a-drive-failed">A drive failed</a></h2>
 <p>The NAS tells you which one, with its serial number. Your files still work as long as the pool says &quot;Needs attention&quot;.</p>
 <ol><li>Shut the NAS down, take out that drive, and put in a new one of at least the same size.</li><li>In <b>Storage</b>, open the pool and press <b>Replace</b> next to the missing drive.</li><li>Wait until it is done. This can take hours, and the NAS works meanwhile.</li></ol>
-<h2 id="the-system-drive-died-or-you-have-a-new-computer">The system drive died, or you have a new computer</h2>
+<h2 id="the-system-drive-died-or-you-have-a-new-computer"><a class="self" href="#the-system-drive-died-or-you-have-a-new-computer">The system drive died, or you have a new computer</a></h2>
 <p>Your files and settings are on the pool.</p>
 <ol><li>Put JhyalOS on a new system drive, and connect <b>all</b> the drives of the old NAS.</li><li>Open it in a browser and choose <b>Bring back a NAS from its drives</b>.</li><li>Type your recovery key.</li></ol>
 <p>People, passwords, shares, groups, apps and the NAS's name and certificate come back. Network settings do not, since the new computer may be on another network.</p>
 <p>Encrypted folders stay locked until you unlock them once in <b>Storage</b> with <a href="encryption.html#the-recovery-key-for-folders">their own recovery key</a>. A web address of your own comes back too, with the new address at home.</p>
-<p class="note">If you have no recovery key, set the NAS up as new. Its pool is offered during setup, with all files on it. You then make people and shares again.</p>
-<h2 id="the-nas-and-all-its-drives-are-gone">The NAS and all its drives are gone</h2>
+<div class="note tip"><b>Tip</b><p>If you have no recovery key, set the NAS up as new. Its pool is offered during setup, with all files on it. You then make people and shares again.</p></div>
+<h2 id="the-nas-and-all-its-drives-are-gone"><a class="self" href="#the-nas-and-all-its-drives-are-gone">The NAS and all its drives are gone</a></h2>
 <p>If you had an <a href="backup.html#bring-back-a-whole-nas">off-site backup</a>, everything in it can come back onto a new NAS.</p>
-<h2 id="the-recovery-menu">The recovery menu</h2>
+<h2 id="the-recovery-menu"><a class="self" href="#the-recovery-menu">The recovery menu</a></h2>
 <p>With the disk image, a screen connected to the NAS shows a menu. On a system you installed yourself, sign in and run <code>sudo jhyal console</code>. It can:</p>
-<ul><li>give the owner a new password, and turn off their two-step sign-in,</li><li>set the network back to automatic,</li><li>let blocked addresses in again,</li><li>save a support file to a USB stick,</li><li>undo the last update,</li><li>reset the settings, or erase everything (see <a href="updates.html#reset-settings-keep-files">Reset and erase</a>),</li><li>restart or shut down.</li></ul>
+<ul><li>give the owner a new password, and turn off their two-step sign-in,</li><li>set the network back to automatic,</li><li>let blocked addresses in again,</li><li>save a support file to a USB stick,</li><li>undo the last update,</li><li>release <a href="snapshots.html#locked-snapshots">locked snapshots</a>, so they can be deleted,</li><li>reset the settings, or erase everything (see <a href="updates.html#reset-settings-keep-files">Reset and erase</a>),</li><li>restart or shut down.</li></ul>
 <p>Whoever can touch the NAS can do this too. Keep it in a place you trust.</p>
-<h2 id="ask-for-help">Ask for help</h2>
-<p>In <b>Settings</b>, then <b>This NAS</b>, make a support file. Names, addresses, passwords and file names are replaced before you see it. Read it, then add it to your question.</p>
-<p class="next"><a href="commands.html">Next: Command line</a></p>
+<h2 id="ask-for-help"><a class="self" href="#ask-for-help">Ask for help</a></h2>
+<p>In <b>Settings</b>, then <b>This NAS</b>, make a support file. It holds versions, hardware, the layout of your pools and recent logs. Names, addresses, serial numbers, passwords and file names are replaced by stand-ins before you see it. Read it, then add it to your question on the <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">project's page</a>.</p>
+<p>Security problems are reported privately: see the <a href="https://github.com/JhyalOS/JhyalOS/security/advisories/new" rel="noreferrer">security page</a>.</p>
+<footer>
+<div class="turn"><a class="prev" href="updates.html"><small>Before this</small>Updates, time and reset</a><a class="next" href="troubleshooting.html"><small>Next</small>Troubleshooting</a></div>
+<p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="On this page"><b>On this page</b>
+<a href="#a-drive-failed">A drive failed</a>
+<a href="#the-system-drive-died-or-you-have-a-new-computer">The system drive died, or you have a new computer</a>
+<a href="#the-nas-and-all-its-drives-are-gone">The NAS and all its drives are gone</a>
+<a href="#the-recovery-menu">The recovery menu</a>
+<a href="#ask-for-help">Ask for help</a></aside>
 </body>
 </html>

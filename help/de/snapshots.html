@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snapshots und alte Versionen · JhyalOS-Anleitung</title>
+<meta name="description" content="Ein Snapshot merkt sich, wie ein Ordner zu einem Zeitpunkt aussah. Anfangs kostet er fast keinen Platz und lässt dich eine Datei zurückholen, die du geändert oder gelöscht hast, oder einen ganzen Ordner, nachdem etwas gründlich schiefgegangen ist.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../snapshots.html" lang="en" hreflang="en">English</a>
+<a href="../de/snapshots.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/snapshots.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/snapshots.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/snapshots.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/snapshots.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/snapshots.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/snapshots.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/snapshots.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/snapshots.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html" aria-current="page">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Speicher</p>
+
+<h1 id="snapshots-und-alte-versionen">Snapshots und alte Versionen</h1>
+<p class="lead">Ein Snapshot merkt sich, wie ein Ordner zu einem Zeitpunkt aussah. Anfangs kostet er fast keinen Platz und lässt dich eine Datei zurückholen, die du geändert oder gelöscht hast, oder einen ganzen Ordner, nachdem etwas gründlich schiefgegangen ist.</p>
+<div class="note warn"><b>Vorsicht</b><p>Snapshots liegen auf denselben Laufwerken wie die Dateien. Sie helfen nach einem Fehler, nicht nach einem Feuer. Dafür brauchst du ein <a href="backup.html">externes Backup</a>.</p></div>
+<h2 id="turn-them-on"><a class="self" href="#turn-them-on">Einschalten</a></h2>
+<ol><li>Öffne in <b>Speicher</b> den Bereich <b>Ordner und Snapshots</b>.</li><li>Öffne die <b>Einstellungen</b> des Ordners.</li><li>Sag, wie viele <b>stündliche</b> und wie viele <b>tägliche</b> Snapshots behalten werden sollen, und speichere.</li></ol>
+<div class="note tip"><b>Tipp</b><p>Ein guter Anfang für einen Ordner, in dem du arbeitest: 24 stündliche und 30 tägliche. Das ist jede Stunde des letzten Tages und jeder Tag des letzten Monats.</p></div>
+<p><b>Jetzt Snapshot erstellen</b>, unter den <b>Snapshots</b> des Ordners, erstellt einen von Hand, zum Beispiel vor einem großen Aufräumen. Von Hand erstellte Snapshots werden behalten, bis du sie löschst.</p>
+<p>Ein Snapshot belegt nur Platz für das, was sich seitdem geändert hat: Bei einem Ordner, den du nie änderst, kostet es nichts, Snapshots davon zu behalten. Die Liste zeigt, wie viel jeder enthält.</p>
+<div class="note note"><b>Gut zu wissen</b><p>Flex-Pools behalten keine Snapshots. Siehe <a href="pools.html#what-a-flex-pool-gives-up">Worauf ein Flex-Pool verzichtet</a>.</p></div>
+<h2 id="get-one-file-or-folder-back"><a class="self" href="#get-one-file-or-folder-back">Eine Datei oder einen Ordner zurückholen</a></h2>
+<ol><li>Öffne den Ordner in <b>Dateien</b> und drücke die Uhr-Taste.</li><li>Wähle einen Zeitpunkt. Du siehst den Ordner so, wie er damals war; darin kann nichts geändert werden.</li><li>Wähle, was du willst, und dann <b>Wiederherstellen</b>.</li></ol>
+<p>Es wird neben das Vorhandene kopiert, mit dem Datum im Namen, sodass nichts überschrieben wird. <a href="files.html#see-a-folder-as-it-was">Dateien im Browser</a> zeigt das ausführlicher.</p>
+<h2 id="put-a-whole-folder-back"><a class="self" href="#put-a-whole-folder-back">Einen ganzen Ordner zurücksetzen</a></h2>
+<ol><li>Öffne in <b>Speicher</b> die <b>Snapshots</b> des Ordners.</li><li>Wähle einen aus und drücke <b>Zurücksetzen</b>.</li><li>Gib zur Bestätigung den Namen des Ordners ein.</li></ol>
+<div class="note warn"><b>Vorsicht</b><p>Alles, was neuer ist als der Snapshot, wird verworfen. Kopiere zuerst, was du behalten willst, woandershin.</p></div>
+<h2 id="locked-snapshots"><a class="self" href="#locked-snapshots">Gesperrte Snapshots</a></h2>
+<p>In den Einstellungen des Ordners kannst du seine täglichen Snapshots für 7 bis 90 Tage sperren. Bis dahin kann niemand sie löschen: nicht du, keine App und auch niemand, der ein Passwort gestohlen hat. Solange eine Sperre läuft, können auch der Ordner und sein Pool nicht gelöscht werden. Snapshots des Ordners können trotzdem zurückgeholt werden.</p>
+<p>Das ist dein Schutz gegen Ransomware und gegen eine wütende oder nachlässige Person mit dem Passwort eines Administrators.</p>
+<p>Eine Sperre richtet sich nach der Uhr des NAS. Wird die Uhr nicht aus dem Internet gestellt, werden alte Sperren nicht aufgehoben, sodass eine falsche Uhr nicht genutzt werden kann, um sie vorzeitig zu beenden. Wer direkt am Bildschirm des NAS sitzt, kann im <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a> alle Sperren aufheben.</p>
+<h2 id="when-many-files-change-at-once"><a class="self" href="#when-many-files-change-at-once">Wenn sich viele Dateien auf einmal ändern</a></h2>
+<p>Ransomware ändert oder benennt in kurzer Zeit viele Dateien um. Alle 10 Minuten vergleicht das NAS jeden Ordner mit seinem letzten Snapshot. Haben sich Hunderte Dateien geändert, löscht es keine alten Snapshots dieses Ordners mehr, sperrt den letzten guten für 30 Tage und zeigt unter <b>Speicher</b> eine Warnung. Die Warnung nennt die Apps und Computer, die den Ordner nutzen.</p>
+<ul><li><b>Das war ich</b>: Du hast es absichtlich getan, zum Beispiel beim Sortieren von Fotos. Die Snapshots laufen wieder wie gewohnt.</li><li><b>Zurückholen</b>: Der Ordner wird auf den Snapshot von vorher zurückgesetzt. Gib zur Bestätigung den Namen des Ordners ein.</li></ul>
+<div class="note warn"><b>Vorsicht</b><p>Schalte den Computer, der in der Warnung genannt wird, aus, bevor du den Ordner zurückholst, sonst ändert er die Dateien vielleicht wieder.</p></div>
+<h2 id="what-protects-against-what"><a class="self" href="#what-protects-against-what">Was wovor schützt</a></h2>
+<div class="scroll"><table><thead><tr><th></th><th>Ein Laufwerk fällt aus</th><th>Eine Datei aus Versehen gelöscht</th><th>Ransomware</th><th>Feuer oder Diebstahl</th></tr></thead><tbody><tr><td>Ein Pool mit Schutz</td><td>ja</td><td>nein</td><td>nein</td><td>nein</td></tr><tr><td>Zuletzt gelöscht, in „Dateien“</td><td>nein</td><td>ja, 30 Tage lang</td><td>nein</td><td>nein</td></tr><tr><td>Snapshots</td><td>nein</td><td>ja</td><td>ja, mit gesperrten Snapshots</td><td>nein</td></tr><tr><td><a href="backup.html">Externes Backup</a></td><td>ja</td><td>ja</td><td>ja</td><td>ja</td></tr></tbody></table></div>
+<p>Nutze alle vier. Sie decken verschiedene schlechte Tage ab.</p>
+<footer>
+<div class="turn"><a class="prev" href="pools.html"><small>Davor</small>Pools, die zu deinen Laufwerken passen</a><a class="next" href="encryption.html"><small>Weiter</small>Verschlüsselte Ordner</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#turn-them-on">Einschalten</a>
+<a href="#get-one-file-or-folder-back">Eine Datei oder einen Ordner zurückholen</a>
+<a href="#put-a-whole-folder-back">Einen ganzen Ordner zurücksetzen</a>
+<a href="#locked-snapshots">Gesperrte Snapshots</a>
+<a href="#when-many-files-change-at-once">Wenn sich viele Dateien auf einmal ändern</a>
+<a href="#what-protects-against-what">Was wovor schützt</a></aside>
+</body>
+</html>

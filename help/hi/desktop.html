@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>डेस्कटॉप · JhyalOS गाइड</title>
+<meta name="description" content="NAS आपके ब्राउज़र में एक डेस्कटॉप की तरह खुलता है: आइकन के रूप में ऐप्स, ऐसी विंडो जिन्हें आप खिसका सकते हैं, और विजेट जो दिखाते हैं कि NAS कैसा चल रहा है। यह पेज आपको सब घुमाकर दिखाता है।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">सीधे पृष्ठ पर जाएं</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइड में खोजें" aria-label="गाइड में खोजें" autocomplete="off" spellcheck="false" data-none="कुछ नहीं मिला। कोई और शब्द आज़माएं।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>हिन्दी</span></summary><div><a href="../desktop.html" lang="en" hreflang="en">English</a>
+<a href="../de/desktop.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/desktop.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/desktop.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/desktop.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a>
+<a href="../ja/desktop.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/desktop.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/desktop.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/desktop.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/desktop.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सभी पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>शुरू करें</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="desktop.html" aria-current="page">डेस्कटॉप</a>
+<h2>रोज़ का काम</h2>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="files.html">ब्राउज़र में फ़ाइलें</a>
+<a href="people.html">लोग और ग्रुप</a>
+<a href="apps.html">ऐप्स</a>
+<a href="moving.html">फ़ाइलें लाना</a>
+<h2>स्टोरेज</h2>
+<a href="storage.html">स्टोरेज</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="snapshots.html">स्नैपशॉट और पुराने संस्करण</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<h2>सुरक्षित रखें</h2>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="alerts.html">अलर्ट और सेहत</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<h2>देखभाल</h2>
+<a href="updates.html">अपडेट, समय और रीसेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="troubleshooting.html">समस्या सुलझाना</a>
+<h2>मदद और संदर्भ</h2>
+<a href="faq.html">लोग जो सवाल पूछते हैं</a>
+<a href="glossary.html">शब्द</a>
+<a href="commands.html">कमांड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> शुरू करें</p>
+
+<h1 id="part-0">डेस्कटॉप</h1>
+<p class="lead">NAS आपके ब्राउज़र में एक डेस्कटॉप की तरह खुलता है: आइकन के रूप में ऐप्स, ऐसी विंडो जिन्हें आप खिसका सकते हैं, और विजेट जो दिखाते हैं कि NAS कैसा चल रहा है। यह पेज आपको सब घुमाकर दिखाता है।</p>
+<figure><img src="../img/desktop.webp" alt="डेस्कटॉप। बाईं ओर आइकन, दाईं ओर विजेट, ऊपर टॉप बार और नीचे डॉक।" loading="lazy"><figcaption>डेस्कटॉप। बाईं ओर आइकन, दाईं ओर विजेट, ऊपर टॉप बार और नीचे डॉक।</figcaption></figure>
+<h2 id="what-is-where"><a class="self" href="#what-is-where">क्या कहां है</a></h2>
+<ul><li><b>टॉप बार।</b> बाईं ओर का Jhyal बटन सभी ऐप्स खोलता है। उसके पास सबसे आगे वाली विंडो का नाम है। बीच में खोज है। दाईं ओर घंटी है, जिसमें वह सब है जिस पर ध्यान चाहिए, फिर घड़ी, और आपके नाम का पहला अक्षर, जो आपका अपना मेन्यू खोलता है।</li><li><b>आइकन</b>, बाईं ओर। किसी को खोलने के लिए उस पर डबल-क्लिक करें। जो ऐप्स आप इंस्टॉल करते हैं, वे भी यहां दिखते हैं, हर उस व्यक्ति के लिए जो उन्हें खोल सकता है।</li><li><b>विजेट</b>, दाईं ओर। सेहत, स्टोरेज, ड्राइव और बहुत कुछ, हमेशा ताज़ा।</li><li><b>डॉक</b>, नीचे। इसका पहला बटन सभी ऐप्स खोलता है; बाकी वे ऐप्स हैं जो आपने खोले हैं या जिन्हें आप अक्सर इस्तेमाल करते हैं।</li></ul>
+<h2 id="the-apps-that-come-with-it"><a class="self" href="#the-apps-that-come-with-it">साथ आने वाले ऐप्स</a></h2>
+<div class="scroll"><table><thead><tr><th>ऐप</th><th>किस काम के लिए</th></tr></thead><tbody><tr><td><b>फ़ाइलें</b></td><td>आपके शेयर किए गए फ़ोल्डर ब्राउज़र में: अपलोड, डाउनलोड, नाम बदलना, वापस लाना। <a href="files.html">फ़ाइलें</a> देखें।</td></tr><tr><td><b>ऐप्स</b></td><td>ऐप स्टोर, और इस NAS पर मौजूद ऐप्स। <a href="apps.html">ऐप्स</a> देखें।</td></tr><tr><td><b>स्टोरेज</b></td><td>ड्राइव, पूल, फ़ोल्डर और स्नैपशॉट। <a href="storage.html">स्टोरेज</a> देखें।</td></tr><tr><td><b>शेयर</b></td><td>कौन से फ़ोल्डर नेटवर्क पर हैं, और उन्हें कौन इस्तेमाल कर सकता है। <a href="shares.html">शेयर किए गए फ़ोल्डर</a> देखें।</td></tr><tr><td><b>लोग</b></td><td>खाते और ग्रुप। <a href="people.html">लोग और ग्रुप</a> देखें।</td></tr><tr><td><b>गतिविधि</b></td><td>NAS कितना व्यस्त है, वह किस काम में लगा है, और किसने क्या बदला। <a href="alerts.html#activity">अलर्ट और सेहत</a> देखें।</td></tr><tr><td><b>सेटिंग्स</b></td><td>बाकी सब कुछ, हिस्सों में बंटा हुआ, खोज के साथ।</td></tr><tr><td><b>फ़ाइलें लाएं</b></td><td>किसी पुराने NAS, USB ड्राइव या दूसरे कंप्यूटर से फ़ाइलें कॉपी करता है। <a href="moving.html">फ़ाइलें लाना</a> देखें।</td></tr></tbody></table></div>
+<figure><img src="../img/settings.webp" alt="सेटिंग्स: हर हिस्सा समूहों में, ऊपर खोज के साथ।" loading="lazy"><figcaption>सेटिंग्स: हर हिस्सा समूहों में, ऊपर खोज के साथ।</figcaption></figure>
+<p>जो व्यक्ति एडमिनिस्ट्रेटर नहीं है, उसे फ़ाइलें और वे ऐप्स दिखते हैं जिन्हें वह खोल सकता है।</p>
+<h2 id="search"><a class="self" href="#search">खोज</a></h2>
+<p><kbd>Ctrl</kbd>+<kbd>K</kbd> दबाएं, या Mac पर <kbd>Cmd</kbd>+<kbd>K</kbd>, या टॉप बार में खोज वाले खाने पर क्लिक करें। यह ऐप्स, सेटिंग्स, रीस्टार्ट जैसे काम, और स्टोर के ऐप्स ढूंढता है। कुछ अक्षर टाइप करें और <kbd>Enter</kbd> दबाएं।</p>
+<figure><img src="../img/search.webp" alt="खोज कुछ ही अक्षरों से ऐप्स, सेटिंग्स और करने वाले काम ढूंढ देती है।" loading="lazy"><figcaption>खोज कुछ ही अक्षरों से ऐप्स, सेटिंग्स और करने वाले काम ढूंढ देती है।</figcaption></figure>
+<div class="note tip"><b>सुझाव</b><p>आपको याद रखने की ज़रूरत नहीं कि कोई सेटिंग कहां है। जो चाहिए वह टाइप करें, जैसे &quot;वॉलपेपर&quot;, &quot;रीस्टार्ट&quot; या &quot;ईमेल&quot;, और खोज आपको वहीं पहुंचा देती है।</p></div>
+<h2 id="windows"><a class="self" href="#windows">विंडो</a></h2>
+<ul><li>किसी विंडो को उसकी टाइटल बार से <b>खिसकाएं</b>।</li><li>उसे <b>किनारे से जोड़ें</b>: बाएं या दाएं किनारे पर छोड़ें तो वह स्क्रीन का वह आधा हिस्सा भर देती है, किसी कोने में छोड़ें तो एक चौथाई, और टॉप बार पर छोड़ें तो पूरी स्क्रीन।</li><li>कोई भी किनारा या कोना खींचकर <b>आकार बदलें</b>।</li><li>यही विकल्प पाने के लिए, और विंडो को उसके अपने आकार में लौटाने के लिए, <b>टाइटल बार पर राइट-क्लिक करें</b>।</li><li>विंडो को अगल-बगल रखने, एक के ऊपर एक रखने, या डेस्कटॉप दिखाने के लिए <b>डेस्कटॉप पर राइट-क्लिक करें</b>।</li></ul>
+<p>विंडो याद रखी जाती हैं: जब आप लौटते हैं, तो वे वहीं मिलती हैं जहां आपने छोड़ी थीं।</p>
+<h2 id="widgets"><a class="self" href="#widgets">विजेट</a></h2>
+<p>कौन से विजेट दिखें यह चुनने के लिए डेस्कटॉप पर राइट-क्लिक करें और <b>विजेट बदलें</b> चुनें। उन्हें अपनी पसंद के क्रम में खींचें।</p>
+<div class="scroll"><table><thead><tr><th>विजेट</th><th>क्या दिखाता है</th></tr></thead><tbody><tr><td>तारीख और समय</td><td>समय और आज की तारीख</td></tr><tr><td>शुरू करें</td><td>सेट अप करने को क्या बाकी है। सब पूरा होने पर यह हट जाता है</td></tr><tr><td>सेहत</td><td>जिस पर भी आपका ध्यान चाहिए</td></tr><tr><td>स्टोरेज</td><td>NAS कितना भरा है</td></tr><tr><td>सिस्टम</td><td>पिछले पांच मिनट में प्रोसेसर और मेमोरी</td></tr><tr><td>ड्राइव</td><td>हर ड्राइव, उसकी सेहत और गर्मी</td></tr><tr><td>बैकअप</td><td>ऑफ़-साइट बैकअप ने आखिरी बार कब काम किया</td></tr><tr><td>तापमान</td><td>प्रोसेसर और हर ड्राइव</td></tr><tr><td>नेटवर्क</td><td>डेटा कितनी तेज़ी से आ और जा रहा है</td></tr><tr><td>बिजली</td><td>UPS की बैटरी, अगर कोई है</td></tr><tr><td>ऐप्स</td><td>हर ऐप चल रहा है या नहीं</td></tr></tbody></table></div>
+<h2 id="the-bell-and-notes"><a class="self" href="#the-bell-and-notes">घंटी और सूचनाएं</a></h2>
+<p>जब किसी चीज़ पर आपका ध्यान चाहिए, या आपका शुरू किया काम खत्म होता है, तो ऊपर दाईं ओर एक सूचना आती है। घंटी में वह सब दिखता है जिस पर ध्यान चाहिए, और कब से। हर अलर्ट बताता है कि क्या गड़बड़ है, आपकी फ़ाइलें सुरक्षित हैं या नहीं, और आगे क्या करना है। <a href="alerts.html">अलर्ट और सेहत</a> देखें।</p>
+<h2 id="make-it-yours"><a class="self" href="#make-it-yours">इसे अपना बनाएं</a></h2>
+<p>आपके नाम के पहले अक्षर वाले मेन्यू में <b>रूप-रंग</b> रंग और वॉलपेपर बदलता है। नौ शांत थीम हैं, नीलो रात (नीली रात, जिससे JhyalOS शुरू होता है) से लेकर नीलो दिन (नीला दिन) तक, और सात वॉलपेपर: तीन जालियां और चार पहाड़ी दृश्य। नया NAS चांदनी में नहाए पहाड़ों पर शुरू होता है।</p>
+<figure><img src="../img/appearance.webp" alt="रूप-रंग: नौ थीम और सात वॉलपेपर।" loading="lazy"><figcaption>रूप-रंग: नौ थीम और सात वॉलपेपर।</figcaption></figure>
+<p>ये उसी ब्राउज़र में रखे जाते हैं जिसे आप इस्तेमाल करते हैं, इसलिए हर कंप्यूटर और हर व्यक्ति का अपना अलग हो सकता है।</p>
+<p>किसी आइकन को डेस्कटॉप से छिपाने के लिए उस पर राइट-क्लिक करें। उन्हें वापस पाने के लिए डेस्कटॉप पर राइट-क्लिक करें और <b>सभी आइकन दिखाएं</b> चुनें।</p>
+<h2 id="lock-the-screen"><a class="self" href="#lock-the-screen">स्क्रीन लॉक करें</a></h2>
+<p>जब आप उठकर कहीं जाएं, तो आपके नाम के पहले अक्षर वाले मेन्यू में <b>स्क्रीन लॉक करें</b> चुनें। लॉक करने से वह ब्राउज़र साइन आउट हो जाता है, इसलिए फिर से खोलने के लिए आपका पासवर्ड या पासकी चाहिए। आपकी विंडो वहीं लौट आती हैं जहां थीं। <b>रूप-रंग</b> इसे कुछ मिनट तक कुछ न करने पर अपने-आप लॉक भी कर सकता है।</p>
+<h2 id="on-a-phone"><a class="self" href="#on-a-phone">फ़ोन पर</a></h2>
+<p>फ़ोन पर वही पता खोलें। डेस्कटॉप एक कॉलम बन जाता है, और ऐप्स पूरी स्क्रीन भर देते हैं। सब कुछ काम करता है; कुछ भी इंस्टॉल करने की ज़रूरत नहीं।</p>
+<figure><img src="../img/phone.webp" alt="फ़ोन पर डेस्कटॉप एक कॉलम बन जाता है।" loading="lazy"><figcaption>फ़ोन पर डेस्कटॉप एक कॉलम बन जाता है।</figcaption></figure>
+<h2 id="help"><a class="self" href="#help">मदद</a></h2>
+<p>आपके नाम के पहले अक्षर वाले मेन्यू में, और <b>सेटिंग्स</b>, <b>यह NAS</b> में, <b>गाइड खोलें</b> यही गाइड आपकी भाषा में खोलता है। इसकी एक कॉपी NAS पर रखी जाती है, इसलिए यह बिना इंटरनेट के भी चलती है।</p>
+<footer>
+<div class="turn"><a class="prev" href="setup.html"><small>इससे पहले</small>पहली बार की सेटअप</a><a class="next" href="shares.html"><small>आगे</small>शेयर किए गए फ़ोल्डर</a></div>
+<p class="tell">इस पृष्ठ पर कुछ अस्पष्ट या गलत है? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हमें बताएं</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="इस पृष्ठ पर"><b>इस पृष्ठ पर</b>
+<a href="#what-is-where">क्या कहां है</a>
+<a href="#the-apps-that-come-with-it">साथ आने वाले ऐप्स</a>
+<a href="#search">खोज</a>
+<a href="#windows">विंडो</a>
+<a href="#widgets">विजेट</a>
+<a href="#the-bell-and-notes">घंटी और सूचनाएं</a>
+<a href="#make-it-yours">इसे अपना बनाएं</a>
+<a href="#lock-the-screen">स्क्रीन लॉक करें</a>
+<a href="#on-a-phone">फ़ोन पर</a>
+<a href="#help">मदद</a></aside>
+</body>
+</html>

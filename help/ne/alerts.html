@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>चेतावनी र स्वास्थ्य · JhyalOS गाइड</title>
+<meta name="description" content="NAS ले आफैंलाई हेरिरहन्छ: ड्राइभ, पूल, ब्याकअप, बिजुली र अरू। कुनै कुरामा तपाईं चाहिँदा यसले के बिग्रिएको छ, तपाईंका फाइल सुरक्षित छन् कि छैनन्, र अब के गर्ने भनेर भन्छ। यो पेज त्यो खबर तपाईंसम्म पक्का पुगोस् भन्नेबारे, र NAS कस्तो चलिरहेको छ भनेर पढ्नेबारे हो।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">सिधै पृष्ठमा जानुहोस्</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइडमा खोज्नुहोस्" aria-label="गाइडमा खोज्नुहोस्" autocomplete="off" spellcheck="false" data-none="केही भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>नेपाली</span></summary><div><a href="../alerts.html" lang="en" hreflang="en">English</a>
+<a href="../de/alerts.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/alerts.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/alerts.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/alerts.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/alerts.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/alerts.html" lang="ne" hreflang="ne" aria-current="true">नेपाली</a>
+<a href="../pt/alerts.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/alerts.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/alerts.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सबै पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>सुरु गर्नुहोस्</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इन्स्टल गर्नुहोस्</a>
+<a href="setup.html">पहिलो पटकको सेटअप</a>
+<a href="desktop.html">डेस्कटप</a>
+<h2>दैनिक प्रयोग</h2>
+<a href="shares.html">साझा फोल्डरहरू</a>
+<a href="files.html">ब्राउजरमा फाइलहरू</a>
+<a href="people.html">प्रयोगकर्ता र समूहहरू</a>
+<a href="apps.html">एपहरू</a>
+<a href="moving.html">सरेर आउनुहोस्</a>
+<h2>भण्डारण</h2>
+<a href="storage.html">भण्डारण</a>
+<a href="pools.html">तपाईंका ड्राइभ सुहाउने पूलहरू</a>
+<a href="snapshots.html">स्न्यापसट र पुराना संस्करणहरू</a>
+<a href="encryption.html">इन्क्रिप्ट गरिएका फोल्डरहरू</a>
+<h2>सुरक्षित राख्नुहोस्</h2>
+<a href="safety.html">सुरक्षित राख्नुहोस्</a>
+<a href="alerts.html" aria-current="page">चेतावनी र स्वास्थ्य</a>
+<a href="backup.html">अर्कै ठाउँमा ब्याकअप</a>
+<a href="network.html">नेटवर्क र ठेगाना</a>
+<h2>हेरचाह</h2>
+<a href="updates.html">अपडेट, समय र रिसेट</a>
+<a href="recovery.html">केही बिग्रिँदा</a>
+<a href="troubleshooting.html">समस्या समाधान</a>
+<h2>मद्दत र सन्दर्भ</h2>
+<a href="faq.html">मान्छेहरूले सोध्ने प्रश्नहरू</a>
+<a href="glossary.html">शब्दहरू</a>
+<a href="commands.html">कमान्ड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> सुरक्षित राख्नुहोस्</p>
+
+<h1 id="part-0">चेतावनी र स्वास्थ्य</h1>
+<p class="lead">NAS ले आफैंलाई हेरिरहन्छ: ड्राइभ, पूल, ब्याकअप, बिजुली र अरू। कुनै कुरामा तपाईं चाहिँदा यसले के बिग्रिएको छ, तपाईंका फाइल सुरक्षित छन् कि छैनन्, र अब के गर्ने भनेर भन्छ। यो पेज त्यो खबर तपाईंसम्म पक्का पुगोस् भन्नेबारे, र NAS कस्तो चलिरहेको छ भनेर पढ्नेबारे हो।</p>
+<figure><img src="../img/alerts.webp" alt="सेटिङहरू, चेतावनीहरू: NAS ले तपाईंलाई खबर गर्ने तरिकाहरू, र पुराना चेतावनीहरू।" loading="lazy"><figcaption>सेटिङहरू, चेतावनीहरू: NAS ले तपाईंलाई खबर गर्ने तरिकाहरू, र पुराना चेतावनीहरू।</figcaption></figure>
+<h2 id="where-alerts-show"><a class="self" href="#where-alerts-show">चेतावनीहरू कहाँ देखिन्छन्</a></h2>
+<ul><li>माथिको पट्टीको <b>घण्टी</b> ले अहिले ध्यान दिनुपर्ने कुराहरू गन्छ, र हरेक कहिले सुरु भयो भन्नेसहित सूचीमा देखाउँछ।</li><li>डेस्कटपको <b>स्वास्थ्य विजेट</b> ले <b>सबै ठीकसँग चलिरहेको छ</b> भन्छ, वा कतिवटा कुरामा ध्यान चाहिन्छ भनेर।</li><li>केही नयाँ हुँदा माथि दायाँ कुनामा <b>एउटा सानो सूचना</b> देखिन्छ।</li><li><b>तपाईंको फोन वा इमेल</b>, तल कुनै तरिका सेटअप गरेपछि। सबैभन्दा महत्त्वपूर्ण यही हो: कसैले पनि आफ्नो NAS हरेक दिन हेर्दैन।</li></ul>
+<p>चेतावनीको कारण सच्चिएपछि त्यो आफैं हट्छ।</p>
+<h2 id="choose-how-alerts-reach-you"><a class="self" href="#choose-how-alerts-reach-you">चेतावनी तपाईंसम्म कसरी आउने भनेर छान्नुहोस्</a></h2>
+<p><b>सेटिङहरू</b>, त्यसपछि <b>चेतावनीहरू</b> मा <b>तपाईंलाई खबर गर्ने तरिका थप्नुहोस्</b> थिच्नुहोस्।</p>
+<div class="scroll"><table><thead><tr><th>तरिका</th><th>कसका लागि राम्रो</th><th>तपाईंलाई के चाहिन्छ</th></tr></thead><tbody><tr><td><b>फोन सूचना</b></td><td>धेरैजसो मान्छेका लागि</td><td>निःशुल्क ntfy एप। खाता चाहिँदैन</td></tr><tr><td><b>इमेल</b></td><td>तपाईंले हरेक दिन पढ्ने इमेलका लागि</td><td>तपाईंको इमेल सेवाको पठाउने सर्भरका विवरण</td></tr><tr><td><b>Webhook</b></td><td>Home Assistant, च्याट सेवा र स्क्रिप्टहरूका लागि</td><td>सन्देश लिने एउटा ठेगाना</td></tr></tbody></table></div>
+<p>हरेक तरिकाका लागि त्यसले <b>कुन चेतावनीहरू</b> पाउने भनेर तपाईं छान्नुहुन्छ: जरुरी मात्र, जरुरी र चेतावनीहरू, वा सबै। त्यसपछि <b>सुरक्षित गरेर परीक्षण पठाउनुहोस्</b>: एउटा परीक्षण सन्देश तुरुन्तै जान्छ। त्यो आइपुगेन भने पछिल्लो प्रयास केमा असफल भयो भनेर पेजले भन्छ।</p>
+<h3 id="to-your-phone-with-ntfy"><a class="self" href="#to-your-phone-with-ntfy">आफ्नो फोनमा, ntfy बाट</a></h3>
+<ol><li>आफ्नो फोनमा <b>ntfy</b> एप इन्स्टल गर्नुहोस्।</li><li><b>सेटिङहरू</b>, <b>चेतावनीहरू</b> मा <b>फोन सूचना</b> छान्नुहोस्। NAS ले एउटा विषय (topic) सुझाउँछ, अड्कल गर्न गाह्रो हुने एउटा लामो नाम।</li><li>एपमा त्यो विषयमा subscribe गर्नुहोस्।</li><li><b>सुरक्षित गरेर परीक्षण पठाउनुहोस्</b> थिच्नुहोस्। केही सेकेन्डमै तपाईंको फोन बज्नुपर्छ।</li></ol>
+<div class="note warn"><b>सावधान</b><p>विषय थाहा पाउने जोसुकैले तपाईंका चेतावनी पढ्न सक्छ, त्यसैले NAS ले सुझाएको लामो नाम नै राख्नुहोस्।</p></div>
+<h3 id="by-email"><a class="self" href="#by-email">इमेलबाट</a></h3>
+<p><b>इमेल</b> छान्नुहोस् र कहाँ पठाउने, तपाईंको इमेल सेवाको पठाउने मेल सर्भर (तपाईंको सेवाले यसलाई SMTP भन्छ), र त्यसको युजर नेम र पासवर्ड भर्नुहोस्। धेरै सेवाले यहाँ तपाईंको सधैंको पासवर्ड होइन, <i>एप पासवर्ड</i> माग्छन्: त्यो आफ्नो इमेल खाताको सुरक्षा सेटिङमा खोज्नुहोस्।</p>
+<h2 id="keep-reaching-you"><a class="self" href="#keep-reaching-you">तपाईंसम्म पुगिरहन NAS ले के गर्छ</a></h2>
+<ul><li>पठाउन नसकिएको कुरा एक हप्तासम्म फेरि-फेरि पठाउन खोजिन्छ, त्यसैले इन्टरनेट नभएको बेलाका चेतावनी पनि आइपुग्छन्।</li><li><b>हप्ताको एउटा नमस्ते</b> ले बाटो अझै चल्दैछ भनेर देखाउँछ। नमस्ते आउन छाड्यो भने NAS हेर्नुहोस्।</li><li>एक दिनसम्म असफल भएको तरिका आफैं एउटा चेतावनी हो, र डेस्कटपमा देखाइन्छ।</li><li><b>पुराना चेतावनीहरू</b> एक वर्षसम्म राखिन्छन्, <b>सेटिङहरू</b>, <b>चेतावनीहरू</b> मा।</li></ul>
+<h2 id="what-alerts-mean"><a class="self" href="#what-alerts-mean">चेतावनीहरूको अर्थ</a></h2>
+<div class="scroll"><table><thead><tr><th>चेतावनी</th><th>तपाईंका फाइल</th><th>के गर्ने</th></tr></thead><tbody><tr><td>एउटा ड्राइभ खिइँदैछ</td><td>सुरक्षित</td><td>नयाँ ड्राइभ मगाउनुहोस्, र चाँडै <a href="pools.html#when-a-drive-fails">त्यसलाई फेर्नुहोस्</a></td></tr><tr><td>एउटा ड्राइभ बिग्रियो, पूलमा ध्यान चाहिन्छ</td><td>पूलमा सुरक्षा बाँकी रहुन्जेल सुरक्षित</td><td>अहिल्यै <a href="pools.html#when-a-drive-fails">ड्राइभ फेर्नुहोस्</a></td></tr><tr><td>डाटा जाँचले क्षति भेट्यो</td><td>के मर्मत गर्न सकिएन भनेर पूलले भन्छ</td><td><b>भण्डारण</b> खोल्नुहोस्; गल्ती देखाएको ड्राइभ फेर्नुहोस्</td></tr><tr><td>एउटा पूल भरिँदैछ</td><td>सुरक्षित</td><td><a href="storage.html#when-a-pool-fills-up">ठाउँ बनाउनुहोस्</a> वा ड्राइभ थप्नुहोस्</td></tr><tr><td>सिस्टम ड्राइभ भरियो</td><td>सुरक्षित</td><td>सहायता फाइल बनाउनुहोस् र <a href="recovery.html#ask-for-help">सहयोग माग्नुहोस्</a></td></tr><tr><td>धेरै फाइल एकैचोटि बदलिए</td><td>पछिल्लो राम्रो स्न्यापसटमा ताल्चा लगाइएको छ</td><td><a href="snapshots.html#when-many-files-change-at-once">निर्णय गर्नुहोस्</a>: त्यो तपाईंले गरेको हो?</td></tr><tr><td>अर्कै ठाउँको ब्याकअप तीन दिनदेखि चलेको छैन</td><td>हालसालै ब्याकअप भएको छैन</td><td><b>सेटिङहरू</b>, <b>ब्याकअप</b> खोल्नुहोस् र किन भनेर हेर्नुहोस्</td></tr><tr><td>एउटा ठेगाना रोकियो</td><td>सुरक्षित</td><td>केही पनि होइन, त्यो तपाईं नै हुनुहुन्थ्यो भने बाहेक। <a href="safety.html#wrong-passwords">गलत पासवर्डहरू</a> हेर्नुहोस्</td></tr><tr><td>UPS ब्याट्रीमा चल्दैछ</td><td>सुरक्षित; NAS राम्ररी बन्द हुन्छ</td><td>केही पनि होइन। <a href="safety.html#a-power-cut">बत्ती जाँदा</a> हेर्नुहोस्</td></tr><tr><td>एउटा अपडेटले काम गरेन</td><td>सुरक्षित; NAS पहिलेको संस्करणमा फर्कियो</td><td>के बिग्रिएको थियो भनेर <a href="updates.html#when-an-update-does-not-work">अपडेटहरू</a> मा पढ्नुहोस्</td></tr><tr><td>चेतावनी पठाउने एउटा तरिकाले काम गर्न छाड्यो</td><td>सुरक्षित</td><td>त्यसलाई सच्याउनुहोस् वा फेर्नुहोस्, <b>सेटिङहरू</b>, <b>चेतावनीहरू</b> मा</td></tr></tbody></table></div>
+<h2 id="what-the-nas-checks-by-itself"><a class="self" href="#what-the-nas-checks-by-itself">NAS ले आफैं के जाँच्छ</a></h2>
+<div class="scroll"><table><thead><tr><th>कहिले</th><th>के</th></tr></thead><tbody><tr><td>हर समय</td><td>ड्राइभको स्वास्थ्य, पूलको अवस्था, के कति भरिएको छ, तापक्रम</td></tr><tr><td>हरेक 10 मिनेटमा</td><td>कुनै फोल्डरमा धेरै फाइल एकैचोटि बदलिए कि</td></tr><tr><td>हरेक रात</td><td>सुरक्षा अपडेट, हरेक एपको डाटाका प्रतिलिपि, अर्कै ठाउँको ब्याकअप</td></tr><tr><td>हरेक हप्ता</td><td>हरेक ड्राइभको छोटो स्व-परीक्षण, अर्कै ठाउँको ब्याकअपको जाँच</td></tr><tr><td>हरेक महिना</td><td>हरेक ड्राइभको लामो स्व-परीक्षण, र हरेक पूलको डाटा जाँच</td></tr></tbody></table></div>
+<p>जाँचहरू मध्यरातपछि चल्छन्, ड्राइभमा कहिल्यै दुईवटा एकैचोटि होइन।</p>
+<h2 id="activity"><a class="self" href="#activity">गतिविधि</a></h2>
+<figure><img src="../img/activity.webp" alt="गतिविधि: NAS कति व्यस्त छ, सबैभन्दा धेरै मेमोरी लिइरहेका एपहरू, हालका काम र परिवर्तनहरू।" loading="lazy"><figcaption>गतिविधि: NAS कति व्यस्त छ, सबैभन्दा धेरै मेमोरी लिइरहेका एपहरू, हालका काम र परिवर्तनहरू।</figcaption></figure>
+<p><b>गतिविधि</b> एपले यी देखाउँछ:</p>
+<ul><li><b>प्रोसेसर, मेमोरी र नेटवर्क</b>, हरेक पछिल्ला केही मिनेटको ग्राफसहित।</li><li><b>अहिले सबैभन्दा धेरै मेमोरी लिइरहेका</b>: त्यसो गरिरहेका एपहरू, र हरेकको सीमा।</li><li><b>हालका कामहरू</b>: NAS ले गरेका वा गर्दै गरेका काम, जस्तै पूल बनाउने, एप वा अपडेट इन्स्टल गर्ने, र त्यो पर्खिँदैछ, चलिरहेको छ, सकियो वा असफल भयो भन्नेसहित।</li><li><b>परिवर्तनहरू</b>: हरेक परिवर्तन र साइन इन, कसले, कहिले, र कुन ठेगानाबाट भन्नेसहित। 90 दिनसम्म राखिन्छ। <b>स्प्रेडसिटको रूपमा सुरक्षित गर्नुहोस्</b> ले सूचीलाई फाइलमा राख्छ।</li></ul>
+<div class="note tip"><b>सुझाव</b><p>NAS किन ढिलो छ भनेर सोच्दै हुनुहुन्छ? पहिले गतिविधि खोल्नुहोस्। आफ्नो सबै मेमोरी प्रयोग गरिरहेको कुनै एप, वा चलिरहेको डाटा जाँचले प्रायः त्यसको कारण देखाउँछ।</p></div>
+<footer>
+<div class="turn"><a class="prev" href="safety.html"><small>यसअघि</small>सुरक्षित राख्नुहोस्</a><a class="next" href="backup.html"><small>अर्को</small>अर्कै ठाउँमा ब्याकअप</a></div>
+<p class="tell">यस पृष्ठमा केही अस्पष्ट वा गलत छ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हामीलाई भन्नुहोस्</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="यस पृष्ठमा"><b>यस पृष्ठमा</b>
+<a href="#where-alerts-show">चेतावनीहरू कहाँ देखिन्छन्</a>
+<a href="#choose-how-alerts-reach-you">चेतावनी तपाईंसम्म कसरी आउने भनेर छान्नुहोस्</a>
+<a href="#keep-reaching-you">तपाईंसम्म पुगिरहन NAS ले के गर्छ</a>
+<a href="#what-alerts-mean">चेतावनीहरूको अर्थ</a>
+<a href="#what-the-nas-checks-by-itself">NAS ले आफैं के जाँच्छ</a>
+<a href="#activity">गतिविधि</a></aside>
+</body>
+</html>

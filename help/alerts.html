@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alerts and health · JhyalOS guide</title>
+<meta name="description" content="The NAS watches itself: drives, pools, backups, power and more. When something needs you, it says what is wrong, whether your files are safe, and what to do next. This page is about making sure that message reaches you, and about reading how the NAS is doing.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<script src="search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS guide</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="Nothing found. Try another word."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>English</span></summary><div><a href="alerts.html" lang="en" hreflang="en" aria-current="true">English</a>
+<a href="de/alerts.html" lang="de" hreflang="de">Deutsch</a>
+<a href="es/alerts.html" lang="es" hreflang="es">Español</a>
+<a href="fr/alerts.html" lang="fr" hreflang="fr">Français</a>
+<a href="hi/alerts.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="ja/alerts.html" lang="ja" hreflang="ja">日本語</a>
+<a href="ne/alerts.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="pt/alerts.html" lang="pt" hreflang="pt">Português</a>
+<a href="ru/alerts.html" lang="ru" hreflang="ru">Русский</a>
+<a href="zh/alerts.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">All pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Get started</h2>
+<a href="./">JhyalOS guide</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="desktop.html">The desktop</a>
+<h2>Every day</h2>
+<a href="shares.html">Shared folders</a>
+<a href="files.html">Files in the browser</a>
+<a href="people.html">People and groups</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Moving in</a>
+<h2>Storage</h2>
+<a href="storage.html">Storage</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="snapshots.html">Snapshots and old versions</a>
+<a href="encryption.html">Encrypted folders</a>
+<h2>Keep it safe</h2>
+<a href="safety.html">Keep it safe</a>
+<a href="alerts.html" aria-current="page">Alerts and health</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<h2>Look after it</h2>
+<a href="updates.html">Updates, time and reset</a>
+<a href="recovery.html">When something breaks</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<h2>Help and reference</h2>
+<a href="faq.html">Questions people ask</a>
+<a href="glossary.html">Words</a>
+<a href="commands.html">Command line</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS guide</a> <span aria-hidden="true">›</span> Keep it safe</p>
+
+<h1 id="alerts-and-health">Alerts and health</h1>
+<p class="lead">The NAS watches itself: drives, pools, backups, power and more. When something needs you, it says what is wrong, whether your files are safe, and what to do next. This page is about making sure that message reaches you, and about reading how the NAS is doing.</p>
+<figure><img src="img/alerts.webp" alt="Settings, Alerts: the ways the NAS reaches you, and past alerts." loading="lazy"><figcaption>Settings, Alerts: the ways the NAS reaches you, and past alerts.</figcaption></figure>
+<h2 id="where-alerts-show"><a class="self" href="#where-alerts-show">Where alerts show</a></h2>
+<ul><li><b>The bell</b> in the top bar counts what needs attention right now, and lists it with the time each began.</li><li><b>The Health widget</b> on the desktop says <b>Everything is working</b>, or how many things need attention.</li><li><b>A note</b> pops up in the top right when something new happens.</li><li><b>Your phone or inbox</b>, once you set up a way below. This is the one that matters: nobody looks at their NAS every day.</li></ul>
+<p>An alert goes away by itself when what caused it is fixed.</p>
+<h2 id="choose-how-alerts-reach-you"><a class="self" href="#choose-how-alerts-reach-you">Choose how alerts reach you</a></h2>
+<p>In <b>Settings</b>, then <b>Alerts</b>, press <b>Add a way to reach you</b>.</p>
+<div class="scroll"><table><thead><tr><th>Way</th><th>Good for</th><th>You need</th></tr></thead><tbody><tr><td><b>Phone notification</b></td><td>Most people</td><td>The free ntfy app. No account needed</td></tr><tr><td><b>Email</b></td><td>An inbox you read every day</td><td>The details of your mail provider's outgoing server</td></tr><tr><td><b>Webhook</b></td><td>Home Assistant, chat services and scripts</td><td>An address that takes messages</td></tr></tbody></table></div>
+<p>For each way you choose <b>which alerts</b> it gets: only urgent ones, urgent ones and warnings, or all of them. Then <b>Save and send a test</b>: a test message goes out at once. If it does not arrive, the page says what the last try failed on.</p>
+<h3 id="to-your-phone-with-ntfy"><a class="self" href="#to-your-phone-with-ntfy">To your phone, with ntfy</a></h3>
+<ol><li>Install the <b>ntfy</b> app on your phone.</li><li>In <b>Settings</b>, <b>Alerts</b>, choose <b>Phone notification</b>. The NAS suggests a topic, a long name that is hard to guess.</li><li>In the app, subscribe to that topic.</li><li>Press <b>Save and send a test</b>. Your phone should buzz within seconds.</li></ol>
+<div class="note warn"><b>Careful</b><p>Anyone who knows the topic can read your alerts, so keep the long one the NAS suggests.</p></div>
+<h3 id="by-email"><a class="self" href="#by-email">By email</a></h3>
+<p>Choose <b>Email</b> and fill in where to send it, your provider's outgoing mail server (your provider calls this SMTP), and the user name and password for it. Many providers want an <i>app password</i> here, not your usual one: look for it in your mail account's security settings.</p>
+<h2 id="keep-reaching-you"><a class="self" href="#keep-reaching-you">What the NAS does to keep reaching you</a></h2>
+<ul><li>What cannot be sent is tried again for a week, so alerts from a time without internet still arrive.</li><li><b>A weekly hello</b> shows that the path still works. If the hello stops coming, look at the NAS.</li><li>A way that has failed for a day is an alert itself, shown on the desktop.</li><li><b>Past alerts</b> are kept for a year, under <b>Settings</b>, <b>Alerts</b>.</li></ul>
+<h2 id="what-alerts-mean"><a class="self" href="#what-alerts-mean">What alerts mean</a></h2>
+<div class="scroll"><table><thead><tr><th>Alert</th><th>Your files</th><th>What to do</th></tr></thead><tbody><tr><td>A drive is wearing out</td><td>Safe</td><td>Order a replacement, and <a href="pools.html#when-a-drive-fails">replace it</a> soon</td></tr><tr><td>A drive failed, the pool needs attention</td><td>Safe while the pool has protection left</td><td><a href="pools.html#when-a-drive-fails">Replace the drive</a> now</td></tr><tr><td>A data check found damage</td><td>The pool says what could not be repaired</td><td>Open <b>Storage</b>; replace the drive that has errors</td></tr><tr><td>A pool is filling up</td><td>Safe</td><td><a href="storage.html#when-a-pool-fills-up">Make room</a> or add drives</td></tr><tr><td>The system drive is full</td><td>Safe</td><td>Make a support file and <a href="recovery.html#ask-for-help">ask for help</a></td></tr><tr><td>Many files changed at once</td><td>The last good snapshot is locked</td><td><a href="snapshots.html#when-many-files-change-at-once">Decide</a>: was it you?</td></tr><tr><td>The off-site backup has not run for three days</td><td>Not backed up lately</td><td>Open <b>Settings</b>, <b>Backup</b> and see why</td></tr><tr><td>An address was blocked</td><td>Safe</td><td>Nothing, unless it was you. See <a href="safety.html#wrong-passwords">Wrong passwords</a></td></tr><tr><td>The UPS is on battery</td><td>Safe; the NAS shuts down in order</td><td>Nothing. See <a href="safety.html#a-power-cut">A power cut</a></td></tr><tr><td>An update did not work</td><td>Safe; the NAS went back</td><td>Read what was wrong, in <a href="updates.html#when-an-update-does-not-work">Updates</a></td></tr><tr><td>A way to send alerts stopped working</td><td>Safe</td><td>Fix or replace it, in <b>Settings</b>, <b>Alerts</b></td></tr></tbody></table></div>
+<h2 id="what-the-nas-checks-by-itself"><a class="self" href="#what-the-nas-checks-by-itself">What the NAS checks by itself</a></h2>
+<div class="scroll"><table><thead><tr><th>When</th><th>What</th></tr></thead><tbody><tr><td>All the time</td><td>Drive health, pool state, how full things are, temperatures</td></tr><tr><td>Every 10 minutes</td><td>Whether many files changed at once in a folder</td></tr><tr><td>Every night</td><td>Security updates, copies of each app's data, the off-site backup</td></tr><tr><td>Every week</td><td>A short self-test of each drive, a check of the off-site backup</td></tr><tr><td>Every month</td><td>A long self-test of each drive, and a data check of each pool</td></tr></tbody></table></div>
+<p>Checks run in the small hours, never two at once on the drives.</p>
+<h2 id="activity"><a class="self" href="#activity">Activity</a></h2>
+<figure><img src="img/activity.webp" alt="Activity: how busy the NAS is, the apps using the most memory, recent jobs and changes." loading="lazy"><figcaption>Activity: how busy the NAS is, the apps using the most memory, recent jobs and changes.</figcaption></figure>
+<p>The <b>Activity</b> app shows:</p>
+<ul><li><b>Processor, memory and network</b>, each with a graph of the last minutes.</li><li><b>Using the most memory right now</b>: the apps that do, and each one's limit.</li><li><b>Recent jobs</b>: work the NAS did or is doing, such as building a pool, installing an app or an update, with whether it is waiting, running, done or failed.</li><li><b>Changes</b>: every change and sign-in, with who, when, and from which address. Kept for 90 days. <b>Save as a spreadsheet</b> saves the list.</li></ul>
+<div class="note tip"><b>Tip</b><p>Wondering why the NAS is slow? Open Activity first. An app using all of its memory, or a data check running, usually explains it.</p></div>
+<footer>
+<div class="turn"><a class="prev" href="safety.html"><small>Before this</small>Keep it safe</a><a class="next" href="backup.html"><small>Next</small>Off-site backup</a></div>
+<p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="On this page"><b>On this page</b>
+<a href="#where-alerts-show">Where alerts show</a>
+<a href="#choose-how-alerts-reach-you">Choose how alerts reach you</a>
+<a href="#keep-reaching-you">What the NAS does to keep reaching you</a>
+<a href="#what-alerts-mean">What alerts mean</a>
+<a href="#what-the-nas-checks-by-itself">What the NAS checks by itself</a>
+<a href="#activity">Activity</a></aside>
+</body>
+</html>

@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sicher halten · JhyalOS-Anleitung</title>
+<meta name="description" content="Fünf Dinge machen ein NAS für zu Hause sicher: eine Verbindung, die niemand mitlesen kann, ein zweiter Schritt bei der Anmeldung, ein Weg von außen, der nichts zum Internet hin öffnet, ein Plan für Stromausfälle und ein Backup. Diese Seite behandelt die ersten vier.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Anleitung"><b>JhyalOS-Anleitung</b>
-<a href="./">Hier anfangen</a>
-<a href="install.html">Installieren</a>
-<a href="setup.html">Ersteinrichtung</a>
-<a href="shares.html">Freigegebene Ordner</a>
-<a href="moving.html">Einziehen</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html" aria-current="page">Sicher halten</a>
-<a href="backup.html">Externes Backup</a>
-<a href="network.html">Netzwerk und Adresse</a>
-<a href="encryption.html">Verschlüsselte Ordner</a>
-<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
-<a href="updates.html">Updates</a>
-<a href="recovery.html">Wenn etwas kaputtgeht</a>
-<a href="commands.html">Befehlszeile</a>
-<div class="langs" aria-label="Sprachen"><a href="../safety.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../safety.html" lang="en" hreflang="en">English</a>
 <a href="../de/safety.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
 <a href="../es/safety.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/safety.html" lang="fr" hreflang="fr">Français</a>
@@ -31,30 +23,86 @@
 <a href="../ne/safety.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/safety.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/safety.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="keep-it-safe">Sicher halten</h1>
-<h2 id="trust-the-nas-s-certificate">Dem Zertifikat des NAS vertrauen</h2>
-<p>Dein Browser meldet „nicht sicher“, weil er dein NAS noch nicht kennt. Drücke unter <b>Einstellungen</b>, dann <b>Sicherheit</b>, auf <b>Sicher verbinden</b>. Dort stehen die Schritte für dein Telefon oder deinen Computer. Danach benutzt du <code>https://attic.local</code>, und niemand im Netzwerk kann mitlesen.</p>
-<p>Wenn alle deine Geräte https nutzen, kannst du http dort ausschalten.</p>
-<h2 id="two-step-sign-in">Anmeldung in zwei Schritten</h2>
-<p>Drücke oben rechts auf deinen Buchstaben, dann auf <b>Anmeldung in zwei Schritten</b>. Ab dann brauchst du außer deinem Passwort auch einen Code von deinem Telefon. Bewahre die Wiederherstellungscodes auf Papier auf.</p>
-<h2 id="passkeys">Passkeys</h2>
-<p>Ein Passkey meldet dich mit deinem Fingerabdruck, deinem Gesicht oder der PIN deines Telefons oder Computers an, statt mit dem Passwort. Drücke oben rechts auf deinen Buchstaben, dann auf <b>Passkeys</b> und <b>Passkey hinzufügen</b>. Das braucht die sichere Adresse: Vertraue zuerst dem Zertifikat, wie oben beschrieben. Füge für jedes Gerät einen hinzu; die Anmeldeseite bietet dann <b>Mit Passkey anmelden</b> an.</p>
+<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html" aria-current="page">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Sicher halten</p>
+
+<h1 id="sicher-halten">Sicher halten</h1>
+<p class="lead">Fünf Dinge machen ein NAS für zu Hause sicher: eine Verbindung, die niemand mitlesen kann, ein zweiter Schritt bei der Anmeldung, ein Weg von außen, der nichts zum Internet hin öffnet, ein Plan für Stromausfälle und ein Backup. Diese Seite behandelt die ersten vier.</p>
+<div class="scroll"><table><thead><tr><th>Tu das</th><th>Dauert</th><th>Warum</th></tr></thead><tbody><tr><td><a href="#trust-the-nas-s-certificate">Vertraue dem Zertifikat des NAS</a></td><td>2 Minuten pro Gerät</td><td>Niemand in deinem Netzwerk kann dein Passwort mitlesen</td></tr><tr><td><a href="#two-step-sign-in">Schalte die Anmeldung in zwei Schritten ein</a></td><td>5 Minuten</td><td>Ein gestohlenes Passwort reicht nicht</td></tr><tr><td><a href="alerts.html">Wähle, wie dich Meldungen erreichen</a></td><td>5 Minuten</td><td>Du hörst rechtzeitig von einem ausfallenden Laufwerk</td></tr><tr><td><a href="backup.html">Richte ein externes Backup ein</a></td><td>20 Minuten</td><td>Feuer und Diebstahl können nicht alles nehmen</td></tr></tbody></table></div>
+<h2 id="trust-the-nas-s-certificate"><a class="self" href="#trust-the-nas-s-certificate">Vertraue dem Zertifikat des NAS</a></h2>
+<p>Dein Browser sagt „nicht sicher“, weil er dein NAS noch nicht kennt. Bis er es kennt, könnten andere in deinem Netzwerk mitlesen, was du eingibst, auch dein Passwort.</p>
+<ol><li>Drücke in <b>Einstellungen</b>, dann <b>Sicherheit</b>, auf <b>Sicher verbinden</b>. Die Anmeldeseite hat dieselbe Taste.</li><li>Wähle dein Gerät: iPhone oder iPad, Android, Mac, Windows oder Linux und Firefox. Die Seite zeigt die Schritte dafür und eine Taste <b>Herunterladen</b> für das Zertifikat des NAS.</li><li>Folge den Schritten. Sie enden damit, dass du die sichere Adresse öffnest, etwa <code>https://attic.local</code>.</li></ol>
+<p>Mach das einmal auf jedem Telefon und Computer. Wenn alle deine Geräte https nutzen, schalte dort <b>Immer die sichere Adresse verwenden</b> ein.</p>
+<div class="note note"><b>Gut zu wissen</b><p>Wem vertraust du da? Das NAS hat sein eigenes Zertifikat bei der Einrichtung erstellt, und sein Schlüssel verlässt das NAS nie. Es kann nur für Namen bürgen, die auf <code>.local</code> enden, und für Adressen in einem Heimnetz, nie für andere Websites.</p></div>
+<div class="note tip"><b>Tipp</b><p>Mit <a href="network.html#your-own-web-address">einer eigenen Webadresse</a> vertrauen Browser dem NAS schon, und auf den einzelnen Geräten muss nichts eingerichtet werden.</p></div>
+<h2 id="two-step-sign-in"><a class="self" href="#two-step-sign-in">Anmeldung in zwei Schritten</a></h2>
+<p>Mit der Anmeldung in zwei Schritten brauchst du zusätzlich zu deinem Passwort einen Code von deinem Telefon, sodass ein gestohlenes Passwort nicht reicht.</p>
+<ol><li>Installiere eine Authenticator-App auf deinem Telefon, falls du keine hast. Jede ist geeignet.</li><li>Drücke oben rechts auf deinen Buchstaben, dann auf <b>Anmeldung in zwei Schritten</b> und <b>Einschalten</b>.</li><li>Scanne den QR-Code mit der App und gib den Code ein, den sie anzeigt.</li><li>Schreib die zehn Wiederherstellungscodes auf und bewahre sie auf Papier auf. Jeder funktioniert einmal, falls du dein Telefon verlierst. Sie werden nicht noch einmal angezeigt.</li></ol>
+<p>Sie gilt für die Weboberfläche. Freigegebene Ordner nutzen weiter nur dein Passwort, weil die Dateifreigabe keine Möglichkeit hat, nach einem Code zu fragen.</p>
+<p>Telefon und Codes verloren? Ein Administrator kann die Anmeldung in zwei Schritten für dich unter <b>Personen</b> ausschalten. Beim Eigentümer erledigt das <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a> das.</p>
+<h2 id="passkeys"><a class="self" href="#passkeys">Passkeys</a></h2>
+<p>Ein Passkey meldet dich mit deinem Fingerabdruck, deinem Gesicht oder der PIN deines Telefons oder Computers an, statt mit dem Passwort. Drücke oben rechts auf deinen Buchstaben, dann auf <b>Passkeys</b> und <b>Passkey hinzufügen</b>. Er braucht die sichere Adresse: Vertraue zuerst dem Zertifikat, wie oben. Füge für jedes Gerät einen hinzu; die Anmeldeseite bietet dann <b>Mit Passkey anmelden</b> an.</p>
 <p>Ein Passkey zählt als beide Schritte einer Anmeldung in zwei Schritten. Geht ein Gerät verloren, entferne seinen Passkey an derselben Stelle. Ein Administrator kann unter <b>Personen</b> alle Passkeys einer Person entfernen.</p>
-<h2 id="wrong-passwords">Falsche Passwörter</h2>
-<p>Nach mehreren falschen Passwörtern wird die Adresse, von der sie kamen, eine Weile gesperrt, für die Webseite und für freigegebene Ordner. Hast du dich selbst ausgesperrt, entsperre die Adresse von einem anderen Gerät aus unter <b>Einstellungen</b> oder im <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a>.</p>
-<h2 id="use-it-away-from-home">Unterwegs nutzen</h2>
-<p>Öffne für das NAS keine Ports an deinem Router. Nutze <b>Einstellungen</b>, dann <b>Fernzugriff</b>:</p>
+<h2 id="wrong-passwords"><a class="self" href="#wrong-passwords">Falsche Passwörter</a></h2>
+<p>Fünf falsche Passwörter im Browser oder 20 an einem freigegebenen Ordner sperren die Adresse, von der sie kamen, für 15 Minuten, und jedes Mal länger, bis zu einem Tag. Die Sperre gilt für die Webseite und für freigegebene Ordner. Konten werden nie gesperrt, sodass dich niemand aussperren kann, indem er deinen Namen durchprobiert.</p>
+<p><b>Einstellungen</b>, <b>Sicherheit</b> listet <b>Gesperrte Adressen</b> auf, mit <b>Entsperren</b> daneben. Wenn du dich selbst gesperrt hast, entsperre dich von einem anderen Gerät aus in den <b>Einstellungen</b> oder über das <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a>.</p>
+<h2 id="use-it-away-from-home"><a class="self" href="#use-it-away-from-home">Unterwegs nutzen</a></h2>
+<div class="note warn"><b>Vorsicht</b><p>Öffne keine Ports an deinem Router für das NAS. Heim-NAS, die aus dem ganzen Internet erreichbar sind, werden den ganzen Tag angegriffen.</p></div>
+<p>Nutze <b>Einstellungen</b>, dann <b>Fernzugriff</b>:</p>
 <ol><li>Schalte ihn ein. Das NAS lädt Tailscale herunter.</li><li>Drücke <b>Bei Tailscale anmelden</b> und verbinde das NAS mit deinem Konto.</li><li>Installiere die Tailscale-App auf deinem Telefon oder Laptop und melde dich beim selben Konto an.</li></ol>
-<p>Dann erreichst du das NAS von überall unter der Adresse, die dort angezeigt wird. Tailscale ist ein eigenes Unternehmen. Es sieht, welche deiner Geräte sich verbinden, nicht, was sie senden.</p>
-<h2 id="a-power-cut">Ein Stromausfall</h2>
-<p>Mit einer UPS, einer Batterie zwischen Steckdose und NAS, fährt das NAS geordnet herunter, bevor die Batterie leer ist, sodass nichts halb geschrieben bleibt. Schließ das USB-Kabel der UPS am NAS an, öffne <b>Einstellungen</b>, <b>Dieses NAS</b> und drücke unter <b>Stromausfälle</b> auf <b>UPS einrichten</b>. Das NAS sucht sie und zeigt dann, wie voll die Batterie ist. Wähle, wann heruntergefahren wird: nach einigen Minuten ohne Strom oder wenn die Batterie fast leer ist.</p>
-<p>Ist die UPS an ein anderes NAS oder einen anderen Computer angeschlossen, der sie im Netzwerk teilt (NUT), wähle <b>An einem anderen NAS oder Computer</b> und gib seine Adresse sowie den Namen und das Passwort ein, die er verlangt. Bei einem Synology ist der Name <code>monuser</code>.</p>
+<p>Du erreichst das NAS dann von überall unter der dort angezeigten Adresse. Tailscale ist eine eigene Firma. Sie sieht, welche deiner Geräte sich verbinden, nicht, was sie senden.</p>
+<h2 id="a-power-cut"><a class="self" href="#a-power-cut">Ein Stromausfall</a></h2>
+<p>Mit einer UPS, einem Akku zwischen Steckdose und NAS, fährt das NAS geordnet herunter, bevor der Akku leer ist, sodass nichts halb geschrieben zurückbleibt. Schließ das USB-Kabel der UPS an das NAS an, öffne <b>Einstellungen</b>, <b>Dieses NAS</b> und drücke unter <b>Stromausfälle</b> auf <b>UPS einrichten</b>. Das NAS sucht sie und zeigt dann, wie voll der Akku ist. Wähle, wann heruntergefahren werden soll: nach einigen Minuten ohne Strom oder wenn der Akku fast leer ist.</p>
+<p>Ist die UPS an ein anderes NAS oder einen anderen Computer angeschlossen, das oder der sie im Netzwerk teilt (NUT), wähle <b>An einem anderen NAS oder Computer</b> und gib seine Adresse sowie den Namen und das Passwort ein, die es verlangt. Bei einer Synology lautet der Name <code>monuser</code>.</p>
 <p>Damit das NAS von selbst wieder startet, wenn der Strom zurück ist, schalte im BIOS „restore after power loss“ ein.</p>
-<h2 id="more">Mehr</h2>
+<h2 id="more"><a class="self" href="#more">Mehr</a></h2>
 <ul><li><a href="backup.html">Ein Backup an einem anderen Ort</a></li><li><a href="network.html">Eine feste Adresse, gebündelte Anschlüsse und eine eigene Webadresse</a></li><li><a href="encryption.html">Verschlüsselte Ordner</a></li></ul>
-<p class="next"><a href="backup.html">Weiter: Externes Backup</a></p>
+<footer>
+<div class="turn"><a class="prev" href="encryption.html"><small>Davor</small>Verschlüsselte Ordner</a><a class="next" href="alerts.html"><small>Weiter</small>Meldungen und Zustand</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#trust-the-nas-s-certificate">Vertraue dem Zertifikat des NAS</a>
+<a href="#two-step-sign-in">Anmeldung in zwei Schritten</a>
+<a href="#passkeys">Passkeys</a>
+<a href="#wrong-passwords">Falsche Passwörter</a>
+<a href="#use-it-away-from-home">Unterwegs nutzen</a>
+<a href="#a-power-cut">Ein Stromausfall</a>
+<a href="#more">Mehr</a></aside>
 </body>
 </html>

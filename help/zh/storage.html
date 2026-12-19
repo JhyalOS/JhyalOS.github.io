@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>存储 · JhyalOS 指南</title>
+<meta name="description" content="在“存储”里，你可以查看硬盘，把它们合并成存储池，创建文件夹，并检查一切是否健康。本页先把几个概念讲清楚，再讲每件事怎么做。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html" aria-current="page">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 存储</p>
+
+<h1 id="part-0">存储</h1>
+<p class="lead">在“存储”里，你可以查看硬盘，把它们合并成存储池，创建文件夹，并检查一切是否健康。本页先把几个概念讲清楚，再讲每件事怎么做。</p>
+<figure><img src="../img/storage.webp" alt="存储，概览：每个存储池的已用程度、它的硬盘，以及上一次数据检查。" loading="lazy"><figcaption>存储，概览：每个存储池的已用程度、它的硬盘，以及上一次数据检查。</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">硬盘、存储池、文件夹</a></h2>
+<ul><li><b>硬盘</b>是 NAS 里的机械硬盘或 SSD。<b>系统盘</b>里装着 JhyalOS 本身，与你的文件分开存放。</li><li><b>存储池</b>把其余的硬盘合并成一个存放文件的地方。大多数类型的存储池都会保留足够的备用副本，这样即使坏了一块硬盘，也不会丢失任何内容。</li><li><b>文件夹</b>位于存储池上：照片、文档、备份。每个文件夹都可以有自己的容量限制、自己的<a href="snapshots.html">快照</a>，以及自己的<a href="encryption.html">加密</a>。</li><li><b>共享文件夹</b>是放到网络上的文件夹。请参阅<a href="shares.html">共享文件夹</a>。</li></ul>
+<p>“存储”的侧边有三个部分：<b>概览</b>（存储池）、<b>硬盘</b>，以及<b>文件夹和快照</b>。警告和正在进行的工作，在这三个部分里都会显示。</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">创建存储池</a></h2>
+<ol><li>在<b>存储</b>中，按<b>新建存储池</b>。</li><li>给它起个名字，例如 <code>tank</code>。</li><li>勾选要使用的硬盘。只会提供空硬盘。</li><li>选择存储池如何保护你的文件。窗口会显示每种选择能留下多少可用空间。</li><li>按<b>创建存储池</b>。</li></ol>
+<div class="scroll"><table><thead><tr><th>选项</th><th>硬盘</th><th>可以损坏几块</th><th>可用于文件的空间</th></tr></thead><tbody><tr><td>镜像</td><td>2 块或更多</td><td>除一块以外的所有硬盘</td><td>一块硬盘的容量</td></tr><tr><td>单盘保护</td><td>3 块或更多</td><td>一块</td><td>所有硬盘减去一块</td></tr><tr><td>双盘保护</td><td>4 块或更多</td><td>两块</td><td>所有硬盘减去两块</td></tr><tr><td>弹性存储池</td><td>2 块或更多，容量不限</td><td>一块或两块</td><td>所有硬盘减去最大的一块或两块</td></tr><tr><td>无保护</td><td>1 块</td><td>不能损坏</td><td>这块硬盘的容量</td></tr></tbody></table></div>
+<div class="note warn"><b>注意</b><p>创建存储池会抹掉你勾选的硬盘。已存有内容的硬盘会显示<b>已有数据</b>，在你自己把它<b>抹掉</b>之前不会被提供。</p></div>
+<p>每个存储池都会留出一小部分，2%，这样即使存储池满了，仍然可以删除东西。</p>
+<p>关于容量不同的硬盘、以后再添加硬盘、读取缓存和硬盘休眠，请参阅<a href="pools.html">适合你硬盘的存储池</a>。</p>
+<h2 id="folders"><a class="self" href="#folders">文件夹</a></h2>
+<figure><img src="../img/folders.webp" alt="文件夹和快照：每个文件夹存了多少内容，以及保留了多少个快照。" loading="lazy"><figcaption>文件夹和快照：每个文件夹存了多少内容，以及保留了多少个快照。</figcaption></figure>
+<ol><li>打开<b>文件夹和快照</b>，按<b>新建文件夹</b>。</li><li>选择存储池和名称。</li><li>如果愿意，可以给它设一个<b>容量限制</b>，这样某一个文件夹（比如备份）就不会把存储池塞满。</li><li>如果希望硬盘被偷走后里面的内容也无法读取，请勾选<b>加密此文件夹</b>。这一项以后不能再添加。请参阅<a href="encryption.html">加密文件夹</a>。</li><li>按<b>创建文件夹</b>。</li></ol>
+<p>文件夹的<b>设置</b>里有它的容量限制，以及保留多少个快照。要把它放到网络上，请前往<a href="shares.html#share-with-your-family">共享文件夹</a>。</p>
+<p>正在被应用使用的文件夹，或者带有锁定快照的文件夹，不能在它们仍在使用时被删除。</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">硬盘健康状况</a></h2>
+<figure><img src="../img/drives.webp" alt="硬盘：NAS 中的每块硬盘，以及它的健康状况和用途。" loading="lazy"><figcaption>硬盘：NAS 中的每块硬盘，以及它的健康状况和用途。</figcaption></figure>
+<p><b>硬盘</b>会列出每块硬盘的容量、类型、温度和健康状况：</p>
+<div class="scroll"><table><thead><tr><th>健康状况</th><th>含义</th><th>该做什么</th></tr></thead><tbody><tr><td><b>良好</b></td><td>硬盘没有报告任何问题</td><td>什么都不用做</td></tr><tr><td><b>正在老化</b></td><td>硬盘已开始报告错误。你的文件仍然安全</td><td>现在就订购替换的硬盘，并尽快<a href="pools.html#when-a-drive-fails">替换它</a></td></tr><tr><td><b>即将损坏</b></td><td>硬盘预计会损坏，或者已经损坏</td><td>马上替换</td></tr><tr><td><b>无报告</b></td><td>硬盘没有说明自己的状态。USB 硬盘盒里常见</td><td>时不时运行一次硬盘检测</td></tr></tbody></table></div>
+<p>NAS 会在凌晨自动运行：每周对每块硬盘做一次简短自检，每月做一次长时间自检，绝不会两块同时进行。</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">检测新硬盘或旧硬盘</a></h3>
+<p>在你放心地把文件交给一块硬盘之前，<b>检测硬盘</b>会把整块硬盘写一遍，再读回来。大容量硬盘需要几个小时，而且会抹掉硬盘上的内容。通过检测的硬盘会显示<b>已通过检测</b>。</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">存储池健康状况</a></h2>
+<p>存储池要么是<b>正常</b>，要么<b>需要注意</b>：有硬盘丢失或即将损坏，但你的文件仍然可用。这时存储池会显示是哪块硬盘，并在旁边显示<b>替换</b>按钮。具体步骤请见<a href="pools.html#when-a-drive-fails">硬盘损坏时</a>。</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">数据检查</a></h3>
+<p>每隔 30 天，NAS 会读取存储池中的每个文件，并与它的备用副本比对。硬盘自己没有察觉的损坏会被发现，并用备用副本修复。存储池会显示上一次检查的时间以及发现了什么。<b>立即检查数据</b>可以手动开始一次；这期间仍然可以使用 NAS。</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">存储池满了</a></h2>
+<p>存储池快满时，你会收到提醒。超过 95% 满时，存储池会放弃最旧的定时快照来腾出空间，每个文件夹保留最新的两个快照，以及所有手动拍摄的快照。你也可以自己腾出空间：</p>
+<ul><li>在<a href="files.html#deleted-by-mistake">文件</a>中清空<b>最近删除</b>，</li><li>在<b>文件夹和快照</b>下删除旧快照，</li><li>移除你不用的应用，或者</li><li><a href="pools.html#adding-drives">添加硬盘</a>。</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">来自另一台 NAS 的存储池</a></h2>
+<p>把它的所有硬盘都接上。<b>存储</b>会找到这个存储池，并显示<b>找到另一个存储池</b>和<b>导入</b>。上面的任何内容都不会被抹掉。JhyalOS 创建的存储池，以及 TrueNAS 等其他 ZFS 系统创建的存储池，都可以这样处理。</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">销毁存储池</a></h2>
+<p><b>销毁</b>会删除存储池及其上的一切内容，并要求你输入它的名称。存有应用数据或锁定快照的存储池，在这些内容清除之前无法销毁。</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>上一页</small>把文件搬进来</a><a class="next" href="pools.html"><small>下一页</small>适合你硬盘的存储池</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#drives-pools-folders">硬盘、存储池、文件夹</a>
+<a href="#make-a-pool">创建存储池</a>
+<a href="#folders">文件夹</a>
+<a href="#drive-health">硬盘健康状况</a>
+<a href="#pool-health">存储池健康状况</a>
+<a href="#when-a-pool-fills-up">存储池满了</a>
+<a href="#a-pool-from-another-nas">来自另一台 NAS 的存储池</a>
+<a href="#destroy-a-pool">销毁存储池</a></aside>
+</body>
+</html>

@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>インストール · JhyalOS ガイド</title>
+<meta name="description" content="PC や Raspberry Pi に JhyalOS を入れます。所要時間は約 30 分で、ほとんどは待ち時間です。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
-<a href="./">はじめに</a>
-<a href="install.html" aria-current="page">インストール</a>
-<a href="setup.html">初期セットアップ</a>
-<a href="shares.html">共有フォルダー</a>
-<a href="moving.html">引っ越し</a>
-<a href="apps.html">アプリ</a>
-<a href="safety.html">安全に使う</a>
-<a href="backup.html">オフサイトバックアップ</a>
-<a href="network.html">ネットワークとアドレス</a>
-<a href="encryption.html">暗号化フォルダー</a>
-<a href="pools.html">ドライブに合ったプール</a>
-<a href="updates.html">アップデート</a>
-<a href="recovery.html">問題が起きたとき</a>
-<a href="commands.html">コマンドライン</a>
-<div class="langs" aria-label="言語"><a href="../install.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../install.html" lang="en" hreflang="en">English</a>
 <a href="../de/install.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/install.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/install.html" lang="fr" hreflang="fr">Français</a>
@@ -31,45 +23,99 @@
 <a href="../ne/install.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/install.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/install.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="install">インストール</h1>
-<p>方法は 2 つあります。<b>ディスクイメージ</b>は完全なシステムで、アップデートを元に戻せるのはこちらです。<b>インストールスクリプト</b>は、ご自身で管理している Debian または Raspberry Pi のシステムに JhyalOS を入れます。</p>
-<p class="note">ディスクイメージは、まだ仮想マシンでしか試していません。実機では、今のところインストールスクリプトのほうが安心です。</p>
-<h2 id="with-the-disk-image-on-a-pc">ディスクイメージで PC に入れる</h2>
+<a href="../zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html" aria-current="page">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> はじめに</p>
+
+<h1 id="part-0">インストール</h1>
+<p class="lead">PC や Raspberry Pi に JhyalOS を入れます。所要時間は約 30 分で、ほとんどは待ち時間です。</p>
+<p>方法は 2 つあります。<b>ディスクイメージ</b> は完全なシステムで、アップデートを元に戻せるのはこちらです。<b>インストールスクリプト</b> は、ご自身で管理している Debian または Raspberry Pi のシステムに JhyalOS を入れます。</p>
+<div class="scroll"><table><thead><tr><th></th><th>ディスクイメージ</th><th>インストールスクリプト</th></tr></thead><tbody><tr><td>得られるもの</td><td>完全なシステム。ほかに設定するものはありません</td><td>ご自身の Debian システムの上に入れた JhyalOS</td></tr><tr><td>アップデート</td><td><b>設定</b> で行い、失敗したときは自動で元に戻ります</td><td>新しいインストーラーを実行します</td></tr><tr><td>おすすめの方</td><td>ほとんどの方。実機で動作が確認できたあと</td><td>今のところ、および Debian に詳しい方</td></tr></tbody></table></div>
+<div class="note warn"><b>注意</b><p>ディスクイメージは、まだ仮想マシンでしか試していません。実機では、今のところインストールスクリプトのほうが安心です。</p></div>
+<h2 id="where-to-get-it"><a class="self" href="#where-to-get-it">ダウンロード先</a></h2>
+<p>ダウンロードは<a href="https://github.com/JhyalOS/JhyalOS/releases" rel="noreferrer">リリースのページ</a>にあります。各リリースには <code>SHA256SUMS</code> というファイルが付いています。ダウンロードしたファイルが欠けずに届いたか確かめるには、両方を置いたフォルダーで <code>shasum -a 256 -c SHA256SUMS</code> を実行します。</p>
+<h2 id="with-the-disk-image-on-a-pc"><a class="self" href="#with-the-disk-image-on-a-pc">ディスクイメージで PC に入れる</a></h2>
 <p>8 GB 以上の USB メモリと、NAS 側にシステム専用の 15 GB 以上の小さな SSD が必要です。コンピューターの設定で Secure Boot をオフにしてください。</p>
 <ol><li>イメージを展開し、balenaEtcher や Raspberry Pi Imager などのプログラムで USB メモリに書き込みます。</li><li>画面とキーボードをつないだ状態で、コンピューターを USB メモリから起動します。</li><li>画面のメニューで <b>Install JhyalOS onto a drive in this computer</b>（このコンピューターのドライブに JhyalOS をインストール）を選びます。ドライブの一覧が表示されます。プールに属しているドライブは選べません。</li><li>ドライブの名前を入力します。<b>そのドライブの内容はすべて消去されます。</b></li><li>シャットダウンして USB メモリを抜き、もう一度コンピューターの電源を入れます。</li></ol>
-<p>そのあと、画面に表示されたアドレスをブラウザーで開きます。</p>
-<h2 id="with-the-image-for-a-raspberry-pi">Raspberry Pi 用のイメージで入れる</h2>
+<p>そのあと、画面に表示されたアドレスをブラウザーで開き、<a href="setup.html">はじめてのセットアップ</a>に進みます。</p>
+<h2 id="with-the-image-for-a-raspberry-pi"><a class="self" href="#with-the-image-for-a-raspberry-pi">Raspberry Pi 用のイメージで入れる</a></h2>
 <p>Raspberry Pi 5、またはメモリ 4 GB 以上の Raspberry Pi 4 向けです。システム専用の 16 GB 以上の SD カード、できれば SSD が必要です。ファイル用のドライブは別に用意します。</p>
 <ol><li>Raspberry Pi Imager でボードを選び、<b>Use custom</b>（カスタムイメージを使う）から Raspberry Pi 用の JhyalOS イメージを選びます。設定を変更するか聞かれたら「いいえ」を選んでください。その設定は別のシステム用です。</li><li>書き込みます。<b>そのカードまたはドライブの内容はすべて消去されます。</b></li><li>Pi に挿し、ネットワークケーブルをつないで電源を入れます。最初の起動には数分かかります。</li></ol>
 <p>そのあと、ブラウザーで <code>http://jhyal.local</code> を開きます。</p>
-<p class="note">このイメージは、まだ実際の Raspberry Pi では試していません。Pi 4 が起動しない場合は、まずブートローダーを最新にしてください。Raspberry Pi Imager の <b>Misc utility images</b>（その他のユーティリティイメージ）にあります。</p>
-<h2 id="with-the-install-script">インストールスクリプトで入れる</h2>
+<div class="note note"><b>知っておくと便利</b><p>このイメージは、まだ実際の Raspberry Pi では試していません。Pi 4 が起動しない場合は、まずブートローダーを最新にしてください。Raspberry Pi Imager の <b>Misc utility images</b>（その他のユーティリティイメージ）にあります。</p></div>
+<h2 id="with-the-install-script"><a class="self" href="#with-the-install-script">インストールスクリプトで入れる</a></h2>
 <p>JhyalOS は Debian 13、またはそれをもとにした 64 ビット版 Raspberry Pi OS の上にインストールします。新しくインストールしたシステムを使ってください。JhyalOS は共有とドライブを自分で管理するので、同じことをするほかのプログラムがあると邪魔になります。</p>
-<h3 id="on-a-pc">PC の場合</h3>
+<h3 id="on-a-pc"><a class="self" href="#on-a-pc">PC の場合</a></h3>
 <ol><li>システムドライブに <a href="https://www.debian.org/distrib/" rel="noreferrer">Debian 13</a> を入れます。何をインストールするか聞かれたら、「SSH server」と「standard system utilities」だけを選びます。デスクトップは不要です。</li><li><code>amd64</code> 用の JhyalOS のダウンロードをコピーして展開します。</li><li>インストーラーを実行します。</li></ol>
 <pre><code>tar xzf jhyalos-*-amd64.tar.gz
 cd jhyalos-*-amd64
 sudo ./install.sh</code></pre>
-<h3 id="on-a-raspberry-pi">Raspberry Pi の場合</h3>
-<ol><li>Raspberry Pi Imager で「Raspberry Pi OS Lite (64-bit)」を SSD または SD カードに書き込みます。設定で SSH をオンにし、ユーザー名とパスワードを決めます。</li><li><code>arm64</code> 用のダウンロードを使い、上と同じ 3 つのコマンドを実行します。</li></ol>
-<p>Raspberry Pi では、ドライブは USB か NVMe ボードでつなぎます。電源付きのドライブケースを使ってください。Pi 本体の電源で複数のドライブを動かすことが、トラブルのいちばん多い原因です。</p>
-<h3 id="on-other-arm-boards">そのほかの ARM ボード</h3>
-<p>Orange Pi 5、Radxa Rock 5、NanoPi R6 など、Rockchip RK3588 または RK3588S プロセッサーを搭載したボードは動作する見込みですが、リリースごとのテストはしていません。ボードに <a href="https://www.armbian.com/" rel="noreferrer">Armbian</a> の Debian 13 (Trixie)「minimal」システムを入れ、<code>arm64</code> 用のダウンロードで同じ 3 つのコマンドを実行します。スクリプトが Armbian のカーネルを見つけ、それに合わせて ZFS をコンパイルします。</p>
-<div class="scroll"><table><tr><th>ボード</th><th></th></tr><tr><td>Raspberry Pi 5、メモリ 4 GB 以上の Raspberry Pi 4、Compute Module 4 と 5</td><td>リリースごとにテスト済み</td></tr><tr><td>Armbian 上の Rockchip RK3588 / RK3588S ボード</td><td>動作する見込み</td></tr><tr><td>Debian 13 または Armbian 上の、メモリ 4 GB 以上のそのほかの 64 ビット ARM ボード</td><td>未確認。スクリプトはその旨を伝えて続行します。結果をぜひお知らせください</td></tr><tr><td>Raspberry Pi 3 以前、Pi Zero、32 ビットのもの、メモリ 2 GB 未満のもの</td><td>非対応。スクリプトは理由を伝えて停止します</td></tr></table></div>
-<p>何もインストールせずに、スクリプトがボードをどう判断するか確かめるには: <code>sudo ./install.sh --check</code></p>
-<h3 id="measure-it">速さを測る</h3>
-<p>ダウンロードには、JhyalOS が目指す速さに NAS が届いているかを調べる 2 つ目のスクリプトが入っています。メモリの使用量、電源を入れてから Web ページが応答するまでの時間、デスクトップが開く速さ、ネットワーク経由でファイルをコピーする速さを測ります。1 つ目は電源を入れて 5 分間そのままにしたあと NAS 上で、2 つ目は同じネットワーク上の別のコンピューターで実行します。</p>
-<pre><code>sudo ./speed.sh here
-./speed.sh from jhyal.local Family sita</code></pre>
-<p>ディスクイメージでは、1 つ目は <code>sudo /usr/lib/jhyal/speed.sh here</code> です。コピーの測定には、別のコンピューターに <code>smbclient</code> が必要です。出力された結果をプロジェクトのページでハードウェアレポートとして共有していただくと、お使いのボードが一覧の上位に上がることがあります。</p>
-<h3 id="what-the-script-does">スクリプトがすること</h3>
+<h3 id="on-a-raspberry-pi"><a class="self" href="#on-a-raspberry-pi">Raspberry Pi の場合</a></h3>
+<ol><li>Raspberry Pi Imager で「Raspberry Pi OS Lite (64-bit)」を SSD または SD カードに書き込みます。その設定で SSH をオンにし、ご自分のユーザー名とパスワードを決めます。</li><li><code>arm64</code> 用のダウンロードを使い、上と同じ 3 つのコマンドを実行します。</li></ol>
+<div class="note tip"><b>ヒント</b><p>Raspberry Pi では、ドライブは USB か NVMe ボードでつなぎます。専用の電源が付いたドライブケースを使ってください。Pi の電源だけで何台ものドライブを動かすのが、トラブルの最大の原因です。</p></div>
+<h3 id="on-other-arm-boards"><a class="self" href="#on-other-arm-boards">そのほかの ARM ボード</a></h3>
+<p>Orange Pi 5、Radxa Rock 5、NanoPi R6 など、Rockchip RK3588 または RK3588S プロセッサーのボードは動くと見込まれていますが、リリースごとのテストは行っていません。ボードに <a href="https://www.armbian.com/" rel="noreferrer">Armbian</a> の Debian 13 (Trixie)「minimal」システムを入れ、<code>arm64</code> 用のダウンロードで同じ 3 つのコマンドを実行します。スクリプトが Armbian のカーネルを見つけ、それ用に ZFS をコンパイルします。</p>
+<div class="scroll"><table><thead><tr><th>ボード</th><th>動作の確かさ</th></tr></thead><tbody><tr><td>Raspberry Pi 5、メモリ 4 GB 以上の Raspberry Pi 4、Compute Module 4 と 5</td><td>リリースごとにテストしています</td></tr><tr><td>Armbian を入れた Rockchip RK3588 と RK3588S のボード</td><td>動くと見込まれています</td></tr><tr><td>Debian 13 または Armbian を入れた、メモリ 4 GB 以上のそのほかの 64 ビット ARM ボード</td><td>試していません。スクリプトはそのことを伝えて先に進みます。結果を教えてください</td></tr><tr><td>Raspberry Pi 3 以前、Pi Zero、32 ビットのもの、メモリが 2 GB 未満のもの</td><td>対応していません。スクリプトは理由を伝えて止まります</td></tr></tbody></table></div>
+<p>インストールの前に、スクリプトがそのボードをどう判断するかを確かめるには: <code>sudo ./install.sh --check</code></p>
+<h3 id="what-the-script-does"><a class="self" href="#what-the-script-does">スクリプトがすること</a></h3>
 <p>まずコンピューターを調べ、見つけた内容を伝えます。yes と入力するまで何も変更しません。そのあと、JhyalOS に必要なものを Debian 公式のパッケージからインストールし、お使いのコンピューター向けに ZFS をコンパイルして、JhyalOS を起動します。<b>ほかのドライブには一切触れません。</b></p>
 <p>確認だけするには: <code>sudo ./install.sh --check</code></p>
-<h2 id="updating-and-removing">アップデートと削除</h2>
+<h2 id="open-it-for-the-first-time"><a class="self" href="#open-it-for-the-first-time">はじめて開く</a></h2>
+<p>インストールが終わると、<code>http://192.168.1.20</code> のようなアドレスが表示されます。同じネットワークにあるコンピューターやスマートフォンのブラウザーで開いてください。ディスクイメージから入れた NAS は、<code>http://jhyal.local</code> でも開けます。</p>
+<p>何も開かないときは、<a href="troubleshooting.html#i-cannot-find-the-nas">NAS が見つからない</a>をご覧ください。</p>
+<div class="note warn"><b>注意</b><p>すぐに<a href="setup.html">はじめてのセットアップ</a>を行ってください。オーナーが決まるまでは、ネットワーク上の誰でもオーナーになれてしまいます。</p></div>
+<h2 id="measure-it"><a class="self" href="#measure-it">速さを測る</a></h2>
+<p>ダウンロードには、JhyalOS が目指す速さに NAS が届いているかを調べるスクリプトがもう 1 つ入っています。メモリの使用量、電源を入れてから Web ページが応答するまでの時間、デスクトップが開く速さ、ネットワーク越しのファイルコピーの速さを測ります。前半は、NAS の電源を入れて 5 分間そのままにしたあと NAS 上で実行し、後半は同じネットワークにある別のコンピューターで実行します。</p>
+<pre><code>sudo ./speed.sh here
+./speed.sh from jhyal.local Family sita</code></pre>
+<p>ディスクイメージの場合、1 つ目は <code>sudo /usr/lib/jhyal/speed.sh here</code> です。コピーの測定には、もう一方のコンピューターに <code>smbclient</code> が必要です。表示された結果を<a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">ハードウェアレポート</a>で共有していただければ、お使いのボードを一覧の上位に移せます。</p>
+<h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">アップデートと削除</a></h2>
 <p>ディスクイメージから入れたシステムは、<a href="updates.html">設定</a>でアップデートします。インストールスクリプトの場合は、新しいバージョンのインストーラーを実行します。JhyalOS を取り除くには <code>sudo ./install.sh --uninstall</code> を実行します。プール、ファイル、設定はそのまま残ります。</p>
-<p class="next"><a href="setup.html">次へ: 初期セットアップ</a></p>
+<footer>
+<div class="turn"><a class="prev" href="./"><small>前へ</small>JhyalOS ガイド</a><a class="next" href="setup.html"><small>次へ</small>はじめてのセットアップ</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#where-to-get-it">ダウンロード先</a>
+<a href="#with-the-disk-image-on-a-pc">ディスクイメージで PC に入れる</a>
+<a href="#with-the-image-for-a-raspberry-pi">Raspberry Pi 用のイメージで入れる</a>
+<a href="#with-the-install-script">インストールスクリプトで入れる</a>
+<a href="#open-it-for-the-first-time">はじめて開く</a>
+<a href="#measure-it">速さを測る</a>
+<a href="#updating-and-removing">アップデートと削除</a></aside>
 </body>
 </html>

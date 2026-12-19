@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>安全に使う · JhyalOS ガイド</title>
+<meta name="description" content="家庭用の NAS を安全に使うには、5 つのことが大切です。誰にも読まれない接続、サインイン時の 2 つ目のステップ、インターネットに何も開かない外からの入り口、停電への備え、そしてバックアップです。このページでは、最初の 4 つを説明します。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
-<a href="./">はじめに</a>
-<a href="install.html">インストール</a>
-<a href="setup.html">初期セットアップ</a>
-<a href="shares.html">共有フォルダー</a>
-<a href="moving.html">引っ越し</a>
-<a href="apps.html">アプリ</a>
-<a href="safety.html" aria-current="page">安全に使う</a>
-<a href="backup.html">オフサイトバックアップ</a>
-<a href="network.html">ネットワークとアドレス</a>
-<a href="encryption.html">暗号化フォルダー</a>
-<a href="pools.html">ドライブに合ったプール</a>
-<a href="updates.html">アップデート</a>
-<a href="recovery.html">問題が起きたとき</a>
-<a href="commands.html">コマンドライン</a>
-<div class="langs" aria-label="言語"><a href="../safety.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../safety.html" lang="en" hreflang="en">English</a>
 <a href="../de/safety.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/safety.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/safety.html" lang="fr" hreflang="fr">Français</a>
@@ -31,30 +23,86 @@
 <a href="../ne/safety.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/safety.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/safety.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="keep-it-safe">安全に使う</h1>
-<h2 id="trust-the-nas-s-certificate">NAS の証明書を信頼する</h2>
-<p>ブラウザーに「保護されていない通信」と表示されるのは、ブラウザーがまだあなたの NAS を知らないからです。<b>設定</b>の<b>セキュリティ</b>で<b>安全に接続する</b>を押してください。お使いのスマートフォンやコンピューターに合わせた手順が表示されます。そのあとは <code>https://attic.local</code> を使います。これで、ネットワーク上の誰にも通信を読み取られなくなります。</p>
-<p>すべてのデバイスで https を使うようになったら、同じ場所で http をオフにできます。</p>
-<h2 id="two-step-sign-in">2 段階認証</h2>
-<p>右上のイニシャルを押し、<b>2 段階認証</b>を選びます。以後は、パスワードに加えてスマートフォンのコードが必要になります。復旧コードは紙に書いて保管してください。</p>
-<h2 id="passkeys">パスキー</h2>
-<p>パスキーを使うと、パスワードの代わりに、指紋、顔、またはスマートフォンやコンピューターの PIN でサインインできます。右上のイニシャルを押し、<b>パスキー</b>、<b>パスキーを追加</b>の順に選びます。安全なアドレスが必要なので、先に上の手順で証明書を信頼してください。デバイスごとに 1 つずつ追加すると、サインインページに<b>パスキーでサインイン</b>が表示されます。</p>
-<p>パスキーは、2 段階認証の両方の段階として扱われます。デバイスをなくしたら、同じ場所でそのパスキーを削除してください。管理者は、<b>ユーザー</b>で、その人のパスキーをすべて削除できます。</p>
-<h2 id="wrong-passwords">パスワードを何度も間違えたとき</h2>
-<p>パスワードを何度か間違えると、その送信元のアドレスは、Web ページでも共有フォルダーでもしばらくブロックされます。自分がブロックされてしまったら、別のデバイスから<b>設定</b>で解除するか、<a href="recovery.html#the-recovery-menu">復旧メニュー</a>を使ってください。</p>
-<h2 id="use-it-away-from-home">外出先から使う</h2>
-<p>NAS のためにルーターのポートを開けないでください。<b>設定</b>の<b>リモートアクセス</b>を使います。</p>
-<ol><li>オンにします。NAS が Tailscale をダウンロードします。</li><li><b>Tailscale にサインイン</b>を押し、NAS を自分のアカウントにつなぎます。</li><li>スマートフォンやノートパソコンに Tailscale アプリをインストールし、同じアカウントでサインインします。</li></ol>
-<p>これで、そこに表示されたアドレスで、どこからでも NAS にアクセスできます。Tailscale は別の会社です。Tailscale にわかるのは、どのデバイスが接続しているかであり、何を送っているかではありません。</p>
-<h2 id="a-power-cut">停電</h2>
-<p>UPS（コンセントと NAS の間に入れるバッテリー）があれば、バッテリーが切れる前に NAS が順序よくシャットダウンするので、書きかけのまま残るものがありません。UPS の USB ケーブルを NAS につなぎ、<b>設定</b>の<b>この NAS</b> を開いて、<b>停電</b>で <b>UPS を設定</b>を押します。NAS が UPS を探し、バッテリーの残量を表示します。シャットダウンのタイミングを、停電から数分後か、バッテリーが残りわずかになったときかで選びます。</p>
-<p>UPS が別の NAS やコンピューターにつながっていて、ネットワークで共有されている (NUT) 場合は、<b>別の NAS またはコンピューター</b>を選び、そのアドレスと、求められる名前とパスワードを入力します。Synology の場合、名前は <code>monuser</code> です。</p>
-<p>電源が戻ったときに NAS が自動で起動するようにするには、BIOS で「restore after power loss」（停電後に電源を復帰）をオンにします。</p>
-<h2 id="more">さらに</h2>
-<ul><li><a href="backup.html">別の場所へのバックアップ</a></li><li><a href="network.html">固定アドレス、ポートのまとめ、独自の Web アドレス</a></li><li><a href="encryption.html">暗号化フォルダー</a></li></ul>
-<p class="next"><a href="backup.html">次へ: オフサイトバックアップ</a></p>
+<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html" aria-current="page">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> 安全に保つ</p>
+
+<h1 id="part-0">安全に使う</h1>
+<p class="lead">家庭用の NAS を安全に使うには、5 つのことが大切です。誰にも読まれない接続、サインイン時の 2 つ目のステップ、インターネットに何も開かない外からの入り口、停電への備え、そしてバックアップです。このページでは、最初の 4 つを説明します。</p>
+<div class="scroll"><table><thead><tr><th>すること</th><th>所要時間</th><th>理由</th></tr></thead><tbody><tr><td><a href="#trust-the-nas-s-certificate">NAS の証明書を信頼する</a></td><td>1 台あたり 2 分</td><td>ネットワーク上の誰にも、パスワードを読まれなくなります</td></tr><tr><td><a href="#two-step-sign-in">2 段階認証をオンにする</a></td><td>5 分</td><td>パスワードが盗まれても、それだけでは入られません</td></tr><tr><td><a href="alerts.html">通知の届け方を選ぶ</a></td><td>5 分</td><td>ドライブの故障を、間に合ううちに知れます</td></tr><tr><td><a href="backup.html">オフサイトバックアップを設定する</a></td><td>20 分</td><td>火事や盗難ですべてを失うことがなくなります</td></tr></tbody></table></div>
+<h2 id="trust-the-nas-s-certificate"><a class="self" href="#trust-the-nas-s-certificate">NAS の証明書を信頼する</a></h2>
+<p>ブラウザーに「保護されていない通信」と出るのは、ブラウザーがまだお使いの NAS を知らないからです。知らない間は、ネットワーク上のほかの人に、パスワードを含めて入力した内容を読まれるおそれがあります。</p>
+<ol><li><b>設定</b> の <b>セキュリティ</b> で、<b>安全に接続する</b> を押します。サインインのページにも同じボタンがあります。</li><li>お使いの機器を選びます。iPhone または iPad、Android、Mac、Windows、Linux と Firefox から選べます。その機器での手順が表示され、NAS の証明書を取得する <b>ダウンロード</b> ボタンも表示されます。</li><li>手順に従います。最後は、<code>https://attic.local</code> などの安全なアドレスを開いて終わります。</li></ol>
+<p>これは、スマートフォンとコンピューターごとに、1 回ずつ行ってください。すべての機器が https を使えるようになったら、そこで <b>常に安全なアドレスを使う</b> をオンにします。</p>
+<div class="note note"><b>知っておくと便利</b><p>何を信頼することになるのでしょうか。NAS は、セットアップのときに独自の証明書を作成しており、その鍵が NAS の外に出ることはありません。証明できるのは <code>.local</code> で終わる名前と家庭内ネットワークのアドレスだけで、ほかの Web サイトを証明することはありません。</p></div>
+<div class="note tip"><b>ヒント</b><p><a href="network.html#your-own-web-address">ご自分の Web アドレス</a>があれば、ブラウザーは最初から NAS を信頼するので、機器ごとの設定は必要ありません。</p></div>
+<h2 id="two-step-sign-in"><a class="self" href="#two-step-sign-in">2 段階認証</a></h2>
+<p>2 段階認証をオンにすると、パスワードに加えて、スマートフォンのコードが必要になります。そのため、パスワードが盗まれても、それだけでは入れません。</p>
+<ol><li>認証アプリが入っていなければ、スマートフォンにインストールします。どれでも使えます。</li><li>右上のイニシャルを押し、<b>2 段階認証</b> を開いて、<b>オンにする</b> を押します。</li><li>アプリで QR コードを読み取り、表示されたコードを入力します。</li><li>10 個の復旧コードを書き留めて、紙で保管します。スマートフォンをなくしたとき、それぞれ 1 回ずつ使えます。二度と表示されません。</li></ol>
+<p>対象は Web の画面です。共有フォルダーは、引き続きパスワードだけを使います。ファイル共有には、コードを求める仕組みがないからです。</p>
+<p>スマートフォンもコードもなくしたときは、管理者が <b>ユーザー</b> で、2 段階認証をオフにできます。オーナーの場合は、<a href="recovery.html#the-recovery-menu">復旧メニュー</a>でできます。</p>
+<h2 id="passkeys"><a class="self" href="#passkeys">パスキー</a></h2>
+<p>パスキーを使うと、パスワードの代わりに、指紋、顔、またはスマートフォンやコンピューターの PIN でサインインできます。右上のイニシャルを押し、<b>パスキー</b>、<b>パスキーを追加</b> の順に選びます。安全なアドレスが必要です。先に、上のとおり証明書を信頼してください。機器ごとに 1 つ追加します。そうすると、サインインのページに <b>パスキーでサインイン</b> が表示されます。</p>
+<p>パスキーは、2 段階認証の 2 つのステップの両方として数えられます。機器をなくしたときは、同じ場所でその機器のパスキーを削除します。管理者は、<b>ユーザー</b> で、その人のパスキーをすべて削除できます。</p>
+<h2 id="wrong-passwords"><a class="self" href="#wrong-passwords">間違ったパスワード</a></h2>
+<p>ブラウザーで 5 回、または共有フォルダーで 20 回パスワードを間違えると、そのアドレスは 15 分間ブロックされます。繰り返すたびに長くなり、最長で 1 日です。ブロックは、Web ページと共有フォルダーの両方に及びます。アカウントがロックされることはないので、ご自分の名前を当てずっぽうで試されても、締め出されることはありません。</p>
+<p><b>設定</b> の <b>セキュリティ</b> に <b>ブロックしたアドレス</b> が一覧で表示され、それぞれの横に <b>ブロックを解除</b> があります。ご自分がブロックされた場合は、別の機器で <b>設定</b> からブロックを解除するか、<a href="recovery.html#the-recovery-menu">復旧メニュー</a>を使います。</p>
+<h2 id="use-it-away-from-home"><a class="self" href="#use-it-away-from-home">外出先で使う</a></h2>
+<div class="note warn"><b>注意</b><p>NAS のために、ルーターのポートを開けないでください。インターネット全体から届く家庭用の NAS は、一日中攻撃されます。</p></div>
+<p><b>設定</b> の <b>リモートアクセス</b> を使います。</p>
+<ol><li>オンにします。NAS が Tailscale をダウンロードします。</li><li><b>Tailscale にサインイン</b> を押して、NAS をご自分のアカウントにつなぎます。</li><li>スマートフォンやノート PC に Tailscale アプリをインストールし、同じアカウントでサインインします。</li></ol>
+<p>そのあとは、そこに表示されるアドレスで、どこからでも NAS に届きます。Tailscale は別の会社です。どの機器がつながっているかは見えますが、送っている内容は見えません。</p>
+<h2 id="a-power-cut"><a class="self" href="#a-power-cut">停電</a></h2>
+<p>UPS（壁と NAS の間に置くバッテリー）があれば、バッテリーが空になる前に NAS が順番に終了するので、書き込みの途中で止まることがありません。UPS の USB ケーブルを NAS につなぎ、<b>設定</b> の <b>この NAS</b> を開いて、<b>停電</b> の <b>UPS を設定</b> を押します。NAS が UPS を探し、バッテリーの残量を表示します。終了するタイミングは、停電から何分かたったとき、またはバッテリーがほぼ空になったときから選べます。</p>
+<p>UPS が別の NAS やコンピューターにつながっていて、それがネットワークで共有している（NUT）場合は、<b>別の NAS またはコンピューター</b> を選び、そのアドレスと、求められる名前とパスワードを入力します。Synology では、名前は <code>monuser</code> です。</p>
+<p>電力が戻ったときに NAS が自動で起動するようにするには、BIOS で「restore after power loss」をオンにします。</p>
+<h2 id="more"><a class="self" href="#more">さらに</a></h2>
+<ul><li><a href="backup.html">別の場所へのバックアップ</a></li><li><a href="network.html">固定アドレス、ポートの結合、ご自分の Web アドレス</a></li><li><a href="encryption.html">暗号化フォルダー</a></li></ul>
+<footer>
+<div class="turn"><a class="prev" href="encryption.html"><small>前へ</small>暗号化フォルダー</a><a class="next" href="alerts.html"><small>次へ</small>通知と健康状態</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#trust-the-nas-s-certificate">NAS の証明書を信頼する</a>
+<a href="#two-step-sign-in">2 段階認証</a>
+<a href="#passkeys">パスキー</a>
+<a href="#wrong-passwords">間違ったパスワード</a>
+<a href="#use-it-away-from-home">外出先で使う</a>
+<a href="#a-power-cut">停電</a>
+<a href="#more">さらに</a></aside>
 </body>
 </html>

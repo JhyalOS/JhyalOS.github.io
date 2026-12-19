@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>शेयर किए गए फ़ोल्डर · JhyalOS गाइड</title>
+<meta name="description" content="शेयर किया गया फ़ोल्डर NAS का वह फ़ोल्डर है जो आपके कंप्यूटर, फ़ोन या TV पर किसी भी दूसरे फ़ोल्डर की तरह खुलता है। यह पेज बताता है कि हर तरह के डिवाइस से एक को कैसे खोलें, और अपने परिवार के साथ एक को कैसे शेयर करें।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="गाइड"><b>JhyalOS गाइड</b>
-<a href="./">यहां से शुरू करें</a>
-<a href="install.html">इंस्टॉल करें</a>
-<a href="setup.html">पहली बार की सेटअप</a>
-<a href="shares.html" aria-current="page">शेयर किए गए फ़ोल्डर</a>
-<a href="moving.html">अपनी फ़ाइलें लाना</a>
-<a href="apps.html">ऐप्स</a>
-<a href="safety.html">इसे सुरक्षित रखें</a>
-<a href="backup.html">ऑफ़-साइट बैकअप</a>
-<a href="network.html">नेटवर्क और पता</a>
-<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
-<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
-<a href="updates.html">अपडेट</a>
-<a href="recovery.html">जब कुछ खराब हो जाए</a>
-<a href="commands.html">कमांड लाइन</a>
-<div class="langs" aria-label="भाषाएं"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">सीधे पृष्ठ पर जाएं</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइड में खोजें" aria-label="गाइड में खोजें" autocomplete="off" spellcheck="false" data-none="कुछ नहीं मिला। कोई और शब्द आज़माएं।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>हिन्दी</span></summary><div><a href="../shares.html" lang="en" hreflang="en">English</a>
 <a href="../de/shares.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/shares.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/shares.html" lang="fr" hreflang="fr">Français</a>
@@ -31,44 +23,101 @@
 <a href="../ne/shares.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="shared-folders">शेयर किए गए फ़ोल्डर</h1>
-<h2 id="open-a-shared-folder">शेयर किया गया फ़ोल्डर खोलें</h2>
-<p>NAS वाले अपने नाम और पासवर्ड से साइन इन करें।</p>
-<ul><li><b>Windows</b>: File Explorer की एड्रेस बार में <code>\\attic\Shared</code> टाइप करें। अपने NAS का नाम और अपने फ़ोल्डर का नाम इस्तेमाल करें।</li><li><b>Mac</b>: Finder में Go, फिर Connect to Server चुनें, और <code>smb://attic.local/Shared</code> टाइप करें।</li><li><b>Linux</b>: फ़ाइल मैनेजर में <code>smb://attic.local/Shared</code> खोलें।</li><li><b>iPhone और iPad</b>: Files ऐप में तीन बिंदुओं पर टैप करें, फिर Connect to Server पर।</li><li><b>Android</b>: ऐसा फ़ाइल मैनेजर इस्तेमाल करें जो नेटवर्क फ़ोल्डर (SMB) खोल सके।</li><li><b>कोई भी ब्राउज़र</b>: NAS के अपने डेस्कटॉप पर फ़ाइलें ऐप।</li></ul>
-<p>कॉपी तब तेज़ होती है जब दोनों तरफ़ एक से ज़्यादा नेटवर्क पोर्ट हों, या एक ऐसा तेज़ पोर्ट हो जो काम को कई कतारों में बांट सके: तब Windows 10 और 11, और नए Mac, एक साथ कई कनेक्शन इस्तेमाल करते हैं (SMB multichannel)। कुछ भी चालू करने की ज़रूरत नहीं है। जब इसके शेयर बदलते हैं, तो NAS उन्हें बताता है कि उसका हर पोर्ट कितना तेज़ है।</p>
-<h2 id="share-with-your-family">अपने परिवार के साथ शेयर करें</h2>
-<ol><li><b>लोग</b> में एक व्यक्ति जोड़ें। वे बाद में अपना पासवर्ड बदल सकते हैं।</li><li><b>स्टोरेज</b> में एक फ़ोल्डर बनाएं।</li><li><b>शेयर</b> में फ़ोल्डर शेयर करें और चुनें कि कौन उसे पढ़ सकता है और कौन उसमें बदलाव कर सकता है। जो सूची में नहीं है, उसे यह भी नहीं दिखता कि अंदर क्या है।</li></ol>
-<p>जब वही लोग कई फ़ोल्डर इस्तेमाल करते हैं, तो ग्रुप से समय बचता है।</p>
-<h3 id="let-them-pick-their-own-password">उन्हें अपना पासवर्ड खुद चुनने दें</h3>
-<p>किसी के लिए पासवर्ड गढ़ने के बजाय, <b>लोग</b> में <b>आमंत्रित करें</b> चुनें और उनका नाम टाइप करें। आपको एक लिंक मिलता है जिसे आप उन्हें मैसेज या ईमेल से भेज सकते हैं। वे उसे खोलते हैं, एक पासवर्ड चुनते हैं, और उनका खाता वेब और शेयर दोनों के लिए तैयार हो जाता है। लिंक एक बार, 30 दिनों तक काम करता है। जब तक उसका इस्तेमाल नहीं होता, वह लोग में *आमंत्रित* के रूप में दिखता है, जहां से आप उसे वापस ले सकते हैं।</p>
-<h2 id="back-up-a-mac-to-the-nas">Mac का बैकअप NAS पर लें</h2>
-<p><b>शेयर</b> में शेयर खोलें और <b>Mac यहां Time Machine से बैकअप ले सकते हैं</b> पर टिक करें। Mac पर System Settings, फिर General, फिर Time Machine खोलें, और एक बैकअप डिस्क जोड़ें: शेयर सूची में होता है। ऐसे व्यक्ति के रूप में साइन इन करें जो शेयर में बदलाव कर सकता है।</p>
-<p>Time Machine उसे मिली सारी जगह भर देता है, इसलिए पहले <b>स्टोरेज</b> में फ़ोल्डर की आकार सीमा तय करें।</p>
-<h2 id="a-network-drive-over-the-web">वेब पर नेटवर्क ड्राइव</h2>
-<p>फ़ोन और कुछ कंप्यूटर सामान्य फ़ाइल शेयरिंग इस्तेमाल नहीं कर सकते। उनके लिए <b>सेटिंग्स</b>, <b>फ़ाइल सेवाएं</b> में <b>वेब पर नेटवर्क ड्राइव</b> (WebDAV) चालू करें। पता है <code>https://</code> और आपके NAS का नाम, फिर <code>/dav/</code>, जैसे <code>https://attic.local/dav/</code>। लोग अपने नाम और पासवर्ड से साइन इन करते हैं और सिर्फ़ अपने शेयर देखते हैं।</p>
-<ul><li><b>Mac</b>: Finder में Go, फिर Connect to Server चुनें, और पता टाइप करें।</li><li><b>Windows</b>: File Explorer में This PC पर राइट-क्लिक करें, Add a network location चुनें, और पता टाइप करें।</li><li><b>फ़ोन</b>: कई फ़ाइल ऐप WebDAV पता खोल सकते हैं।</li></ul>
-<p>यह सिर्फ़ https पर काम करता है, इसलिए डिवाइस को NAS पर भरोसा करना होगा। यह कोड नहीं मांग सकता, इसलिए दो-चरण साइन इन करने वाले लोगों को अंदर नहीं आने देता। देखें <a href="safety.html#use-it-away-from-home">घर से दूर इस्तेमाल करें</a>।</p>
-<p>सुरक्षित कॉपी (SFTP), FTP और rsync अभी JhyalOS का हिस्सा नहीं हैं।</p>
-<h2 id="usb-drives">USB ड्राइव</h2>
-<p><b>सेटिंग्स</b>, <b>बाहरी ड्राइव</b> में दिखता है कि क्या लगा हुआ है। <b>फ़ाइलें लाएं</b> किसी ड्राइव से NAS पर कॉपी करता है। ड्राइव निकालने से पहले <b>निकालें</b> दबाएं और उसके सूची से हटने का इंतज़ार करें।</p>
-<h2 id="files-in-the-browser">ब्राउज़र में फ़ाइलें</h2>
-<p><b>फ़ाइलें</b> ऐप हर वह शेयर दिखाता है जिसकी सूची में आप हैं। फ़ोल्डर बाईं ओर होते हैं। आप किसी फ़ोल्डर को सूची या आइकन के रूप में दिखा सकते हैं, और नाम, तारीख, प्रकार या आकार से क्रम में लगा सकते हैं। किसी चीज़ पर क्लिक करें तो सूची के पास उसकी जानकारी दिखती है। खोलने के लिए डबल-क्लिक करें। उसके साथ आप जो कुछ कर सकते हैं, उसके लिए राइट-क्लिक करें।</p>
-<p>खोज बॉक्स पूरे शेयर में नाम से खोजता है। दो या ज़्यादा अक्षर टाइप करें।</p>
-<h3 id="deleted-by-mistake">गलती से हटा दिया</h3>
-<p>फ़ाइलें में हटाने से चीज़ तुरंत नहीं हटती। फ़ाइल 30 दिनों के लिए <b>हाल में हटाए गए</b> (नीचे बाईं ओर) में चली जाती है। जो भी शेयर में बदलाव कर सकता है, वह उसे वहां से वापस रख सकता है, या हमेशा के लिए हटा सकता है। 30 दिनों के बाद वह अपने-आप चली जाती है। तब तक वह जगह घेरती रहती है।</p>
-<p>नेटवर्क पर (Finder या File Explorer से) हटाने में हाल में हटाए गए का इस्तेमाल नहीं होता। उन्हें स्नैपशॉट से वापस लाया जाता है।</p>
-<h3 id="give-a-file-to-someone-without-an-account">बिना खाते वाले किसी व्यक्ति को फ़ाइल दें</h3>
-<p>एक फ़ाइल चुनें और <b>लिंक शेयर करें</b> चुनें। बताएं कि लिंक कितने दिन काम करे, 1 से 90 दिन तक, और चाहें तो एक पासवर्ड जोड़ें। लिंक वाला कोई भी व्यक्ति वह एक फ़ाइल डाउनलोड कर सकता है। उसे और कुछ नहीं दिखता। नीचे बाईं ओर <b>शेयर किए गए लिंक</b> में आपके लिंक और हर एक कितनी बार इस्तेमाल हुआ, यह दिखता है। वहां किसी लिंक को रोकें तो वह तुरंत काम करना बंद कर देता है। अगर शेयर तक आपकी पहुंच चली जाए, तो भी लिंक काम करना बंद कर देता है।</p>
-<p>आपके घर के बाहर के लोग लिंक तभी खोल सकते हैं जब NAS इंटरनेट से पहुंच में हो। देखें <a href="safety.html#use-it-away-from-home">घर से दूर इस्तेमाल करें</a>।</p>
-<h2 id="get-an-old-version-back">पुराना वर्शन वापस पाएं</h2>
-<p>NAS किसी फ़ोल्डर के हर घंटे और हर दिन स्नैपशॉट ले सकता है। कितने रखने हैं, यह बताने के लिए <b>स्टोरेज</b> में फ़ोल्डर की सेटिंग्स खोलें।</p>
-<p>कोई एक फ़ाइल या फ़ोल्डर वापस पाने के लिए, <b>फ़ाइलें</b> में उसका फ़ोल्डर खोलें और घड़ी वाला बटन दबाएं। एक समय चुनें। अब आपको फ़ोल्डर वैसा दिखता है जैसा वह तब था। उसमें कुछ भी बदला नहीं जा सकता। जो चाहिए उसे चुनें और <b>वापस लाएं</b> चुनें। वह अभी मौजूद चीज़ के बगल में कॉपी हो जाता है, नाम में तारीख के साथ, ताकि कुछ भी ओवरराइट न हो।</p>
-<p>पूरे फ़ोल्डर को पहले जैसा करने के लिए, <b>स्टोरेज</b> में <b>स्नैपशॉट</b> खोलें और एक चुनें। स्नैपशॉट से नया सब कुछ हटा दिया जाता है, इसलिए जो रखना है उसे पहले कॉपी कर लें।</p>
-<p>फ़्लेक्स पूल स्नैपशॉट नहीं रखते।</p>
-<p class="note">स्नैपशॉट उन्हीं ड्राइव पर होते हैं जिन पर फ़ाइलें हैं। ये गलती के बाद मदद करते हैं, आग के बाद नहीं।</p>
-<p class="next"><a href="moving.html">आगे: अपनी फ़ाइलें लाना</a></p>
+<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सभी पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>शुरू करें</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="desktop.html">डेस्कटॉप</a>
+<h2>रोज़ का काम</h2>
+<a href="shares.html" aria-current="page">शेयर किए गए फ़ोल्डर</a>
+<a href="files.html">ब्राउज़र में फ़ाइलें</a>
+<a href="people.html">लोग और ग्रुप</a>
+<a href="apps.html">ऐप्स</a>
+<a href="moving.html">फ़ाइलें लाना</a>
+<h2>स्टोरेज</h2>
+<a href="storage.html">स्टोरेज</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="snapshots.html">स्नैपशॉट और पुराने संस्करण</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<h2>सुरक्षित रखें</h2>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="alerts.html">अलर्ट और सेहत</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<h2>देखभाल</h2>
+<a href="updates.html">अपडेट, समय और रीसेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="troubleshooting.html">समस्या सुलझाना</a>
+<h2>मदद और संदर्भ</h2>
+<a href="faq.html">लोग जो सवाल पूछते हैं</a>
+<a href="glossary.html">शब्द</a>
+<a href="commands.html">कमांड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> रोज़ का काम</p>
+
+<h1 id="part-0">शेयर किए गए फ़ोल्डर</h1>
+<p class="lead">शेयर किया गया फ़ोल्डर NAS का वह फ़ोल्डर है जो आपके कंप्यूटर, फ़ोन या TV पर किसी भी दूसरे फ़ोल्डर की तरह खुलता है। यह पेज बताता है कि हर तरह के डिवाइस से एक को कैसे खोलें, और अपने परिवार के साथ एक को कैसे शेयर करें।</p>
+<figure><img src="../img/shares.webp" alt="शेयर हर उस फ़ोल्डर की सूची देता है जो नेटवर्क पर है और जिसे कौन इस्तेमाल कर सकता है।" loading="lazy"><figcaption>शेयर हर उस फ़ोल्डर की सूची देता है जो नेटवर्क पर है और जिसे कौन इस्तेमाल कर सकता है।</figcaption></figure>
+<h2 id="open-a-shared-folder"><a class="self" href="#open-a-shared-folder">शेयर किया गया फ़ोल्डर खोलें</a></h2>
+<p>आप NAS वाले अपने नाम और पासवर्ड से साइन इन करते हैं। उदाहरणों में NAS का नाम <code>attic</code> और फ़ोल्डर का नाम <code>Shared</code> है: आप अपने NAS और अपने फ़ोल्डर का नाम इस्तेमाल करें।</p>
+<h3 id="windows"><a class="self" href="#windows">Windows</a></h3>
+<ol><li>File Explorer (फ़ाइल एक्सप्लोरर) खोलें।</li><li>एड्रेस बार में <code>\\attic\Shared</code> टाइप करें और <kbd>Enter</kbd> दबाएं।</li><li>अपना नाम और पासवर्ड टाइप करें। अगर कंप्यूटर आपका अपना है, तो <b>Remember my credentials</b> (मेरे क्रेडेंशियल याद रखें) पर टिक करें।</li></ol>
+<p>इसे <b>This PC</b> (यह PC) के नीचे रखने के लिए, फ़ोल्डर पर राइट-क्लिक करें और <b>Map network drive</b> (नेटवर्क ड्राइव मैप करें) चुनें।</p>
+<h3 id="mac"><a class="self" href="#mac">Mac</a></h3>
+<ol><li>Finder में <b>Go</b> (जाएं) चुनें, फिर <b>Connect to Server</b> (सर्वर से कनेक्ट करें) (<kbd>Cmd</kbd>+<kbd>K</kbd>)।</li><li><code>smb://attic.local/Shared</code> टाइप करें और <b>Connect</b> (कनेक्ट) दबाएं।</li><li><b>Registered User</b> (पंजीकृत उपयोगकर्ता) चुनें और अपना नाम और पासवर्ड टाइप करें।</li></ol>
+<h3 id="linux"><a class="self" href="#linux">Linux</a></h3>
+<p>फ़ाइल मैनेजर में <code>smb://attic.local/Shared</code> खोलें, और साइन इन करें।</p>
+<h3 id="iphone-and-ipad"><a class="self" href="#iphone-and-ipad">iPhone और iPad</a></h3>
+<ol><li><b>Files</b> (फ़ाइलें) ऐप खोलें।</li><li>ऊपर तीन बिंदुओं पर टैप करें, फिर <b>Connect to Server</b> (सर्वर से कनेक्ट करें)।</li><li><code>smb://attic.local</code> टाइप करें और पंजीकृत उपयोगकर्ता के रूप में साइन इन करें।</li></ol>
+<h3 id="android"><a class="self" href="#android">Android</a></h3>
+<p>ऐसा फ़ाइल मैनेजर इस्तेमाल करें जो नेटवर्क फ़ोल्डर (SMB) खोल सके। NAS का नाम या पता, अपना नाम और अपना पासवर्ड देकर एक नेटवर्क जगह जोड़ें।</p>
+<h3 id="any-browser"><a class="self" href="#any-browser">कोई भी ब्राउज़र</a></h3>
+<p>NAS के अपने डेस्कटॉप पर <a href="files.html">फ़ाइलें ऐप</a> वही फ़ोल्डर दिखाता है, और कुछ सेट अप करने की ज़रूरत नहीं।</p>
+<div class="note tip"><b>सुझाव</b><p>अगर <code>attic.local</code> नाम नहीं खुलता, तो उसकी जगह अंकों वाला पता इस्तेमाल करें, जैसे <code>smb://192.168.1.20/Shared</code>। यह <b>सेटिंग्स</b>, <b>नेटवर्क</b> में दिखता है।</p></div>
+<h2 id="share-with-your-family"><a class="self" href="#share-with-your-family">अपने परिवार के साथ शेयर करें</a></h2>
+<ol><li><b>लोग</b> में, <a href="people.html#add-a-person">एक व्यक्ति जोड़ें</a>, या उन्हें आमंत्रण भेजें ताकि वे अपना पासवर्ड खुद चुनें।</li><li><b>स्टोरेज</b> में, <a href="storage.html#folders">एक फ़ोल्डर बनाएं</a>, जैसे Photos।</li><li><b>शेयर</b> में, <b>फ़ोल्डर शेयर करें</b> दबाएं, फ़ोल्डर चुनें, और हर व्यक्ति या ग्रुप के लिए चुनें: <b>कोई एक्सेस नहीं</b>, <b>पढ़ना</b>, या <b>पढ़ना और लिखना</b>।</li></ol>
+<p>जो व्यक्ति सूची में नहीं है, उसे यह भी नहीं दिखता कि अंदर क्या है। किसी व्यक्ति की अपनी पंक्ति उसके ग्रुपों की पंक्तियों पर भारी पड़ती है, इसलिए आप पूरे ग्रुप को अंदर आने दे सकते हैं और फिर भी किसी एक व्यक्ति को सिर्फ़ पढ़ने तक रख सकते हैं।</p>
+<div class="note tip"><b>सुझाव</b><p>जब वही लोग कई फ़ोल्डर इस्तेमाल करते हैं, तो ग्रुप समय बचाते हैं। <code>family</code> नाम का एक ग्रुप एक बार बनाएं, और ग्रुप को एक्सेस दें।</p></div>
+<p>शेयर किए गए फ़ोल्डर की हर फ़ाइल फ़ोल्डर की होती है, उसे वहां रखने वाले व्यक्ति की नहीं। जो भी शेयर को बदल सकता है, वह उसमें सब कुछ बदल सकता है, इसलिए किसी और की फ़ाइल पर किसी को &quot;permission denied&quot; नहीं मिलता।</p>
+<h2 id="back-up-a-mac-to-the-nas"><a class="self" href="#back-up-a-mac-to-the-nas">Mac का बैकअप NAS पर लें</a></h2>
+<ol><li><b>स्टोरेज</b> में, बैकअप के लिए एक फ़ोल्डर बनाएं और उसकी एक आकार सीमा रखें। Time Machine को जितनी जगह मिलती है, वह सब भर देता है।</li><li><b>शेयर</b> में, उस फ़ोल्डर को शेयर करें, उसे खोलें और <b>Mac यहां Time Machine से बैकअप ले सकते हैं</b> पर टिक करें।</li><li>Mac पर <b>System Settings</b> (सिस्टम सेटिंग्स) खोलें, फिर <b>General</b> (सामान्य), फिर <b>Time Machine</b>, और एक बैकअप डिस्क जोड़ें: शेयर सूची में है।</li><li>ऐसे व्यक्ति के रूप में साइन इन करें जो शेयर को बदल सकता है।</li></ol>
+<h2 id="back-up-a-windows-pc-to-the-nas"><a class="self" href="#back-up-a-windows-pc-to-the-nas">Windows PC का बैकअप NAS पर लें</a></h2>
+<p>Windows <b>File History</b> (फ़ाइल हिस्ट्री) से आपकी फ़ाइलों की कॉपियां किसी शेयर किए गए फ़ोल्डर पर रख सकता है: Control Panel (कंट्रोल पैनल) खोलें, <b>File History</b> चुनें, फिर <b>Select drive</b> (ड्राइव चुनें), फिर <b>Add network location</b> (नेटवर्क जगह जोड़ें), और शेयर टाइप करें, जैसे <code>\\attic\Backups</code>।</p>
+<h2 id="a-network-drive-over-the-web"><a class="self" href="#a-network-drive-over-the-web">वेब पर नेटवर्क ड्राइव</a></h2>
+<p>फ़ोन और कुछ कंप्यूटर सामान्य फ़ाइल शेयरिंग इस्तेमाल नहीं कर सकते। उनके लिए <b>सेटिंग्स</b>, <b>फ़ाइल सेवाएं</b> में <b>वेब पर नेटवर्क ड्राइव</b> (WebDAV) चालू करें। पता <code>https://</code> और आपके NAS का नाम है, फिर <code>/dav/</code>, जैसे <code>https://attic.local/dav/</code>। लोग अपने नाम और पासवर्ड से साइन इन करते हैं और सिर्फ़ अपने शेयर देखते हैं।</p>
+<ul><li><b>Mac</b>: Finder में <b>Go</b> चुनें, फिर <b>Connect to Server</b>, और पता टाइप करें।</li><li><b>Windows</b>: File Explorer में <b>This PC</b> पर राइट-क्लिक करें, <b>Add a network location</b> चुनें, और पता टाइप करें।</li><li><b>फ़ोन</b>: कई फ़ाइल ऐप WebDAV पता खोल सकते हैं।</li></ul>
+<p>यह सिर्फ़ https पर चलता है, इसलिए डिवाइस को <a href="safety.html#trust-the-nas-s-certificate">NAS पर भरोसा</a> करना होगा। यह कोड नहीं मांग सकता, इसलिए यह उन लोगों को अंदर नहीं आने देता जो दो चरणों में साइन इन करते हैं।</p>
+<h2 id="nfs"><a class="self" href="#nfs">Linux कंप्यूटर और मीडिया प्लेयर के लिए (NFS)</a></h2>
+<p>किसी शेयर को NFS पर भी उपलब्ध कराया जा सकता है, जो कुछ मीडिया प्लेयर और Linux कंप्यूटर ज़्यादा पसंद करते हैं। NFS में नाम या पासवर्ड नहीं होते, इसलिए यह तब तक बंद रहता है जब तक आप इसे चालू न करें, और कभी सबके लिए नहीं खुलता: <b>शेयर</b> में शेयर खोलें, <b>NFS पर भी उपलब्ध कराएं</b> पर टिक करें, और जिन कंप्यूटरों को इजाज़त है उन्हें पते से सूचीबद्ध करें। <b>ये कंप्यूटर फ़ाइलें बदल भी सकते हैं</b> पर सिर्फ़ उनके लिए टिक करें जिन्हें इसकी ज़रूरत है।</p>
+<h2 id="usb-drives"><a class="self" href="#usb-drives">USB ड्राइव</a></h2>
+<p><b>सेटिंग्स</b>, <b>बाहरी ड्राइव</b> में वह सब दिखता है जो लगा हुआ है। <b>फ़ाइलें लाएं</b> किसी ड्राइव से NAS पर कॉपी करता है। ड्राइव निकालने से पहले <b>निकालें</b> दबाएं और उसके सूची से जाने का इंतज़ार करें।</p>
+<h2 id="faster-copies"><a class="self" href="#faster-copies">तेज़ कॉपी</a></h2>
+<p>कॉपी तब तेज़ होती है जब दोनों तरफ़ एक से ज़्यादा नेटवर्क पोर्ट हों, या कोई तेज़ पोर्ट हो जो काम को कई कतारों में बांट सके: Windows 10 और 11, और नए Mac, तब एक साथ कई कनेक्शन इस्तेमाल करते हैं (SMB multichannel)। कुछ भी चालू करने की ज़रूरत नहीं है।</p>
+<h2 id="what-is-not-there-yet"><a class="self" href="#what-is-not-there-yet">जो अभी नहीं है</a></h2>
+<p>NAS में सिक्योर कॉपी (SFTP), FTP और rsync अभी JhyalOS का हिस्सा नहीं हैं। जगह की सीमाएं हर फ़ोल्डर पर लगती हैं, हर व्यक्ति पर नहीं।</p>
+<h2 id="if-it-does-not-work"><a class="self" href="#if-it-does-not-work">अगर यह काम न करे</a></h2>
+<ul><li><b>Windows बार-बार पासवर्ड मांगता है।</b> नाम को <code>attic\yourname</code> की तरह टाइप करें, ताकि Windows PC के अपने खाते का नाम आज़माने की कोशिश न करे।</li><li><b>&quot;Access denied.&quot;</b> आप शेयर की सूची में नहीं हैं, या सिर्फ़ पढ़ने के लिए हैं। एडमिनिस्ट्रेटर इसे <b>शेयर</b> में बदलता है।</li><li><b>यह चल रहा था, और अब कुछ जवाब नहीं देता।</b> कई गलत पासवर्ड के बाद डिवाइस का पता कुछ देर के लिए ब्लॉक हो जाता है। <a href="safety.html#wrong-passwords">गलत पासवर्ड</a> देखें।</li></ul>
+<p>और जानकारी <a href="troubleshooting.html">समस्या सुलझाना</a> में है।</p>
+<footer>
+<div class="turn"><a class="prev" href="desktop.html"><small>इससे पहले</small>डेस्कटॉप</a><a class="next" href="files.html"><small>आगे</small>ब्राउज़र में फ़ाइलें</a></div>
+<p class="tell">इस पृष्ठ पर कुछ अस्पष्ट या गलत है? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हमें बताएं</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="इस पृष्ठ पर"><b>इस पृष्ठ पर</b>
+<a href="#open-a-shared-folder">शेयर किया गया फ़ोल्डर खोलें</a>
+<a href="#share-with-your-family">अपने परिवार के साथ शेयर करें</a>
+<a href="#back-up-a-mac-to-the-nas">Mac का बैकअप NAS पर लें</a>
+<a href="#back-up-a-windows-pc-to-the-nas">Windows PC का बैकअप NAS पर लें</a>
+<a href="#a-network-drive-over-the-web">वेब पर नेटवर्क ड्राइव</a>
+<a href="#nfs">Linux कंप्यूटर और मीडिया प्लेयर के लिए (NFS)</a>
+<a href="#usb-drives">USB ड्राइव</a>
+<a href="#faster-copies">तेज़ कॉपी</a>
+<a href="#what-is-not-there-yet">जो अभी नहीं है</a>
+<a href="#if-it-does-not-work">अगर यह काम न करे</a></aside>
 </body>
 </html>

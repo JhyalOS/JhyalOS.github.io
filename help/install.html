@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Install · JhyalOS guide</title>
+<meta name="description" content="Put JhyalOS on a PC or a Raspberry Pi. It takes about half an hour, most of it waiting.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="guide.css">
+<script src="search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guide"><b>JhyalOS guide</b>
-<a href="./">Start here</a>
-<a href="install.html" aria-current="page">Install</a>
-<a href="setup.html">First-time setup</a>
-<a href="shares.html">Shared folders</a>
-<a href="moving.html">Moving in</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Keep it safe</a>
-<a href="backup.html">Off-site backup</a>
-<a href="network.html">Network and address</a>
-<a href="encryption.html">Encrypted folders</a>
-<a href="pools.html">Pools that fit your drives</a>
-<a href="updates.html">Updates</a>
-<a href="recovery.html">When something breaks</a>
-<a href="commands.html">Command line</a>
-<div class="langs" aria-label="Languages"><a href="install.html" lang="en" hreflang="en" aria-current="true">English</a>
+<body class="page">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS guide</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="Nothing found. Try another word."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>English</span></summary><div><a href="install.html" lang="en" hreflang="en" aria-current="true">English</a>
 <a href="de/install.html" lang="de" hreflang="de">Deutsch</a>
 <a href="es/install.html" lang="es" hreflang="es">Español</a>
 <a href="fr/install.html" lang="fr" hreflang="fr">Français</a>
@@ -31,45 +23,99 @@
 <a href="ne/install.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="pt/install.html" lang="pt" hreflang="pt">Português</a>
 <a href="ru/install.html" lang="ru" hreflang="ru">Русский</a>
-<a href="zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
+<a href="zh/install.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">All pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Get started</h2>
+<a href="./">JhyalOS guide</a>
+<a href="install.html" aria-current="page">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="desktop.html">The desktop</a>
+<h2>Every day</h2>
+<a href="shares.html">Shared folders</a>
+<a href="files.html">Files in the browser</a>
+<a href="people.html">People and groups</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Moving in</a>
+<h2>Storage</h2>
+<a href="storage.html">Storage</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="snapshots.html">Snapshots and old versions</a>
+<a href="encryption.html">Encrypted folders</a>
+<h2>Keep it safe</h2>
+<a href="safety.html">Keep it safe</a>
+<a href="alerts.html">Alerts and health</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<h2>Look after it</h2>
+<a href="updates.html">Updates, time and reset</a>
+<a href="recovery.html">When something breaks</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<h2>Help and reference</h2>
+<a href="faq.html">Questions people ask</a>
+<a href="glossary.html">Words</a>
+<a href="commands.html">Command line</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS guide</a> <span aria-hidden="true">›</span> Get started</p>
+
 <h1 id="install">Install</h1>
+<p class="lead">Put JhyalOS on a PC or a Raspberry Pi. It takes about half an hour, most of it waiting.</p>
 <p>There are two ways. The <b>disk image</b> is a complete system, and the one whose updates can be undone. The <b>install script</b> puts JhyalOS onto a Debian or Raspberry Pi system that you look after yourself.</p>
-<p class="note">The disk image has only been tried in virtual machines so far. On real computers, the install script is the safer choice for now.</p>
-<h2 id="with-the-disk-image-on-a-pc">With the disk image, on a PC</h2>
+<div class="scroll"><table><thead><tr><th></th><th>Disk image</th><th>Install script</th></tr></thead><tbody><tr><td>What you get</td><td>A complete system, nothing else to set up</td><td>JhyalOS on top of a Debian system of your own</td></tr><tr><td>Updates</td><td>In <b>Settings</b>, and a bad one undoes itself</td><td>You run the newer installer</td></tr><tr><td>Best for</td><td>Most people, once it has been proven on real computers</td><td>Now, and for people who know Debian</td></tr></tbody></table></div>
+<div class="note warn"><b>Careful</b><p>The disk image has only been tried in virtual machines so far. On real computers, the install script is the safer choice for now.</p></div>
+<h2 id="where-to-get-it"><a class="self" href="#where-to-get-it">Where to get it</a></h2>
+<p>Downloads are on the <a href="https://github.com/JhyalOS/JhyalOS/releases" rel="noreferrer">releases page</a>. Each release has a file called <code>SHA256SUMS</code>. To check that a download arrived whole, run <code>shasum -a 256 -c SHA256SUMS</code> in the folder that holds both.</p>
+<h2 id="with-the-disk-image-on-a-pc"><a class="self" href="#with-the-disk-image-on-a-pc">With the disk image, on a PC</a></h2>
 <p>You need a USB stick of at least 8 GB, and in the NAS a small SSD of at least 15 GB that is only for the system. Turn Secure Boot off in the computer's settings.</p>
 <ol><li>Unpack the image and write it to the stick with a program such as balenaEtcher or Raspberry Pi Imager.</li><li>Start the computer from the stick, with a screen and a keyboard connected.</li><li>In the menu on the screen, choose <b>Install JhyalOS onto a drive in this computer</b>. It lists the drives. Those that belong to a pool cannot be chosen.</li><li>Type the name of the drive. <b>Everything on that drive is erased.</b></li><li>Shut down, take the stick out, and turn the computer on again.</li></ol>
-<p>Then open the address on the screen in a browser.</p>
-<h2 id="with-the-image-for-a-raspberry-pi">With the image for a Raspberry Pi</h2>
+<p>Then open the address on the screen in a browser, and go on with <a href="setup.html">First-time setup</a>.</p>
+<h2 id="with-the-image-for-a-raspberry-pi"><a class="self" href="#with-the-image-for-a-raspberry-pi">With the image for a Raspberry Pi</a></h2>
 <p>For a Raspberry Pi 5, or a Raspberry Pi 4 with 4 GB or more. You need an SD card or, better, an SSD of at least 16 GB that is only for the system. Drives for your files are extra.</p>
 <ol><li>In Raspberry Pi Imager, choose your board, then <b>Use custom</b> and the JhyalOS image for the Raspberry Pi. Say no when it offers to change settings: they are for another system.</li><li>Write it. <b>Everything on that card or drive is erased.</b></li><li>Put it in the Pi, connect a network cable, and turn it on. The first start takes a few minutes.</li></ol>
 <p>Then open <code>http://jhyal.local</code> in a browser.</p>
-<p class="note">This image has not been tried on a real Raspberry Pi yet. If a Pi 4 does not start, bring its bootloader up to date first: in Raspberry Pi Imager, under <b>Misc utility images</b>.</p>
-<h2 id="with-the-install-script">With the install script</h2>
+<div class="note note"><b>Good to know</b><p>This image has not been tried on a real Raspberry Pi yet. If a Pi 4 does not start, bring its bootloader up to date first: in Raspberry Pi Imager, under <b>Misc utility images</b>.</p></div>
+<h2 id="with-the-install-script"><a class="self" href="#with-the-install-script">With the install script</a></h2>
 <p>JhyalOS installs on top of Debian 13, or the 64-bit Raspberry Pi OS that is based on it. Use a fresh system: JhyalOS takes care of sharing and drives by itself, and would be in the way of other programs that do the same.</p>
-<h3 id="on-a-pc">On a PC</h3>
+<h3 id="on-a-pc"><a class="self" href="#on-a-pc">On a PC</a></h3>
 <ol><li>Put <a href="https://www.debian.org/distrib/" rel="noreferrer">Debian 13</a> on the system drive. Choose only &quot;SSH server&quot; and &quot;standard system utilities&quot; when it asks what to install. No desktop is needed.</li><li>Copy the JhyalOS download for <code>amd64</code> to it and unpack it.</li><li>Run the installer:</li></ol>
 <pre><code>tar xzf jhyalos-*-amd64.tar.gz
 cd jhyalos-*-amd64
 sudo ./install.sh</code></pre>
-<h3 id="on-a-raspberry-pi">On a Raspberry Pi</h3>
+<h3 id="on-a-raspberry-pi"><a class="self" href="#on-a-raspberry-pi">On a Raspberry Pi</a></h3>
 <ol><li>Use the Raspberry Pi Imager to write &quot;Raspberry Pi OS Lite (64-bit)&quot; to an SSD or an SD card. In its settings, turn on SSH and give yourself a name and a password.</li><li>Use the download for <code>arm64</code>, with the same three commands as above.</li></ol>
-<p>On a Raspberry Pi, drives are connected by USB or through an NVMe board. Use a drive case with its own power: several drives on the Pi's own power is the most common cause of trouble.</p>
-<h3 id="on-other-arm-boards">On other ARM boards</h3>
+<div class="note tip"><b>Tip</b><p>On a Raspberry Pi, drives are connected by USB or through an NVMe board. Use a drive case with its own power: several drives on the Pi's own power is the most common cause of trouble.</p></div>
+<h3 id="on-other-arm-boards"><a class="self" href="#on-other-arm-boards">On other ARM boards</a></h3>
 <p>Boards with a Rockchip RK3588 or RK3588S processor, such as the Orange Pi 5, Radxa Rock 5 and NanoPi R6, are expected to work, but are not tested with every release. Put <a href="https://www.armbian.com/" rel="noreferrer">Armbian</a>'s Debian 13 (Trixie) &quot;minimal&quot; system on the board, then use the download for <code>arm64</code> with the same three commands. The script finds Armbian's kernel and compiles ZFS for it.</p>
-<div class="scroll"><table><tr><th>Board</th><th></th></tr><tr><td>Raspberry Pi 5, Raspberry Pi 4 with 4 GB or more, Compute Module 4 and 5</td><td>Tested with every release</td></tr><tr><td>Rockchip RK3588 and RK3588S boards on Armbian</td><td>Expected to work</td></tr><tr><td>Other 64-bit ARM boards with 4 GB or more, on Debian 13 or Armbian</td><td>Not tried. The script says so and goes on; please say how it went</td></tr><tr><td>Raspberry Pi 3 and older, Pi Zero, anything 32-bit or with under 2 GB of memory</td><td>Not supported. The script says why and stops</td></tr></table></div>
+<div class="scroll"><table><thead><tr><th>Board</th><th>How sure we are</th></tr></thead><tbody><tr><td>Raspberry Pi 5, Raspberry Pi 4 with 4 GB or more, Compute Module 4 and 5</td><td>Tested with every release</td></tr><tr><td>Rockchip RK3588 and RK3588S boards on Armbian</td><td>Expected to work</td></tr><tr><td>Other 64-bit ARM boards with 4 GB or more, on Debian 13 or Armbian</td><td>Not tried. The script says so and goes on; please say how it went</td></tr><tr><td>Raspberry Pi 3 and older, Pi Zero, anything 32-bit or with under 2 GB of memory</td><td>Not supported. The script says why and stops</td></tr></tbody></table></div>
 <p>To find out what the script thinks of a board before installing anything: <code>sudo ./install.sh --check</code>.</p>
-<h3 id="measure-it">Measure it</h3>
+<h3 id="what-the-script-does"><a class="self" href="#what-the-script-does">What the script does</a></h3>
+<p>It looks at the computer first and tells you what it found. Nothing changes until you type yes. Then it installs what JhyalOS needs from Debian's own packages, compiles ZFS for your computer, and starts JhyalOS. <b>It does not touch any other drive.</b></p>
+<p>To only look: <code>sudo ./install.sh --check</code></p>
+<h2 id="open-it-for-the-first-time"><a class="self" href="#open-it-for-the-first-time">Open it for the first time</a></h2>
+<p>When the installer is done it shows an address, such as <code>http://192.168.1.20</code>. Open it in a browser on any computer or phone on the same network. A NAS from the disk image also answers at <code>http://jhyal.local</code>.</p>
+<p>If nothing opens, see <a href="troubleshooting.html#i-cannot-find-the-nas">I cannot find the NAS</a>.</p>
+<div class="note warn"><b>Careful</b><p>Do the <a href="setup.html">first-time setup</a> right away. Until there is an owner, anyone on your network can become the owner.</p></div>
+<h2 id="measure-it"><a class="self" href="#measure-it">Measure it</a></h2>
 <p>The download has a second script that checks a NAS against the speeds JhyalOS aims for: how much memory it uses, how soon after power-on the web page answers, how fast the desktop opens, and how fast files copy over the network. Run the first part on the NAS, right after turning it on and leaving it alone for five minutes, and the second on another computer on the same network:</p>
 <pre><code>sudo ./speed.sh here
 ./speed.sh from jhyal.local Family sita</code></pre>
-<p>On the disk image the first one is <code>sudo /usr/lib/jhyal/speed.sh here</code>. Copying needs <code>smbclient</code> on the other computer. If you share what it prints in a hardware report on the project's page, your board can move up the list.</p>
-<h3 id="what-the-script-does">What the script does</h3>
-<p>It looks at the computer first and tells you what it found. Nothing changes until you type yes. Then it installs what JhyalOS needs from Debian's own packages, compiles ZFS for your computer, and starts JhyalOS. <b>It does not touch any other drive.</b></p>
-<p>To only look: <code>sudo ./install.sh --check</code></p>
-<h2 id="updating-and-removing">Updating and removing</h2>
+<p>On the disk image the first one is <code>sudo /usr/lib/jhyal/speed.sh here</code>. Copying needs <code>smbclient</code> on the other computer. If you share what it prints in a <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">hardware report</a>, your board can move up the list.</p>
+<h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">Updating and removing</a></h2>
 <p>A system from the disk image is updated in <a href="updates.html">Settings</a>. With the install script, run the installer of a newer version. To take JhyalOS off again, run <code>sudo ./install.sh --uninstall</code>. Your pools, files and settings stay where they are.</p>
-<p class="next"><a href="setup.html">Next: First-time setup</a></p>
+<footer>
+<div class="turn"><a class="prev" href="./"><small>Before this</small>JhyalOS guide</a><a class="next" href="setup.html"><small>Next</small>First-time setup</a></div>
+<p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="On this page"><b>On this page</b>
+<a href="#where-to-get-it">Where to get it</a>
+<a href="#with-the-disk-image-on-a-pc">With the disk image, on a PC</a>
+<a href="#with-the-image-for-a-raspberry-pi">With the image for a Raspberry Pi</a>
+<a href="#with-the-install-script">With the install script</a>
+<a href="#open-it-for-the-first-time">Open it for the first time</a>
+<a href="#measure-it">Measure it</a>
+<a href="#updating-and-removing">Updating and removing</a></aside>
 </body>
 </html>

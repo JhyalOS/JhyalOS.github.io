@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快照和旧版本 · JhyalOS 指南</title>
+<meta name="description" content="快照会记住某一刻文件夹的样子。它一开始几乎不占空间，可以让你找回改过或删掉的文件，也可以在出了大问题之后找回整个文件夹。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../snapshots.html" lang="en" hreflang="en">English</a>
+<a href="../de/snapshots.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/snapshots.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/snapshots.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/snapshots.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/snapshots.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/snapshots.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/snapshots.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/snapshots.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/snapshots.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html" aria-current="page">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 存储</p>
+
+<h1 id="part-0">快照和旧版本</h1>
+<p class="lead">快照会记住某一刻文件夹的样子。它一开始几乎不占空间，可以让你找回改过或删掉的文件，也可以在出了大问题之后找回整个文件夹。</p>
+<div class="note warn"><b>注意</b><p>快照和文件在同样的硬盘上。它们能在出错之后帮上忙，但在火灾之后帮不上。那种情况需要<a href="backup.html">异地备份</a>。</p></div>
+<h2 id="turn-them-on"><a class="self" href="#turn-them-on">打开快照</a></h2>
+<ol><li>在<b>存储</b>中，打开<b>文件夹和快照</b>。</li><li>打开文件夹的<b>设置</b>。</li><li>说明要保留多少个<b>每小时</b>快照和多少个<b>每日</b>快照，然后保存。</li></ol>
+<div class="note tip"><b>提示</b><p>对你日常工作的文件夹，一个不错的起点是：24 个每小时快照，30 个每日快照。也就是最近一天里的每一个小时，以及最近一个月里的每一天。</p></div>
+<p>在文件夹的<b>快照</b>下，<b>立即拍摄快照</b>会手动拍一个，例如在大规模整理之前。手动拍摄的快照会一直保留，直到你把它们删除。</p>
+<p>快照只为自那之后发生的更改占用空间：你从不更改的文件夹，保留它的快照不占任何空间。列表会显示每个快照占了多少。</p>
+<div class="note note"><b>值得了解</b><p>弹性存储池不保留快照。请参阅<a href="pools.html#what-a-flex-pool-gives-up">弹性存储池会放弃什么</a>。</p></div>
+<h2 id="get-one-file-or-folder-back"><a class="self" href="#get-one-file-or-folder-back">找回一个文件或文件夹</a></h2>
+<ol><li>在<b>文件</b>中打开文件夹，按时钟按钮。</li><li>选一个时间。你看到的是文件夹当时的样子；其中的任何内容都不能更改。</li><li>选中你想要的内容，然后选择<b>恢复</b>。</li></ol>
+<p>它会被复制到现在的内容旁边，名称里带有日期，所以不会覆盖任何东西。<a href="files.html#see-a-folder-as-it-was">浏览器中的文件</a>里有更详细的说明。</p>
+<h2 id="put-a-whole-folder-back"><a class="self" href="#put-a-whole-folder-back">恢复整个文件夹</a></h2>
+<ol><li>在<b>存储</b>中，打开文件夹的<b>快照</b>。</li><li>选一个，然后按<b>恢复到此</b>。</li><li>输入文件夹的名称来确认。</li></ol>
+<div class="note warn"><b>注意</b><p>比这个快照更新的一切内容都会被丢弃。请先把你想保留的内容复制到别处。</p></div>
+<h2 id="locked-snapshots"><a class="self" href="#locked-snapshots">锁定的快照</a></h2>
+<p>在文件夹的设置中，你可以把它的每日快照锁定 7 到 90 天。在那之前，没有人能删除它们：你不行，应用不行，偷到密码的人也不行。锁定期间，文件夹和它所在的存储池也无法删除。文件夹的快照仍然可以用来恢复。</p>
+<p>这是你对付勒索软件，以及对付心怀怨恨或粗心大意、却拥有管理员密码的人的保护。</p>
+<p>锁定按 NAS 的时钟计算。如果时钟不是通过互联网设置的，旧的锁定不会被解除，所以没有人能靠改错时钟来提前解除它们。在 NAS 自己屏幕前的人，可以从<a href="recovery.html#the-recovery-menu">恢复菜单</a>解除所有锁定。</p>
+<h2 id="when-many-files-change-at-once"><a class="self" href="#when-many-files-change-at-once">当许多文件同时变化时</a></h2>
+<p>勒索软件会在很短的时间内更改或重命名大量文件。NAS 每 10 分钟会把每个文件夹与它最近的快照比对一次。当有几百个文件发生变化时，它会停止删除该文件夹的旧快照，把最近的一个完好快照锁定 30 天，并在<b>存储</b>中显示一条警告。警告会指出使用这个文件夹的应用和电脑。</p>
+<ul><li><b>是我做的</b>：你是有意这样做的，例如在整理照片。快照恢复正常。</li><li><b>恢复回来</b>：文件夹会回到之前那个快照的样子。输入文件夹的名称来确认。</li></ul>
+<div class="note warn"><b>注意</b><p>在恢复文件夹之前，请先关闭警告中点名的那台电脑，否则它可能会再次更改文件。</p></div>
+<h2 id="what-protects-against-what"><a class="self" href="#what-protects-against-what">什么能防什么</a></h2>
+<div class="scroll"><table><thead><tr><th></th><th>硬盘损坏</th><th>误删了文件</th><th>勒索软件</th><th>火灾或盗窃</th></tr></thead><tbody><tr><td>带保护的存储池</td><td>能</td><td>不能</td><td>不能</td><td>不能</td></tr><tr><td>文件中的“最近删除”</td><td>不能</td><td>能，30 天内</td><td>不能</td><td>不能</td></tr><tr><td>快照</td><td>不能</td><td>能</td><td>能，要用锁定的快照</td><td>不能</td></tr><tr><td><a href="backup.html">异地备份</a></td><td>能</td><td>能</td><td>能</td><td>能</td></tr></tbody></table></div>
+<p>四种都用上。它们应对的是不同的倒霉日子。</p>
+<footer>
+<div class="turn"><a class="prev" href="pools.html"><small>上一页</small>适合你硬盘的存储池</a><a class="next" href="encryption.html"><small>下一页</small>加密文件夹</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#turn-them-on">打开快照</a>
+<a href="#get-one-file-or-folder-back">找回一个文件或文件夹</a>
+<a href="#put-a-whole-folder-back">恢复整个文件夹</a>
+<a href="#locked-snapshots">锁定的快照</a>
+<a href="#when-many-files-change-at-once">当许多文件同时变化时</a>
+<a href="#what-protects-against-what">什么能防什么</a></aside>
+</body>
+</html>

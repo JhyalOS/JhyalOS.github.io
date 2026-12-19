@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les mots · Guide de JhyalOS</title>
+<meta name="description" content="JhyalOS utilise des mots simples. Voici chacun d’eux, avec le nom technique que vous connaissez peut-être d’ailleurs.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Aller à la page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guide de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Chercher dans le guide" aria-label="Chercher dans le guide" autocomplete="off" spellcheck="false" data-none="Rien trouvé. Essayez un autre mot."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Français</span></summary><div><a href="../glossary.html" lang="en" hreflang="en">English</a>
+<a href="../de/glossary.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/glossary.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/glossary.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/glossary.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/glossary.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/glossary.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/glossary.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/glossary.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/glossary.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Toutes les pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Pour commencer</h2>
+<a href="./">Guide de JhyalOS</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="desktop.html">Le bureau</a>
+<h2>Au quotidien</h2>
+<a href="shares.html">Dossiers partagés</a>
+<a href="files.html">Fichiers dans le navigateur</a>
+<a href="people.html">Utilisateurs et groupes</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Importer ses fichiers</a>
+<h2>Stockage</h2>
+<a href="storage.html">Stockage</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="snapshots.html">Instantanés et anciennes versions</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<h2>Le garder en sécurité</h2>
+<a href="safety.html">Le garder en sécurité</a>
+<a href="alerts.html">Alertes et état de santé</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<h2>En prendre soin</h2>
+<a href="updates.html">Mises à jour, heure et réinitialisation</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="troubleshooting.html">Dépannage</a>
+<h2>Aide et référence</h2>
+<a href="faq.html">Questions fréquentes</a>
+<a href="glossary.html" aria-current="page">Les mots</a>
+<a href="commands.html">Ligne de commande</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guide de JhyalOS</a> <span aria-hidden="true">›</span> Aide et référence</p>
+
+<h1 id="les-mots">Les mots</h1>
+<p class="lead">JhyalOS utilise des mots simples. Voici chacun d’eux, avec le nom technique que vous connaissez peut-être d’ailleurs.</p>
+<div class="scroll"><table><thead><tr><th>JhyalOS dit</th><th>Aussi appelé</th><th>Ce que c’est</th></tr></thead><tbody><tr><td><b>NAS</b></td><td>Network-attached storage, home server</td><td>Un petit ordinateur qui reste allumé et garde les fichiers de tous les appareils de la maison</td></tr><tr><td><b>Disque</b></td><td>Disk, HDD, SSD, NVMe</td><td>Ce sur quoi les fichiers sont conservés</td></tr><tr><td><b>Disque système</b></td><td>Boot drive</td><td>Le disque sur lequel se trouve JhyalOS lui-même, à part de vos fichiers</td></tr><tr><td><b>Pool</b></td><td>Storage pool, volume, array, zpool</td><td>Des disques réunis en un seul endroit pour les fichiers</td></tr><tr><td><b>Miroir</b></td><td>RAID 1</td><td>Chaque disque contient la même chose ; tous sauf un peuvent tomber en panne</td></tr><tr><td><b>Protection d’un disque</b></td><td>RAID 5, RAIDZ1</td><td>Un disque peut tomber en panne</td></tr><tr><td><b>Protection de deux disques</b></td><td>RAID 6, RAIDZ2</td><td>Deux disques peuvent tomber en panne</td></tr><tr><td><b>Pool flexible</b></td><td>SnapRAID with mergerfs</td><td>Un pool fait de disques de tailles différentes, protégé selon un calendrier</td></tr><tr><td><b>Aucune protection</b></td><td>Single drive, stripe</td><td>Toute panne fait perdre ce qui se trouve sur ce disque</td></tr><tr><td><b>Dossier</b></td><td>Dataset</td><td>Un emplacement sur un pool avec sa propre limite de taille, ses instantanés et son chiffrement</td></tr><tr><td><b>Partage</b>, <b>dossier partagé</b></td><td>SMB share, network drive</td><td>Un dossier qui s’ouvre à travers le réseau</td></tr><tr><td><b>Instantané</b></td><td></td><td>L’état d’un dossier à un moment précis, pour y revenir</td></tr><tr><td><b>Instantané verrouillé</b></td><td>Immutable snapshot, hold</td><td>Un instantané que personne ne peut supprimer avant une date fixée</td></tr><tr><td><b>Vérification des données</b></td><td>Scrub</td><td>Lire chaque fichier pour trouver et réparer les dégâts silencieux</td></tr><tr><td><b>Reconstruction</b></td><td>Resilver</td><td>Remplir un nouveau disque après le remplacement d’un autre</td></tr><tr><td><b>État de santé du disque</b></td><td>SMART</td><td>Ce que le disque rapporte sur lui-même</td></tr><tr><td><b>Cache de lecture</b></td><td>L2ARC</td><td>Un SSD qui garde des copies des fichiers souvent lus</td></tr><tr><td><b>Veille des disques</b></td><td>Spin-down</td><td>Les disques durs cessent de tourner quand ils ne servent pas</td></tr><tr><td><b>Dossier chiffré</b></td><td>Encryption at rest</td><td>Un dossier qui ne peut pas être lu depuis un disque volé</td></tr><tr><td><b>Clé de récupération</b></td><td></td><td>La clé qui ouvre les copies verrouillées de vos réglages, et votre sauvegarde externe</td></tr><tr><td><b>Sauvegarde externe</b></td><td>Cloud backup</td><td>Une copie chiffrée de tout, dans un autre bâtiment</td></tr><tr><td><b>Copies sur un autre NAS</b></td><td>Replication</td><td>Des dossiers envoyés vers un second NAS JhyalOS</td></tr><tr><td><b>App</b></td><td>Container, Docker app</td><td>Un programme qui tourne sur le NAS, dans son propre espace</td></tr><tr><td><b>Fichier compose</b></td><td>docker-compose.yml</td><td>Un fichier texte qui décrit une app</td></tr><tr><td><b>Apps de la communauté</b></td><td>Third-party catalogue</td><td>Des apps que d’autres personnes listent, non testées par nous</td></tr><tr><td><b>Propriétaire</b></td><td>Root, admin</td><td>Le compte créé lors de la configuration, qui peut tout faire</td></tr><tr><td><b>Connexion en deux étapes</b></td><td>Two-factor authentication, 2FA, TOTP</td><td>Un code de votre téléphone en plus de votre mot de passe</td></tr><tr><td><b>Clé d’accès</b></td><td>WebAuthn, FIDO2</td><td>Se connecter avec une empreinte, un visage ou un code PIN au lieu d’un mot de passe</td></tr><tr><td><b>Certificat</b></td><td>TLS certificate, CA</td><td>Ce qui permet à un navigateur de savoir qu’il parle à votre NAS, en privé</td></tr><tr><td><b>Adresse sécurisée</b></td><td>https</td><td>L’adresse qui commence par <code>https://</code></td></tr><tr><td><b>Accès à distance</b></td><td>VPN, Tailscale</td><td>Joindre le NAS hors de chez soi sans l’ouvrir sur internet</td></tr><tr><td><b>Adresse fixe</b></td><td>Static IP</td><td>Une adresse qui ne change pas</td></tr><tr><td><b>Regrouper des ports</b></td><td>Link aggregation, bonding, LACP</td><td>Deux ports réseau qui travaillent comme un seul</td></tr><tr><td><b>Réseau séparé</b></td><td>VLAN</td><td>Une partie du réseau domestique tenue à part, avec son propre numéro</td></tr><tr><td><b>Lecteur réseau via le web</b></td><td>WebDAV</td><td>Des fichiers via https, pour les appareils sans partage de fichiers ordinaire</td></tr><tr><td><b>Onduleur (UPS)</b></td><td>Uninterruptible power supply</td><td>Une batterie entre la prise murale et le NAS</td></tr><tr><td><b>Alerte</b></td><td>Notification</td><td>Un message disant que quelque chose a besoin de vous</td></tr><tr><td><b>Menu de récupération</b></td><td>Console, rescue mode</td><td>Le menu sur l’écran du NAS lui-même, pour quand la page web est hors d’atteinte</td></tr><tr><td><b>Fichier d’assistance</b></td><td>Support bundle, diagnostics</td><td>Un fichier pour un rapport de bogue, avec les éléments privés remplacés</td></tr><tr><td><b>Bikram Sambat</b></td><td>BS, विक्रम संवत्</td><td>Le calendrier du Népal, comme option pour les dates</td></tr></tbody></table></div>
+<footer>
+<div class="turn"><a class="prev" href="faq.html"><small>Précédent</small>Questions fréquentes</a><a class="next" href="commands.html"><small>Suivant</small>Ligne de commande</a></div>
+<p class="tell">Quelque chose de flou ou de faux sur cette page ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Dites-le-nous</a></p>
+</footer>
+</main>
+
+</body>
+</html>

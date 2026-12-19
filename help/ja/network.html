@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ネットワークとアドレス · JhyalOS ガイド</title>
+<meta name="description" content="固定アドレス、2 つのポートを 1 つにする設定、分けたネットワーク、ご自分の Web アドレスについて説明します。ほとんどの家庭では、どれも必要ありません。NAS は、ケーブルをつなげばすぐに使えます。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="ガイド"><b>JhyalOS ガイド</b>
-<a href="./">はじめに</a>
-<a href="install.html">インストール</a>
-<a href="setup.html">初期セットアップ</a>
-<a href="shares.html">共有フォルダー</a>
-<a href="moving.html">引っ越し</a>
-<a href="apps.html">アプリ</a>
-<a href="safety.html">安全に使う</a>
-<a href="backup.html">オフサイトバックアップ</a>
-<a href="network.html" aria-current="page">ネットワークとアドレス</a>
-<a href="encryption.html">暗号化フォルダー</a>
-<a href="pools.html">ドライブに合ったプール</a>
-<a href="updates.html">アップデート</a>
-<a href="recovery.html">問題が起きたとき</a>
-<a href="commands.html">コマンドライン</a>
-<div class="langs" aria-label="言語"><a href="../network.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../network.html" lang="en" hreflang="en">English</a>
 <a href="../de/network.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/network.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/network.html" lang="fr" hreflang="fr">Français</a>
@@ -31,26 +23,72 @@
 <a href="../ne/network.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/network.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/network.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/network.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="network-and-address">ネットワークとアドレス</h1>
-<p>ここで説明する内容は、すべて<b>設定</b>の<b>ネットワーク</b>にあります。ポートの変更は、動作していると伝えない限り 1 分後に元に戻るので、自分を締め出してしまうことはありません。Raspberry Pi OS ではネットワークを NetworkManager が管理しているため、代わりに <code>sudo nmtui</code> で変更します。</p>
-<h2 id="a-fixed-address">固定アドレス</h2>
-<p>ポートを開いて<b>固定</b>を選びます。ルーターが割り当てる範囲の外にあるアドレスを選ぶか、そのアドレスを NAS 用に確保するようルーターで設定してください。</p>
-<h2 id="two-network-ports-as-one">2 つのネットワークポートを 1 つにする</h2>
-<p>NAS にポートが 2 つ以上ある場合は、<b>ポートをまとめる</b>で 1 つにできます。</p>
-<div class="scroll"><table><tr><th>選択肢</th><th>必要なもの</th><th>得られるもの</th></tr><tr><td>フェイルオーバー</td><td>なし</td><td>ケーブルやポートが故障しても NAS にアクセスできる</td></tr><tr><td>管理型スイッチで高速化</td><td>LACP に対応したスイッチで、ポートをグループとして設定したもの</td><td>複数のデバイスに対して、すべてのポートを同時に使える</td></tr><tr><td>スイッチ設定なしで分散</td><td>なし</td><td>デバイスがポートに振り分けられる</td></tr></table></div>
-<p>1 台のデバイスが 1 つのファイルをコピーする場合は、どれを選んでも速くなりません。そのためには、2.5 ギガビットなど、より速いポートが両側に必要です。</p>
-<h2 id="separate-networks">別のネットワーク</h2>
-<p>カメラ用など、ネットワークをいくつかに分け、それぞれに番号を付けている家庭もあります (VLAN)。<b>別のネットワークを追加</b>で、そのような区分の中に NAS のアドレスを持たせられます。ルーターやスイッチが、その番号を NAS のポートに送るよう設定されている必要があります。NAS がネットワーク間で何かを中継することはありません。</p>
-<h2 id="your-own-web-address">独自の Web アドレス</h2>
-<p>独自のドメインがあれば、<code>https://home.example.com</code> のようなアドレスで NAS に、<code>https://jellyfin.home.example.com</code> のようなアドレスでアプリにアクセスできます。証明書はブラウザーが最初から信頼するので、デバイスごとの設定は不要です。</p>
-<p>必要なもの:</p>
-<ol><li>DNS を Cloudflare、deSEC、DigitalOcean で管理しているドメイン、または DuckDNS の無料の名前。</li><li>その会社が発行する、ドメインの DNS を変更できるトークン。どこで入手できるかはページに表示されます。できれば、このドメインだけに権限を限定してください。</li></ol>
-<p>次に<b>設定する</b>を押し、ドメインの下の名前を選びます。すでに Web サイトにつながっている名前は使えません。NAS が DNS レコードを設定し、Let's Encrypt から証明書を取得して、自動で更新します。</p>
-<ul><li>インターネットに何かが公開されることはありません。名前は自宅での NAS のアドレスを指し、自宅でしか使えません。</li><li>名前と NAS の自宅でのアドレスは誰でも調べることができ、名前は公開の証明書ログに記載されます。</li><li>自宅で名前が開けない場合は、自宅のアドレスを指す公開の名前をルーターが隠している可能性があります。ルーターで <b>DNS リバインド保護</b> (DNS rebind protection) を探し、ドメインを例外に追加してください。</li></ul>
-<p>外から NAS にアクセスするには、<a href="safety.html#use-it-away-from-home">リモートアクセス</a>を使います。Tailscale アカウントで HTTPS 証明書がオンになっていれば、NAS は Tailscale 上の名前の証明書も取得します。</p>
-<p class="next"><a href="encryption.html">次へ: 暗号化フォルダー</a></p>
+<a href="../zh/network.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html" aria-current="page">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> 安全に保つ</p>
+
+<h1 id="part-0">ネットワークとアドレス</h1>
+<p class="lead">固定アドレス、2 つのポートを 1 つにする設定、分けたネットワーク、ご自分の Web アドレスについて説明します。ほとんどの家庭では、どれも必要ありません。NAS は、ケーブルをつなげばすぐに使えます。</p>
+<p>これらはすべて、<b>設定</b> の <b>ネットワーク</b> にあります。</p>
+<div class="note tip"><b>ヒント</b><p>ポートに対する変更は、すべて先に試されます。ページが 1 分のカウントダウンを始め、<b>正しく動作していますか？</b> と尋ねます。<b>動作しています。保持する</b> を押してください。NAS に届かなくなって押せないときは、古い設定が自動で戻ります。ご自分が締め出されることはありません。</p></div>
+<p>Raspberry Pi OS では、ネットワークは NetworkManager が管理しているので、代わりに <code>sudo nmtui</code> で変更します。</p>
+<h2 id="a-fixed-address"><a class="self" href="#a-fixed-address">固定アドレス</a></h2>
+<p>ポートを開いて <b>固定</b> を選びます。ルーターが割り当てる範囲の外のアドレスを選ぶか、ルーターに、そのアドレスを NAS のために取っておくよう設定します。</p>
+<h2 id="two-network-ports-as-one"><a class="self" href="#two-network-ports-as-one">2 つのネットワークポートを 1 つにする</a></h2>
+<p>NAS にポートが 2 つ以上あるときは、<b>ポートをまとめる</b> で 1 つにできます。</p>
+<div class="scroll"><table><thead><tr><th>選択肢</th><th>必要なもの</th><th>得られるもの</th></tr></thead><tbody><tr><td>フェイルオーバー</td><td>なし</td><td>ケーブルやポートが故障しても、NAS に届き続けます</td></tr><tr><td>管理型スイッチで高速化</td><td>LACP 対応のスイッチで、ポートをグループとして設定したもの</td><td>複数の機器に対して、すべてのポートを同時に使います</td></tr><tr><td>スイッチ設定なしで分散</td><td>なし</td><td>機器がポートに振り分けられます</td></tr></tbody></table></div>
+<p>1 台の機器が 1 つのファイルをコピーするときは、どれを使っても速くなりません。それには、両側に、2.5 ギガビットなどのより速いポートが必要です。</p>
+<h2 id="separate-networks"><a class="self" href="#separate-networks">分けたネットワーク</a></h2>
+<p>家によっては、ネットワークをいくつかに分けています。たとえば、カメラ用のネットワークがあり、それぞれに番号（VLAN）が付いています。<b>別のネットワークを追加</b> で、そのような部分に NAS のアドレスを持たせられます。ルーターかスイッチが、その番号を NAS のポートに送るようにしておく必要があります。NAS は、ネットワークの間では何も中継しません。</p>
+<h2 id="your-own-web-address"><a class="self" href="#your-own-web-address">ご自分の Web アドレス</a></h2>
+<p>ご自分のドメインがあれば、NAS には <code>https://home.example.com</code> のようなアドレスで、アプリには <code>https://jellyfin.home.example.com</code> のようなアドレスで届きます。ブラウザーは最初から証明書を信頼するので、機器ごとの設定は必要ありません。</p>
+<p>必要なものは次のとおりです。</p>
+<ol><li>DNS が Cloudflare、deSEC、DigitalOcean にあるドメイン、または DuckDNS の無料の名前。</li><li>その会社が発行する、ドメインの DNS を変更できるトークン。取得場所はページに書かれています。できるだけ、このドメイン 1 つだけに限定してください。</li></ol>
+<p>そのあと <b>設定する</b> を押し、ご自分のドメインの下の名前を選びます。すでに Web サイトにつながっている名前は、NAS が受け付けません。NAS が DNS レコードを設定し、Let's Encrypt から証明書を取得して、自動で更新します。</p>
+<ul><li>インターネットには何も開かれません。名前は、家の中の NAS のアドレスにつながり、家の中でしか使えません。</li><li>名前と NAS の家庭内アドレスは、誰でも調べられます。また、その名前は公開の証明書ログに載ります。</li><li>家の中でその名前が開けないときは、ルーターが、家庭内アドレスにつながる公開の名前を隠している可能性があります。ルーターで <b>DNS rebind protection</b> を探し、ご自分のドメインを例外に追加してください。</li></ul>
+<p>外から NAS にアクセスするには、<a href="safety.html#use-it-away-from-home">リモートアクセス</a>を使います。Tailscale のアカウントで HTTPS 証明書がオンになっていれば、NAS は Tailscale の名前でも証明書を取得します。</p>
+<footer>
+<div class="turn"><a class="prev" href="backup.html"><small>前へ</small>オフサイトバックアップ</a><a class="next" href="updates.html"><small>次へ</small>アップデート、時刻、リセット</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#a-fixed-address">固定アドレス</a>
+<a href="#two-network-ports-as-one">2 つのネットワークポートを 1 つにする</a>
+<a href="#separate-networks">分けたネットワーク</a>
+<a href="#your-own-web-address">ご自分の Web アドレス</a></aside>
 </body>
 </html>

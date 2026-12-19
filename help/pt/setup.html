@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Configuração inicial · Guia do JhyalOS</title>
+<title>Primeira configuração · Guia do JhyalOS</title>
+<meta name="description" content="Algumas perguntas e o seu NAS está pronto. Só a conta é obrigatória; todo o resto pode ser pulado com Fazer isto depois e feito depois, pela área de trabalho.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guia"><b>Guia do JhyalOS</b>
-<a href="./">Comece aqui</a>
-<a href="install.html">Instalação</a>
-<a href="setup.html" aria-current="page">Configuração inicial</a>
-<a href="shares.html">Pastas compartilhadas</a>
-<a href="moving.html">Mudança</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Mantenha tudo seguro</a>
-<a href="backup.html">Backup externo</a>
-<a href="network.html">Rede e endereço</a>
-<a href="encryption.html">Pastas criptografadas</a>
-<a href="pools.html">Pools que combinam com as suas unidades</a>
-<a href="updates.html">Atualizações</a>
-<a href="recovery.html">Quando algo quebra</a>
-<a href="commands.html">Linha de comando</a>
-<div class="langs" aria-label="Idiomas"><a href="../setup.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../setup.html" lang="en" hreflang="en">English</a>
 <a href="../de/setup.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/setup.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/setup.html" lang="fr" hreflang="fr">Français</a>
@@ -31,27 +23,91 @@
 <a href="../ne/setup.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/setup.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
 <a href="../ru/setup.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/setup.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="first-time-setup">Configuração inicial</h1>
-<p>Abra o endereço que o instalador mostra, por exemplo <code>http://192.168.1.20</code>. Só a conta é obrigatória. Todo o resto pode ser pulado e feito depois.</p>
-<p class="note">Faça isso logo depois de instalar. Enquanto não houver um proprietário, qualquer pessoa na sua rede pode se tornar o proprietário.</p>
-<h2 id="language">Idioma</h2>
-<p>O JhyalOS fala inglês, nepalês (नेपाली), hindi (हिन्दी), chinês (简体中文), espanhol, francês, alemão, português, japonês e russo. Ele começa no idioma do seu navegador, se o conhecer. Para mudar, abra Configurações, depois Data e hora, e procure em <b>Idioma</b>. Com o nepalês, você também pode mostrar os números com algarismos nepaleses. Cada navegador guarda a própria escolha.</p>
-<h2 id="the-owner-account">A conta do proprietário</h2>
-<p>O proprietário gerencia tudo. Escolha um nome e uma senha de pelo menos 10 caracteres. Você usa o mesmo nome e a mesma senha para as pastas compartilhadas.</p>
-<h2 id="the-recovery-key">A chave de recuperação</h2>
-<p>O NAS guarda cópias das configurações dele nas suas unidades, trancadas com esta chave. Se a unidade do sistema morrer, as unidades e a chave são tudo o que você precisa para <a href="recovery.html">ter o mesmo NAS de volta</a>. Imprima a chave ou guarde-a em um gerenciador de senhas. Não a guarde só no NAS.</p>
-<p>Ninguém consegue abrir as cópias sem a chave, e ninguém consegue criar a chave de novo. Seus arquivos não ficam trancados por ela: sem a chave você perde as configurações, não os arquivos.</p>
-<h2 id="a-name">Um nome</h2>
-<p>Com o nome <code>attic</code>, você encontra o NAS em <code>http://attic.local</code>. Se o seu computador não reconhecer esse tipo de nome, use o endereço com números. Depois de uma mudança de nome, a página pode parar de responder por um ou dois segundos.</p>
-<h2 id="your-drives">Suas unidades</h2>
-<p>Um pool junta unidades em um só lugar para arquivos.</p>
-<div class="scroll"><table><tr><th>Opção</th><th>Unidades</th><th>O que pode falhar</th><th>O que você ganha</th></tr><tr><td>Espelho</td><td>2 ou mais</td><td>todas menos uma unidade</td><td>o tamanho de uma unidade</td></tr><tr><td>Proteção de uma unidade</td><td>3 ou mais</td><td>uma unidade</td><td>todas as unidades menos uma</td></tr><tr><td>Proteção de duas unidades</td><td>4 ou mais</td><td>duas unidades</td><td>todas as unidades menos duas</td></tr><tr><td>Pool flexível</td><td>2 ou mais, de qualquer tamanho</td><td>uma ou duas unidades</td><td>todas as unidades menos a maior ou as duas maiores. <a href="pools.html#what-a-flex-pool-gives-up">Ele abre mão de algumas coisas</a>.</td></tr><tr><td>Sem proteção</td><td>1</td><td>nada</td><td>o tamanho da unidade</td></tr></table></div>
-<p>Criar um pool apaga as unidades que você marcar. Unidades que já contêm algo nunca são oferecidas como vazias.</p>
-<h2 id="alerts">Alertas</h2>
-<p>As unidades costumam dar algum sinal antes de falhar. Deixe o NAS enviar alertas para o seu celular (com o ntfy), por email ou para um chat por meio de um webhook. Ele envia um teste na hora.</p>
-<p class="next"><a href="shares.html">Próximo: Pastas compartilhadas</a></p>
+<a href="../zh/setup.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html" aria-current="page">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> Primeiros passos</p>
+
+<h1 id="primeira-configura-o">Primeira configuração</h1>
+<p class="lead">Algumas perguntas e o seu NAS está pronto. Só a conta é obrigatória; todo o resto pode ser pulado com <b>Fazer isto depois</b> e feito depois, pela área de trabalho.</p>
+<p>Abra o endereço que o instalador mostra, por exemplo <code>http://192.168.1.20</code>, em um navegador, no computador ou no celular.</p>
+<div class="note warn"><b>Cuidado</b><p>Faça isto logo depois de instalar. Enquanto não houver um proprietário, qualquer pessoa na sua rede pode se tornar o proprietário.</p></div>
+<figure><img src="../img/setup-drives.webp" alt="A configuração faz uma pergunta por página. Aqui: quais unidades usar e como elas protegem os seus arquivos." loading="lazy"><figcaption>A configuração faz uma pergunta por página. Aqui: quais unidades usar e como elas protegem os seus arquivos.</figcaption></figure>
+<h2 id="new-or-back"><a class="self" href="#new-or-back">Configurar como novo, ou recuperar um NAS</a></h2>
+<p>A primeira página oferece dois caminhos:</p>
+<ul><li><b>Configurar como novo</b> é o que você quer em um NAS novo. O resto desta página segue esse caminho.</li><li><b>Recuperar um NAS a partir das unidades dele</b> serve para quando a unidade do sistema morreu ou as unidades foram para um computador novo. Veja <a href="recovery.html#the-system-drive-died-or-you-have-a-new-computer">Quando algo quebra</a>.</li></ul>
+<h2 id="language"><a class="self" href="#language">Idioma</a></h2>
+<p>O JhyalOS fala inglês, nepalês (नेपाली), hindi (हिन्दी), chinês (简体中文), espanhol, francês, alemão, português, japonês e russo. Ele começa no idioma do seu navegador, se o conhecer. Para mudar depois, abra <b>Configurações</b>, depois <b>Data e hora</b>, e procure em <b>Idioma</b>. Com o nepalês, você também pode mostrar os números em algarismos nepaleses e as datas em Bikram Sambat. Cada navegador guarda a própria escolha, então cada pessoa pode ler o NAS no seu idioma.</p>
+<h2 id="the-owner-account"><a class="self" href="#the-owner-account">1. A conta de proprietário</a></h2>
+<p>O proprietário gerencia tudo: pessoas, armazenamento e apps. Escolha um nome e uma senha de pelo menos 10 caracteres. Você usa o mesmo nome e a mesma senha nas pastas compartilhadas.</p>
+<ul><li>O nome é escrito em letras minúsculas, com números, hifens ou sublinhados, e começa com uma letra. Um primeiro nome funciona bem.</li><li>Escolha uma senha que você não use em nenhum outro lugar. Algumas palavras sem relação entre si, em sequência, são fáceis de lembrar e difíceis de adivinhar.</li></ul>
+<h2 id="the-recovery-key"><a class="self" href="#the-recovery-key">2. A chave de recuperação</a></h2>
+<p>O NAS guarda cópias das suas configurações nas suas unidades, trancadas com esta chave. Se a unidade do sistema morrer, as unidades e a chave são tudo de que você precisa para <a href="recovery.html">recuperar o mesmo NAS</a>: pessoas, compartilhamentos e apps voltam.</p>
+<ol><li>A chave aparece na página: oito grupos de quatro letras e números.</li><li>Escreva-a em papel, pressione <b>Salvar como arquivo</b> e leve esse arquivo para outro computador, ou guarde-a em um gerenciador de senhas.</li><li>Marque <b>Guardei em um lugar seguro</b> e pressione <b>Concluído</b>.</li></ol>
+<div class="note warn"><b>Cuidado</b><p>Não guarde a chave só no NAS. Ninguém consegue abrir as cópias sem ela, e ninguém consegue gerar a mesma chave de novo, nem nós.</p></div>
+<p>Seus arquivos não são trancados por esta chave: sem ela você perde as configurações, não os arquivos. A mesma chave também tranca o seu <a href="backup.html">backup externo</a>, se você configurar um.</p>
+<h2 id="a-name"><a class="self" href="#a-name">3. Um nome</a></h2>
+<p>Com o nome <code>attic</code>, você encontra o NAS em <code>http://attic.local</code>. Se o seu computador não conhecer nomes assim, use o endereço com números. Depois de uma mudança de nome, a página pode parar de responder por um ou dois segundos.</p>
+<h2 id="your-drives"><a class="self" href="#your-drives">4. Suas unidades</a></h2>
+<p>Um pool junta unidades em um único lugar para os arquivos e guarda uma cópia extra, para que uma unidade possa falhar sem que nada se perca. A configuração diz quantas unidades vazias encontrou. Pressione <b>Criar um pool</b>, marque as unidades a usar e escolha como o pool protege os seus arquivos:</p>
+<div class="scroll"><table><thead><tr><th>Escolha</th><th>Unidades</th><th>O que pode falhar</th><th>O que você ganha</th></tr></thead><tbody><tr><td>Espelho</td><td>2 ou mais</td><td>todas menos uma</td><td>o tamanho de uma unidade</td></tr><tr><td>Proteção de uma unidade</td><td>3 ou mais</td><td>uma unidade</td><td>todas as unidades menos uma</td></tr><tr><td>Proteção de duas unidades</td><td>4 ou mais</td><td>duas unidades</td><td>todas as unidades menos duas</td></tr><tr><td>Pool flexível</td><td>2 ou mais, de qualquer tamanho</td><td>uma unidade, ou duas</td><td>todas as unidades menos a maior, ou as duas maiores. <a href="pools.html#what-a-flex-pool-gives-up">Ele abre mão de algumas coisas</a>.</td></tr><tr><td>Sem proteção</td><td>1</td><td>nada</td><td>o tamanho da unidade</td></tr></tbody></table></div>
+<div class="note tip"><b>Dica</b><p>Não tem certeza? Com duas unidades, escolha <b>Espelho</b>. Com três ou quatro do mesmo tamanho, escolha <b>Proteção de uma unidade</b>. Com unidades de tamanhos diferentes, leia antes <a href="pools.html">Pools que se ajustam às suas unidades</a>.</p></div>
+<p>Criar um pool apaga as unidades que você marcar. Unidades que já contêm algo nunca são oferecidas como vazias, e nada nelas é tocado. Ainda não tem unidades? Pule esta página; você pode conectá-las depois e criar um pool em <b>Armazenamento</b>.</p>
+<h2 id="alerts"><a class="self" href="#alerts">5. Alertas</a></h2>
+<p>As unidades costumam dar algum aviso antes de falhar, e saber disso cedo é o que salva os seus arquivos. Deixe o NAS enviar alertas para o seu celular (com o app gratuito ntfy), por e-mail ou para um chat, por meio de um webhook. Ele envia um teste na hora, para você saber que funciona. Ou escolha <b>Vou verificar por conta própria</b>: os alertas então aparecem só na área de trabalho.</p>
+<p><a href="alerts.html">Alertas e saúde</a> explica cada forma.</p>
+<h2 id="a-first-shared-folder"><a class="self" href="#a-first-shared-folder">6. A primeira pasta compartilhada</a></h2>
+<p>A última página cria uma pasta chamada <b>Compartilhada</b> e a coloca na rede. Ela abre como qualquer outra pasta no seu computador. Só você pode usá-la até deixar outras pessoas entrarem.</p>
+<p>A página mostra o endereço a digitar no Windows e no Mac. <a href="shares.html">Pastas compartilhadas</a> traz os passos para cada tipo de aparelho.</p>
+<h2 id="after-setup"><a class="self" href="#after-setup">Depois da configuração</a></h2>
+<p>Você chega à <a href="desktop.html">área de trabalho</a>. Bons próximos passos:</p>
+<ul><li><a href="people.html">Adicione as pessoas</a> que vão usar o NAS.</li><li><a href="apps.html">Adicione um app</a> para fotos ou filmes.</li><li><a href="safety.html#trust-the-nas-s-certificate">Confie no certificado do NAS</a>, para o navegador parar de avisar e ninguém na sua rede conseguir ler o que você faz.</li><li><a href="moving.html">Traga seus arquivos</a> de um NAS antigo, de uma unidade USB ou de outro computador.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="install.html"><small>Anterior</small>Instalação</a><a class="next" href="desktop.html"><small>Próximo</small>A área de trabalho</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#new-or-back">Configurar como novo, ou recuperar um NAS</a>
+<a href="#language">Idioma</a>
+<a href="#the-owner-account">1. A conta de proprietário</a>
+<a href="#the-recovery-key">2. A chave de recuperação</a>
+<a href="#a-name">3. Um nome</a>
+<a href="#your-drives">4. Suas unidades</a>
+<a href="#alerts">5. Alertas</a>
+<a href="#a-first-shared-folder">6. A primeira pasta compartilhada</a>
+<a href="#after-setup">Depois da configuração</a></aside>
 </body>
 </html>

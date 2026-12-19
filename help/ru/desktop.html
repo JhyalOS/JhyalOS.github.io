@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рабочий стол · Руководство JhyalOS</title>
+<meta name="description" content="NAS открывается в браузере как рабочий стол: приложения в виде значков, окна, которые можно двигать, и виджеты, показывающие, как дела у NAS. На этой странице мы покажем, что где находится.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Перейти к странице</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Руководство JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off" spellcheck="false" data-none="Ничего не найдено. Попробуйте другое слово."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Русский</span></summary><div><a href="../desktop.html" lang="en" hreflang="en">English</a>
+<a href="../de/desktop.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/desktop.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/desktop.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/desktop.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/desktop.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/desktop.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/desktop.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/desktop.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/desktop.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Все страницы</label>
+<nav class="side" aria-label="Руководство">
+<h2>Начало работы</h2>
+<a href="./">Руководство по JhyalOS</a>
+<a href="install.html">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="desktop.html" aria-current="page">Рабочий стол</a>
+<h2>Каждый день</h2>
+<a href="shares.html">Общие папки</a>
+<a href="files.html">Файлы в браузере</a>
+<a href="people.html">Пользователи и группы</a>
+<a href="apps.html">Приложения</a>
+<a href="moving.html">Перенос файлов</a>
+<h2>Хранилище</h2>
+<a href="storage.html">Хранилище</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="snapshots.html">Снимки и старые версии</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<h2>Безопасность</h2>
+<a href="safety.html">Безопасность</a>
+<a href="alerts.html">Уведомления и состояние</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<h2>Уход за NAS</h2>
+<a href="updates.html">Обновления, время и сброс</a>
+<a href="recovery.html">Когда что-то сломалось</a>
+<a href="troubleshooting.html">Устранение неполадок</a>
+<h2>Справка</h2>
+<a href="faq.html">Вопросы, которые задают люди</a>
+<a href="glossary.html">Слова</a>
+<a href="commands.html">Командная строка</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Руководство JhyalOS</a> <span aria-hidden="true">›</span> Начало работы</p>
+
+<h1 id="part-0">Рабочий стол</h1>
+<p class="lead">NAS открывается в браузере как рабочий стол: приложения в виде значков, окна, которые можно двигать, и виджеты, показывающие, как дела у NAS. На этой странице мы покажем, что где находится.</p>
+<figure><img src="../img/desktop.webp" alt="Рабочий стол. Значки слева, виджеты справа, верхняя панель вверху и док внизу." loading="lazy"><figcaption>Рабочий стол. Значки слева, виджеты справа, верхняя панель вверху и док внизу.</figcaption></figure>
+<h2 id="what-is-where"><a class="self" href="#what-is-where">Что где находится</a></h2>
+<ul><li><b>Верхняя панель.</b> Кнопка Jhyal слева открывает все приложения. Рядом с ней — название окна, которое сейчас впереди. Посередине находится поиск. Справа — колокольчик со всем, что требует внимания, часы и ваша начальная буква, которая открывает ваше собственное меню.</li><li><b>Значки</b> — слева. Дважды щёлкните по значку, чтобы открыть приложение. Установленные вами приложения тоже появляются здесь, для всех, кому разрешено их открывать.</li><li><b>Виджеты</b> — справа. Состояние, хранилище, диски и многое другое, всегда с актуальными данными.</li><li><b>Док</b> — внизу. Его первая кнопка открывает все приложения; остальные — это приложения, которые у вас открыты или которыми вы часто пользуетесь.</li></ul>
+<h2 id="the-apps-that-come-with-it"><a class="self" href="#the-apps-that-come-with-it">Приложения, которые идут в комплекте</a></h2>
+<div class="scroll"><table><thead><tr><th>Приложение</th><th>Для чего оно</th></tr></thead><tbody><tr><td><b>Файлы</b></td><td>Ваши общие папки в браузере: загрузка, скачивание, переименование, восстановление. См. <a href="files.html">Файлы</a>.</td></tr><tr><td><b>Приложения</b></td><td>Магазин приложений и приложения на этом NAS. См. <a href="apps.html">Приложения</a>.</td></tr><tr><td><b>Хранилище</b></td><td>Диски, пулы, папки и снимки. См. <a href="storage.html">Хранилище</a>.</td></tr><tr><td><b>Общие папки</b></td><td>Какие папки открыты в сети и кто может ими пользоваться. См. <a href="shares.html">Общие папки</a>.</td></tr><tr><td><b>Пользователи</b></td><td>Учётные записи и группы. См. <a href="people.html">Пользователи и группы</a>.</td></tr><tr><td><b>Действия</b></td><td>Насколько занят NAS, чем он занимается и кто что изменил. См. <a href="alerts.html#activity">Уведомления и состояние</a>.</td></tr><tr><td><b>Настройки</b></td><td>Всё остальное, по разделам и с поиском.</td></tr><tr><td><b>Перенос файлов</b></td><td>Копирует файлы со старого NAS, USB-накопителя или другого компьютера. См. <a href="moving.html">Перенос файлов</a>.</td></tr></tbody></table></div>
+<figure><img src="../img/settings.webp" alt="Настройки: все разделы по группам и поиск вверху." loading="lazy"><figcaption>Настройки: все разделы по группам и поиск вверху.</figcaption></figure>
+<p>Тот, кто не является администратором, видит «Файлы» и приложения, которые ему разрешено открывать.</p>
+<h2 id="search"><a class="self" href="#search">Поиск</a></h2>
+<p>Нажмите <kbd>Ctrl</kbd>+<kbd>K</kbd> или <kbd>Cmd</kbd>+<kbd>K</kbd> на Mac либо щёлкните по полю поиска на верхней панели. Он находит приложения, настройки, действия вроде перезапуска и приложения в магазине. Введите несколько букв и нажмите <kbd>Enter</kbd>.</p>
+<figure><img src="../img/search.webp" alt="Поиск находит приложения, настройки и действия по нескольким буквам." loading="lazy"><figcaption>Поиск находит приложения, настройки и действия по нескольким буквам.</figcaption></figure>
+<div class="note tip"><b>Совет</b><p>Не нужно помнить, где находится та или иная настройка. Введите, что вам нужно, например «обои», «перезапустить» или «почта», и поиск приведёт вас туда.</p></div>
+<h2 id="windows"><a class="self" href="#windows">Окна</a></h2>
+<ul><li><b>Перемещайте</b> окно за заголовок.</li><li><b>Прижимайте</b> его: отпустите у левого или правого края, чтобы оно заняло эту половину экрана, в углу — чтобы четверть, или на верхней панели — чтобы весь экран.</li><li><b>Меняйте размер</b>, потянув за любой край или угол.</li><li><b>Щёлкните правой кнопкой по заголовку</b>, чтобы увидеть те же варианты и вернуть окну прежний размер.</li><li><b>Щёлкните правой кнопкой по рабочему столу</b>, чтобы расположить окна плиткой, каскадом или показать рабочий стол.</li></ul>
+<p>Окна запоминаются: когда вы вернётесь, они будут там, где вы их оставили.</p>
+<h2 id="widgets"><a class="self" href="#widgets">Виджеты</a></h2>
+<p>Щёлкните правой кнопкой по рабочему столу и выберите <b>Изменить виджеты</b>, чтобы выбрать, какие из них показывать. Перетащите их в удобном вам порядке.</p>
+<div class="scroll"><table><thead><tr><th>Виджет</th><th>Что показывает</th></tr></thead><tbody><tr><td>Дата и время</td><td>Время и сегодняшнюю дату</td></tr><tr><td>Начало работы</td><td>Что ещё осталось настроить. Исчезает, когда всё готово</td></tr><tr><td>Состояние</td><td>Всё, что требует вашего внимания</td></tr><tr><td>Хранилище</td><td>Насколько заполнен NAS</td></tr><tr><td>Система</td><td>Процессор и память за последние пять минут</td></tr><tr><td>Диски</td><td>Каждый диск, его состояние и нагрев</td></tr><tr><td>Резервные копии</td><td>Когда последний раз работала резервная копия вне дома</td></tr><tr><td>Температуры</td><td>Процессор и каждый диск</td></tr><tr><td>Сеть</td><td>Как быстро данные поступают и уходят</td></tr><tr><td>Питание</td><td>Батарея UPS, если она есть</td></tr><tr><td>Приложения</td><td>Работает ли каждое приложение</td></tr></tbody></table></div>
+<h2 id="the-bell-and-notes"><a class="self" href="#the-bell-and-notes">Колокольчик и уведомления</a></h2>
+<p>Когда что-то требует вашего внимания или заканчивается начатая вами работа, в правом верхнем углу появляется уведомление. Колокольчик показывает всё, что требует внимания, и с какого времени. В каждом уведомлении сказано, что не так, в безопасности ли ваши файлы и что делать дальше. См. <a href="alerts.html">Уведомления и состояние</a>.</p>
+<h2 id="make-it-yours"><a class="self" href="#make-it-yours">Настройте под себя</a></h2>
+<p><b>Оформление</b> в меню под вашей начальной буквой меняет цвета и обои. Есть девять спокойных тем, от Nilo Raat (синяя ночь, с неё JhyalOS и начинает) до Nilo Din (синий день), и семь обоев: три решётки и четыре горных пейзажа. Новый NAS начинается с гор в лунном свете.</p>
+<figure><img src="../img/appearance.webp" alt="Оформление: девять тем и семь обоев." loading="lazy"><figcaption>Оформление: девять тем и семь обоев.</figcaption></figure>
+<p>Эти настройки хранятся в используемом вами браузере, поэтому у каждого компьютера и каждого человека может быть своё оформление.</p>
+<p>Щёлкните правой кнопкой по значку, чтобы скрыть его с рабочего стола. Щёлкните правой кнопкой по рабочему столу и выберите <b>Показать все значки</b>, чтобы вернуть их.</p>
+<h2 id="lock-the-screen"><a class="self" href="#lock-the-screen">Заблокируйте экран</a></h2>
+<p>Когда отходите, выберите <b>Заблокировать экран</b> в меню под вашей начальной буквой. Блокировка выводит этот браузер из системы, поэтому чтобы открыть его снова, нужен пароль или ключ доступа. Ваши окна вернутся на свои места. В <b>Оформлении</b> можно настроить блокировку через несколько минут бездействия.</p>
+<h2 id="on-a-phone"><a class="self" href="#on-a-phone">На телефоне</a></h2>
+<p>Откройте тот же адрес на телефоне. Рабочий стол превращается в один столбец, а приложения занимают весь экран. Всё работает; ничего устанавливать не нужно.</p>
+<figure><img src="../img/phone.webp" alt="На телефоне рабочий стол превращается в один столбец." loading="lazy"><figcaption>На телефоне рабочий стол превращается в один столбец.</figcaption></figure>
+<h2 id="help"><a class="self" href="#help">Справка</a></h2>
+<p><b>Открыть руководство</b> в меню под вашей начальной буквой и в разделе <b>Настройки</b>, <b>Этот NAS</b> открывает это руководство на вашем языке. Копия хранится на самом NAS, поэтому оно работает без интернета.</p>
+<footer>
+<div class="turn"><a class="prev" href="setup.html"><small>Назад</small>Начальная настройка</a><a class="next" href="shares.html"><small>Далее</small>Общие папки</a></div>
+<p class="tell">На этой странице что-то непонятно или неверно? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Сообщите нам</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="На этой странице"><b>На этой странице</b>
+<a href="#what-is-where">Что где находится</a>
+<a href="#the-apps-that-come-with-it">Приложения, которые идут в комплекте</a>
+<a href="#search">Поиск</a>
+<a href="#windows">Окна</a>
+<a href="#widgets">Виджеты</a>
+<a href="#the-bell-and-notes">Колокольчик и уведомления</a>
+<a href="#make-it-yours">Настройте под себя</a>
+<a href="#lock-the-screen">Заблокируйте экран</a>
+<a href="#on-a-phone">На телефоне</a>
+<a href="#help">Справка</a></aside>
+</body>
+</html>

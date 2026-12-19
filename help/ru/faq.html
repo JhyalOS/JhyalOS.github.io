@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вопросы, которые задают люди · Руководство JhyalOS</title>
+<meta name="description" content="Короткие ответы со ссылкой на длинные.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Перейти к странице</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Руководство JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off" spellcheck="false" data-none="Ничего не найдено. Попробуйте другое слово."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Русский</span></summary><div><a href="../faq.html" lang="en" hreflang="en">English</a>
+<a href="../de/faq.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/faq.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/faq.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/faq.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/faq.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/faq.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/faq.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/faq.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/faq.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Все страницы</label>
+<nav class="side" aria-label="Руководство">
+<h2>Начало работы</h2>
+<a href="./">Руководство по JhyalOS</a>
+<a href="install.html">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="desktop.html">Рабочий стол</a>
+<h2>Каждый день</h2>
+<a href="shares.html">Общие папки</a>
+<a href="files.html">Файлы в браузере</a>
+<a href="people.html">Пользователи и группы</a>
+<a href="apps.html">Приложения</a>
+<a href="moving.html">Перенос файлов</a>
+<h2>Хранилище</h2>
+<a href="storage.html">Хранилище</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="snapshots.html">Снимки и старые версии</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<h2>Безопасность</h2>
+<a href="safety.html">Безопасность</a>
+<a href="alerts.html">Уведомления и состояние</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<h2>Уход за NAS</h2>
+<a href="updates.html">Обновления, время и сброс</a>
+<a href="recovery.html">Когда что-то сломалось</a>
+<a href="troubleshooting.html">Устранение неполадок</a>
+<h2>Справка</h2>
+<a href="faq.html" aria-current="page">Вопросы, которые задают люди</a>
+<a href="glossary.html">Слова</a>
+<a href="commands.html">Командная строка</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Руководство JhyalOS</a> <span aria-hidden="true">›</span> Справка</p>
+
+<h1 id="part-0">Вопросы, которые задают люди</h1>
+<p class="lead">Короткие ответы со ссылкой на длинные.</p>
+<h2 id="about-jhyalos"><a class="self" href="#about-jhyalos">О JhyalOS</a></h2>
+<h3 id="what-does-it-cost"><a class="self" href="#what-does-it-cost">Сколько это стоит?</a></h3>
+<p>Ничего. JhyalOS бесплатен. Его исходный код будет опубликован под лицензией GNU GPL версии 3 вместе с версией 1.0.</p>
+<h3 id="do-i-need-an-account-with-you"><a class="self" href="#do-i-need-an-account-with-you">Нужна ли мне учётная запись у вас?</a></h3>
+<p>Нет, никогда. NAS никуда не отправляет ничего о вас или ваших файлах. Он обращается к нашим серверам, только чтобы проверить обновления и получить каталог приложений.</p>
+<h3 id="is-it-ready"><a class="self" href="#is-it-ready">Готов ли он к тому, чтобы хранить единственную копию семейных фотографий?</a></h3>
+<p>Пока нет. JhyalOS — молодой проект, и его чаще проверяли на виртуальных машинах, чем на настоящих компьютерах. Пользуйтесь им с удовольствием, но храните ещё одну копию всего, что нельзя потерять.</p>
+<h3 id="what-does-the-name-mean"><a class="self" href="#what-does-the-name-mean">Что означает название?</a></h3>
+<p><i>Jhyal</i> (झ्याल) по-непальски значит «окно». Резные деревянные окна — то, чем известны старые дома в Непале, а рабочий стол из окон — то, как вы пользуетесь этой системой.</p>
+<h2 id="hardware"><a class="self" href="#hardware">Оборудование</a></h2>
+<h3 id="what-computer-do-i-need"><a class="self" href="#what-computer-do-i-need">Какой компьютер мне нужен?</a></h3>
+<p>64-битный ПК или Raspberry Pi 4 или 5 с памятью 2 GB или больше, небольшой диск для системы и диски для ваших файлов. См. <a href="./#what-you-need">Что понадобится</a>.</p>
+<h3 id="different-sizes"><a class="self" href="#different-sizes">Можно ли использовать диски разного размера?</a></h3>
+<p>Да, с помощью гибкого пула. Взамен он отказывается от снимков и шифрования. См. <a href="pools.html">Пулы под ваши диски</a>.</p>
+<h3 id="add-drives-later"><a class="self" href="#add-drives-later">Можно ли добавить диски позже?</a></h3>
+<p>Да. Что именно возможно, зависит от вида пула. См. <a href="pools.html#adding-drives">Добавление дисков</a>.</p>
+<h3 id="wi-fi"><a class="self" href="#wi-fi">Можно ли пользоваться им по Wi-Fi?</a></h3>
+<p>Ваши телефоны и ноутбуки могут подключаться к нему по Wi-Fi. Сам NAS лучше подключить кабелем.</p>
+<h3 id="usb-drives"><a class="self" href="#usb-drives">Работает ли он с USB-накопителями?</a></h3>
+<p>Для переноса файлов туда и обратно — да. Для пула надёжнее диски внутри компьютера. На Raspberry Pi используйте корпус с собственным питанием.</p>
+<h2 id="files-and-safety"><a class="self" href="#files-and-safety">Файлы и безопасность</a></h2>
+<h3 id="is-a-nas-a-backup"><a class="self" href="#is-a-nas-a-backup">NAS — это резервная копия?</a></h3>
+<p>Нет. Пул защищает от поломки диска. Он не защищает от пожара, кражи или удаления не той папки. Используйте также <a href="snapshots.html">снимки</a> и <a href="backup.html">резервную копию вне дома</a>.</p>
+<h3 id="when-a-drive-dies"><a class="self" href="#when-a-drive-dies">Что будет, когда диск умрёт?</a></h3>
+<p>Вы получите уведомление, ваши файлы продолжат работать, а вы <a href="pools.html#when-a-drive-fails">замените диск</a>.</p>
+<h3 id="when-the-computer-dies"><a class="self" href="#when-the-computer-dies">Что будет, если умрёт весь компьютер?</a></h3>
+<p>Поставьте диски в другой компьютер с JhyalOS, введите ключ восстановления — и пользователи, общие папки и приложения вернутся. См. <a href="recovery.html">Когда что-то сломалось</a>.</p>
+<h3 id="lost-recovery-key"><a class="self" href="#lost-recovery-key">Я потерял ключ восстановления.</a></h3>
+<p>Пока NAS ещё работает, <b>Настройки</b>, <b>Этот NAS</b> показывают его снова: запишите его сейчас. Если системный диск тоже умер, ваши файлы всё ещё лежат в пуле, но пользователей, общие папки и приложения придётся настраивать заново.</p>
+<h3 id="away-from-home"><a class="self" href="#away-from-home">Можно ли получить доступ к своим файлам вне дома?</a></h3>
+<p>Да, через <b>Удалённый доступ</b>, ничего не открывая в интернет. См. <a href="safety.html#use-it-away-from-home">Доступ из-за пределов дома</a>.</p>
+<h3 id="from-the-internet"><a class="self" href="#from-the-internet">Может ли кто-то из интернета попасть в мой NAS?</a></h3>
+<p>Нет, если вы не откроете порты на роутере, а этого делать не следует. Удалённый доступ идёт через Tailscale, а собственный веб-адрес ведёт только к NAS дома.</p>
+<h2 id="apps"><a class="self" href="#apps">Приложения</a></h2>
+<h3 id="which-apps"><a class="self" href="#which-apps">Какие есть приложения?</a></h3>
+<p>Больше 70: для фотографий, фильмов, музыки, документов, паролей, умного дома и многого другого. Откройте <b>Приложения</b>, <b>Обзор</b>. См. <a href="apps.html">Приложения</a>.</p>
+<h3 id="not-in-the-store"><a class="self" href="#not-in-the-store">Можно ли запустить приложение, которого нет в магазине?</a></h3>
+<p>Да, из собственного compose-файла или из каталога сообщества. См. <a href="apps.html#your-own-apps">Ваши собственные приложения</a>.</p>
+<h3 id="can-an-app-read-my-files"><a class="self" href="#can-an-app-read-my-files">Может ли приложение читать все мои файлы?</a></h3>
+<p>Нет. Приложение видит свои данные и папки, которые вы дали ему при установке. Больше ничего.</p>
+<h2 id="coming-from-somewhere-else"><a class="self" href="#coming-from-somewhere-else">Переход откуда-то ещё</a></h2>
+<h3 id="moving"><a class="self" href="#moving">Как перейти с Synology, TrueNAS или USB-накопителя?</a></h3>
+<p>С помощью <b>Перенос файлов</b>. Старое хранилище только читается и никогда не меняется. См. <a href="moving.html">Перенос файлов</a>.</p>
+<h3 id="can-i-go-back"><a class="self" href="#can-i-go-back">Можно ли вернуться обратно?</a></h3>
+<p>Да. <code>sudo ./install.sh --uninstall</code> удаляет JhyalOS и оставляет пулы и файлы. Зеркала и пулы с защитой от отказа одного или двух дисков — это обычные пулы ZFS, которые могут открыть другие системы.</p>
+<h2 id="languages"><a class="self" href="#languages">Языки</a></h2>
+<h3 id="which-languages"><a class="self" href="#which-languages">На каких языках он говорит?</a></h3>
+<p>Английский, непальский, хинди, китайский, испанский, французский, немецкий, португальский, японский и русский. Каждый человек выбирает свой в <b>Настройки</b>, <b>Дата и время</b>. Для непальского можно показывать непальские цифры и даты по календарю Бикрам Самбат.</p>
+<h3 id="a-translation-is-wrong"><a class="self" href="#a-translation-is-wrong">Перевод неверный.</a></h3>
+<p>Вполне возможно: ни один из них пока не читал носитель языка. Пожалуйста, <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">сообщите нам</a>.</p>
+<footer>
+<div class="turn"><a class="prev" href="troubleshooting.html"><small>Назад</small>Устранение неполадок</a><a class="next" href="glossary.html"><small>Далее</small>Слова</a></div>
+<p class="tell">На этой странице что-то непонятно или неверно? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Сообщите нам</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="На этой странице"><b>На этой странице</b>
+<a href="#about-jhyalos">О JhyalOS</a>
+<a href="#hardware">Оборудование</a>
+<a href="#files-and-safety">Файлы и безопасность</a>
+<a href="#apps">Приложения</a>
+<a href="#coming-from-somewhere-else">Переход откуда-то ещё</a>
+<a href="#languages">Языки</a></aside>
+</body>
+</html>

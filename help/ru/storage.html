@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хранилище · Руководство JhyalOS</title>
+<meta name="description" content="В «Хранилище» вы видите свои диски, объединяете их в пулы, создаёте папки и проверяете, что всё в порядке. На этой странице сначала один раз объясняются основные понятия, а потом — как делать каждое дело.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Перейти к странице</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Руководство JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off" spellcheck="false" data-none="Ничего не найдено. Попробуйте другое слово."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Русский</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Все страницы</label>
+<nav class="side" aria-label="Руководство">
+<h2>Начало работы</h2>
+<a href="./">Руководство по JhyalOS</a>
+<a href="install.html">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="desktop.html">Рабочий стол</a>
+<h2>Каждый день</h2>
+<a href="shares.html">Общие папки</a>
+<a href="files.html">Файлы в браузере</a>
+<a href="people.html">Пользователи и группы</a>
+<a href="apps.html">Приложения</a>
+<a href="moving.html">Перенос файлов</a>
+<h2>Хранилище</h2>
+<a href="storage.html" aria-current="page">Хранилище</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="snapshots.html">Снимки и старые версии</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<h2>Безопасность</h2>
+<a href="safety.html">Безопасность</a>
+<a href="alerts.html">Уведомления и состояние</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<h2>Уход за NAS</h2>
+<a href="updates.html">Обновления, время и сброс</a>
+<a href="recovery.html">Когда что-то сломалось</a>
+<a href="troubleshooting.html">Устранение неполадок</a>
+<h2>Справка</h2>
+<a href="faq.html">Вопросы, которые задают люди</a>
+<a href="glossary.html">Слова</a>
+<a href="commands.html">Командная строка</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Руководство JhyalOS</a> <span aria-hidden="true">›</span> Хранилище</p>
+
+<h1 id="part-0">Хранилище</h1>
+<p class="lead">В «Хранилище» вы видите свои диски, объединяете их в пулы, создаёте папки и проверяете, что всё в порядке. На этой странице сначала один раз объясняются основные понятия, а потом — как делать каждое дело.</p>
+<figure><img src="../img/storage.webp" alt="Хранилище, «Обзор»: каждый пул с его заполнением, дисками и последней проверкой данных." loading="lazy"><figcaption>Хранилище, «Обзор»: каждый пул с его заполнением, дисками и последней проверкой данных.</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">Диски, пулы, папки</a></h2>
+<ul><li><b>Диск</b> — это жёсткий диск или SSD в NAS. <b>Системный диск</b> хранит сам JhyalOS и отделён от ваших файлов.</li><li><b>Пул</b> объединяет остальные диски в одно место для файлов. Большинство видов пулов хранят достаточно запасных копий, чтобы диск мог выйти из строя без потери данных.</li><li><b>Папка</b> находится в пуле: «Фото», «Документы», «Резервные копии». У каждой папки могут быть свой предел размера, свои <a href="snapshots.html">снимки</a> и своё <a href="encryption.html">шифрование</a>.</li><li><b>Общая папка</b> — это папка, открытая в сети. См. <a href="shares.html">Общие папки</a>.</li></ul>
+<p>В «Хранилище» сбоку три раздела: <b>Обзор</b> (пулы), <b>Диски</b> и <b>Папки и снимки</b>. Предупреждения и выполняемая работа показываются во всех трёх.</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">Создание пула</a></h2>
+<ol><li>В разделе <b>Хранилище</b> нажмите <b>Новый пул</b>.</li><li>Дайте ему имя, например <code>tank</code>.</li><li>Отметьте диски, которые нужно использовать. Предлагаются только пустые диски.</li><li>Выберите, как пул будет защищать ваши файлы. В окне показано, сколько места остаётся при каждом варианте.</li><li>Нажмите <b>Создать пул</b>.</li></ol>
+<div class="scroll"><table><thead><tr><th>Вариант</th><th>Дисков</th><th>Что может выйти из строя</th><th>Место для файлов</th></tr></thead><tbody><tr><td>Зеркало</td><td>2 или больше</td><td>все диски, кроме одного</td><td>размер одного диска</td></tr><tr><td>Защита от отказа одного диска</td><td>3 или больше</td><td>один диск</td><td>все диски без одного</td></tr><tr><td>Защита от отказа двух дисков</td><td>4 или больше</td><td>два диска</td><td>все диски без двух</td></tr><tr><td>Гибкий пул</td><td>2 или больше, любого размера</td><td>один диск или два</td><td>все диски без самого большого или двух самых больших</td></tr><tr><td>Без защиты</td><td>1</td><td>ничего</td><td>размер диска</td></tr></tbody></table></div>
+<div class="note warn"><b>Осторожно</b><p>Создание пула стирает отмеченные диски. Диск, на котором уже что-то есть, помечается <b>Содержит данные</b> и не предлагается, пока вы сами не нажмёте <b>Стереть</b>.</p></div>
+<p>Небольшая часть каждого пула, 2%, оставляется в запасе, чтобы в заполненном пуле всё ещё можно было что-то удалять.</p>
+<p>О дисках разного размера, добавлении дисков позже, кэше чтения и сне дисков см. <a href="pools.html">Пулы под ваши диски</a>.</p>
+<h2 id="folders"><a class="self" href="#folders">Папки</a></h2>
+<figure><img src="../img/folders.webp" alt="Папки и снимки: каждая папка с её объёмом и количеством хранимых снимков." loading="lazy"><figcaption>Папки и снимки: каждая папка с её объёмом и количеством хранимых снимков.</figcaption></figure>
+<ol><li>Откройте <b>Папки и снимки</b> и нажмите <b>Новая папка</b>.</li><li>Выберите пул и имя.</li><li>При желании задайте <b>предел размера</b>, чтобы одна папка (например, с резервными копиями) не могла заполнить весь пул.</li><li>Отметьте <b>Зашифровать эту папку</b>, если её нельзя будет прочитать на украденном диске. Позже это добавить нельзя. См. <a href="encryption.html">Зашифрованные папки</a>.</li><li>Нажмите <b>Создать папку</b>.</li></ol>
+<p>В <b>Настройках</b> папки находятся её предел размера и количество хранимых снимков. Чтобы открыть её в сети, перейдите в <a href="shares.html#share-with-your-family">Общие папки</a>.</p>
+<p>Папку, которую использует приложение, или папку с заблокированными снимками удалить из-под них нельзя.</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">Состояние диска</a></h2>
+<figure><img src="../img/drives.webp" alt="Диски: все диски NAS с их состоянием и назначением." loading="lazy"><figcaption>Диски: все диски NAS с их состоянием и назначением.</figcaption></figure>
+<p>В разделе <b>Диски</b> перечислены все диски с размером, видом, температурой и состоянием:</p>
+<div class="scroll"><table><thead><tr><th>Состояние</th><th>Значит</th><th>Что делать</th></tr></thead><tbody><tr><td><b>Хорошее</b></td><td>Диск не сообщает о проблемах</td><td>Ничего</td></tr><tr><td><b>Изнашивается</b></td><td>Диск начал сообщать об ошибках. Ваши файлы пока в безопасности</td><td>Закажите замену сейчас и <a href="pools.html#when-a-drive-fails">замените диск</a> в ближайшее время</td></tr><tr><td><b>Выходит из строя</b></td><td>Диск ожидает поломки или уже сломался</td><td>Замените его сейчас</td></tr><tr><td><b>Нет данных</b></td><td>Диск не сообщает, как он себя чувствует. Часто бывает с USB-корпусами</td><td>Время от времени запускайте проверку диска</td></tr></tbody></table></div>
+<p>Сам по себе, в предутренние часы, NAS каждую неделю запускает короткую самопроверку каждого диска и каждый месяц — длинную, но никогда не два диска одновременно.</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">Проверка нового или б/у диска</a></h3>
+<p>Прежде чем доверить диску файлы, <b>Проверить диск</b> записывает данные на весь диск и считывает их обратно. На большом диске это занимает часы и стирает диск. Диск, прошедший проверку, помечается <b>Проверка пройдена</b>.</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">Состояние пула</a></h2>
+<p>Пул либо <b>Исправен</b>, либо <b>Требует внимания</b>: диск отсутствует или выходит из строя, но ваши файлы всё ещё работают. Тогда пул показывает, какой именно диск, и рядом с ним кнопку <b>Заменить</b>. Шаги описаны в разделе <a href="pools.html#when-a-drive-fails">Когда диск выходит из строя</a>.</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">Проверки данных</a></h3>
+<p>Каждые 30 дней NAS читает каждый файл в пуле и сравнивает его с запасной копией. Повреждения, которых сам диск не заметил, находятся и исправляются по запасной копии. Пул показывает, когда была последняя проверка и что она нашла. <b>Проверить данные</b> запускает проверку вручную; NAS при этом можно пользоваться.</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">Когда пул заполняется</a></h2>
+<p>Вы получаете уведомление по мере заполнения пула. Когда пул заполнен больше чем на 95%, он отдаёт самые старые снимки по расписанию, чтобы освободить место, оставляя два самых новых для каждой папки и все снимки, сделанные вручную. Чтобы освободить место самостоятельно:</p>
+<ul><li>очистите <b>Недавно удалённые</b> в <a href="files.html#deleted-by-mistake">«Файлах»</a>,</li><li>удалите старые снимки в разделе <b>Папки и снимки</b>,</li><li>удалите приложения, которыми вы не пользуетесь, или</li><li><a href="pools.html#adding-drives">добавьте диски</a>.</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">Пул с другого NAS</a></h2>
+<p>Подключите все его диски. <b>Хранилище</b> найдёт пул и покажет <b>Найден ещё один пул</b> с кнопкой <b>Подключить</b>. Ничего на нём не стирается. Это работает для пулов, созданных JhyalOS, и для других систем ZFS, например TrueNAS.</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">Уничтожение пула</a></h2>
+<p><b>Уничтожить</b> удаляет пул и всё, что на нём есть, и просит ввести его имя. Пул, в котором есть данные приложений или заблокированные снимки, уничтожить нельзя, пока их не удалят.</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>Назад</small>Перенос файлов</a><a class="next" href="pools.html"><small>Далее</small>Пулы под ваши диски</a></div>
+<p class="tell">На этой странице что-то непонятно или неверно? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Сообщите нам</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="На этой странице"><b>На этой странице</b>
+<a href="#drives-pools-folders">Диски, пулы, папки</a>
+<a href="#make-a-pool">Создание пула</a>
+<a href="#folders">Папки</a>
+<a href="#drive-health">Состояние диска</a>
+<a href="#pool-health">Состояние пула</a>
+<a href="#when-a-pool-fills-up">Когда пул заполняется</a>
+<a href="#a-pool-from-another-nas">Пул с другого NAS</a>
+<a href="#destroy-a-pool">Уничтожение пула</a></aside>
+</body>
+</html>

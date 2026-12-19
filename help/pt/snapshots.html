@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snapshots e versões antigas · Guia do JhyalOS</title>
+<meta name="description" content="Um snapshot guarda como uma pasta estava em um momento. No começo ele custa quase nenhum espaço e permite recuperar um arquivo que você alterou ou excluiu, ou uma pasta inteira depois de algo dar muito errado.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Ir para a página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guia do JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar no guia" aria-label="Buscar no guia" autocomplete="off" spellcheck="false" data-none="Nada encontrado. Tente outra palavra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Português</span></summary><div><a href="../snapshots.html" lang="en" hreflang="en">English</a>
+<a href="../de/snapshots.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/snapshots.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/snapshots.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/snapshots.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/snapshots.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/snapshots.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/snapshots.html" lang="pt" hreflang="pt" aria-current="true">Português</a>
+<a href="../ru/snapshots.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/snapshots.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas as páginas</label>
+<nav class="side" aria-label="Guia">
+<h2>Primeiros passos</h2>
+<a href="./">Guia do JhyalOS</a>
+<a href="install.html">Instalação</a>
+<a href="setup.html">Primeira configuração</a>
+<a href="desktop.html">A área de trabalho</a>
+<h2>No dia a dia</h2>
+<a href="shares.html">Pastas compartilhadas</a>
+<a href="files.html">Arquivos no navegador</a>
+<a href="people.html">Pessoas e grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Trazendo seus arquivos</a>
+<h2>Armazenamento</h2>
+<a href="storage.html">Armazenamento</a>
+<a href="pools.html">Pools que se ajustam às suas unidades</a>
+<a href="snapshots.html" aria-current="page">Snapshots e versões antigas</a>
+<a href="encryption.html">Pastas criptografadas</a>
+<h2>Mantenha seguro</h2>
+<a href="safety.html">Mantenha tudo seguro</a>
+<a href="alerts.html">Alertas e saúde</a>
+<a href="backup.html">Backup externo</a>
+<a href="network.html">Rede e endereço</a>
+<h2>Cuidar dele</h2>
+<a href="updates.html">Atualizações, hora e redefinição</a>
+<a href="recovery.html">Quando algo quebra</a>
+<a href="troubleshooting.html">Solução de problemas</a>
+<h2>Ajuda e referência</h2>
+<a href="faq.html">Perguntas frequentes</a>
+<a href="glossary.html">Palavras</a>
+<a href="commands.html">Linha de comando</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guia do JhyalOS</a> <span aria-hidden="true">›</span> Armazenamento</p>
+
+<h1 id="snapshots-e-vers-es-antigas">Snapshots e versões antigas</h1>
+<p class="lead">Um snapshot guarda como uma pasta estava em um momento. No começo ele custa quase nenhum espaço e permite recuperar um arquivo que você alterou ou excluiu, ou uma pasta inteira depois de algo dar muito errado.</p>
+<div class="note warn"><b>Cuidado</b><p>Os snapshots ficam nas mesmas unidades que os arquivos. Eles ajudam depois de um erro, não depois de um incêndio. Para isso você precisa de um <a href="backup.html">backup externo</a>.</p></div>
+<h2 id="turn-them-on"><a class="self" href="#turn-them-on">Ative-os</a></h2>
+<ol><li>Em <b>Armazenamento</b>, abra <b>Pastas e instantâneos</b>.</li><li>Abra as <b>Configurações</b> da pasta.</li><li>Diga quantos snapshots <b>por hora</b> e quantos <b>diários</b> manter, e salve.</li></ol>
+<div class="note tip"><b>Dica</b><p>Um bom começo para uma pasta em que você trabalha: 24 por hora e 30 diários. Isso dá cada hora do último dia e cada dia do último mês.</p></div>
+<p><b>Fazer um snapshot agora</b>, em <b>Snapshots</b> da pasta, faz um à mão, por exemplo antes de uma grande arrumação. Os snapshots feitos à mão são mantidos até você excluí-los.</p>
+<p>Um snapshot só ocupa espaço pelo que mudou desde então: uma pasta que você nunca altera não custa nada para manter snapshots dela. A lista mostra quanto cada um guarda.</p>
+<div class="note note"><b>Bom saber</b><p>Os pools flexíveis não guardam snapshots. Veja <a href="pools.html#what-a-flex-pool-gives-up">O que um pool flexível deixa de ter</a>.</p></div>
+<h2 id="get-one-file-or-folder-back"><a class="self" href="#get-one-file-or-folder-back">Recuperar um arquivo ou uma pasta</a></h2>
+<ol><li>Abra a pasta em <b>Arquivos</b> e pressione o botão do relógio.</li><li>Escolha um momento. Você vê a pasta como ela era então; nada nela pode ser alterado.</li><li>Escolha o que você quer e selecione <b>Recuperar</b>.</li></ol>
+<p>A cópia é feita ao lado do que existe agora, com a data no nome, então nada é sobrescrito. <a href="files.html#see-a-folder-as-it-was">Arquivos no navegador</a> mostra isso com mais detalhes.</p>
+<h2 id="put-a-whole-folder-back"><a class="self" href="#put-a-whole-folder-back">Voltar uma pasta inteira</a></h2>
+<ol><li>Em <b>Armazenamento</b>, abra <b>Snapshots</b> da pasta.</li><li>Escolha um e pressione <b>Voltar</b>.</li><li>Digite o nome da pasta para confirmar.</li></ol>
+<div class="note warn"><b>Cuidado</b><p>Tudo o que for mais novo que o snapshot é jogado fora. Copie antes para outro lugar o que você quer manter.</p></div>
+<h2 id="locked-snapshots"><a class="self" href="#locked-snapshots">Snapshots bloqueados</a></h2>
+<p>Nas configurações da pasta, você pode bloquear os snapshots diários dela por 7 a 90 dias. Até lá, ninguém pode excluí-los: nem você, nem um app, nem alguém que roubou uma senha. A pasta e o pool dela também não podem ser excluídos enquanto um bloqueio durar. Os snapshots da pasta ainda podem ser recuperados.</p>
+<p>Esta é a sua proteção contra ransomware e contra uma pessoa zangada ou descuidada com a senha de um administrador.</p>
+<p>Um bloqueio conta pelo relógio do NAS. Se o relógio não for acertado pela internet, os bloqueios antigos não são liberados, para que um relógio errado não possa ser usado para encerrá-los antes da hora. Quem está na própria tela do NAS pode liberar todos os bloqueios pelo <a href="recovery.html#the-recovery-menu">menu de recuperação</a>.</p>
+<h2 id="when-many-files-change-at-once"><a class="self" href="#when-many-files-change-at-once">Quando muitos arquivos mudam de uma vez</a></h2>
+<p>O ransomware altera ou renomeia muitos arquivos em pouco tempo. A cada 10 minutos, o NAS compara cada pasta com o último snapshot dela. Quando centenas de arquivos mudaram, ele para de excluir os snapshots antigos daquela pasta, bloqueia o último bom por 30 dias e mostra um aviso em <b>Armazenamento</b>. O aviso nomeia os apps e os computadores que usam a pasta.</p>
+<ul><li><b>Fui eu</b>: você fez isso de propósito, por exemplo ao organizar fotos. Os snapshots voltam ao normal.</li><li><b>Recuperar</b>: a pasta volta ao snapshot de antes. Digite o nome da pasta para confirmar.</li></ul>
+<div class="note warn"><b>Cuidado</b><p>Desligue o computador citado no aviso antes de recuperar a pasta, ou ele pode alterar os arquivos de novo.</p></div>
+<h2 id="what-protects-against-what"><a class="self" href="#what-protects-against-what">O que protege contra o quê</a></h2>
+<div class="scroll"><table><thead><tr><th></th><th>Uma unidade falha</th><th>Um arquivo excluído por engano</th><th>Ransomware</th><th>Incêndio ou roubo</th></tr></thead><tbody><tr><td>Um pool com proteção</td><td>sim</td><td>não</td><td>não</td><td>não</td></tr><tr><td>Excluídos recentemente, no Arquivos</td><td>não</td><td>sim, por 30 dias</td><td>não</td><td>não</td></tr><tr><td>Snapshots</td><td>não</td><td>sim</td><td>sim, com snapshots bloqueados</td><td>não</td></tr><tr><td><a href="backup.html">Backup externo</a></td><td>sim</td><td>sim</td><td>sim</td><td>sim</td></tr></tbody></table></div>
+<p>Use os quatro. Eles cobrem dias ruins diferentes.</p>
+<footer>
+<div class="turn"><a class="prev" href="pools.html"><small>Anterior</small>Pools que se ajustam às suas unidades</a><a class="next" href="encryption.html"><small>Próximo</small>Pastas criptografadas</a></div>
+<p class="tell">Algo confuso ou errado nesta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Conte para nós</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b>
+<a href="#turn-them-on">Ative-os</a>
+<a href="#get-one-file-or-folder-back">Recuperar um arquivo ou uma pasta</a>
+<a href="#put-a-whole-folder-back">Voltar uma pasta inteira</a>
+<a href="#locked-snapshots">Snapshots bloqueados</a>
+<a href="#when-many-files-change-at-once">Quando muitos arquivos mudam de uma vez</a>
+<a href="#what-protects-against-what">O que protege contra o quê</a></aside>
+</body>
+</html>

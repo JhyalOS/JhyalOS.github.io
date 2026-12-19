@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>提醒与健康状况 · JhyalOS 指南</title>
+<meta name="description" content="NAS 会监视它自己：硬盘、存储池、备份、电源等等。当有事需要你处理时，它会说明出了什么问题、你的文件是否安全，以及下一步该怎么做。本页讲如何确保这条消息能送到你手上，以及如何看懂 NAS 的运行情况。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../alerts.html" lang="en" hreflang="en">English</a>
+<a href="../de/alerts.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/alerts.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/alerts.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/alerts.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/alerts.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/alerts.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/alerts.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/alerts.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/alerts.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html" aria-current="page">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 保持安全</p>
+
+<h1 id="part-0">提醒与健康状况</h1>
+<p class="lead">NAS 会监视它自己：硬盘、存储池、备份、电源等等。当有事需要你处理时，它会说明出了什么问题、你的文件是否安全，以及下一步该怎么做。本页讲如何确保这条消息能送到你手上，以及如何看懂 NAS 的运行情况。</p>
+<figure><img src="../img/alerts.webp" alt="设置，提醒：NAS 联系你的方式，以及过往提醒。" loading="lazy"><figcaption>设置，提醒：NAS 联系你的方式，以及过往提醒。</figcaption></figure>
+<h2 id="where-alerts-show"><a class="self" href="#where-alerts-show">提醒在哪里显示</a></h2>
+<ul><li>顶栏中的<b>铃铛</b>会统计此刻需要注意的事项，并列出每一项开始的时间。</li><li>桌面上的<b>健康小组件</b>会显示<b>一切正常</b>，或者有多少件事需要注意。</li><li>有新情况发生时，右上角会弹出<b>一条通知</b>。</li><li><b>你的手机或收件箱</b>，只要你在下面设置了一种方式。这一种最重要：没有人会每天去看他的 NAS。</li></ul>
+<p>当引起提醒的问题解决之后，提醒会自动消失。</p>
+<h2 id="choose-how-alerts-reach-you"><a class="self" href="#choose-how-alerts-reach-you">选择提醒如何送到你手上</a></h2>
+<p>在<b>设置</b>中打开<b>提醒</b>，按<b>添加通知方式</b>。</p>
+<div class="scroll"><table><thead><tr><th>方式</th><th>适合</th><th>你需要</th></tr></thead><tbody><tr><td><b>手机通知</b></td><td>大多数人</td><td>免费的 ntfy 应用。不需要账户</td></tr><tr><td><b>电子邮件</b></td><td>你每天都看的收件箱</td><td>你的邮件服务商的发件服务器信息</td></tr><tr><td><b>Webhook</b></td><td>Home Assistant、聊天服务和脚本</td><td>一个能接收消息的地址</td></tr></tbody></table></div>
+<p>对每种方式，你都可以选择它接收<b>哪些提醒</b>：只收紧急的、紧急的加警告，或者全部。然后按<b>保存并发送测试</b>：测试消息会立即发出。如果没有收到，页面会说明上一次尝试是在哪一步失败的。</p>
+<h3 id="to-your-phone-with-ntfy"><a class="self" href="#to-your-phone-with-ntfy">发送到手机，用 ntfy</a></h3>
+<ol><li>在手机上安装 <b>ntfy</b> 应用。</li><li>在<b>设置</b>的<b>提醒</b>中，选择<b>手机通知</b>。NAS 会建议一个主题，那是一个很难猜到的长名称。</li><li>在应用中订阅这个主题。</li><li>按<b>保存并发送测试</b>。你的手机应该会在几秒钟内震动。</li></ol>
+<div class="note warn"><b>注意</b><p>知道这个主题的人都能读到你的提醒，所以请使用 NAS 建议的那个长名称。</p></div>
+<h3 id="by-email"><a class="self" href="#by-email">通过电子邮件</a></h3>
+<p>选择<b>电子邮件</b>，填写发送到哪里、你的服务商的发件邮件服务器（你的服务商把它叫做 SMTP），以及它的用户名和密码。许多服务商在这里要的是*应用专用密码*，而不是你平时用的密码：请到你邮箱账户的安全设置中查找。</p>
+<h2 id="keep-reaching-you"><a class="self" href="#keep-reaching-you">NAS 如何努力让提醒送到你手上</a></h2>
+<ul><li>发不出去的消息会在一周内不断重试，所以没有网络期间的提醒仍然会送达。</li><li><b>每周问候</b>表明这条通路仍然畅通。如果问候不再到来，请去看看 NAS。</li><li>失败超过一天的通知方式本身就是一条提醒，会显示在桌面上。</li><li><b>过往提醒</b>会保留一年，在<b>设置</b>的<b>提醒</b>下查看。</li></ul>
+<h2 id="what-alerts-mean"><a class="self" href="#what-alerts-mean">各种提醒的含义</a></h2>
+<div class="scroll"><table><thead><tr><th>提醒</th><th>你的文件</th><th>该做什么</th></tr></thead><tbody><tr><td>有硬盘正在老化</td><td>安全</td><td>订购替换的硬盘，并尽快<a href="pools.html#when-a-drive-fails">替换</a></td></tr><tr><td>有硬盘损坏，存储池需要注意</td><td>只要存储池还有保护，就是安全的</td><td>马上<a href="pools.html#when-a-drive-fails">替换硬盘</a></td></tr><tr><td>数据检查发现了损坏</td><td>存储池会说明哪些无法修复</td><td>打开<b>存储</b>；替换出现错误的硬盘</td></tr><tr><td>存储池快满了</td><td>安全</td><td><a href="storage.html#when-a-pool-fills-up">腾出空间</a>或添加硬盘</td></tr><tr><td>系统盘满了</td><td>安全</td><td>生成一个支持文件并<a href="recovery.html#ask-for-help">寻求帮助</a></td></tr><tr><td>许多文件同时变化</td><td>最近的完好快照已被锁定</td><td><a href="snapshots.html#when-many-files-change-at-once">做出决定</a>：是你做的吗？</td></tr><tr><td>异地备份已经三天没有运行</td><td>最近没有备份</td><td>打开<b>设置</b>中的<b>备份</b>，看看原因</td></tr><tr><td>有一个地址被封锁</td><td>安全</td><td>什么都不用做，除非是你自己。请参阅<a href="safety.html#wrong-passwords">输错密码</a></td></tr><tr><td>UPS 正在使用电池</td><td>安全；NAS 会有序关机</td><td>什么都不用做。请参阅<a href="safety.html#a-power-cut">断电</a></td></tr><tr><td>更新没有成功</td><td>安全；NAS 已退回原来的版本</td><td>在<a href="updates.html#when-an-update-does-not-work">更新</a>中看看出了什么问题</td></tr><tr><td>某种发送提醒的方式停止了工作</td><td>安全</td><td>在<b>设置</b>的<b>提醒</b>中修复或替换它</td></tr></tbody></table></div>
+<h2 id="what-the-nas-checks-by-itself"><a class="self" href="#what-the-nas-checks-by-itself">NAS 自己会检查什么</a></h2>
+<div class="scroll"><table><thead><tr><th>什么时候</th><th>检查什么</th></tr></thead><tbody><tr><td>一直</td><td>硬盘健康状况、存储池状态、空间使用程度、温度</td></tr><tr><td>每 10 分钟</td><td>某个文件夹中是否有许多文件同时变化</td></tr><tr><td>每晚</td><td>安全更新、每个应用数据的副本、异地备份</td></tr><tr><td>每周</td><td>每块硬盘的简短自检、异地备份的检查</td></tr><tr><td>每月</td><td>每块硬盘的长时间自检，以及每个存储池的数据检查</td></tr></tbody></table></div>
+<p>检查在凌晨进行，硬盘上绝不会同时进行两项。</p>
+<h2 id="activity"><a class="self" href="#activity">活动</a></h2>
+<figure><img src="../img/activity.webp" alt="活动：NAS 有多忙、占用内存最多的应用、最近的任务和更改。" loading="lazy"><figcaption>活动：NAS 有多忙、占用内存最多的应用、最近的任务和更改。</figcaption></figure>
+<p><b>活动</b>应用会显示：</p>
+<ul><li><b>处理器、内存和网络</b>，每一项都配有最近几分钟的图表。</li><li><b>当前占用内存最多</b>：占用最多的应用，以及每个应用的上限。</li><li><b>最近的任务</b>：NAS 做过或正在做的工作，例如创建存储池、安装应用或更新，并标明是在等待、运行中、已完成还是失败了。</li><li><b>更改记录</b>：每一次更改和登录，包括谁、什么时候、从哪个地址。保留 90 天。<b>导出为电子表格</b>可以保存这份列表。</li></ul>
+<div class="note tip"><b>提示</b><p>想知道 NAS 为什么慢？请先打开“活动”。有应用用满了它的全部内存，或者正在运行数据检查，通常就能解释原因。</p></div>
+<footer>
+<div class="turn"><a class="prev" href="safety.html"><small>上一页</small>保障安全</a><a class="next" href="backup.html"><small>下一页</small>异地备份</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#where-alerts-show">提醒在哪里显示</a>
+<a href="#choose-how-alerts-reach-you">选择提醒如何送到你手上</a>
+<a href="#keep-reaching-you">NAS 如何努力让提醒送到你手上</a>
+<a href="#what-alerts-mean">各种提醒的含义</a>
+<a href="#what-the-nas-checks-by-itself">NAS 自己会检查什么</a>
+<a href="#activity">活动</a></aside>
+</body>
+</html>

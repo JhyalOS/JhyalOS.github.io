@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>共享文件夹 · JhyalOS 指南</title>
+<meta name="description" content="共享文件夹是 NAS 上的一个文件夹，在你的电脑、手机或电视上，它和其他文件夹一样可以直接打开。本页介绍如何在各种设备上打开它，以及如何把它共享给家人。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="指南"><b>JhyalOS 指南</b>
-<a href="./">从这里开始</a>
-<a href="install.html">安装</a>
-<a href="setup.html">首次设置</a>
-<a href="shares.html" aria-current="page">共享文件夹</a>
-<a href="moving.html">搬家</a>
-<a href="apps.html">应用</a>
-<a href="safety.html">保护好它</a>
-<a href="backup.html">异地备份</a>
-<a href="network.html">网络和地址</a>
-<a href="encryption.html">加密文件夹</a>
-<a href="pools.html">适合你硬盘的存储池</a>
-<a href="updates.html">更新</a>
-<a href="recovery.html">出问题时</a>
-<a href="commands.html">命令行</a>
-<div class="langs" aria-label="语言"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../shares.html" lang="en" hreflang="en">English</a>
 <a href="../de/shares.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/shares.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/shares.html" lang="fr" hreflang="fr">Français</a>
@@ -31,44 +23,101 @@
 <a href="../ne/shares.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/shares.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
-<main>
-<h1 id="shared-folders">共享文件夹</h1>
-<h2 id="open-a-shared-folder">打开共享文件夹</h2>
-<p>使用你在 NAS 上的名称和密码登录。</p>
-<ul><li><b>Windows</b>：在 File Explorer 的地址栏中输入 <code>\\attic\Shared</code>。请换成你的 NAS 名称和文件夹名称。</li><li><b>Mac</b>：在 Finder 中选择“前往”，然后选择“连接服务器”，输入 <code>smb://attic.local/Shared</code>。</li><li><b>Linux</b>：在文件管理器中打开 <code>smb://attic.local/Shared</code>。</li><li><b>iPhone 和 iPad</b>：在“文件”App 中轻点三个点，然后选择“连接服务器”。</li><li><b>Android</b>：使用能打开网络文件夹 (SMB) 的文件管理器。</li><li><b>任意浏览器</b>：使用 NAS 自己桌面上的“文件”应用。</li></ul>
-<p>如果两端都有不止一个网口，或者有一个能把工作分散到多个队列的高速网口，复制会更快：Windows 10 和 11 以及较新的 Mac 会同时使用多个连接 (SMB multichannel)。不需要开启任何东西。每当共享文件夹发生变化时，NAS 都会告诉它们自己每个网口的速度。</p>
-<h2 id="share-with-your-family">与家人共享</h2>
-<ol><li>在<b>用户</b>中添加一个人。对方之后可以自行更改密码。</li><li>在<b>存储</b>中创建一个文件夹。</li><li>在<b>共享文件夹</b>中共享该文件夹，并选择谁可以读取、谁可以更改。不在名单上的人甚至看不到里面有什么。</li></ol>
-<p>如果同一批人使用很多文件夹，用群组可以省时间。</p>
-<h3 id="let-them-pick-their-own-password">让他们自己设置密码</h3>
-<p>与其替别人想一个密码，不如在<b>用户</b>中选择<b>邀请</b>，然后输入对方的名称。你会得到一个链接，可以通过消息或电子邮件发给对方。对方打开链接、设置密码后，账户就准备好了，网页和共享文件夹都能使用。链接只能使用一次，最长有效 30 天。在被使用之前，它会在“用户”中显示为*已邀请*，你可以在那里撤回。</p>
-<h2 id="back-up-a-mac-to-the-nas">把 Mac 备份到 NAS</h2>
-<p>在<b>共享文件夹</b>中打开该共享文件夹，勾选 <b>Mac 可以使用 Time Machine 备份到这里</b>。在 Mac 上打开“系统设置”，然后打开“通用”，再打开“时间机器”，添加一个备份磁盘：这个共享文件夹就在列表中。请以可以更改该共享文件夹的用户身份登录。</p>
-<p>Time Machine 会占满它能得到的所有空间，所以请先在<b>存储</b>中为该文件夹设置容量限制。</p>
-<h2 id="a-network-drive-over-the-web">通过网页访问的网络驱动器</h2>
-<p>手机和一些电脑无法使用普通的文件共享。对于它们，请在<b>设置</b>、<b>文件服务</b>中开启<b>通过网页访问的网络驱动器</b> (WebDAV)。地址是 <code>https://</code> 加上你的 NAS 名称，再加上 <code>/dav/</code>，例如 <code>https://attic.local/dav/</code>。用户使用自己的名称和密码登录，只能看到自己的共享文件夹。</p>
-<ul><li><b>Mac</b>：在 Finder 中选择“前往”，然后选择“连接服务器”，输入该地址。</li><li><b>Windows</b>：在 File Explorer 中右键点击“此电脑”，选择“添加一个网络位置”，然后输入该地址。</li><li><b>手机</b>：很多文件 App 都能打开 WebDAV 地址。</li></ul>
-<p>它只能通过 https 使用，所以设备必须信任这台 NAS。它无法要求输入验证码，所以开启了两步验证登录的用户无法使用。请参阅<a href="safety.html#use-it-away-from-home">在外面使用</a>。</p>
-<p>安全复制 (SFTP)、FTP 和 rsync 目前还不是 JhyalOS 的一部分。</p>
-<h2 id="usb-drives">USB 硬盘</h2>
-<p><b>设置</b>、<b>外接硬盘</b>会列出已插入的设备。<b>导入文件</b>可以把硬盘上的内容复制到 NAS 上。拔出硬盘之前，请按<b>推出</b>，并等它从列表中消失。</p>
-<h2 id="files-in-the-browser">在浏览器中管理文件</h2>
-<p><b>文件</b>应用会显示你有权访问的所有共享文件夹。文件夹列在左侧。你可以用列表或图标显示文件夹，并按名称、日期、类型或大小排序。点击某个项目，可以在列表旁边查看它的详细信息。双击可以打开它。右键点击可以看到能对它执行的所有操作。</p>
-<p>搜索框会按名称搜索整个共享文件夹。请输入两个或更多字符。</p>
-<h3 id="deleted-by-mistake">不小心删除了</h3>
-<p>在“文件”中删除不会立即删除。文件会进入<b>最近删除</b>（左下角），保留 30 天。任何可以更改该共享文件夹的人都可以从那里把它放回去，或者将其永久删除。30 天后它会自动消失。在此之前它仍然占用空间。</p>
-<p>通过网络删除（在 Finder 或 File Explorer 中）不会经过“最近删除”。要找回这些文件，需要靠快照。</p>
-<h3 id="give-a-file-to-someone-without-an-account">把文件发给没有账户的人</h3>
-<p>选择一个文件，然后选择<b>共享链接</b>。设置链接的有效期，从 1 天到 90 天，如果愿意还可以添加密码。任何拿到链接的人都可以下载这一个文件，别的什么也看不到。左下角的<b>共享链接</b>会列出你的链接以及每个链接的使用次数。在那里停止某个链接，它会立即失效。如果你失去了对该共享文件夹的访问权限，链接也会失效。</p>
-<p>只有当 NAS 可以从互联网访问时，家庭以外的人才能打开链接。请参阅<a href="safety.html#use-it-away-from-home">在外面使用</a>。</p>
-<h2 id="get-an-old-version-back">找回旧版本</h2>
-<p>NAS 可以每小时、每天为文件夹创建快照。在<b>存储</b>中打开该文件夹的设置，可以设置保留多少个快照。</p>
-<p>要找回某个文件或文件夹，请在<b>文件</b>中打开它所在的文件夹，然后按时钟按钮。选择一个时间。现在你看到的就是该文件夹当时的样子。其中的任何内容都无法更改。选择你想要的内容，然后选择<b>恢复</b>。它会被复制到当前内容的旁边，名称中带有日期，所以不会覆盖任何东西。</p>
-<p>要把整个文件夹恢复到以前的样子，请在<b>存储</b>中打开<b>快照</b>并选择一个快照。比该快照更新的所有内容都会被丢弃，所以请先复制你想保留的内容。</p>
-<p>弹性存储池不保留快照。</p>
-<p class="note">快照与文件在同一批硬盘上。它们能在误操作后帮你，但无法在火灾后帮你。</p>
-<p class="next"><a href="moving.html">下一页： 搬家</a></p>
+<a href="../zh/shares.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html" aria-current="page">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 日常使用</p>
+
+<h1 id="part-0">共享文件夹</h1>
+<p class="lead">共享文件夹是 NAS 上的一个文件夹，在你的电脑、手机或电视上，它和其他文件夹一样可以直接打开。本页介绍如何在各种设备上打开它，以及如何把它共享给家人。</p>
+<figure><img src="../img/shares.webp" alt="“共享文件夹”列出网络上的每个文件夹，以及谁可以使用。" loading="lazy"><figcaption>“共享文件夹”列出网络上的每个文件夹，以及谁可以使用。</figcaption></figure>
+<h2 id="open-a-shared-folder"><a class="self" href="#open-a-shared-folder">打开共享文件夹</a></h2>
+<p>你用自己在 NAS 上的名称和密码登录。下面的例子中，NAS 叫 <code>attic</code>，文件夹叫 <code>Shared</code>：请换成你的 NAS 的名称和你的文件夹的名称。</p>
+<h3 id="windows"><a class="self" href="#windows">Windows</a></h3>
+<ol><li>打开文件资源管理器。</li><li>在地址栏中输入 <code>\\attic\Shared</code>，然后按 <kbd>Enter</kbd>。</li><li>输入你的名称和密码。如果这是你自己的电脑，请勾选<b>记住我的凭据</b>。</li></ol>
+<p>要把它固定在<b>此电脑</b>下，请右键点击该文件夹，选择<b>映射网络驱动器</b>。</p>
+<h3 id="mac"><a class="self" href="#mac">Mac</a></h3>
+<ol><li>在访达中选择<b>前往</b>，然后选择<b>连接服务器</b> (<kbd>Cmd</kbd>+<kbd>K</kbd>)。</li><li>输入 <code>smb://attic.local/Shared</code>，然后按<b>连接</b>。</li><li>选择<b>注册用户</b>，并输入你的名称和密码。</li></ol>
+<h3 id="linux"><a class="self" href="#linux">Linux</a></h3>
+<p>在文件管理器中打开 <code>smb://attic.local/Shared</code>，然后登录。</p>
+<h3 id="iphone-and-ipad"><a class="self" href="#iphone-and-ipad">iPhone 和 iPad</a></h3>
+<ol><li>打开<b>文件</b>应用。</li><li>点按顶部的三个点，然后点按<b>连接服务器</b>。</li><li>输入 <code>smb://attic.local</code>，并以注册用户的身份登录。</li></ol>
+<h3 id="android"><a class="self" href="#android">Android</a></h3>
+<p>请使用能打开网络文件夹 (SMB) 的文件管理器。添加一个网络位置，填入 NAS 的名称或地址、你的名称和你的密码。</p>
+<h3 id="any-browser"><a class="self" href="#any-browser">任何浏览器</a></h3>
+<p>NAS 自己桌面上的<a href="files.html">文件应用</a>会显示同样的文件夹，不需要任何设置。</p>
+<div class="note tip"><b>提示</b><p>如果 <code>attic.local</code> 这个名称打不开，请改用数字地址，例如 <code>smb://192.168.1.20/Shared</code>。在<b>设置</b>的<b>网络</b>中可以看到它。</p></div>
+<h2 id="share-with-your-family"><a class="self" href="#share-with-your-family">与家人共享</a></h2>
+<ol><li>在<b>用户</b>中，<a href="people.html#add-a-person">添加一个用户</a>，或者给他们发一份邀请，让他们自己选择密码。</li><li>在<b>存储</b>中，<a href="storage.html#folders">创建一个文件夹</a>，例如“照片”。</li><li>在<b>共享文件夹</b>中，按<b>共享一个文件夹</b>，选好文件夹，然后为每个用户或群组选择：<b>无权限</b>、<b>只读</b>或<b>读写</b>。</li></ol>
+<p>不在名单上的人，连里面有什么都看不到。用户自己的那一行优先于他所在群组的设置，所以你可以让整个群组进来，同时仍让其中某个人只能读取。</p>
+<div class="note tip"><b>提示</b><p>当同样的一些人要使用很多文件夹时，群组可以省不少事。创建一个名为 <code>family</code> 的群组，只需一次，然后给这个群组授予权限。</p></div>
+<p>共享文件夹中的每个文件都属于这个文件夹，而不属于放进去的那个人。只要能更改这个共享文件夹的人，就能更改其中的一切，所以没有人会在别人的文件上碰到“权限被拒绝”。</p>
+<h2 id="back-up-a-mac-to-the-nas"><a class="self" href="#back-up-a-mac-to-the-nas">把 Mac 备份到 NAS</a></h2>
+<ol><li>在<b>存储</b>中，为备份创建一个文件夹，并给它设一个大小上限。Time Machine 会用掉它能得到的所有空间。</li><li>在<b>共享文件夹</b>中，共享这个文件夹，打开它，然后勾选 <b>Mac 可以使用 Time Machine 备份到这里</b>。</li><li>在 Mac 上，打开<b>系统设置</b>，然后打开<b>通用</b>，再打开<b>时间机器</b>，添加一个备份磁盘：这个共享文件夹就在列表中。</li><li>以能更改该共享文件夹的人的身份登录。</li></ol>
+<h2 id="back-up-a-windows-pc-to-the-nas"><a class="self" href="#back-up-a-windows-pc-to-the-nas">把 Windows 电脑备份到 NAS</a></h2>
+<p>Windows 可以用<b>文件历史记录</b>把你的文件副本保存到共享文件夹上：打开控制面板，选择<b>文件历史记录</b>，然后选择<b>选择驱动器</b>，再选择<b>添加网络位置</b>，并输入共享文件夹的地址，例如 <code>\\attic\Backups</code>。</p>
+<h2 id="a-network-drive-over-the-web"><a class="self" href="#a-network-drive-over-the-web">通过网页访问的网络驱动器</a></h2>
+<p>手机和有些电脑无法使用普通的文件共享。对它们来说，请在<b>设置</b>的<b>文件服务</b>中打开<b>通过网页访问的网络驱动器</b> (WebDAV)。地址是 <code>https://</code> 加上你的 NAS 的名称，再加 <code>/dav/</code>，例如 <code>https://attic.local/dav/</code>。每个人用自己的名称和密码登录，只能看到自己的共享文件夹。</p>
+<ul><li><b>Mac</b>：在访达中选择<b>前往</b>，然后选择<b>连接服务器</b>，输入这个地址。</li><li><b>Windows</b>：在文件资源管理器中，右键点击<b>此电脑</b>，选择<b>添加一个网络位置</b>，输入这个地址。</li><li><b>手机</b>：许多文件应用都能打开 WebDAV 地址。</li></ul>
+<p>它只能通过 https 使用，所以设备必须<a href="safety.html#trust-the-nas-s-certificate">信任 NAS</a>。它无法询问验证码，所以不允许使用两步验证登录的人进入。</p>
+<h2 id="nfs"><a class="self" href="#nfs">供 Linux 电脑和媒体播放器使用 (NFS)</a></h2>
+<p>共享文件夹也可以通过 NFS 提供，有些媒体播放器和 Linux 电脑更喜欢这种方式。NFS 没有名称和密码，所以除非你打开，否则它是关闭的，也绝不会对所有人开放：在<b>共享文件夹</b>中打开这个共享文件夹，勾选<b>同时通过 NFS 提供</b>，并按地址列出允许使用的电脑。只对确实需要的电脑勾选<b>这些电脑也可以更改文件</b>。</p>
+<h2 id="usb-drives"><a class="self" href="#usb-drives">U 盘和外接硬盘</a></h2>
+<p><b>设置</b>中的<b>外接硬盘</b>会列出插入的设备。<b>导入文件</b>会把硬盘上的文件复制到 NAS 上。拔出硬盘之前，请按<b>推出</b>，并等它从列表中消失。</p>
+<h2 id="faster-copies"><a class="self" href="#faster-copies">更快的复制</a></h2>
+<p>当两边都有不止一个网口，或者有一个能把工作分摊到多个队列上的高速网口时，复制会更快：Windows 10 和 11 以及较新的 Mac 会同时使用多个连接 (SMB multichannel)。不需要打开任何开关。</p>
+<h2 id="what-is-not-there-yet"><a class="self" href="#what-is-not-there-yet">目前还没有的功能</a></h2>
+<p>安全复制 (SFTP)、FTP 和通过 rsync 复制到 NAS 中，目前还不是 JhyalOS 的一部分。空间限制是按文件夹设置的，而不是按人设置的。</p>
+<h2 id="if-it-does-not-work"><a class="self" href="#if-it-does-not-work">如果无法使用</a></h2>
+<ul><li><b>Windows 一遍又一遍地要求输入密码。</b> 请把名称输入成 <code>attic\yourname</code>，这样 Windows 就不会去试这台电脑自己账户的名称。</li><li><b>“拒绝访问”。</b> 你不在该共享文件夹的名单上，或者只有读取权限。管理员可以在<b>共享文件夹</b>中更改。</li><li><b>原来能用，现在没有任何反应。</b> 输错几次密码后，设备的地址会被封锁一段时间。请参阅<a href="safety.html#wrong-passwords">输错密码</a>。</li></ul>
+<p>更多内容请见<a href="troubleshooting.html">故障排除</a>。</p>
+<footer>
+<div class="turn"><a class="prev" href="desktop.html"><small>上一页</small>桌面</a><a class="next" href="files.html"><small>下一页</small>浏览器中的文件</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#open-a-shared-folder">打开共享文件夹</a>
+<a href="#share-with-your-family">与家人共享</a>
+<a href="#back-up-a-mac-to-the-nas">把 Mac 备份到 NAS</a>
+<a href="#back-up-a-windows-pc-to-the-nas">把 Windows 电脑备份到 NAS</a>
+<a href="#a-network-drive-over-the-web">通过网页访问的网络驱动器</a>
+<a href="#nfs">供 Linux 电脑和媒体播放器使用 (NFS)</a>
+<a href="#usb-drives">U 盘和外接硬盘</a>
+<a href="#faster-copies">更快的复制</a>
+<a href="#what-is-not-there-yet">目前还没有的功能</a>
+<a href="#if-it-does-not-work">如果无法使用</a></aside>
 </body>
 </html>

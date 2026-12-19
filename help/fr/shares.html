@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dossiers partagés · Guide de JhyalOS</title>
+<meta name="description" content="Un dossier partagé est un dossier du NAS qui s’ouvre sur votre ordinateur, votre téléphone ou votre télé comme n’importe quel autre dossier. Cette page montre comment en ouvrir un depuis chaque type d’appareil, et comment en partager un avec votre famille.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guide"><b>Guide de JhyalOS</b>
-<a href="./">Pour commencer</a>
-<a href="install.html">Installation</a>
-<a href="setup.html">Première configuration</a>
-<a href="shares.html" aria-current="page">Dossiers partagés</a>
-<a href="moving.html">Emménager</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Sécurité</a>
-<a href="backup.html">Sauvegarde externe</a>
-<a href="network.html">Réseau et adresse</a>
-<a href="encryption.html">Dossiers chiffrés</a>
-<a href="pools.html">Des pools adaptés à vos disques</a>
-<a href="updates.html">Mises à jour</a>
-<a href="recovery.html">Quand quelque chose tombe en panne</a>
-<a href="commands.html">Ligne de commande</a>
-<div class="langs" aria-label="Langues"><a href="../shares.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Aller à la page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guide de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Chercher dans le guide" aria-label="Chercher dans le guide" autocomplete="off" spellcheck="false" data-none="Rien trouvé. Essayez un autre mot."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Français</span></summary><div><a href="../shares.html" lang="en" hreflang="en">English</a>
 <a href="../de/shares.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/shares.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/shares.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
@@ -31,44 +23,101 @@
 <a href="../ne/shares.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/shares.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/shares.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="shared-folders">Dossiers partagés</h1>
-<h2 id="open-a-shared-folder">Ouvrir un dossier partagé</h2>
-<p>Connectez-vous avec votre nom et votre mot de passe du NAS.</p>
-<ul><li><b>Windows</b> : tapez <code>\\attic\Shared</code> dans la barre d’adresse de l’Explorateur de fichiers. Utilisez le nom de votre NAS et le nom de votre dossier.</li><li><b>Mac</b> : dans le Finder, choisissez Aller, puis Se connecter au serveur, et tapez <code>smb://attic.local/Shared</code>.</li><li><b>Linux</b> : ouvrez <code>smb://attic.local/Shared</code> dans le gestionnaire de fichiers.</li><li><b>iPhone et iPad</b> : dans l’app Fichiers, touchez les trois points, puis Se connecter au serveur.</li><li><b>Android</b> : utilisez un gestionnaire de fichiers qui sait ouvrir les dossiers réseau (SMB).</li><li><b>N’importe quel navigateur</b> : l’app Fichiers, sur le bureau du NAS lui-même.</li></ul>
-<p>Les copies sont plus rapides quand les deux côtés ont plus d’un port réseau, ou un port rapide capable de répartir le travail sur plusieurs files : Windows 10 et 11, ainsi que les Mac récents, utilisent alors plusieurs connexions à la fois (SMB multichannel). Il n’y a rien à activer. Le NAS leur indique la vitesse de chacun de ses ports quand ses partages changent.</p>
-<h2 id="share-with-your-family">Partager avec votre famille</h2>
-<ol><li>Dans <b>Utilisateurs</b>, ajoutez une personne. Elle pourra changer son mot de passe plus tard.</li><li>Dans <b>Stockage</b>, créez un dossier.</li><li>Dans <b>Partages</b>, partagez le dossier et choisissez qui peut le lire et qui peut le modifier. Une personne qui n’est pas dans la liste ne voit même pas ce qu’il contient.</li></ol>
-<p>Les groupes font gagner du temps quand les mêmes personnes utilisent de nombreux dossiers.</p>
-<h3 id="let-them-pick-their-own-password">Laisser chacun choisir son mot de passe</h3>
-<p>Au lieu d’inventer un mot de passe pour quelqu’un, choisissez <b>Inviter</b> dans <b>Utilisateurs</b> et tapez son nom. Vous obtenez un lien à lui envoyer par message ou par e-mail. La personne l’ouvre, choisit un mot de passe, et son compte est prêt, pour le web comme pour les partages. Le lien fonctionne une seule fois, pendant 30 jours au maximum. Tant qu’il n’a pas servi, il apparaît dans Utilisateurs comme *Invité*, où vous pouvez l’annuler.</p>
-<h2 id="back-up-a-mac-to-the-nas">Sauvegarder un Mac sur le NAS</h2>
-<p>Ouvrez le partage dans <b>Partages</b> et cochez <b>Les Mac peuvent se sauvegarder ici avec Time Machine</b>. Sur le Mac, ouvrez Réglages Système, puis Général, puis Time Machine, et ajoutez un disque de sauvegarde : le partage figure dans la liste. Connectez-vous avec le compte d’une personne qui peut modifier le partage.</p>
-<p>Time Machine remplit toute la place qu’on lui donne : fixez donc d’abord une taille maximale pour le dossier dans <b>Stockage</b>.</p>
-<h2 id="a-network-drive-over-the-web">Un lecteur réseau via le web</h2>
-<p>Les téléphones et certains ordinateurs ne savent pas utiliser le partage de fichiers ordinaire. Pour eux, activez <b>Lecteur réseau via le web</b> (WebDAV) dans <b>Paramètres</b>, <b>Services de fichiers</b>. L’adresse est <code>https://</code> suivi du nom de votre NAS, puis <code>/dav/</code>, par exemple <code>https://attic.local/dav/</code>. Chacun se connecte avec son propre nom et son mot de passe, et ne voit que ses partages.</p>
-<ul><li><b>Mac</b> : dans le Finder, choisissez Aller, puis Se connecter au serveur, et tapez l’adresse.</li><li><b>Windows</b> : dans l’Explorateur de fichiers, faites un clic droit sur Ce PC, choisissez Ajouter un emplacement réseau, et tapez l’adresse.</li><li><b>Téléphones</b> : beaucoup d’apps de fichiers savent ouvrir une adresse WebDAV.</li></ul>
-<p>Cela ne fonctionne qu’en https : l’appareil doit donc faire confiance au NAS. Il ne peut pas demander de code, il ne laisse donc pas entrer les personnes qui se connectent en deux étapes. Voir <a href="safety.html#use-it-away-from-home">Y accéder hors de chez vous</a>.</p>
-<p>La copie sécurisée (SFTP), FTP et rsync ne font pas encore partie de JhyalOS.</p>
-<h2 id="usb-drives">Disques USB</h2>
-<p><b>Paramètres</b>, <b>Disques externes</b> liste ce qui est branché. <b>Importer des fichiers</b> copie le contenu d’un disque sur le NAS. Avant de débrancher un disque, appuyez sur <b>Éjecter</b> et attendez qu’il disparaisse de la liste.</p>
-<h2 id="files-in-the-browser">Les fichiers dans le navigateur</h2>
-<p>L’app <b>Fichiers</b> affiche chaque partage dont vous êtes sur la liste. Les dossiers sont à gauche. Vous pouvez afficher un dossier en liste ou en icônes, et trier par nom, date, type ou taille. Cliquez sur un élément pour voir ses détails à côté de la liste. Double-cliquez pour l’ouvrir. Faites un clic droit pour tout ce que vous pouvez en faire.</p>
-<p>Le champ de recherche parcourt tout le partage par nom. Tapez au moins deux lettres.</p>
-<h3 id="deleted-by-mistake">Supprimé par erreur</h3>
-<p>Supprimer dans Fichiers ne supprime pas tout de suite. Le fichier va dans <b>Supprimés récemment</b> (en bas à gauche) pendant 30 jours. Toute personne qui peut modifier le partage peut l’y restaurer, ou le supprimer définitivement. Au bout de 30 jours, il disparaît de lui-même. D’ici là, il occupe toujours de la place.</p>
-<p>Une suppression par le réseau (depuis le Finder ou l’Explorateur de fichiers) ne passe pas par Supprimés récemment. Ce sont les instantanés qui permettent de récupérer ces fichiers-là.</p>
-<h3 id="give-a-file-to-someone-without-an-account">Donner un fichier à quelqu’un qui n’a pas de compte</h3>
-<p>Sélectionnez un fichier et choisissez <b>Lien de partage</b>. Indiquez combien de temps le lien doit fonctionner, de 1 à 90 jours, et ajoutez un mot de passe si vous le souhaitez. Toute personne qui a le lien peut télécharger ce fichier, et lui seul. Elle ne voit rien d’autre. <b>Liens partagés</b>, en bas à gauche, liste vos liens et combien de fois chacun a servi. Désactivez-en un à cet endroit et il cesse aussitôt de fonctionner. Un lien cesse aussi de fonctionner si vous perdez l’accès au partage.</p>
-<p>Les personnes hors de chez vous ne peuvent ouvrir un lien que si le NAS est accessible depuis Internet. Voir <a href="safety.html#use-it-away-from-home">Y accéder hors de chez vous</a>.</p>
-<h2 id="get-an-old-version-back">Récupérer une ancienne version</h2>
-<p>Le NAS peut prendre des instantanés d’un dossier toutes les heures et tous les jours. Dans <b>Stockage</b>, ouvrez les paramètres du dossier pour indiquer combien en garder.</p>
-<p>Pour récupérer un seul fichier ou dossier, ouvrez son dossier dans <b>Fichiers</b> et appuyez sur le bouton en forme d’horloge. Choisissez un moment. Vous voyez maintenant le dossier tel qu’il était alors. Rien ne peut y être modifié. Sélectionnez ce que vous voulez et choisissez <b>Restaurer</b>. L’élément est copié à côté de ce qui existe maintenant, avec la date dans son nom : rien n’est écrasé.</p>
-<p>Pour remettre tout un dossier dans son état d’avant, ouvrez <b>Instantanés</b> dans <b>Stockage</b> et choisissez-en un. Tout ce qui est plus récent que l’instantané est supprimé : copiez donc d’abord ce que vous voulez garder.</p>
-<p>Les pools flexibles ne gardent pas d’instantanés.</p>
-<p class="note">Les instantanés sont sur les mêmes disques que les fichiers. Ils aident après une erreur, pas après un incendie.</p>
-<p class="next"><a href="moving.html">Suivant : Emménager</a></p>
+<a href="../zh/shares.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Toutes les pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Pour commencer</h2>
+<a href="./">Guide de JhyalOS</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="desktop.html">Le bureau</a>
+<h2>Au quotidien</h2>
+<a href="shares.html" aria-current="page">Dossiers partagés</a>
+<a href="files.html">Fichiers dans le navigateur</a>
+<a href="people.html">Utilisateurs et groupes</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Importer ses fichiers</a>
+<h2>Stockage</h2>
+<a href="storage.html">Stockage</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="snapshots.html">Instantanés et anciennes versions</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<h2>Le garder en sécurité</h2>
+<a href="safety.html">Le garder en sécurité</a>
+<a href="alerts.html">Alertes et état de santé</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<h2>En prendre soin</h2>
+<a href="updates.html">Mises à jour, heure et réinitialisation</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="troubleshooting.html">Dépannage</a>
+<h2>Aide et référence</h2>
+<a href="faq.html">Questions fréquentes</a>
+<a href="glossary.html">Les mots</a>
+<a href="commands.html">Ligne de commande</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guide de JhyalOS</a> <span aria-hidden="true">›</span> Au quotidien</p>
+
+<h1 id="dossiers-partag-s">Dossiers partagés</h1>
+<p class="lead">Un dossier partagé est un dossier du NAS qui s’ouvre sur votre ordinateur, votre téléphone ou votre télé comme n’importe quel autre dossier. Cette page montre comment en ouvrir un depuis chaque type d’appareil, et comment en partager un avec votre famille.</p>
+<figure><img src="../img/shares.webp" alt="Partages liste chaque dossier présent sur le réseau et qui peut l’utiliser." loading="lazy"><figcaption>Partages liste chaque dossier présent sur le réseau et qui peut l’utiliser.</figcaption></figure>
+<h2 id="open-a-shared-folder"><a class="self" href="#open-a-shared-folder">Ouvrir un dossier partagé</a></h2>
+<p>Vous vous connectez avec votre nom et votre mot de passe du NAS. Dans les exemples, le NAS s’appelle <code>attic</code> et le dossier <code>Shared</code> : utilisez le nom de votre NAS et celui de votre dossier.</p>
+<h3 id="windows"><a class="self" href="#windows">Windows</a></h3>
+<ol><li>Ouvrez l’Explorateur de fichiers.</li><li>Tapez <code>\\attic\Shared</code> dans la barre d’adresse et appuyez sur <kbd>Enter</kbd>.</li><li>Tapez votre nom et votre mot de passe. Cochez <b>Mémoriser mes informations d’identification</b> si l’ordinateur est le vôtre.</li></ol>
+<p>Pour le garder sous <b>Ce PC</b>, faites un clic droit sur le dossier et choisissez <b>Connecter un lecteur réseau</b>.</p>
+<h3 id="mac"><a class="self" href="#mac">Mac</a></h3>
+<ol><li>Dans le Finder, choisissez <b>Aller</b>, puis <b>Se connecter au serveur</b> (<kbd>Cmd</kbd>+<kbd>K</kbd>).</li><li>Tapez <code>smb://attic.local/Shared</code> et appuyez sur <b>Se connecter</b>.</li><li>Choisissez <b>Utilisateur enregistré</b> et tapez votre nom et votre mot de passe.</li></ol>
+<h3 id="linux"><a class="self" href="#linux">Linux</a></h3>
+<p>Ouvrez <code>smb://attic.local/Shared</code> dans le gestionnaire de fichiers, et connectez-vous.</p>
+<h3 id="iphone-and-ipad"><a class="self" href="#iphone-and-ipad">iPhone et iPad</a></h3>
+<ol><li>Ouvrez l’app <b>Fichiers</b>.</li><li>Touchez les trois points en haut, puis <b>Se connecter au serveur</b>.</li><li>Tapez <code>smb://attic.local</code> et connectez-vous en tant qu’utilisateur enregistré.</li></ol>
+<h3 id="android"><a class="self" href="#android">Android</a></h3>
+<p>Utilisez un gestionnaire de fichiers capable d’ouvrir des dossiers réseau (SMB). Ajoutez un emplacement réseau avec le nom ou l’adresse du NAS, votre nom et votre mot de passe.</p>
+<h3 id="any-browser"><a class="self" href="#any-browser">Depuis n’importe quel navigateur</a></h3>
+<p>L’<a href="files.html">app Fichiers</a> sur le bureau du NAS montre les mêmes dossiers, sans rien à configurer.</p>
+<div class="note tip"><b>Astuce</b><p>Si le nom <code>attic.local</code> ne s’ouvre pas, utilisez plutôt l’adresse en chiffres, par exemple <code>smb://192.168.1.20/Shared</code>. <b>Paramètres</b>, <b>Réseau</b> l’affiche.</p></div>
+<h2 id="share-with-your-family"><a class="self" href="#share-with-your-family">Partager avec votre famille</a></h2>
+<ol><li>Dans <b>Utilisateurs</b>, <a href="people.html#add-a-person">ajoutez une personne</a>, ou envoyez-lui une invitation pour qu’elle choisisse elle-même son mot de passe.</li><li>Dans <b>Stockage</b>, <a href="storage.html#folders">créez un dossier</a>, par exemple Photos.</li><li>Dans <b>Partages</b>, appuyez sur <b>Partager un dossier</b>, choisissez le dossier, et indiquez pour chaque personne ou groupe : <b>Aucun accès</b>, <b>Lecture</b>, ou <b>Lecture et écriture</b>.</li></ol>
+<p>Une personne qui n’est pas dans la liste ne voit même pas ce qu’il y a dedans. La ligne propre à une personne l’emporte sur celles de ses groupes : vous pouvez donc laisser entrer tout un groupe et pourtant limiter une personne à la lecture.</p>
+<div class="note tip"><b>Astuce</b><p>Les groupes font gagner du temps quand les mêmes personnes utilisent beaucoup de dossiers. Créez une fois un groupe appelé <code>family</code>, et donnez l’accès au groupe.</p></div>
+<p>Chaque fichier d’un dossier partagé appartient au dossier, pas à la personne qui l’y a mis. Quiconque peut modifier le partage peut tout modifier à l’intérieur : personne ne se heurte donc à « autorisation refusée » sur le fichier de quelqu’un d’autre.</p>
+<h2 id="back-up-a-mac-to-the-nas"><a class="self" href="#back-up-a-mac-to-the-nas">Sauvegarder un Mac sur le NAS</a></h2>
+<ol><li>Dans <b>Stockage</b>, créez un dossier pour les sauvegardes et donnez-lui une limite de taille. Time Machine remplit tout l’espace qu’on lui donne.</li><li>Dans <b>Partages</b>, partagez ce dossier, ouvrez-le et cochez <b>Les Mac peuvent se sauvegarder ici avec Time Machine</b>.</li><li>Sur le Mac, ouvrez <b>Réglages Système</b>, puis <b>Général</b>, puis <b>Time Machine</b>, et ajoutez un disque de sauvegarde : le partage figure dans la liste.</li><li>Connectez-vous en tant que personne autorisée à modifier le partage.</li></ol>
+<h2 id="back-up-a-windows-pc-to-the-nas"><a class="self" href="#back-up-a-windows-pc-to-the-nas">Sauvegarder un PC Windows sur le NAS</a></h2>
+<p>Windows peut garder des copies de vos fichiers sur un dossier partagé avec l’<b>Historique des fichiers</b> : ouvrez le Panneau de configuration, choisissez <b>Historique des fichiers</b>, puis <b>Sélectionner un lecteur</b>, puis <b>Ajouter un emplacement réseau</b>, et tapez le partage, par exemple <code>\\attic\Backups</code>.</p>
+<h2 id="a-network-drive-over-the-web"><a class="self" href="#a-network-drive-over-the-web">Un lecteur réseau via le web</a></h2>
+<p>Les téléphones et certains ordinateurs ne savent pas utiliser le partage de fichiers ordinaire. Pour eux, activez <b>Lecteur réseau via le web</b> (WebDAV) dans <b>Paramètres</b>, <b>Services de fichiers</b>. L’adresse est <code>https://</code> suivi du nom de votre NAS, puis <code>/dav/</code>, par exemple <code>https://attic.local/dav/</code>. Chaque personne se connecte avec son propre nom et son propre mot de passe et ne voit que ses partages.</p>
+<ul><li><b>Mac</b> : dans le Finder, choisissez <b>Aller</b>, puis <b>Se connecter au serveur</b>, et tapez l’adresse.</li><li><b>Windows</b> : dans l’Explorateur de fichiers, faites un clic droit sur <b>Ce PC</b>, choisissez <b>Ajouter un emplacement réseau</b>, et tapez l’adresse.</li><li><b>Téléphones</b> : beaucoup d’apps de fichiers savent ouvrir une adresse WebDAV.</li></ul>
+<p>Cela ne fonctionne qu’en https : l’appareil doit donc <a href="safety.html#trust-the-nas-s-certificate">faire confiance au NAS</a>. Il ne peut pas demander de code, et il ne laisse donc pas entrer les personnes qui se connectent en deux étapes.</p>
+<h2 id="nfs"><a class="self" href="#nfs">Pour les ordinateurs Linux et les lecteurs multimédias (NFS)</a></h2>
+<p>Un partage peut aussi être proposé en NFS, que certains lecteurs multimédias et ordinateurs Linux préfèrent. NFS n’a ni noms ni mots de passe : il est donc désactivé tant que vous ne l’activez pas, et jamais ouvert à tout le monde : dans <b>Partages</b>, ouvrez le partage, cochez <b>Proposer aussi en NFS</b>, et listez par adresse les ordinateurs autorisés. Ne cochez <b>Ces ordinateurs peuvent aussi modifier les fichiers</b> que pour ceux qui en ont besoin.</p>
+<h2 id="usb-drives"><a class="self" href="#usb-drives">Disques USB</a></h2>
+<p><b>Paramètres</b>, <b>Disques externes</b> liste ce qui est branché. <b>Importer des fichiers</b> copie depuis un disque vers le NAS. Avant de débrancher un disque, appuyez sur <b>Éjecter</b> et attendez qu’il disparaisse de la liste.</p>
+<h2 id="faster-copies"><a class="self" href="#faster-copies">Des copies plus rapides</a></h2>
+<p>Les copies sont plus rapides quand les deux côtés ont plus d’un port réseau, ou un port rapide capable de répartir le travail sur plusieurs files : Windows 10 et 11, et les Mac récents, utilisent alors plusieurs connexions à la fois (SMB multichannel). Il n’y a rien à activer.</p>
+<h2 id="what-is-not-there-yet"><a class="self" href="#what-is-not-there-yet">Ce qui n’existe pas encore</a></h2>
+<p>La copie sécurisée (SFTP), le FTP et rsync vers le NAS ne font pas encore partie de JhyalOS. Les limites d’espace s’appliquent par dossier, pas par personne.</p>
+<h2 id="if-it-does-not-work"><a class="self" href="#if-it-does-not-work">Si cela ne fonctionne pas</a></h2>
+<ul><li><b>Windows redemande le mot de passe sans arrêt.</b> Tapez le nom sous la forme <code>attic\votrenom</code>, pour que Windows n’essaie pas le nom du compte propre au PC.</li><li><b>« Accès refusé. »</b> Vous n’êtes pas dans la liste du partage, ou seulement en lecture. Un administrateur peut changer cela dans <b>Partages</b>.</li><li><b>Cela marchait, et plus rien ne répond.</b> Après plusieurs mots de passe erronés, l’adresse de l’appareil est bloquée pendant un moment. Voyez <a href="safety.html#wrong-passwords">Mots de passe erronés</a>.</li></ul>
+<p>Plus de détails dans <a href="troubleshooting.html">Dépannage</a>.</p>
+<footer>
+<div class="turn"><a class="prev" href="desktop.html"><small>Précédent</small>Le bureau</a><a class="next" href="files.html"><small>Suivant</small>Fichiers dans le navigateur</a></div>
+<p class="tell">Quelque chose de flou ou de faux sur cette page ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Dites-le-nous</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Sur cette page"><b>Sur cette page</b>
+<a href="#open-a-shared-folder">Ouvrir un dossier partagé</a>
+<a href="#share-with-your-family">Partager avec votre famille</a>
+<a href="#back-up-a-mac-to-the-nas">Sauvegarder un Mac sur le NAS</a>
+<a href="#back-up-a-windows-pc-to-the-nas">Sauvegarder un PC Windows sur le NAS</a>
+<a href="#a-network-drive-over-the-web">Un lecteur réseau via le web</a>
+<a href="#nfs">Pour les ordinateurs Linux et les lecteurs multimédias (NFS)</a>
+<a href="#usb-drives">Disques USB</a>
+<a href="#faster-copies">Des copies plus rapides</a>
+<a href="#what-is-not-there-yet">Ce qui n’existe pas encore</a>
+<a href="#if-it-does-not-work">Si cela ne fonctionne pas</a></aside>
 </body>
 </html>

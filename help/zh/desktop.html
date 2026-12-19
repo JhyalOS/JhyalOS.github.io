@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桌面 · JhyalOS 指南</title>
+<meta name="description" content="NAS 在浏览器中打开后是一个桌面：应用是图标，窗口可以移动，小组件会显示 NAS 的运行情况。本页带你熟悉一下。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href="../desktop.html" lang="en" hreflang="en">English</a>
+<a href="../de/desktop.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/desktop.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/desktop.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/desktop.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/desktop.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/desktop.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/desktop.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/desktop.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/desktop.html" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html" aria-current="page">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS 指南</a> <span aria-hidden="true">›</span> 开始使用</p>
+
+<h1 id="part-0">桌面</h1>
+<p class="lead">NAS 在浏览器中打开后是一个桌面：应用是图标，窗口可以移动，小组件会显示 NAS 的运行情况。本页带你熟悉一下。</p>
+<figure><img src="../img/desktop.webp" alt="桌面。左边是图标，右边是小组件，上面是顶栏，下面是程序坞。" loading="lazy"><figcaption>桌面。左边是图标，右边是小组件，上面是顶栏，下面是程序坞。</figcaption></figure>
+<h2 id="what-is-where"><a class="self" href="#what-is-where">各在什么位置</a></h2>
+<ul><li><b>顶栏。</b> 左边的 Jhyal 按钮会打开所有应用。它旁边是最前面那个窗口的名称。中间是搜索。右边依次是铃铛（里面有所有需要注意的事项）、时钟，以及你名字的首字母，点它会打开你自己的菜单。</li><li><b>图标</b>在左边。双击一个图标即可打开。你安装的应用也会出现在这里，所有被允许打开它们的人都能看到。</li><li><b>小组件</b>在右边。健康状况、存储、硬盘等等，始终保持最新。</li><li><b>程序坞</b>在底部。它的第一个按钮会打开所有应用；其他是你已打开或常用的应用。</li></ul>
+<h2 id="the-apps-that-come-with-it"><a class="self" href="#the-apps-that-come-with-it">自带的应用</a></h2>
+<div class="scroll"><table><thead><tr><th>应用</th><th>用途</th></tr></thead><tbody><tr><td><b>文件</b></td><td>在浏览器中使用你的共享文件夹：上传、下载、重命名、恢复。请参阅<a href="files.html">浏览器中的文件</a>。</td></tr><tr><td><b>应用</b></td><td>应用商店，以及这台 NAS 上的应用。请参阅<a href="apps.html">应用</a>。</td></tr><tr><td><b>存储</b></td><td>硬盘、存储池、文件夹和快照。请参阅<a href="storage.html">存储</a>。</td></tr><tr><td><b>共享文件夹</b></td><td>哪些文件夹在网络上，以及谁可以使用。请参阅<a href="shares.html">共享文件夹</a>。</td></tr><tr><td><b>用户</b></td><td>账户和群组。请参阅<a href="people.html">用户和群组</a>。</td></tr><tr><td><b>活动</b></td><td>NAS 有多忙、正在做什么，以及谁更改了什么。请参阅<a href="alerts.html#activity">提醒与健康状况</a>。</td></tr><tr><td><b>设置</b></td><td>其余的一切，分成几个部分，并带有搜索。</td></tr><tr><td><b>导入文件</b></td><td>从旧 NAS、U 盘或另一台电脑复制文件。请参阅<a href="moving.html">把文件搬进来</a>。</td></tr></tbody></table></div>
+<figure><img src="../img/settings.webp" alt="设置：所有部分分组列出，顶部有搜索。" loading="lazy"><figcaption>设置：所有部分分组列出，顶部有搜索。</figcaption></figure>
+<p>不是管理员的人，只会看到文件，以及他们可以打开的应用。</p>
+<h2 id="search"><a class="self" href="#search">搜索</a></h2>
+<p>按 <kbd>Ctrl</kbd>+<kbd>K</kbd>，Mac 上按 <kbd>Cmd</kbd>+<kbd>K</kbd>，或点击顶栏中的搜索框。它可以找到应用、设置、可执行的操作（例如重新启动），以及应用商店中的应用。输入几个字母，然后按 <kbd>Enter</kbd>。</p>
+<figure><img src="../img/search.webp" alt="输入几个字母，搜索就能找到应用、设置和可执行的操作。" loading="lazy"><figcaption>输入几个字母，搜索就能找到应用、设置和可执行的操作。</figcaption></figure>
+<div class="note tip"><b>提示</b><p>你不需要记住某项设置在哪里。输入你想做的事，例如“墙纸”“重新启动”或“电子邮件”，搜索就会带你过去。</p></div>
+<h2 id="windows"><a class="self" href="#windows">窗口</a></h2>
+<ul><li><b>移动</b>窗口：拖动它的标题栏。</li><li><b>贴靠</b>：把窗口拖到左边缘或右边缘，可占满那一半屏幕；拖到角落可占四分之一；拖到顶栏可占满整个屏幕。</li><li><b>调整大小</b>：拖动任意边缘或角落。</li><li><b>右键点击标题栏</b>，也能找到同样的选项，还可以让窗口恢复原来的大小。</li><li><b>右键点击桌面</b>，可以把窗口并排、层叠，或者显示桌面。</li></ul>
+<p>窗口的位置会被记住：你再回来时，它们还在你离开时的地方。</p>
+<h2 id="widgets"><a class="self" href="#widgets">小组件</a></h2>
+<p>右键点击桌面，选择<b>编辑小组件</b>，挑选要显示哪些小组件。拖动它们，按你喜欢的顺序排列。</p>
+<div class="scroll"><table><thead><tr><th>小组件</th><th>显示内容</th></tr></thead><tbody><tr><td>日期和时间</td><td>时间和今天的日期</td></tr><tr><td>入门</td><td>还有哪些需要设置。全部完成后它就会消失</td></tr><tr><td>健康</td><td>任何需要你注意的事项</td></tr><tr><td>存储</td><td>NAS 用掉了多少空间</td></tr><tr><td>系统</td><td>最近五分钟的处理器和内存使用情况</td></tr><tr><td>硬盘</td><td>每块硬盘及其健康状况和温度</td></tr><tr><td>备份</td><td>异地备份上次成功的时间</td></tr><tr><td>温度</td><td>处理器和每块硬盘的温度</td></tr><tr><td>网络</td><td>数据进出的速度</td></tr><tr><td>电源</td><td>UPS 电池（如果有的话）</td></tr><tr><td>应用</td><td>每个应用是否正在运行</td></tr></tbody></table></div>
+<h2 id="the-bell-and-notes"><a class="self" href="#the-bell-and-notes">铃铛和通知</a></h2>
+<p>当有事项需要你注意，或你开始的任务完成时，右上角会弹出一条通知。铃铛会列出所有需要注意的事项，以及从何时开始。每条提醒都会说明出了什么问题、你的文件是否安全，以及下一步该怎么做。请参阅<a href="alerts.html">提醒与健康状况</a>。</p>
+<h2 id="make-it-yours"><a class="self" href="#make-it-yours">按你的喜好设置</a></h2>
+<p>你名字首字母下的菜单中的<b>外观</b>，可以更改颜色和墙纸。共有九种素净的主题，从 Nilo Raat（蓝色夜晚，JhyalOS 默认使用的主题）到 Nilo Din（蓝色白天），还有七张墙纸：三张格纹和四张山景。新的 NAS 默认使用月光下的群山。</p>
+<figure><img src="../img/appearance.webp" alt="外观：九种主题和七张墙纸。" loading="lazy"><figcaption>外观：九种主题和七张墙纸。</figcaption></figure>
+<p>这些设置保存在你使用的浏览器中，所以每台电脑、每个人都可以有自己的设置。</p>
+<p>右键点击一个图标，可以把它从桌面上隐藏。右键点击桌面并选择<b>显示所有图标</b>，就能让它们回来。</p>
+<h2 id="lock-the-screen"><a class="self" href="#lock-the-screen">锁定屏幕</a></h2>
+<p>离开时，请在你名字首字母下的菜单中选择<b>锁定屏幕</b>。锁定会让该浏览器退出登录，需要你的密码或通行密钥才能重新打开。你的窗口会恢复到原来的位置。<b>外观</b>还可以在一段时间无操作后自动锁定屏幕。</p>
+<h2 id="on-a-phone"><a class="self" href="#on-a-phone">在手机上</a></h2>
+<p>在手机上打开同一个地址。桌面会变成单列，应用会占满屏幕。所有功能都可以使用，不需要安装任何东西。</p>
+<figure><img src="../img/phone.webp" alt="在手机上，桌面会变成单列。" loading="lazy"><figcaption>在手机上，桌面会变成单列。</figcaption></figure>
+<h2 id="help"><a class="self" href="#help">帮助</a></h2>
+<p>你名字首字母下的菜单中的<b>打开指南</b>，以及<b>设置</b>中<b>这台 NAS</b> 里的<b>打开指南</b>，会用你的语言打开本指南。NAS 上保存了一份副本，所以没有网络也能使用。</p>
+<footer>
+<div class="turn"><a class="prev" href="setup.html"><small>上一页</small>首次设置</a><a class="next" href="shares.html"><small>下一页</small>共享文件夹</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="本页内容"><b>本页内容</b>
+<a href="#what-is-where">各在什么位置</a>
+<a href="#the-apps-that-come-with-it">自带的应用</a>
+<a href="#search">搜索</a>
+<a href="#windows">窗口</a>
+<a href="#widgets">小组件</a>
+<a href="#the-bell-and-notes">铃铛和通知</a>
+<a href="#make-it-yours">按你的喜好设置</a>
+<a href="#lock-the-screen">锁定屏幕</a>
+<a href="#on-a-phone">在手机上</a>
+<a href="#help">帮助</a></aside>
+</body>
+</html>

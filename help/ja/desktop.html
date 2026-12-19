@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>デスクトップ · JhyalOS ガイド</title>
+<meta name="description" content="NAS は、ブラウザーの中のデスクトップとして開きます。アプリはアイコンで並び、ウインドウは動かせて、ウィジェットが NAS の様子を見せてくれます。このページでは、その見方を案内します。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS ガイド</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="ガイドを検索" aria-label="ガイドを検索" autocomplete="off" spellcheck="false" data-none="見つかりませんでした。別の言葉でお試しください。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>日本語</span></summary><div><a href="../desktop.html" lang="en" hreflang="en">English</a>
+<a href="../de/desktop.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/desktop.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/desktop.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/desktop.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/desktop.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../ne/desktop.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/desktop.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/desktop.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/desktop.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">すべてのページ</label>
+<nav class="side" aria-label="ガイド">
+<h2>はじめに</h2>
+<a href="./">JhyalOS ガイド</a>
+<a href="install.html">インストール</a>
+<a href="setup.html">はじめてのセットアップ</a>
+<a href="desktop.html" aria-current="page">デスクトップ</a>
+<h2>毎日の使い方</h2>
+<a href="shares.html">共有フォルダー</a>
+<a href="files.html">ブラウザーでファイルを使う</a>
+<a href="people.html">ユーザーとグループ</a>
+<a href="apps.html">アプリ</a>
+<a href="moving.html">取り込み</a>
+<h2>ストレージ</h2>
+<a href="storage.html">ストレージ</a>
+<a href="pools.html">ドライブに合わせたプール</a>
+<a href="snapshots.html">スナップショットと古いバージョン</a>
+<a href="encryption.html">暗号化フォルダー</a>
+<h2>安全に保つ</h2>
+<a href="safety.html">安全に使う</a>
+<a href="alerts.html">通知と健康状態</a>
+<a href="backup.html">オフサイトバックアップ</a>
+<a href="network.html">ネットワークとアドレス</a>
+<h2>手入れ</h2>
+<a href="updates.html">アップデート、時刻、リセット</a>
+<a href="recovery.html">困ったとき</a>
+<a href="troubleshooting.html">トラブルシューティング</a>
+<h2>ヘルプと資料</h2>
+<a href="faq.html">よくある質問</a>
+<a href="glossary.html">用語集</a>
+<a href="commands.html">コマンドライン</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS ガイド</a> <span aria-hidden="true">›</span> はじめに</p>
+
+<h1 id="part-0">デスクトップ</h1>
+<p class="lead">NAS は、ブラウザーの中のデスクトップとして開きます。アプリはアイコンで並び、ウインドウは動かせて、ウィジェットが NAS の様子を見せてくれます。このページでは、その見方を案内します。</p>
+<figure><img src="../img/desktop.webp" alt="デスクトップ。左にアイコン、右にウィジェット、上に上部バー、下にドックがあります。" loading="lazy"><figcaption>デスクトップ。左にアイコン、右にウィジェット、上に上部バー、下にドックがあります。</figcaption></figure>
+<h2 id="what-is-where"><a class="self" href="#what-is-where">どこに何があるか</a></h2>
+<ul><li><b>上部バー。</b> 左の Jhyal ボタンで、すべてのアプリが開きます。その隣には、いちばん手前のウインドウの名前があります。中央は検索です。右には、対応が必要なものすべてを表示するベル、時計、そしてご自分のメニューを開くイニシャルがあります。</li><li><b>アイコン</b>（左側）。ダブルクリックで開きます。インストールしたアプリも、開く権限のある全員のために、ここに並びます。</li><li><b>ウィジェット</b>（右側）。健康状態、ストレージ、ドライブなどが、常に最新の状態で表示されます。</li><li><b>ドック</b>（下）。最初のボタンですべてのアプリが開きます。ほかのボタンは、開いているアプリや、よく使うアプリです。</li></ul>
+<h2 id="the-apps-that-come-with-it"><a class="self" href="#the-apps-that-come-with-it">最初から入っているアプリ</a></h2>
+<div class="scroll"><table><thead><tr><th>アプリ</th><th>用途</th></tr></thead><tbody><tr><td><b>ファイル</b></td><td>ブラウザーで共有フォルダーを使います。アップロード、ダウンロード、名前の変更、復元ができます。<a href="files.html">ファイル</a>をご覧ください。</td></tr><tr><td><b>アプリ</b></td><td>アプリストアと、この NAS にあるアプリです。<a href="apps.html">アプリ</a>をご覧ください。</td></tr><tr><td><b>ストレージ</b></td><td>ドライブ、プール、フォルダー、スナップショットを扱います。<a href="storage.html">ストレージ</a>をご覧ください。</td></tr><tr><td><b>共有フォルダー</b></td><td>どのフォルダーをネットワークに公開し、誰が使えるかを決めます。<a href="shares.html">共有フォルダー</a>をご覧ください。</td></tr><tr><td><b>ユーザー</b></td><td>アカウントとグループです。<a href="people.html">ユーザーとグループ</a>をご覧ください。</td></tr><tr><td><b>アクティビティ</b></td><td>NAS の忙しさ、実行中の作業、誰が何を変えたかを表示します。<a href="alerts.html#activity">通知と健康状態</a>をご覧ください。</td></tr><tr><td><b>設定</b></td><td>そのほかのすべてです。項目ごとに分かれていて、検索もできます。</td></tr><tr><td><b>ファイルを取り込む</b></td><td>古い NAS、USB ドライブ、別のコンピューターからファイルをコピーします。<a href="moving.html">取り込み</a>をご覧ください。</td></tr></tbody></table></div>
+<figure><img src="../img/settings.webp" alt="設定。すべての項目がグループごとに並び、上に検索があります。" loading="lazy"><figcaption>設定。すべての項目がグループごとに並び、上に検索があります。</figcaption></figure>
+<p>管理者でない方には、ファイルと、開く権限のあるアプリが表示されます。</p>
+<h2 id="search"><a class="self" href="#search">検索</a></h2>
+<p><kbd>Ctrl</kbd>+<kbd>K</kbd> を押します。Mac では <kbd>Cmd</kbd>+<kbd>K</kbd> です。または、上部バーの検索欄をクリックします。アプリ、設定、再起動などの操作、ストアのアプリが見つかります。数文字入力して <kbd>Enter</kbd> を押してください。</p>
+<figure><img src="../img/search.webp" alt="検索では、数文字入力するだけで、アプリ、設定、操作が見つかります。" loading="lazy"><figcaption>検索では、数文字入力するだけで、アプリ、設定、操作が見つかります。</figcaption></figure>
+<div class="note tip"><b>ヒント</b><p>設定がどこにあるか覚える必要はありません。「壁紙」「再起動」「メール」など、したいことを入力すれば、検索がそこへ案内します。</p></div>
+<h2 id="windows"><a class="self" href="#windows">ウインドウ</a></h2>
+<ul><li>タイトルバーをドラッグして、ウインドウを <b>動かします</b>。</li><li><b>スナップ</b>: 左右の端に置くと画面の半分、隅に置くと 4 分の 1、上部バーに置くと画面いっぱいに広がります。</li><li>端や角を引っ張って、<b>サイズを変えます</b>。</li><li><b>タイトルバーを右クリック</b> すると同じ操作を選べ、ウインドウを元のサイズに戻すこともできます。</li><li><b>デスクトップを右クリック</b> すると、ウインドウを並べて表示したり、重ねて表示したり、デスクトップを表示したりできます。</li></ul>
+<p>ウインドウの位置は記憶されます。次に開いたときも、前に置いた場所にあります。</p>
+<h2 id="widgets"><a class="self" href="#widgets">ウィジェット</a></h2>
+<p>デスクトップを右クリックして <b>ウィジェットを編集</b> を選ぶと、表示するウィジェットを選べます。ドラッグして好きな順に並べてください。</p>
+<div class="scroll"><table><thead><tr><th>ウィジェット</th><th>表示するもの</th></tr></thead><tbody><tr><td>日付と時刻</td><td>時刻と今日の日付</td></tr><tr><td>はじめに</td><td>まだ設定が残っている項目。すべて終わると消えます</td></tr><tr><td>健康状態</td><td>対応が必要なこと</td></tr><tr><td>ストレージ</td><td>NAS の使用量</td></tr><tr><td>システム</td><td>直近 5 分間のプロセッサーとメモリの使用状況</td></tr><tr><td>ドライブ</td><td>各ドライブの健康状態と温度</td></tr><tr><td>バックアップ</td><td>オフサイトバックアップが最後に成功した時刻</td></tr><tr><td>温度</td><td>プロセッサーと各ドライブの温度</td></tr><tr><td>ネットワーク</td><td>データが入ってくる速さと出ていく速さ</td></tr><tr><td>電源</td><td>UPS のバッテリー（ある場合）</td></tr><tr><td>アプリ</td><td>各アプリが動いているかどうか</td></tr></tbody></table></div>
+<h2 id="the-bell-and-notes"><a class="self" href="#the-bell-and-notes">ベルと通知</a></h2>
+<p>対応が必要なことがあったときや、始めた作業が終わったときには、右上に通知が表示されます。ベルには、対応が必要なものすべてと、それがいつからなのかが表示されます。それぞれの通知には、何が問題か、ファイルは無事か、次に何をすればよいかが書かれています。<a href="alerts.html">通知と健康状態</a>をご覧ください。</p>
+<h2 id="make-it-yours"><a class="self" href="#make-it-yours">自分好みにする</a></h2>
+<p>イニシャルの下のメニューにある <b>外観</b> で、色と壁紙を変えられます。落ち着いたテーマが 9 つあり、JhyalOS が最初に使う Nilo Raat（青い夜）から Nilo Din（青い昼）まであります。壁紙は 7 つで、格子模様が 3 つ、山の風景が 4 つです。新しい NAS は、月明かりの山から始まります。</p>
+<figure><img src="../img/appearance.webp" alt="外観。9 つのテーマと 7 つの壁紙があります。" loading="lazy"><figcaption>外観。9 つのテーマと 7 つの壁紙があります。</figcaption></figure>
+<p>これらは使っているブラウザーに保存されるので、コンピューターごと、人ごとに別の設定にできます。</p>
+<p>アイコンを右クリックすると、デスクトップから非表示にできます。デスクトップを右クリックして <b>すべてのアイコンを表示</b> を選ぶと、元に戻ります。</p>
+<h2 id="lock-the-screen"><a class="self" href="#lock-the-screen">画面をロックする</a></h2>
+<p>席を離れるときは、イニシャルの下のメニューで <b>画面をロック</b> を選びます。ロックするとそのブラウザーはサインアウトされ、再び開くにはパスワードかパスキーが必要です。ウインドウは元の場所に戻ります。<b>外観</b> で、何も操作しない時間が数分続いたら自動でロックするように設定できます。</p>
+<h2 id="on-a-phone"><a class="self" href="#on-a-phone">スマートフォンで</a></h2>
+<p>スマートフォンでも同じアドレスを開きます。デスクトップは 1 列になり、アプリは画面いっぱいに表示されます。すべての機能が使え、インストールは必要ありません。</p>
+<figure><img src="../img/phone.webp" alt="スマートフォンでは、デスクトップが 1 列になります。" loading="lazy"><figcaption>スマートフォンでは、デスクトップが 1 列になります。</figcaption></figure>
+<h2 id="help"><a class="self" href="#help">ヘルプ</a></h2>
+<p>イニシャルの下のメニュー、および <b>設定</b> の <b>この NAS</b> にある <b>ガイドを開く</b> で、このガイドがご自分の言語で開きます。コピーが NAS の中にあるので、インターネットがなくても使えます。</p>
+<footer>
+<div class="turn"><a class="prev" href="setup.html"><small>前へ</small>はじめてのセットアップ</a><a class="next" href="shares.html"><small>次へ</small>共有フォルダー</a></div>
+<p class="tell">このページにわかりにくい点や誤りがありますか？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">お知らせください</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="このページの内容"><b>このページの内容</b>
+<a href="#what-is-where">どこに何があるか</a>
+<a href="#the-apps-that-come-with-it">最初から入っているアプリ</a>
+<a href="#search">検索</a>
+<a href="#windows">ウインドウ</a>
+<a href="#widgets">ウィジェット</a>
+<a href="#the-bell-and-notes">ベルと通知</a>
+<a href="#make-it-yours">自分好みにする</a>
+<a href="#lock-the-screen">画面をロックする</a>
+<a href="#on-a-phone">スマートフォンで</a>
+<a href="#help">ヘルプ</a></aside>
+</body>
+</html>

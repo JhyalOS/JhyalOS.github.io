@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>स्टोरेज · JhyalOS गाइड</title>
+<meta name="description" content="स्टोरेज वह जगह है जहां आप अपनी ड्राइव देखते हैं, उन्हें पूल में जोड़ते हैं, फ़ोल्डर बनाते हैं, और जांचते हैं कि सब कुछ ठीक है। यह पेज पहले विचार एक बार समझाता है, फिर बताता है कि हर काम कैसे करें।">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">सीधे पृष्ठ पर जाएं</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS गाइड</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="गाइड में खोजें" aria-label="गाइड में खोजें" autocomplete="off" spellcheck="false" data-none="कुछ नहीं मिला। कोई और शब्द आज़माएं।"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>हिन्दी</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi" aria-current="true">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">सभी पृष्ठ</label>
+<nav class="side" aria-label="गाइड">
+<h2>शुरू करें</h2>
+<a href="./">JhyalOS गाइड</a>
+<a href="install.html">इंस्टॉल करें</a>
+<a href="setup.html">पहली बार की सेटअप</a>
+<a href="desktop.html">डेस्कटॉप</a>
+<h2>रोज़ का काम</h2>
+<a href="shares.html">शेयर किए गए फ़ोल्डर</a>
+<a href="files.html">ब्राउज़र में फ़ाइलें</a>
+<a href="people.html">लोग और ग्रुप</a>
+<a href="apps.html">ऐप्स</a>
+<a href="moving.html">फ़ाइलें लाना</a>
+<h2>स्टोरेज</h2>
+<a href="storage.html" aria-current="page">स्टोरेज</a>
+<a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a>
+<a href="snapshots.html">स्नैपशॉट और पुराने संस्करण</a>
+<a href="encryption.html">एन्क्रिप्ट किए गए फ़ोल्डर</a>
+<h2>सुरक्षित रखें</h2>
+<a href="safety.html">इसे सुरक्षित रखें</a>
+<a href="alerts.html">अलर्ट और सेहत</a>
+<a href="backup.html">ऑफ़-साइट बैकअप</a>
+<a href="network.html">नेटवर्क और पता</a>
+<h2>देखभाल</h2>
+<a href="updates.html">अपडेट, समय और रीसेट</a>
+<a href="recovery.html">जब कुछ खराब हो जाए</a>
+<a href="troubleshooting.html">समस्या सुलझाना</a>
+<h2>मदद और संदर्भ</h2>
+<a href="faq.html">लोग जो सवाल पूछते हैं</a>
+<a href="glossary.html">शब्द</a>
+<a href="commands.html">कमांड लाइन</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS गाइड</a> <span aria-hidden="true">›</span> स्टोरेज</p>
+
+<h1 id="part-0">स्टोरेज</h1>
+<p class="lead">स्टोरेज वह जगह है जहां आप अपनी ड्राइव देखते हैं, उन्हें पूल में जोड़ते हैं, फ़ोल्डर बनाते हैं, और जांचते हैं कि सब कुछ ठीक है। यह पेज पहले विचार एक बार समझाता है, फिर बताता है कि हर काम कैसे करें।</p>
+<figure><img src="../img/storage.webp" alt="स्टोरेज, सारांश: हर पूल कितना भरा है, उसकी ड्राइव, और उसकी आखिरी डेटा जांच।" loading="lazy"><figcaption>स्टोरेज, सारांश: हर पूल कितना भरा है, उसकी ड्राइव, और उसकी आखिरी डेटा जांच।</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">ड्राइव, पूल, फ़ोल्डर</a></h2>
+<ul><li><b>ड्राइव</b> NAS की एक हार्ड ड्राइव या SSD है। <b>सिस्टम ड्राइव</b> में JhyalOS खुद रहता है और उसे आपकी फ़ाइलों से अलग रखा जाता है।</li><li><b>पूल</b> बाकी ड्राइव को जोड़कर फ़ाइलों के लिए एक जगह बनाता है। ज़्यादातर तरह के पूल इतनी अतिरिक्त कॉपी रखते हैं कि एक ड्राइव खराब हो सकती है और कुछ नहीं खोता।</li><li><b>फ़ोल्डर</b> किसी पूल पर रहता है: Photos, Documents, Backups। हर फ़ोल्डर की अपनी आकार सीमा, अपने <a href="snapshots.html">स्नैपशॉट</a>, और अपना <a href="encryption.html">एन्क्रिप्शन</a> हो सकता है।</li><li><b>शेयर</b> नेटवर्क पर रखा गया फ़ोल्डर है। <a href="shares.html">शेयर किए गए फ़ोल्डर</a> देखें।</li></ul>
+<p>स्टोरेज के किनारे तीन हिस्से हैं: <b>सारांश</b> (पूल), <b>ड्राइव</b>, और <b>फ़ोल्डर और स्नैपशॉट</b>। चेतावनियां और चल रहा काम तीनों में दिखते हैं।</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">पूल बनाएं</a></h2>
+<ol><li><b>स्टोरेज</b> में <b>नया पूल</b> दबाएं।</li><li>उसे एक नाम दें, जैसे <code>tank</code>।</li><li>जो ड्राइव इस्तेमाल करनी हैं उन पर टिक करें। सिर्फ़ खाली ड्राइव दिखाई जाती हैं।</li><li>चुनें कि पूल आपकी फ़ाइलों को कैसे सुरक्षित रखे। विंडो दिखाती है कि हर विकल्प कितनी जगह छोड़ता है।</li><li><b>पूल बनाएं</b> दबाएं।</li></ol>
+<div class="scroll"><table><thead><tr><th>विकल्प</th><th>ड्राइव</th><th>क्या खराब हो सकता है</th><th>फ़ाइलों के लिए जगह</th></tr></thead><tbody><tr><td>मिरर</td><td>2 या ज़्यादा</td><td>एक को छोड़कर सभी ड्राइव</td><td>एक ड्राइव जितना आकार</td></tr><tr><td>एक ड्राइव की सुरक्षा</td><td>3 या ज़्यादा</td><td>एक ड्राइव</td><td>सभी ड्राइव में से एक घटाकर</td></tr><tr><td>दो ड्राइव की सुरक्षा</td><td>4 या ज़्यादा</td><td>दो ड्राइव</td><td>सभी ड्राइव में से दो घटाकर</td></tr><tr><td>फ़्लेक्स पूल</td><td>2 या ज़्यादा, किसी भी आकार की</td><td>एक ड्राइव, या दो</td><td>सभी ड्राइव में से सबसे बड़ी एक या दो घटाकर</td></tr><tr><td>कोई सुरक्षा नहीं</td><td>1</td><td>कुछ नहीं</td><td>ड्राइव जितना आकार</td></tr></tbody></table></div>
+<div class="note warn"><b>सावधान</b><p>पूल बनाने से आपके चुने हुए ड्राइव मिट जाते हैं। जिस ड्राइव पर पहले से कुछ है, उस पर <b>इस पर डेटा है</b> दिखता है और जब तक आप खुद उसे <b>मिटाएं</b> नहीं, वह पेश नहीं की जाती।</p></div>
+<p>हर पूल का थोड़ा सा हिस्सा, 2%, अलग रखा जाता है ताकि भरा हुआ पूल भी चीज़ें हटा सके।</p>
+<p>अलग-अलग आकार की ड्राइव, बाद में ड्राइव जोड़ने, रीड कैश और ड्राइव स्लीप के लिए, <a href="pools.html">आपकी ड्राइव के हिसाब से पूल</a> देखें।</p>
+<h2 id="folders"><a class="self" href="#folders">फ़ोल्डर</a></h2>
+<figure><img src="../img/folders.webp" alt="फ़ोल्डर और स्नैपशॉट: हर फ़ोल्डर में कितना है और वह कितने स्नैपशॉट रखता है।" loading="lazy"><figcaption>फ़ोल्डर और स्नैपशॉट: हर फ़ोल्डर में कितना है और वह कितने स्नैपशॉट रखता है।</figcaption></figure>
+<ol><li><b>फ़ोल्डर और स्नैपशॉट</b> खोलें और <b>नया फ़ोल्डर</b> दबाएं।</li><li>पूल और एक नाम चुनें।</li><li>चाहें तो उसे एक <b>आकार सीमा</b> दें, ताकि कोई एक फ़ोल्डर (जैसे बैकअप) पूरा पूल न भर दे।</li><li>अगर चोरी हुई ड्राइव पर फ़ोल्डर पढ़ा न जा सके, तो <b>इस फ़ोल्डर को एन्क्रिप्ट करें</b> पर टिक करें। इसे बाद में नहीं जोड़ा जा सकता। <a href="encryption.html">एन्क्रिप्ट किए हुए फ़ोल्डर</a> देखें।</li><li><b>फ़ोल्डर बनाएं</b> दबाएं।</li></ol>
+<p>फ़ोल्डर की <b>सेटिंग्स</b> में उसकी आकार सीमा और कितने स्नैपशॉट रखने हैं, यह होता है। उसे नेटवर्क पर रखने के लिए, <a href="shares.html#share-with-your-family">शेयर</a> में जाएं।</p>
+<p>जिस फ़ोल्डर को कोई ऐप इस्तेमाल करता है, या जिसके स्नैपशॉट लॉक हैं, उसे उनके नीचे से हटाया नहीं जा सकता।</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">ड्राइव की सेहत</a></h2>
+<figure><img src="../img/drives.webp" alt="ड्राइव: NAS की हर ड्राइव, उसकी सेहत और वह किस काम में है।" loading="lazy"><figcaption>ड्राइव: NAS की हर ड्राइव, उसकी सेहत और वह किस काम में है।</figcaption></figure>
+<p><b>ड्राइव</b> हर ड्राइव को उसके आकार, प्रकार, तापमान और सेहत के साथ सूचीबद्ध करता है:</p>
+<div class="scroll"><table><thead><tr><th>सेहत</th><th>मतलब</th><th>क्या करें</th></tr></thead><tbody><tr><td><b>अच्छी</b></td><td>ड्राइव कोई समस्या नहीं बताती</td><td>कुछ नहीं</td></tr><tr><td><b>घिस रही है</b></td><td>ड्राइव ने गड़बड़ियां बतानी शुरू की हैं। आपकी फ़ाइलें अभी सुरक्षित हैं</td><td>अभी नई ड्राइव मंगवाएं, और जल्दी <a href="pools.html#when-a-drive-fails">उसे बदलें</a></td></tr><tr><td><b>खराब हो रही है</b></td><td>ड्राइव को लगता है कि वह खराब होगी, या हो चुकी है</td><td>उसे अभी बदलें</td></tr><tr><td><b>कोई रिपोर्ट नहीं</b></td><td>ड्राइव नहीं बताती कि वह कैसी है। USB केस में आम है</td><td>समय-समय पर ड्राइव जांच चलाएं</td></tr></tbody></table></div>
+<p>NAS अपने-आप, रात के सन्नाटे में, हर हफ़्ते हर ड्राइव की एक छोटी स्व-जांच और हर महीने एक लंबी जांच चलाता है, कभी दो एक साथ नहीं।</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">नई या इस्तेमाल की हुई ड्राइव जांचें</a></h3>
+<p>किसी ड्राइव पर फ़ाइलों का भरोसा करने से पहले, <b>ड्राइव जांचें</b> उस पर पूरा लिखता है और उसे वापस पढ़ता है। बड़ी ड्राइव पर इसमें घंटे लगते हैं, और ड्राइव मिट जाती है। जो ड्राइव पास होती है, उस पर <b>जांच में पास हुई</b> दिखता है।</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">पूल की सेहत</a></h2>
+<p>पूल या तो <b>ठीक है</b>, या उसे <b>ध्यान देने की ज़रूरत है</b>: कोई ड्राइव गायब है या खराब हो रही है, पर आपकी फ़ाइलें अभी भी चलती हैं। तब पूल दिखाता है कि कौन सी ड्राइव, और उसके पास एक <b>बदलें</b> बटन। <a href="pools.html#when-a-drive-fails">जब कोई ड्राइव खराब हो</a> में कदम दिए हैं।</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">डेटा जांच</a></h3>
+<p>हर 30 दिन में NAS किसी पूल की हर फ़ाइल को पढ़ता है और उसे उसकी अतिरिक्त कॉपी से मिलाता है। जो नुकसान ड्राइव को खुद पता नहीं चला, वह मिल जाता है, और अतिरिक्त कॉपी से ठीक कर दिया जाता है। पूल दिखाता है कि आखिरी जांच कब हुई और उसमें क्या मिला। <b>अभी डेटा जांचें</b> हाथ से एक शुरू करता है; इस बीच NAS इस्तेमाल किया जा सकता है।</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">जब पूल भर जाए</a></h2>
+<p>जैसे-जैसे पूल भरता है, आपको अलर्ट मिलता है। 95% से ज़्यादा भर जाने पर, पूल जगह बनाने के लिए अपने सबसे पुराने शेड्यूल किए हुए स्नैपशॉट छोड़ देता है, हर फ़ोल्डर के सबसे नए दो और हाथ से लिए गए हर स्नैपशॉट को रखते हुए। जगह खुद बनाने के लिए:</p>
+<ul><li><a href="files.html#deleted-by-mistake">फ़ाइलें</a> में <b>हाल में हटाए गए</b> को खाली करें,</li><li><b>फ़ोल्डर और स्नैपशॉट</b> में पुराने स्नैपशॉट हटाएं,</li><li>जो ऐप्स आप इस्तेमाल नहीं करते उन्हें हटाएं, या</li><li><a href="pools.html#adding-drives">ड्राइव जोड़ें</a>।</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">दूसरे NAS का पूल</a></h2>
+<p>उसकी सारी ड्राइव जोड़ें। <b>स्टोरेज</b> पूल को ढूंढ लेता है और <b>इसे ले आएं</b> के साथ <b>एक और पूल मिला</b> दिखाता है। उस पर कुछ नहीं मिटता। यह JhyalOS के बनाए पूलों के लिए और TrueNAS जैसे दूसरे ZFS सिस्टमों के लिए चलता है।</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">पूल नष्ट करें</a></h2>
+<p><b>नष्ट करें</b> पूल को और उस पर जो कुछ है उसे मिटा देता है, और आपसे उसका नाम टाइप करवाता है। जिस पूल पर ऐप डेटा या लॉक किए हुए स्नैपशॉट हैं, उसे तब तक नष्ट नहीं किया जा सकता जब तक वे चले न जाएं।</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>इससे पहले</small>फ़ाइलें लाना</a><a class="next" href="pools.html"><small>आगे</small>आपकी ड्राइव के हिसाब से पूल</a></div>
+<p class="tell">इस पृष्ठ पर कुछ अस्पष्ट या गलत है? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हमें बताएं</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="इस पृष्ठ पर"><b>इस पृष्ठ पर</b>
+<a href="#drives-pools-folders">ड्राइव, पूल, फ़ोल्डर</a>
+<a href="#make-a-pool">पूल बनाएं</a>
+<a href="#folders">फ़ोल्डर</a>
+<a href="#drive-health">ड्राइव की सेहत</a>
+<a href="#pool-health">पूल की सेहत</a>
+<a href="#when-a-pool-fills-up">जब पूल भर जाए</a>
+<a href="#a-pool-from-another-nas">दूसरे NAS का पूल</a>
+<a href="#destroy-a-pool">पूल नष्ट करें</a></aside>
+</body>
+</html>

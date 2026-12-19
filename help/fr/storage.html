@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stockage · Guide de JhyalOS</title>
+<meta name="description" content="Stockage est l’endroit où vous voyez vos disques, les réunissez en pools, créez des dossiers et vérifiez que tout va bien. Cette page explique les idées une fois, puis comment faire chaque chose.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Aller à la page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guide de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Chercher dans le guide" aria-label="Chercher dans le guide" autocomplete="off" spellcheck="false" data-none="Rien trouvé. Essayez un autre mot."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Français</span></summary><div><a href="../storage.html" lang="en" hreflang="en">English</a>
+<a href="../de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/storage.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Toutes les pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Pour commencer</h2>
+<a href="./">Guide de JhyalOS</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="desktop.html">Le bureau</a>
+<h2>Au quotidien</h2>
+<a href="shares.html">Dossiers partagés</a>
+<a href="files.html">Fichiers dans le navigateur</a>
+<a href="people.html">Utilisateurs et groupes</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Importer ses fichiers</a>
+<h2>Stockage</h2>
+<a href="storage.html" aria-current="page">Stockage</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="snapshots.html">Instantanés et anciennes versions</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<h2>Le garder en sécurité</h2>
+<a href="safety.html">Le garder en sécurité</a>
+<a href="alerts.html">Alertes et état de santé</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<h2>En prendre soin</h2>
+<a href="updates.html">Mises à jour, heure et réinitialisation</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="troubleshooting.html">Dépannage</a>
+<h2>Aide et référence</h2>
+<a href="faq.html">Questions fréquentes</a>
+<a href="glossary.html">Les mots</a>
+<a href="commands.html">Ligne de commande</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guide de JhyalOS</a> <span aria-hidden="true">›</span> Stockage</p>
+
+<h1 id="stockage">Stockage</h1>
+<p class="lead">Stockage est l’endroit où vous voyez vos disques, les réunissez en pools, créez des dossiers et vérifiez que tout va bien. Cette page explique les idées une fois, puis comment faire chaque chose.</p>
+<figure><img src="../img/storage.webp" alt="Stockage, Vue d’ensemble : chaque pool avec son taux de remplissage, ses disques et sa dernière vérification des données." loading="lazy"><figcaption>Stockage, Vue d’ensemble : chaque pool avec son taux de remplissage, ses disques et sa dernière vérification des données.</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">Disques, pools, dossiers</a></h2>
+<ul><li>Un <b>disque</b> est un disque dur ou un SSD du NAS. Le <b>disque système</b> contient JhyalOS lui-même et est tenu à part de vos fichiers.</li><li>Un <b>pool</b> réunit les autres disques en un seul endroit pour les fichiers. La plupart des types de pool gardent assez de copie de secours pour qu’un disque puisse tomber en panne sans rien perdre.</li><li>Un <b>dossier</b> se trouve sur un pool : Photos, Documents, Sauvegardes. Chaque dossier peut avoir sa propre limite de taille, ses propres <a href="snapshots.html">instantanés</a> et son propre <a href="encryption.html">chiffrement</a>.</li><li>Un <b>partage</b> est un dossier mis sur le réseau. Voyez <a href="shares.html">Dossiers partagés</a>.</li></ul>
+<p>Stockage a trois sections sur le côté : <b>Vue d’ensemble</b> (les pools), <b>Disques</b>, et <b>Dossiers et instantanés</b>. Les avertissements et les travaux en cours s’affichent dans les trois.</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">Créer un pool</a></h2>
+<ol><li>Dans <b>Stockage</b>, appuyez sur <b>Nouveau pool</b>.</li><li>Donnez-lui un nom, par exemple <code>tank</code>.</li><li>Cochez les disques à utiliser. Seuls les disques vides sont proposés.</li><li>Choisissez comment le pool protège vos fichiers. La fenêtre montre combien de place chaque choix laisse.</li><li>Appuyez sur <b>Créer le pool</b>.</li></ol>
+<div class="scroll"><table><thead><tr><th>Choix</th><th>Disques</th><th>Ce qui peut tomber en panne</th><th>Place pour les fichiers</th></tr></thead><tbody><tr><td>Miroir</td><td>2 ou plus</td><td>tous sauf un disque</td><td>la taille d’un disque</td></tr><tr><td>Protection d’un disque</td><td>3 ou plus</td><td>un disque</td><td>tous les disques moins un</td></tr><tr><td>Protection de deux disques</td><td>4 ou plus</td><td>deux disques</td><td>tous les disques moins deux</td></tr><tr><td>Pool flexible</td><td>2 ou plus, de toutes tailles</td><td>un disque, ou deux</td><td>tous les disques moins le plus grand, ou les deux plus grands</td></tr><tr><td>Aucune protection</td><td>1</td><td>rien</td><td>la taille du disque</td></tr></tbody></table></div>
+<div class="note warn"><b>Attention</b><p>Créer un pool efface les disques que vous cochez. Un disque qui contient déjà quelque chose affiche <b>Contient des données</b> et n’est pas proposé tant que vous ne l’avez pas <b>Effacé</b> vous-même.</p></div>
+<p>Un peu de chaque pool, 2 %, est mis de côté pour qu’un pool plein puisse encore supprimer des choses.</p>
+<p>Pour des disques de tailles différentes, l’ajout de disques plus tard, un cache de lecture et la veille des disques, voyez <a href="pools.html">Des pools adaptés à vos disques</a>.</p>
+<h2 id="folders"><a class="self" href="#folders">Dossiers</a></h2>
+<figure><img src="../img/folders.webp" alt="Dossiers et instantanés : chaque dossier avec ce qu’il contient et le nombre d’instantanés qu’il garde." loading="lazy"><figcaption>Dossiers et instantanés : chaque dossier avec ce qu’il contient et le nombre d’instantanés qu’il garde.</figcaption></figure>
+<ol><li>Ouvrez <b>Dossiers et instantanés</b> et appuyez sur <b>Nouveau dossier</b>.</li><li>Choisissez le pool et un nom.</li><li>Si vous le souhaitez, donnez-lui une <b>limite de taille</b>, pour qu’un seul dossier (les sauvegardes, par exemple) ne puisse pas remplir le pool.</li><li>Cochez <b>Chiffrer ce dossier</b> s’il doit être illisible sur un disque volé. Cela ne peut pas être ajouté plus tard. Voyez <a href="encryption.html">Dossiers chiffrés</a>.</li><li>Appuyez sur <b>Créer le dossier</b>.</li></ol>
+<p>Les <b>Paramètres</b> d’un dossier contiennent sa limite de taille et le nombre d’instantanés à garder. Pour le mettre sur le réseau, allez dans <a href="shares.html#share-with-your-family">Partages</a>.</p>
+<p>Un dossier qu’une app utilise, ou qui a des instantanés verrouillés, ne peut pas être supprimé sous leurs pieds.</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">État de santé des disques</a></h2>
+<figure><img src="../img/drives.webp" alt="Disques : chaque disque du NAS, avec son état de santé et son usage." loading="lazy"><figcaption>Disques : chaque disque du NAS, avec son état de santé et son usage.</figcaption></figure>
+<p><b>Disques</b> liste chaque disque avec sa taille, son type, sa température et son état de santé :</p>
+<div class="scroll"><table><thead><tr><th>Santé</th><th>Signifie</th><th>À faire</th></tr></thead><tbody><tr><td><b>Bon</b></td><td>Le disque ne signale aucun problème</td><td>Rien</td></tr><tr><td><b>S’use</b></td><td>Le disque a commencé à signaler des erreurs. Vos fichiers sont toujours en sécurité</td><td>Commandez un remplacement maintenant, et <a href="pools.html#when-a-drive-fails">remplacez-le</a> bientôt</td></tr><tr><td><b>Défaillant</b></td><td>Le disque s’attend à tomber en panne, ou est déjà en panne</td><td>Remplacez-le maintenant</td></tr><tr><td><b>Aucun rapport</b></td><td>Le disque ne dit pas comment il va. Courant avec les boîtiers USB</td><td>Lancez de temps en temps un test du disque</td></tr></tbody></table></div>
+<p>De lui-même, aux petites heures, le NAS lance un court autotest de chaque disque chaque semaine et un long chaque mois, jamais deux en même temps.</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">Tester un disque neuf ou d’occasion</a></h3>
+<p>Avant de confier des fichiers à un disque, <b>Tester le disque</b> écrit sur toute sa surface et relit le tout. Cela prend des heures sur un gros disque, et efface le disque. Un disque qui réussit affiche <b>Test réussi</b>.</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">État de santé des pools</a></h2>
+<p>Un pool est <b>En bon état</b>, ou il <b>Demande votre attention</b> : un disque est absent ou défaillant, mais vos fichiers fonctionnent toujours. Le pool montre alors quel disque, avec un bouton <b>Remplacer</b> à côté. <a href="pools.html#when-a-drive-fails">Quand un disque tombe en panne</a> donne les étapes.</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">Vérifications des données</a></h3>
+<p>Tous les 30 jours, le NAS lit chaque fichier d’un pool et le compare à sa copie de secours. Les dégâts qu’un disque n’a pas remarqués tout seul sont trouvés, et réparés à partir de la copie de secours. Le pool montre quand a eu lieu la dernière vérification et ce qu’elle a trouvé. <b>Vérifier les données</b> en lance une à la main ; le NAS reste utilisable pendant ce temps.</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">Quand un pool se remplit</a></h2>
+<p>Vous recevez une alerte à mesure qu’un pool se remplit. Au-delà de 95 % de remplissage, un pool abandonne ses plus anciens instantanés programmés pour faire de la place, en gardant les deux plus récents de chaque dossier et tous les instantanés pris à la main. Pour faire de la place vous-même :</p>
+<ul><li>videz <b>Supprimés récemment</b> dans <a href="files.html#deleted-by-mistake">Fichiers</a>,</li><li>supprimez les anciens instantanés sous <b>Dossiers et instantanés</b>,</li><li>retirez les apps que vous n’utilisez pas, ou</li><li><a href="pools.html#adding-drives">ajoutez des disques</a>.</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">Un pool venant d’un autre NAS</a></h2>
+<p>Branchez tous ses disques. <b>Stockage</b> trouve le pool et affiche <b>Autre pool trouvé</b> avec <b>L’importer</b>. Rien n’y est effacé. Cela fonctionne pour les pools créés par JhyalOS et par d’autres systèmes ZFS comme TrueNAS.</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">Supprimer un pool</a></h2>
+<p><b>Supprimer</b> supprime le pool et tout ce qu’il contient, et vous demande de taper son nom. Un pool qui contient des données d’apps ou des instantanés verrouillés ne peut pas être supprimé tant que ceux-ci existent.</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>Précédent</small>Importer ses fichiers</a><a class="next" href="pools.html"><small>Suivant</small>Des pools adaptés à vos disques</a></div>
+<p class="tell">Quelque chose de flou ou de faux sur cette page ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Dites-le-nous</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Sur cette page"><b>Sur cette page</b>
+<a href="#drives-pools-folders">Disques, pools, dossiers</a>
+<a href="#make-a-pool">Créer un pool</a>
+<a href="#folders">Dossiers</a>
+<a href="#drive-health">État de santé des disques</a>
+<a href="#pool-health">État de santé des pools</a>
+<a href="#when-a-pool-fills-up">Quand un pool se remplit</a>
+<a href="#a-pool-from-another-nas">Un pool venant d’un autre NAS</a>
+<a href="#destroy-a-pool">Supprimer un pool</a></aside>
+</body>
+</html>

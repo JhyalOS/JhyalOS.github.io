@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storage · JhyalOS guide</title>
+<meta name="description" content="Storage is where you see your drives, join them into pools, make folders, and check that everything is healthy. This page explains the ideas once, and then how to do each thing.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<script src="search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS guide</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="Nothing found. Try another word."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>English</span></summary><div><a href="storage.html" lang="en" hreflang="en" aria-current="true">English</a>
+<a href="de/storage.html" lang="de" hreflang="de">Deutsch</a>
+<a href="es/storage.html" lang="es" hreflang="es">Español</a>
+<a href="fr/storage.html" lang="fr" hreflang="fr">Français</a>
+<a href="hi/storage.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="ja/storage.html" lang="ja" hreflang="ja">日本語</a>
+<a href="ne/storage.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="pt/storage.html" lang="pt" hreflang="pt">Português</a>
+<a href="ru/storage.html" lang="ru" hreflang="ru">Русский</a>
+<a href="zh/storage.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">All pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Get started</h2>
+<a href="./">JhyalOS guide</a>
+<a href="install.html">Install</a>
+<a href="setup.html">First-time setup</a>
+<a href="desktop.html">The desktop</a>
+<h2>Every day</h2>
+<a href="shares.html">Shared folders</a>
+<a href="files.html">Files in the browser</a>
+<a href="people.html">People and groups</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Moving in</a>
+<h2>Storage</h2>
+<a href="storage.html" aria-current="page">Storage</a>
+<a href="pools.html">Pools that fit your drives</a>
+<a href="snapshots.html">Snapshots and old versions</a>
+<a href="encryption.html">Encrypted folders</a>
+<h2>Keep it safe</h2>
+<a href="safety.html">Keep it safe</a>
+<a href="alerts.html">Alerts and health</a>
+<a href="backup.html">Off-site backup</a>
+<a href="network.html">Network and address</a>
+<h2>Look after it</h2>
+<a href="updates.html">Updates, time and reset</a>
+<a href="recovery.html">When something breaks</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<h2>Help and reference</h2>
+<a href="faq.html">Questions people ask</a>
+<a href="glossary.html">Words</a>
+<a href="commands.html">Command line</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS guide</a> <span aria-hidden="true">›</span> Storage</p>
+
+<h1 id="storage">Storage</h1>
+<p class="lead">Storage is where you see your drives, join them into pools, make folders, and check that everything is healthy. This page explains the ideas once, and then how to do each thing.</p>
+<figure><img src="img/storage.webp" alt="Storage, Overview: each pool with how full it is, its drives, and its last data check." loading="lazy"><figcaption>Storage, Overview: each pool with how full it is, its drives, and its last data check.</figcaption></figure>
+<h2 id="drives-pools-folders"><a class="self" href="#drives-pools-folders">Drives, pools, folders</a></h2>
+<ul><li>A <b>drive</b> is a hard drive or SSD in the NAS. The <b>system drive</b> holds JhyalOS itself and is kept apart from your files.</li><li>A <b>pool</b> joins the other drives into one place for files. Most kinds of pool keep enough spare copy that a drive can fail without losing anything.</li><li>A <b>folder</b> lives on a pool: Photos, Documents, Backups. Each folder can have its own size limit, its own <a href="snapshots.html">snapshots</a>, and its own <a href="encryption.html">encryption</a>.</li><li>A <b>share</b> is a folder put on the network. See <a href="shares.html">Shared folders</a>.</li></ul>
+<p>Storage has three sections down its side: <b>Overview</b> (pools), <b>Drives</b>, and <b>Folders and snapshots</b>. Warnings and running work show in all three.</p>
+<h2 id="make-a-pool"><a class="self" href="#make-a-pool">Make a pool</a></h2>
+<ol><li>In <b>Storage</b>, press <b>New pool</b>.</li><li>Give it a name, such as <code>tank</code>.</li><li>Tick the drives to use. Only empty drives are offered.</li><li>Choose how the pool protects your files. The window shows how much room each choice leaves.</li><li>Press <b>Create pool</b>.</li></ol>
+<div class="scroll"><table><thead><tr><th>Choice</th><th>Drives</th><th>What can fail</th><th>Room for files</th></tr></thead><tbody><tr><td>Mirror</td><td>2 or more</td><td>all but one drive</td><td>the size of one drive</td></tr><tr><td>One drive of protection</td><td>3 or more</td><td>one drive</td><td>all drives minus one</td></tr><tr><td>Two drives of protection</td><td>4 or more</td><td>two drives</td><td>all drives minus two</td></tr><tr><td>Flex pool</td><td>2 or more, of any size</td><td>one drive, or two</td><td>all drives minus the largest one or two</td></tr><tr><td>No protection</td><td>1</td><td>nothing</td><td>the size of the drive</td></tr></tbody></table></div>
+<div class="note warn"><b>Careful</b><p>Making a pool erases the drives you tick. A drive that already holds something shows <b>Has data on it</b> and is not offered until you <b>Erase</b> it yourself.</p></div>
+<p>A little of every pool, 2%, is held back so that a full pool can still delete things.</p>
+<p>For drives of different sizes, adding drives later, a read cache and drive sleep, see <a href="pools.html">Pools that fit your drives</a>.</p>
+<h2 id="folders"><a class="self" href="#folders">Folders</a></h2>
+<figure><img src="img/folders.webp" alt="Folders and snapshots: each folder with how much it holds and how many snapshots it keeps." loading="lazy"><figcaption>Folders and snapshots: each folder with how much it holds and how many snapshots it keeps.</figcaption></figure>
+<ol><li>Open <b>Folders and snapshots</b> and press <b>New folder</b>.</li><li>Choose the pool and a name.</li><li>If you like, give it a <b>size limit</b>, so one folder (backups, say) cannot fill the pool.</li><li>Tick <b>Encrypt this folder</b> if it should be unreadable on a stolen drive. This cannot be added later. See <a href="encryption.html">Encrypted folders</a>.</li><li>Press <b>Create folder</b>.</li></ol>
+<p>A folder's <b>Settings</b> hold its size limit and how many snapshots to keep. To put it on the network, go to <a href="shares.html#share-with-your-family">Shares</a>.</p>
+<p>A folder that an app uses, or one with locked snapshots, cannot be deleted from under them.</p>
+<h2 id="drive-health"><a class="self" href="#drive-health">Drive health</a></h2>
+<figure><img src="img/drives.webp" alt="Drives: every drive in the NAS, with its health and what it is used for." loading="lazy"><figcaption>Drives: every drive in the NAS, with its health and what it is used for.</figcaption></figure>
+<p><b>Drives</b> lists every drive with its size, kind, temperature and health:</p>
+<div class="scroll"><table><thead><tr><th>Health</th><th>Means</th><th>Do</th></tr></thead><tbody><tr><td><b>Good</b></td><td>The drive reports no problems</td><td>Nothing</td></tr><tr><td><b>Wearing out</b></td><td>The drive has started to report errors. Your files are still safe</td><td>Order a replacement now, and <a href="pools.html#when-a-drive-fails">replace it</a> soon</td></tr><tr><td><b>Failing</b></td><td>The drive expects to fail, or has</td><td>Replace it now</td></tr><tr><td><b>No report</b></td><td>The drive does not say how it is. Common with USB cases</td><td>Run a drive check now and then</td></tr></tbody></table></div>
+<p>By itself, in the small hours, the NAS runs a short self-test of each drive every week and a long one every month, never two at once.</p>
+<h3 id="check-a-drive"><a class="self" href="#check-a-drive">Check a new or used drive</a></h3>
+<p>Before you trust a drive with files, <b>Check drive</b> writes over all of it and reads it back. It takes hours on a large drive, and erases the drive. A drive that passes shows <b>Passed its check</b>.</p>
+<h2 id="pool-health"><a class="self" href="#pool-health">Pool health</a></h2>
+<p>A pool is <b>Healthy</b>, or it <b>Needs attention</b>: a drive is missing or failing, but your files still work. The pool then shows which drive, and a <b>Replace</b> button beside it. <a href="pools.html#when-a-drive-fails">When a drive fails</a> has the steps.</p>
+<h3 id="data-checks"><a class="self" href="#data-checks">Data checks</a></h3>
+<p>Every 30 days the NAS reads every file in a pool and compares it with its spare copy. Damage that a drive did not notice by itself is found, and repaired from the spare copy. The pool shows when the last check was and what it found. <b>Check data now</b> starts one by hand; the NAS can be used meanwhile.</p>
+<h2 id="when-a-pool-fills-up"><a class="self" href="#when-a-pool-fills-up">When a pool fills up</a></h2>
+<p>You get an alert as a pool fills. Over 95% full, a pool gives up its oldest scheduled snapshots to make room, keeping the newest two of each folder and every snapshot taken by hand. To make room yourself:</p>
+<ul><li>empty <b>Recently deleted</b> in <a href="files.html#deleted-by-mistake">Files</a>,</li><li>delete old snapshots under <b>Folders and snapshots</b>,</li><li>remove apps you do not use, or</li><li><a href="pools.html#adding-drives">add drives</a>.</li></ul>
+<h2 id="a-pool-from-another-nas"><a class="self" href="#a-pool-from-another-nas">A pool from another NAS</a></h2>
+<p>Connect all its drives. <b>Storage</b> finds the pool and shows <b>Found another pool</b> with <b>Bring it in</b>. Nothing on it is erased. This works for pools made by JhyalOS and by other ZFS systems such as TrueNAS.</p>
+<h2 id="destroy-a-pool"><a class="self" href="#destroy-a-pool">Destroy a pool</a></h2>
+<p><b>Destroy</b> deletes the pool and everything on it, and asks you to type its name. A pool that holds app data or locked snapshots cannot be destroyed until those are gone.</p>
+<footer>
+<div class="turn"><a class="prev" href="moving.html"><small>Before this</small>Moving in</a><a class="next" href="pools.html"><small>Next</small>Pools that fit your drives</a></div>
+<p class="tell">Something unclear or wrong on this page? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Tell us</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="On this page"><b>On this page</b>
+<a href="#drives-pools-folders">Drives, pools, folders</a>
+<a href="#make-a-pool">Make a pool</a>
+<a href="#folders">Folders</a>
+<a href="#drive-health">Drive health</a>
+<a href="#pool-health">Pool health</a>
+<a href="#when-a-pool-fills-up">When a pool fills up</a>
+<a href="#a-pool-from-another-nas">A pool from another NAS</a>
+<a href="#destroy-a-pool">Destroy a pool</a></aside>
+</body>
+</html>

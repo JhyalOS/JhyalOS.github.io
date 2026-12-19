@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dateien im Browser · JhyalOS-Anleitung</title>
+<meta name="description" content="Die App „Dateien“ zeigt jeden freigegebenen Ordner, den du nutzen darfst, in jedem Browser, ohne dass etwas zu installieren ist. Hochladen, herunterladen, aufräumen, Gelöschtes zurückholen und eine Datei an jemanden außerhalb der Familie weitergeben.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../files.html" lang="en" hreflang="en">English</a>
+<a href="../de/files.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+<a href="../es/files.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/files.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/files.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/files.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/files.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/files.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/files.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/files.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html" aria-current="page">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Im Alltag</p>
+
+<h1 id="dateien-im-browser">Dateien im Browser</h1>
+<p class="lead">Die App „Dateien“ zeigt jeden freigegebenen Ordner, den du nutzen darfst, in jedem Browser, ohne dass etwas zu installieren ist. Hochladen, herunterladen, aufräumen, Gelöschtes zurückholen und eine Datei an jemanden außerhalb der Familie weitergeben.</p>
+<figure><img src="../img/files.webp" alt="Dateien: deine Freigaben links, ein Ordner in der Mitte und rechts Details zu dem, was du gewählt hast." loading="lazy"><figcaption>Dateien: deine Freigaben links, ein Ordner in der Mitte und rechts Details zu dem, was du gewählt hast.</figcaption></figure>
+<h2 id="finding-your-way"><a class="self" href="#finding-your-way">Sich zurechtfinden</a></h2>
+<ul><li>Die <b>Freigaben</b> stehen links. Klicke auf eine, um sie zu öffnen.</li><li><b>Zurück</b>, <b>Vorwärts</b> und <b>Einen Ordner nach oben</b> sind oben, und daneben der Pfad dorthin, wo du bist.</li><li>Zeig einen Ordner <b>als Liste</b> oder <b>als Symbole</b> an. Bilder erscheinen in beiden klein.</li><li><b>Sortiere</b> nach Name, Datum, Typ oder Größe.</li><li><b>Klicke</b> auf etwas, um seine Details neben der Liste zu sehen. <b>Doppelklick</b> öffnet es. <b>Rechtsklick</b> zeigt alles, was du damit machen kannst.</li></ul>
+<p>Das Suchfeld durchsucht die ganze Freigabe nach Namen. Gib zwei oder mehr Buchstaben ein.</p>
+<h2 id="upload-and-download"><a class="self" href="#upload-and-download">Hochladen und herunterladen</a></h2>
+<ul><li><b>Hochladen</b>: Drücke <b>Hochladen</b> oder zieh Dateien von deinem Computer in das Fenster. Ein Balken zeigt, wie weit jede ist, und <b>Stoppen</b> hält sie an.</li><li><b>Herunterladen</b>: Wähle eine Datei und drücke <b>Herunterladen</b>.</li><li><b>Neuer Ordner</b>, <b>Umbenennen</b> und <b>Löschen</b> findest du im Rechtsklick-Menü und oben.</li></ul>
+<p>Wenn du eine Freigabe nur lesen darfst, sagt „Dateien“ <b>Nur ansehen, nicht ändern</b>, und die Tasten, die etwas ändern, fehlen.</p>
+<h2 id="deleted-by-mistake"><a class="self" href="#deleted-by-mistake">Aus Versehen gelöscht</a></h2>
+<p>Löschen in „Dateien“ löscht nicht sofort. Die Datei kommt 30 Tage lang nach <b>Zuletzt gelöscht</b> (unten links).</p>
+<ol><li>Öffne <b>Zuletzt gelöscht</b>. Jede Zeile sagt, wo die Datei war und wer sie wann gelöscht hat.</li><li>Drücke <b>Wiederherstellen</b>. Die Datei ist wieder dort, wo sie war.</li></ol>
+<p>Wer die Freigabe ändern darf, kann Dinge wiederherstellen oder endgültig löschen. Nach 30 Tagen verschwinden sie von selbst. Bis dahin belegen sie noch Platz; <b>Jetzt leeren</b> gibt ihn frei.</p>
+<div class="note warn"><b>Vorsicht</b><p>Löschen über das Netzwerk (im Finder oder Datei-Explorer) nutzt „Zuletzt gelöscht“ nicht. Dafür holen <a href="snapshots.html">Snapshots</a> zurück.</p></div>
+<h2 id="see-a-folder-as-it-was"><a class="self" href="#see-a-folder-as-it-was">Einen Ordner so sehen, wie er war</a></h2>
+<p>Wenn der Ordner <a href="snapshots.html">Snapshots</a> hat, kann „Dateien“ ihn so zeigen, wie er zu einem früheren Zeitpunkt war.</p>
+<ol><li>Öffne den Ordner und drücke die Uhr-Taste, <b>Früheren Stand dieser Freigabe anzeigen</b>.</li><li>Wähle einen Zeitpunkt. Du siehst den Ordner jetzt so, wie er damals war. Darin kann nichts geändert werden.</li><li>Wähle, was du willst, und dann <b>Wiederherstellen</b>. Es wird neben das Vorhandene kopiert, mit dem Datum im Namen, sodass nichts überschrieben wird.</li><li><b>Zurück zu jetzt</b> bringt dich in die Gegenwart zurück.</li></ol>
+<h2 id="share-link"><a class="self" href="#share-link">Jemandem ohne Konto eine Datei geben</a></h2>
+<ol><li>Wähle eine Datei und dann <b>Link teilen</b>.</li><li>Leg fest, wie lange der Link funktionieren soll, von 1 bis 90 Tagen. Setz einen Haken bei <b>Zusätzlich nach einem Passwort fragen</b>, wenn du möchtest.</li><li>Drücke <b>Link erstellen</b>, dann <b>Kopieren</b>, und schick ihn ab.</li></ol>
+<p>Jeder mit dem Link kann diese eine Datei herunterladen. Sonst sieht er nichts. <b>Geteilte Links</b>, unten links, zeigt deine Links und wie oft jeder benutzt wurde. Beendest du dort einen, funktioniert er sofort nicht mehr. Ein Link funktioniert auch nicht mehr, wenn du den Zugriff auf die Freigabe verlierst.</p>
+<div class="note note"><b>Gut zu wissen</b><p>Leute außerhalb deines Zuhauses können einen Link nur öffnen, wenn das NAS von dort aus erreichbar ist. Siehe <a href="safety.html#use-it-away-from-home">Unterwegs nutzen</a>.</p></div>
+<h2 id="keys"><a class="self" href="#keys">Tasten</a></h2>
+<div class="scroll"><table><thead><tr><th>Taste</th><th>Bewirkt</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>Öffnet, was gewählt ist</td></tr><tr><td><kbd>Delete</kbd>, oder <kbd>Cmd</kbd>+<kbd>Backspace</kbd> auf einem Mac</td><td>Löscht es, nach „Zuletzt gelöscht“</td></tr><tr><td><kbd>Backspace</kbd></td><td>Geht einen Ordner nach oben</td></tr><tr><td><kbd>F2</kbd></td><td>Benennt es um</td></tr><tr><td>Pfeiltasten</td><td>Bewegen sich durch die Liste</td></tr></tbody></table></div>
+<h2 id="related"><a class="self" href="#related">Verwandtes</a></h2>
+<ul><li><a href="shares.html">Freigegebene Ordner</a>: Öffne dieselben Ordner im Finder, im Datei-Explorer oder auf einem Telefon.</li><li><a href="snapshots.html">Snapshots</a>: wie alte Versionen aufbewahrt werden und wie lange.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="shares.html"><small>Davor</small>Freigegebene Ordner</a><a class="next" href="people.html"><small>Weiter</small>Personen und Gruppen</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#finding-your-way">Sich zurechtfinden</a>
+<a href="#upload-and-download">Hochladen und herunterladen</a>
+<a href="#deleted-by-mistake">Aus Versehen gelöscht</a>
+<a href="#see-a-folder-as-it-was">Einen Ordner so sehen, wie er war</a>
+<a href="#share-link">Jemandem ohne Konto eine Datei geben</a>
+<a href="#keys">Tasten</a>
+<a href="#related">Verwandtes</a></aside>
+</body>
+</html>

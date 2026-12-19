@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mantenlo seguro · Guía de JhyalOS</title>
+<meta name="description" content="Cinco cosas hacen seguro un NAS doméstico: una conexión que nadie pueda leer, un segundo paso al iniciar sesión, una forma de entrar desde fuera que no abra nada a internet, un plan para los cortes de luz y una copia de seguridad. Esta página trata las cuatro primeras.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guía"><b>Guía de JhyalOS</b>
-<a href="./">Empieza aquí</a>
-<a href="install.html">Instalar</a>
-<a href="setup.html">Configuración inicial</a>
-<a href="shares.html">Carpetas compartidas</a>
-<a href="moving.html">La mudanza</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html" aria-current="page">Mantenlo seguro</a>
-<a href="backup.html">Copia de seguridad externa</a>
-<a href="network.html">Red y dirección</a>
-<a href="encryption.html">Carpetas cifradas</a>
-<a href="pools.html">Grupos de almacenamiento a la medida de tus unidades</a>
-<a href="updates.html">Actualizaciones</a>
-<a href="recovery.html">Cuando algo se estropea</a>
-<a href="commands.html">Línea de comandos</a>
-<div class="langs" aria-label="Idiomas"><a href="../safety.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Ir a la página</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guía de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Buscar en la guía" aria-label="Buscar en la guía" autocomplete="off" spellcheck="false" data-none="No se encontró nada. Prueba con otra palabra."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Español</span></summary><div><a href="../safety.html" lang="en" hreflang="en">English</a>
 <a href="../de/safety.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/safety.html" lang="es" hreflang="es" aria-current="true">Español</a>
 <a href="../fr/safety.html" lang="fr" hreflang="fr">Français</a>
@@ -31,30 +23,86 @@
 <a href="../ne/safety.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/safety.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/safety.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="keep-it-safe">Mantenlo seguro</h1>
-<h2 id="trust-the-nas-s-certificate">Confía en el certificado del NAS</h2>
-<p>Tu navegador dice &quot;no seguro&quot; porque todavía no conoce tu NAS. En <b>Ajustes</b>, luego <b>Seguridad</b>, pulsa <b>Conectarse de forma segura</b>. Te muestra los pasos para tu teléfono u ordenador. A partir de ahí usas <code>https://attic.local</code>, y nadie en la red puede leer lo que envías.</p>
-<p>Cuando todos tus dispositivos usen https, puedes desactivar http ahí mismo.</p>
-<h2 id="two-step-sign-in">Verificación en dos pasos</h2>
-<p>Pulsa tu letra arriba a la derecha y luego <b>Verificación en dos pasos</b>. A partir de entonces necesitas un código de tu teléfono además de tu contraseña. Guarda los códigos de recuperación en papel.</p>
-<h2 id="passkeys">Llaves de acceso</h2>
+<a href="../zh/safety.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Todas las páginas</label>
+<nav class="side" aria-label="Guía">
+<h2>Primeros pasos</h2>
+<a href="./">Guía de JhyalOS</a>
+<a href="install.html">Instalar</a>
+<a href="setup.html">Configuración inicial</a>
+<a href="desktop.html">El escritorio</a>
+<h2>El día a día</h2>
+<a href="shares.html">Carpetas compartidas</a>
+<a href="files.html">Archivos en el navegador</a>
+<a href="people.html">Personas y grupos</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Traer tus archivos</a>
+<h2>Almacenamiento</h2>
+<a href="storage.html">Almacenamiento</a>
+<a href="pools.html">Grupos que se adaptan a tus unidades</a>
+<a href="snapshots.html">Instantáneas y versiones anteriores</a>
+<a href="encryption.html">Carpetas cifradas</a>
+<h2>Mantenlo seguro</h2>
+<a href="safety.html" aria-current="page">Mantenlo seguro</a>
+<a href="alerts.html">Alertas y estado</a>
+<a href="backup.html">Copia de seguridad externa</a>
+<a href="network.html">Red y dirección</a>
+<h2>Cuidarlo</h2>
+<a href="updates.html">Actualizaciones, hora y restablecimiento</a>
+<a href="recovery.html">Cuando algo se estropea</a>
+<a href="troubleshooting.html">Solución de problemas</a>
+<h2>Ayuda y referencia</h2>
+<a href="faq.html">Preguntas frecuentes</a>
+<a href="glossary.html">Palabras</a>
+<a href="commands.html">Línea de comandos</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guía de JhyalOS</a> <span aria-hidden="true">›</span> Mantenlo seguro</p>
+
+<h1 id="mantenlo-seguro">Mantenlo seguro</h1>
+<p class="lead">Cinco cosas hacen seguro un NAS doméstico: una conexión que nadie pueda leer, un segundo paso al iniciar sesión, una forma de entrar desde fuera que no abra nada a internet, un plan para los cortes de luz y una copia de seguridad. Esta página trata las cuatro primeras.</p>
+<div class="scroll"><table><thead><tr><th>Haz esto</th><th>Tarda</th><th>Por qué</th></tr></thead><tbody><tr><td><a href="#trust-the-nas-s-certificate">Confía en el certificado del NAS</a></td><td>2 minutos por dispositivo</td><td>Nadie en tu red puede leer tu contraseña</td></tr><tr><td><a href="#two-step-sign-in">Activa la verificación en dos pasos</a></td><td>5 minutos</td><td>Una contraseña robada no basta</td></tr><tr><td><a href="alerts.html">Elige cómo te llegan las alertas</a></td><td>5 minutos</td><td>Te enteras a tiempo de que falla una unidad</td></tr><tr><td><a href="backup.html">Configura una copia de seguridad externa</a></td><td>20 minutos</td><td>Un incendio o un robo no pueden llevárselo todo</td></tr></tbody></table></div>
+<h2 id="trust-the-nas-s-certificate"><a class="self" href="#trust-the-nas-s-certificate">Confía en el certificado del NAS</a></h2>
+<p>Tu navegador dice &quot;no seguro&quot; porque todavía no conoce tu NAS. Hasta que lo conozca, otras personas de tu red podrían leer lo que escribes, incluida tu contraseña.</p>
+<ol><li>En <b>Ajustes</b>, luego <b>Seguridad</b>, pulsa <b>Conectarse de forma segura</b>. La página de inicio de sesión tiene el mismo botón.</li><li>Elige tu dispositivo: iPhone o iPad, Android, Mac, Windows, o Linux y Firefox. La página muestra los pasos para él y un botón <b>Descargar</b> para el certificado del NAS.</li><li>Sigue los pasos. Terminan con la apertura de la dirección segura, como <code>https://attic.local</code>.</li></ol>
+<p>Hazlo una vez en cada teléfono y ordenador. Cuando todos tus dispositivos usen https, activa ahí <b>Usar siempre la dirección segura</b>.</p>
+<div class="note note"><b>Conviene saber</b><p>¿En qué estás confiando? El NAS creó su propio certificado al configurarse, y su clave nunca sale del NAS. Solo puede dar fe de nombres que terminan en <code>.local</code> y de direcciones de una red doméstica, nunca de otros sitios web.</p></div>
+<div class="note tip"><b>Consejo</b><p>Con <a href="network.html#your-own-web-address">una dirección web propia</a>, los navegadores ya confían en el NAS y no hay que configurar nada en cada dispositivo.</p></div>
+<h2 id="two-step-sign-in"><a class="self" href="#two-step-sign-in">Verificación en dos pasos</a></h2>
+<p>Con la verificación en dos pasos necesitas un código de tu teléfono además de tu contraseña, así que una contraseña robada no basta.</p>
+<ol><li>Instala una app de autenticación en tu teléfono, si no tienes ninguna. Sirve cualquiera.</li><li>Pulsa tu letra arriba a la derecha, luego <b>Verificación en dos pasos</b> y <b>Activar</b>.</li><li>Escanea el código QR con la app y escribe el código que muestra.</li><li>Apunta los diez códigos de recuperación y guárdalos en papel. Cada uno funciona una sola vez, por si pierdes el teléfono. No se vuelven a mostrar.</li></ol>
+<p>Cubre la interfaz web. Las carpetas compartidas siguen usando solo tu contraseña, porque el uso compartido de archivos no tiene forma de pedir un código.</p>
+<p>¿Has perdido el teléfono y los códigos? Un administrador puede desactivar la verificación en dos pasos por ti en <b>Personas</b>. Para el propietario, lo hace el <a href="recovery.html#the-recovery-menu">menú de recuperación</a>.</p>
+<h2 id="passkeys"><a class="self" href="#passkeys">Llaves de acceso</a></h2>
 <p>Una llave de acceso te permite iniciar sesión con tu huella, tu cara o el PIN de tu teléfono u ordenador, en lugar de la contraseña. Pulsa tu letra arriba a la derecha, luego <b>Llaves de acceso</b> y <b>Añadir una llave de acceso</b>. Necesita la dirección segura: confía antes en el certificado, como se explica arriba. Añade una por cada dispositivo; la página de inicio de sesión ofrecerá entonces <b>Iniciar sesión con una llave de acceso</b>.</p>
 <p>Una llave de acceso cuenta como los dos pasos de la verificación en dos pasos. Si pierdes un dispositivo, quita su llave de acceso en el mismo sitio. Un administrador puede quitar todas las llaves de acceso de una persona en <b>Personas</b>.</p>
-<h2 id="wrong-passwords">Contraseñas incorrectas</h2>
-<p>Tras varias contraseñas incorrectas, la dirección desde la que llegaron se bloquea durante un rato, para la página web y para las carpetas compartidas. Si te has bloqueado a ti mismo, usa otro dispositivo para desbloquearla en <b>Ajustes</b>, o el <a href="recovery.html#the-recovery-menu">menú de recuperación</a>.</p>
-<h2 id="use-it-away-from-home">Úsalo fuera de casa</h2>
-<p>No abras puertos en tu router para el NAS. Usa <b>Ajustes</b>, luego <b>Acceso remoto</b>:</p>
+<h2 id="wrong-passwords"><a class="self" href="#wrong-passwords">Contraseñas incorrectas</a></h2>
+<p>Cinco contraseñas incorrectas en el navegador, o 20 en una carpeta compartida, bloquean durante 15 minutos la dirección de la que llegaron, y más tiempo cada vez, hasta un día. El bloqueo afecta a la página web y a las carpetas compartidas. Las cuentas nunca se bloquean, así que nadie puede dejarte fuera probando contraseñas con tu nombre.</p>
+<p><b>Ajustes</b>, <b>Seguridad</b> lista las <b>Direcciones bloqueadas</b>, con <b>Desbloquear</b> junto a cada una. Si te has bloqueado a ti mismo, usa otro dispositivo para desbloquearla en <b>Ajustes</b>, o el <a href="recovery.html#the-recovery-menu">menú de recuperación</a>.</p>
+<h2 id="use-it-away-from-home"><a class="self" href="#use-it-away-from-home">Úsalo fuera de casa</a></h2>
+<div class="note warn"><b>Cuidado</b><p>No abras puertos en tu router para el NAS. Los NAS domésticos a los que se puede llegar desde todo internet reciben ataques todo el día.</p></div>
+<p>Usa <b>Ajustes</b>, luego <b>Acceso remoto</b>:</p>
 <ol><li>Actívalo. El NAS descarga Tailscale.</li><li>Pulsa <b>Iniciar sesión en Tailscale</b> y conecta el NAS a tu cuenta.</li><li>Instala la app de Tailscale en tu teléfono o portátil e inicia sesión con la misma cuenta.</li></ol>
 <p>Así llegas al NAS desde cualquier lugar, en la dirección que aparece ahí. Tailscale es otra empresa. Ve cuáles de tus dispositivos se conectan, no lo que envían.</p>
-<h2 id="a-power-cut">Un corte de luz</h2>
+<h2 id="a-power-cut"><a class="self" href="#a-power-cut">Un corte de luz</a></h2>
 <p>Con un UPS, una batería entre el enchufe y el NAS, el NAS se apaga de forma ordenada antes de que se agote la batería, para que nada quede a medio escribir. Conecta el cable USB del UPS al NAS, abre <b>Ajustes</b>, <b>Este NAS</b>, y en <b>Cortes de luz</b> pulsa <b>Configurar un UPS</b>. El NAS lo busca y luego muestra cuánta carga tiene la batería. Elige cuándo apagar: tras unos minutos sin corriente, o cuando la batería esté casi vacía.</p>
 <p>Si el UPS está conectado a otro NAS u ordenador que lo comparte en la red (NUT), elige <b>A otro NAS u ordenador</b> y escribe su dirección y el nombre y la contraseña que pide. En un Synology el nombre es <code>monuser</code>.</p>
 <p>Para que el NAS vuelva a arrancar solo cuando vuelva la corriente, activa &quot;restore after power loss&quot; en su BIOS.</p>
-<h2 id="more">Más</h2>
+<h2 id="more"><a class="self" href="#more">Más</a></h2>
 <ul><li><a href="backup.html">Una copia de seguridad en otro lugar</a></li><li><a href="network.html">Una dirección fija, puertos unidos y una dirección web propia</a></li><li><a href="encryption.html">Carpetas cifradas</a></li></ul>
-<p class="next"><a href="backup.html">Siguiente: Copia de seguridad externa</a></p>
+<footer>
+<div class="turn"><a class="prev" href="encryption.html"><small>Anterior</small>Carpetas cifradas</a><a class="next" href="alerts.html"><small>Siguiente</small>Alertas y estado</a></div>
+<p class="tell">¿Algo poco claro o incorrecto en esta página? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Cuéntanoslo</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="En esta página"><b>En esta página</b>
+<a href="#trust-the-nas-s-certificate">Confía en el certificado del NAS</a>
+<a href="#two-step-sign-in">Verificación en dos pasos</a>
+<a href="#passkeys">Llaves de acceso</a>
+<a href="#wrong-passwords">Contraseñas incorrectas</a>
+<a href="#use-it-away-from-home">Úsalo fuera de casa</a>
+<a href="#a-power-cut">Un corte de luz</a>
+<a href="#more">Más</a></aside>
 </body>
 </html>

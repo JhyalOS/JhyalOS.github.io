@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пользователи и группы · Руководство JhyalOS</title>
+<meta name="description" content="У каждого, кто пользуется NAS, есть своя учётная запись: одно имя и один пароль — для рабочего стола в браузере и для общих папок. Эта страница о том, как добавлять людей, что разрешено каждому и что делать, когда кто-то забыл пароль.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Перейти к странице</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Руководство JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Поиск по руководству" aria-label="Поиск по руководству" autocomplete="off" spellcheck="false" data-none="Ничего не найдено. Попробуйте другое слово."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Русский</span></summary><div><a href="../people.html" lang="en" hreflang="en">English</a>
+<a href="../de/people.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/people.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/people.html" lang="fr" hreflang="fr">Français</a>
+<a href="../hi/people.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/people.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/people.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/people.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/people.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+<a href="../zh/people.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Все страницы</label>
+<nav class="side" aria-label="Руководство">
+<h2>Начало работы</h2>
+<a href="./">Руководство по JhyalOS</a>
+<a href="install.html">Установка</a>
+<a href="setup.html">Начальная настройка</a>
+<a href="desktop.html">Рабочий стол</a>
+<h2>Каждый день</h2>
+<a href="shares.html">Общие папки</a>
+<a href="files.html">Файлы в браузере</a>
+<a href="people.html" aria-current="page">Пользователи и группы</a>
+<a href="apps.html">Приложения</a>
+<a href="moving.html">Перенос файлов</a>
+<h2>Хранилище</h2>
+<a href="storage.html">Хранилище</a>
+<a href="pools.html">Пулы под ваши диски</a>
+<a href="snapshots.html">Снимки и старые версии</a>
+<a href="encryption.html">Зашифрованные папки</a>
+<h2>Безопасность</h2>
+<a href="safety.html">Безопасность</a>
+<a href="alerts.html">Уведомления и состояние</a>
+<a href="backup.html">Резервная копия вне дома</a>
+<a href="network.html">Сеть и адрес</a>
+<h2>Уход за NAS</h2>
+<a href="updates.html">Обновления, время и сброс</a>
+<a href="recovery.html">Когда что-то сломалось</a>
+<a href="troubleshooting.html">Устранение неполадок</a>
+<h2>Справка</h2>
+<a href="faq.html">Вопросы, которые задают люди</a>
+<a href="glossary.html">Слова</a>
+<a href="commands.html">Командная строка</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Руководство JhyalOS</a> <span aria-hidden="true">›</span> Каждый день</p>
+
+<h1 id="part-0">Пользователи и группы</h1>
+<p class="lead">У каждого, кто пользуется NAS, есть своя учётная запись: одно имя и один пароль — для рабочего стола в браузере и для общих папок. Эта страница о том, как добавлять людей, что разрешено каждому и что делать, когда кто-то забыл пароль.</p>
+<figure><img src="../img/people.webp" alt="В разделе «Пользователи» перечислены все, кто может войти, и группы, в которых они состоят." loading="lazy"><figcaption>В разделе «Пользователи» перечислены все, кто может войти, и группы, в которых они состоят.</figcaption></figure>
+<h2 id="who-can-do-what"><a class="self" href="#who-can-do-what">Кто что может</a></h2>
+<div class="scroll"><table><thead><tr><th>Роль</th><th>Что может</th></tr></thead><tbody><tr><td><b>Владелец</b></td><td>Всё. Владелец один: это учётная запись, созданная при настройке. Только владелец может стереть NAS.</td></tr><tr><td><b>Администратор</b></td><td>Менять хранилище, общие папки, пользователей, приложения и настройки.</td></tr><tr><td><b>Пользователь</b></td><td>Пользоваться файлами, открытыми ему, и приложениями, которые ему разрешено открывать. Менять NAS не может.</td></tr></tbody></table></div>
+<p>Большинству людей давайте обычную роль. Администратор может отменить почти всё, но человек, который не может менять NAS, не может его и сломать.</p>
+<h2 id="add-a-person"><a class="self" href="#add-a-person">Добавьте человека</a></h2>
+<p>Есть два способа. <b>Пригласить</b> — лучший, потому что вы никогда не узнаете чужой пароль.</p>
+<h3 id="invite-them"><a class="self" href="#invite-them">Пригласите его</a></h3>
+<ol><li>В разделе <b>Пользователи</b> нажмите <b>Пригласить</b> и введите имя.</li><li>Выберите, как долго будет работать ссылка, до 30 дней, и нажмите <b>Создать ссылку</b>.</li><li>Отправьте ссылку сообщением или по почте. Человек откроет её, выберет пароль, и его учётная запись готова — и для веба, и для общих папок.</li></ol>
+<p>Ссылка работает один раз. Пока ею не воспользовались, человек отображается в списке как <i>Приглашён</i>, и кнопка <b>Отозвать</b> отменяет приглашение. Ссылка больше не показывается: если она потерялась, отзовите приглашение и создайте новое.</p>
+<h3 id="make-the-account-yourself"><a class="self" href="#make-the-account-yourself">Создайте учётную запись сами</a></h3>
+<ol><li>В разделе <b>Пользователи</b> нажмите <b>Добавить пользователя</b>.</li><li>Введите имя и пароль и выберите, что человеку разрешено.</li><li>Сообщите ему пароль сами. После входа он может сменить его под своей начальной буквой в правом верхнем углу, пункт <b>Сменить пароль</b>.</li></ol>
+<h2 id="groups"><a class="self" href="#groups">Группы</a></h2>
+<p>Группа — это список людей. Откройте группе доступ к общей папке, и у каждого в ней будет этот доступ. Когда в семье или в офисе появляется новый человек, вы добавляете его в группу один раз, а не в каждую общую папку.</p>
+<p>В разделе <b>Пользователи</b>, под <b>Группы</b>, нажмите <b>Добавить группу</b>, назовите её и отметьте, кто в неё входит. Удаление группы не затрагивает людей; общие папки, в списке которых была группа, просто перестают давать доступ через неё.</p>
+<h2 id="what-a-person-sees"><a class="self" href="#what-a-person-sees">Что видит пользователь</a></h2>
+<p>Тот, кто не является администратором, входит на более простой рабочий стол: <b>Файлы</b> с папками, открытыми ему, и приложения, которые ему разрешено открывать. К тем же папкам он попадает из Finder или проводника с тем же именем и паролем. См. <a href="shares.html#open-a-shared-folder">Открытие общей папки</a>.</p>
+<p>Какие приложения человеку разрешено открывать, задаётся для каждого приложения. См. <a href="apps.html#one-account-for-every-app">Одна учётная запись для всех приложений</a>.</p>
+<h2 id="a-forgotten-password"><a class="self" href="#a-forgotten-password">Забытый пароль</a></h2>
+<ul><li><b>Кто-то другой забыл свой.</b> В разделе <b>Пользователи</b> нажмите <b>Задать пароль</b> рядом с его именем. Он будет выведен из системы везде и дальше входит с новым паролем — и в вебе, и в общих папках.</li><li><b>Они потеряли телефон для двухэтапного входа.</b> В разделе <b>Пользователи</b> отключите ему двухэтапный вход. Он будет входить только с паролем, пока снова его не включит.</li><li><b>Владелец забыл свой.</b> Воспользуйтесь <a href="recovery.html#the-recovery-menu">меню восстановления</a> на собственном экране NAS. Оно выдаёт владельцу новый пароль.</li></ul>
+<h2 id="remove-a-person"><a class="self" href="#remove-a-person">Удаление человека</a></h2>
+<p>Нажмите <b>Удалить</b> рядом с его именем. Он больше не сможет войти или подключиться к общим папкам. Файлы, которые он положил в общие папки, останутся.</p>
+<h2 id="each-person-s-own-settings"><a class="self" href="#each-person-s-own-settings">Личные настройки каждого</a></h2>
+<p>Под начальной буквой в правом верхнем углу каждый может:</p>
+<ul><li>сменить пароль,</li><li>включить <a href="safety.html#two-step-sign-in">двухэтапный вход</a> и добавить <a href="safety.html#passkeys">ключи доступа</a>,</li><li>выбрать цвета и обои в <b>Оформлении</b>,</li><li>выбрать язык в <b>Настройки</b>, <b>Дата и время</b>,</li><li>открыть это руководство.</li></ul>
+<h2 id="who-did-what"><a class="self" href="#who-did-what">Кто что делал</a></h2>
+<p>Каждое изменение и каждый вход записываются: кто, когда и с какого адреса. Раздел <b>Действия</b> показывает список под <b>Изменения</b>, а <b>Сохранить как таблицу</b> сохраняет его. Записи хранятся 90 дней. См. <a href="alerts.html#activity">Уведомления и состояние</a>.</p>
+<footer>
+<div class="turn"><a class="prev" href="files.html"><small>Назад</small>Файлы в браузере</a><a class="next" href="apps.html"><small>Далее</small>Приложения</a></div>
+<p class="tell">На этой странице что-то непонятно или неверно? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Сообщите нам</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="На этой странице"><b>На этой странице</b>
+<a href="#who-can-do-what">Кто что может</a>
+<a href="#add-a-person">Добавьте человека</a>
+<a href="#groups">Группы</a>
+<a href="#what-a-person-sees">Что видит пользователь</a>
+<a href="#a-forgotten-password">Забытый пароль</a>
+<a href="#remove-a-person">Удаление человека</a>
+<a href="#each-person-s-own-settings">Личные настройки каждого</a>
+<a href="#who-did-what">Кто что делал</a></aside>
+</body>
+</html>

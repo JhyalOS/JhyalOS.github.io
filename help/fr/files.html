@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fichiers dans le navigateur · Guide de JhyalOS</title>
+<meta name="description" content="L’app Fichiers montre tous les dossiers partagés que vous pouvez utiliser, dans n’importe quel navigateur, sans rien installer. Envoyez, téléchargez, rangez, récupérez ce qui a été supprimé, et donnez un fichier à quelqu’un en dehors de la famille.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Aller à la page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guide de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Chercher dans le guide" aria-label="Chercher dans le guide" autocomplete="off" spellcheck="false" data-none="Rien trouvé. Essayez un autre mot."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Français</span></summary><div><a href="../files.html" lang="en" hreflang="en">English</a>
+<a href="../de/files.html" lang="de" hreflang="de">Deutsch</a>
+<a href="../es/files.html" lang="es" hreflang="es">Español</a>
+<a href="../fr/files.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
+<a href="../hi/files.html" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../ja/files.html" lang="ja" hreflang="ja">日本語</a>
+<a href="../ne/files.html" lang="ne" hreflang="ne">नेपाली</a>
+<a href="../pt/files.html" lang="pt" hreflang="pt">Português</a>
+<a href="../ru/files.html" lang="ru" hreflang="ru">Русский</a>
+<a href="../zh/files.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Toutes les pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Pour commencer</h2>
+<a href="./">Guide de JhyalOS</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="desktop.html">Le bureau</a>
+<h2>Au quotidien</h2>
+<a href="shares.html">Dossiers partagés</a>
+<a href="files.html" aria-current="page">Fichiers dans le navigateur</a>
+<a href="people.html">Utilisateurs et groupes</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Importer ses fichiers</a>
+<h2>Stockage</h2>
+<a href="storage.html">Stockage</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="snapshots.html">Instantanés et anciennes versions</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<h2>Le garder en sécurité</h2>
+<a href="safety.html">Le garder en sécurité</a>
+<a href="alerts.html">Alertes et état de santé</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<h2>En prendre soin</h2>
+<a href="updates.html">Mises à jour, heure et réinitialisation</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="troubleshooting.html">Dépannage</a>
+<h2>Aide et référence</h2>
+<a href="faq.html">Questions fréquentes</a>
+<a href="glossary.html">Les mots</a>
+<a href="commands.html">Ligne de commande</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guide de JhyalOS</a> <span aria-hidden="true">›</span> Au quotidien</p>
+
+<h1 id="fichiers-dans-le-navigateur">Fichiers dans le navigateur</h1>
+<p class="lead">L’app Fichiers montre tous les dossiers partagés que vous pouvez utiliser, dans n’importe quel navigateur, sans rien installer. Envoyez, téléchargez, rangez, récupérez ce qui a été supprimé, et donnez un fichier à quelqu’un en dehors de la famille.</p>
+<figure><img src="../img/files.webp" alt="Fichiers : vos partages à gauche, un dossier au milieu, et les détails de ce que vous avez choisi à droite." loading="lazy"><figcaption>Fichiers : vos partages à gauche, un dossier au milieu, et les détails de ce que vous avez choisi à droite.</figcaption></figure>
+<h2 id="finding-your-way"><a class="self" href="#finding-your-way">S’y retrouver</a></h2>
+<ul><li>Les <b>Partages</b> sont à gauche. Cliquez sur l’un d’eux pour l’ouvrir.</li><li><b>Précédent</b>, <b>Suivant</b> et <b>Dossier parent</b> sont en haut, et à côté le chemin jusqu’à l’endroit où vous êtes.</li><li>Affichez un dossier <b>sous forme de liste</b> ou <b>sous forme d’icônes</b>. Les images s’affichent en petit dans les deux cas.</li><li><b>Triez</b> par nom, date, type ou taille.</li><li><b>Cliquez</b> sur un élément pour voir ses détails à côté de la liste. <b>Double-cliquez</b> pour l’ouvrir. <b>Faites un clic droit</b> pour voir tout ce que vous pouvez en faire.</li></ul>
+<p>Le champ de recherche parcourt tout le partage, par nom. Tapez deux lettres ou plus.</p>
+<h2 id="upload-and-download"><a class="self" href="#upload-and-download">Envoyer et télécharger</a></h2>
+<ul><li><b>Envoyer</b> : appuyez sur <b>Envoyer</b>, ou faites glisser des fichiers de votre ordinateur dans la fenêtre. Une barre montre où en est chacun, et <b>Arrêter</b> l’interrompt.</li><li><b>Télécharger</b> : choisissez un fichier et appuyez sur <b>Télécharger</b>.</li><li><b>Nouveau dossier</b>, <b>Renommer</b> et <b>Supprimer</b> sont dans le menu du clic droit et en haut.</li></ul>
+<p>Si vous ne pouvez que lire un partage, Fichiers affiche <b>Consultation seule, sans modification</b>, et les boutons qui modifient disparaissent.</p>
+<h2 id="deleted-by-mistake"><a class="self" href="#deleted-by-mistake">Supprimé par erreur</a></h2>
+<p>Supprimer dans Fichiers ne supprime pas tout de suite. Le fichier va dans <b>Supprimés récemment</b> (en bas à gauche) pendant 30 jours.</p>
+<ol><li>Ouvrez <b>Supprimés récemment</b>. Chaque ligne indique où se trouvait le fichier, et qui l’a supprimé, et quand.</li><li>Appuyez sur <b>Restaurer</b>. Le fichier est de retour là où il était.</li></ol>
+<p>Toute personne qui peut modifier le partage peut restaurer des éléments, ou les supprimer définitivement. Au bout de 30 jours, ils partent tout seuls. D’ici là, ils occupent encore de la place ; <b>Vider maintenant</b> la libère.</p>
+<div class="note warn"><b>Attention</b><p>Une suppression faite à travers le réseau (depuis le Finder ou l’Explorateur de fichiers) n’utilise pas Supprimés récemment. Ce sont les <a href="snapshots.html">instantanés</a> qui permettent de les récupérer.</p></div>
+<h2 id="see-a-folder-as-it-was"><a class="self" href="#see-a-folder-as-it-was">Voir un dossier tel qu’il était</a></h2>
+<p>Si le dossier a des <a href="snapshots.html">instantanés</a>, Fichiers peut l’afficher tel qu’il était à un moment antérieur.</p>
+<ol><li>Ouvrez le dossier et appuyez sur le bouton en forme d’horloge, <b>Afficher ce partage tel qu’il était auparavant</b>.</li><li>Choisissez un moment. Vous voyez maintenant le dossier tel qu’il était alors. Rien dedans ne peut être modifié.</li><li>Choisissez ce que vous voulez et appuyez sur <b>Restaurer</b>. Cela est copié à côté de ce qui existe maintenant, avec la date dans son nom : rien n’est écrasé.</li><li><b>Revenir à maintenant</b> vous ramène au présent.</li></ol>
+<h2 id="share-link"><a class="self" href="#share-link">Donner un fichier à quelqu’un qui n’a pas de compte</a></h2>
+<ol><li>Choisissez un fichier et appuyez sur <b>Lien de partage</b>.</li><li>Indiquez pendant combien de temps le lien doit fonctionner, de 1 à 90 jours. Cochez <b>Demander aussi un mot de passe</b> si vous le souhaitez.</li><li>Appuyez sur <b>Créer le lien</b>, puis sur <b>Copier</b>, et envoyez-le.</li></ol>
+<p>Toute personne qui a le lien peut télécharger ce seul fichier. Elle ne voit rien d’autre. <b>Liens partagés</b>, en bas à gauche, liste vos liens et le nombre de fois que chacun a servi. Désactivez-en un là et il cesse aussitôt de fonctionner. Un lien cesse aussi de fonctionner si vous perdez l’accès au partage.</p>
+<div class="note note"><b>Bon à savoir</b><p>Les personnes en dehors de chez vous ne peuvent ouvrir un lien que si le NAS est joignable depuis l’endroit où elles se trouvent. Voyez <a href="safety.html#use-it-away-from-home">L’utiliser hors de chez vous</a>.</p></div>
+<h2 id="keys"><a class="self" href="#keys">Raccourcis clavier</a></h2>
+<div class="scroll"><table><thead><tr><th>Touche</th><th>Action</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>Ouvre l’élément choisi</td></tr><tr><td><kbd>Delete</kbd>, ou <kbd>Cmd</kbd>+<kbd>Backspace</kbd> sur un Mac</td><td>Le supprime, vers Supprimés récemment</td></tr><tr><td><kbd>Backspace</kbd></td><td>Remonte d’un dossier</td></tr><tr><td><kbd>F2</kbd></td><td>Le renomme</td></tr><tr><td>Touches fléchées</td><td>Se déplacent dans la liste</td></tr></tbody></table></div>
+<h2 id="related"><a class="self" href="#related">À lire aussi</a></h2>
+<ul><li><a href="shares.html">Dossiers partagés</a> : ouvrez les mêmes dossiers depuis le Finder, l’Explorateur de fichiers ou un téléphone.</li><li><a href="snapshots.html">Instantanés</a> : comment les anciennes versions sont conservées, et pendant combien de temps.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="shares.html"><small>Précédent</small>Dossiers partagés</a><a class="next" href="people.html"><small>Suivant</small>Utilisateurs et groupes</a></div>
+<p class="tell">Quelque chose de flou ou de faux sur cette page ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Dites-le-nous</a></p>
+</footer>
+</main>
+<aside class="toc" aria-label="Sur cette page"><b>Sur cette page</b>
+<a href="#finding-your-way">S’y retrouver</a>
+<a href="#upload-and-download">Envoyer et télécharger</a>
+<a href="#deleted-by-mistake">Supprimé par erreur</a>
+<a href="#see-a-folder-as-it-was">Voir un dossier tel qu’il était</a>
+<a href="#share-link">Donner un fichier à quelqu’un qui n’a pas de compte</a>
+<a href="#keys">Raccourcis clavier</a>
+<a href="#related">À lire aussi</a></aside>
+</body>
+</html>

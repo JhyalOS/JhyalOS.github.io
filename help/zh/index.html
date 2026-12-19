@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>从这里开始 · JhyalOS 指南</title>
+<title>JhyalOS 指南</title>
+<meta name="description" content="从搭建 NAS 到日常使用，一切都用平实易懂的话讲清楚。刚来这里？请按下面“第一个小时”一步步来。只想找某件事？用顶部的搜索，或者挑一个主题。">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="指南"><b>JhyalOS 指南</b>
-<a href="./" aria-current="page">从这里开始</a>
-<a href="install.html">安装</a>
-<a href="setup.html">首次设置</a>
-<a href="shares.html">共享文件夹</a>
-<a href="moving.html">搬家</a>
-<a href="apps.html">应用</a>
-<a href="safety.html">保护好它</a>
-<a href="backup.html">异地备份</a>
-<a href="network.html">网络和地址</a>
-<a href="encryption.html">加密文件夹</a>
-<a href="pools.html">适合你硬盘的存储池</a>
-<a href="updates.html">更新</a>
-<a href="recovery.html">出问题时</a>
-<a href="commands.html">命令行</a>
-<div class="langs" aria-label="语言"><a href=".././" lang="en" hreflang="en">English</a>
+<body class="home">
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS 指南</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="搜索指南" aria-label="搜索指南" autocomplete="off" spellcheck="false" data-none="没有找到。换个词试试。"><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>简体中文</span></summary><div><a href=".././" lang="en" hreflang="en">English</a>
 <a href="../de/./" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/./" lang="es" hreflang="es">Español</a>
 <a href="../fr/./" lang="fr" hreflang="fr">Français</a>
@@ -31,19 +23,84 @@
 <a href="../ne/./" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/./" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/./" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/./" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></nav>
-<main>
-<h1 id="start-here">从这里开始</h1>
-<p>JhyalOS 能把一台 PC 或 Raspberry Pi 变成 NAS：一台小电脑，用来保存全家的文件，把文件共享给家里的每台设备，还能运行照片、电影等各种应用。你可以在浏览器里管理它，用的都是平实易懂的说法。</p>
-<h2 id="what-you-need">你需要准备什么</h2>
-<ul><li>一台 64 位 PC，或一台 Raspberry Pi 4 或 5，内存至少 2 GB。如果想运行应用，4 GB 或更多会更好。</li><li>一块用来装系统的小硬盘。最好是 SSD。SD 卡和 U 盘也能用，但容易磨损。</li><li>一块或多块用来存放文件的其他硬盘。两块容量相同的硬盘是不错的开始：这样即使坏了一块，也不会丢失任何内容。<a href="pools.html">容量不同</a>的硬盘也可以使用。</li><li>一根连接路由器的网线。</li></ul>
-<p class="note">JhyalOS 还很年轻，不提供任何担保。对于不能丢失的内容，请另外保留一份副本。NAS 能在硬盘损坏时保护你，但无法防范火灾、盗窃或你自己的误操作。</p>
-<h2 id="the-first-hour">第一个小时</h2>
-<ol><li><a href="install.html">安装</a>，然后在浏览器中打开它显示的地址。</li><li><a href="setup.html">回答设置问题</a>。显示恢复密钥时，请把它记下来。</li><li>在你的电脑上<a href="shares.html">打开共享文件夹</a>，并往里面复制一些东西。</li><li><a href="apps.html">添加一个应用</a>，例如用来管理照片的 Immich。</li><li><a href="safety.html">确保安全</a>：信任 NAS 的证书，并开启两步验证登录。</li></ol>
-<h2 id="around-the-desktop">认识桌面</h2>
-<p>NAS 打开后是一个桌面，左边是你的应用，右边是小组件。</p>
-<ul><li><b>搜索</b>。按 Ctrl+K（Mac 上按 Cmd+K），或点击顶栏中的放大镜。它可以找到应用、设置、可执行的操作（例如重新启动），以及应用商店中的应用。</li><li><b>窗口</b>。拖动窗口的标题栏即可移动窗口。把它放到屏幕左边缘或右边缘，可占满那一半屏幕；放到角落可占四分之一；放到顶栏可占满整个屏幕。拖动任意边缘可以调整大小。右键点击标题栏也能找到这些选项。</li><li><b>右键点击桌面</b>，可以并排或层叠窗口、显示桌面、更换墙纸、编辑小组件或锁定屏幕。右键点击图标可以将其隐藏。</li><li><b>小组件</b>。通过“编辑小组件”选择要显示哪些小组件，例如处理器和内存、网络、温度、备份、UPS 以及你的应用。可以拖动它们，按你喜欢的顺序排列。“入门”会列出还有哪些需要设置，全部完成后它就会消失。</li><li><b>通知</b>。当有事项需要你注意，或你开始的任务完成时，右上角会弹出通知。铃铛会列出所有需要注意的事项，以及从何时开始。</li><li><b>外观</b>位于你名字首字母下的菜单中，可以更改颜色和墙纸。这些设置保存在你使用的浏览器中，所以每台电脑都可以有自己的设置。</li><li>离开时，可以在同一个菜单中<b>锁定屏幕</b>。锁定会让该浏览器退出登录，需要你的密码或通行密钥才能重新打开。你的窗口会恢复到原来的位置。“外观”还可以在一段时间无操作后自动锁定屏幕。</li></ul>
-<p class="next"><a href="install.html">下一页： 安装</a></p>
+<a href="../zh/./" lang="zh" hreflang="zh" aria-current="true">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">所有页面</label>
+<nav class="side" aria-label="指南">
+<h2>开始使用</h2>
+<a href="./" aria-current="page">JhyalOS 指南</a>
+<a href="install.html">安装</a>
+<a href="setup.html">首次设置</a>
+<a href="desktop.html">桌面</a>
+<h2>日常使用</h2>
+<a href="shares.html">共享文件夹</a>
+<a href="files.html">浏览器中的文件</a>
+<a href="people.html">用户和群组</a>
+<a href="apps.html">应用</a>
+<a href="moving.html">把文件搬进来</a>
+<h2>存储</h2>
+<a href="storage.html">存储</a>
+<a href="pools.html">适合你硬盘的存储池</a>
+<a href="snapshots.html">快照和旧版本</a>
+<a href="encryption.html">加密文件夹</a>
+<h2>保持安全</h2>
+<a href="safety.html">保障安全</a>
+<a href="alerts.html">提醒与健康状况</a>
+<a href="backup.html">异地备份</a>
+<a href="network.html">网络和地址</a>
+<h2>维护</h2>
+<a href="updates.html">更新、时间和重置</a>
+<a href="recovery.html">出问题时</a>
+<a href="troubleshooting.html">故障排除</a>
+<h2>帮助与参考</h2>
+<a href="faq.html">常见问题</a>
+<a href="glossary.html">词汇表</a>
+<a href="commands.html">命令行</a>
+</nav>
+<main id="main">
+
+
+<h1 id="jhyalos">JhyalOS 指南</h1>
+<p class="lead">从搭建 NAS 到日常使用，一切都用平实易懂的话讲清楚。刚来这里？请按下面“第一个小时”一步步来。只想找某件事？用顶部的搜索，或者挑一个主题。</p>
+<figure><img src="../img/desktop.webp" alt="JhyalOS 桌面：左边是你的应用，中间是一个窗口，右边是健康、存储和硬盘的小组件。" loading="lazy"><figcaption>JhyalOS 桌面：左边是你的应用，中间是一个窗口，右边是健康、存储和硬盘的小组件。</figcaption></figure>
+<h2 id="what-jhyalos-is"><a class="self" href="#what-jhyalos-is">JhyalOS 是什么</a></h2>
+<p>JhyalOS 能把一台 PC 或 Raspberry Pi 变成 NAS：一台一直开着的小电脑，把全家的文件保存在它自己的硬盘里，共享给家里的每台设备，还能运行照片、电影、文档等各种应用。你在浏览器里的桌面上就能管理它。你的数据不会交给我们保管，也不需要在我们这里注册账户。</p>
+<h2 id="the-first-hour"><a class="self" href="#the-first-hour">第一个小时</a></h2>
+<ol><li><b><a href="#what-you-need">看看需要准备什么</a></b>，就在下面几行。</li><li><b><a href="install.html">安装</a></b>，然后在电脑或手机的浏览器中打开它显示的地址。</li><li><b><a href="setup.html">回答设置问题</a>。</b> 只有账户是必须设置的。显示恢复密钥时，请把它记下来。</li><li><b><a href="shares.html">打开你的共享文件夹</a></b>，在你的电脑上往里面复制一些东西。</li><li><b><a href="apps.html">添加一个应用</a></b>，例如管理照片的 Immich，或者看电影的 Jellyfin。</li><li><b><a href="safety.html">确保安全</a></b>：信任 NAS 的证书，开启两步验证登录，并选择<a href="alerts.html">提醒如何送到你手上</a>。</li></ol>
+<div class="note tip"><b>提示</b><p>桌面上的<b>入门</b>小组件有同样的清单，做完一项会自动打上对勾。</p></div>
+<h2 id="what-you-need"><a class="self" href="#what-you-need">你需要准备什么</a></h2>
+<ul><li><b>一台专门的电脑。</b> 一台 64 位 PC，或一台 Raspberry Pi 4 或 5，内存至少 2 GB。如果想运行应用，4 GB 或更多会更好。</li><li><b>一块装系统的小硬盘。</b> 最好是 SSD。SD 卡和 U 盘也能用，但容易磨损。</li><li><b>一块或多块存放文件的其他硬盘。</b> 两块容量相同的硬盘是不错的开始：这样即使坏了一块，也不会丢失任何内容。<a href="pools.html">容量不同</a>的硬盘也可以使用。</li><li><b>一根连到路由器的网线。</b> 网线比 Wi-Fi 更快也更稳定，而 NAS 对这两点都有要求。</li></ul>
+<div class="note warn"><b>注意</b><p>JhyalOS 还很年轻，不提供任何担保。它目前只在虚拟机中测试过，正在寻找愿意在真实电脑上试用的人。对于不能丢失的内容，请另外保留一份副本。NAS 能在硬盘损坏时保护你，但无法防范火灾、盗窃或你自己的误操作。这些情况请参阅<a href="backup.html">异地备份</a>。</p></div>
+<section class="topics"><h2>开始使用</h2><div class="cards"><a class="card" href="install.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/></svg><b>安装</b><span>把 JhyalOS 装到一台 PC 或 Raspberry Pi 上。大约需要半小时，大部分时间是在等待。</span></a>
+<a class="card" href="setup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><b>首次设置</b><span>回答几个问题，你的 NAS 就准备好了。只有账户是必须设置的；其他都可以用稍后设置跳过，之后在桌面上再设置。</span></a>
+<a class="card" href="desktop.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4zM9 20h6M12 16v4"/></svg><b>桌面</b><span>NAS 在浏览器中打开后是一个桌面：应用是图标，窗口可以移动，小组件会显示 NAS 的运行情况。本页带你熟悉一下。</span></a></div></section>
+<section class="topics"><h2>日常使用</h2><div class="cards"><a class="card" href="shares.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg><b>共享文件夹</b><span>共享文件夹是 NAS 上的一个文件夹，在你的电脑、手机或电视上，它和其他文件夹一样可以直接打开。本页介绍如何在各种设备上打开它，以及如何把它共享给家人。</span></a>
+<a class="card" href="files.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM14 3v5h5"/></svg><b>浏览器中的文件</b><span>“文件”应用在任何浏览器中，都会显示你可以使用的每个共享文件夹，不需要安装任何东西。你可以上传、下载、整理，找回被删除的内容，还能把文件交给家庭以外的人。</span></a>
+<a class="card" href="people.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5.5M17 14.5a6 6 0 0 1 4 5.5"/></svg><b>用户和群组</b><span>每个使用 NAS 的人都有自己的账户：一个名称、一个密码，既用于浏览器中的桌面，也用于共享文件夹。本页讲如何添加用户、每个人可以做什么，以及有人忘记密码时该怎么办。</span></a>
+<a class="card" href="apps.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><b>应用</b><span>应用商店里有照片、电影、音乐、文档、密码等各类应用。挑一个，按“安装”，然后打开它。JhyalOS 让每个应用待在自己的空间里，安全地更新它，并备份它的数据。</span></a>
+<a class="card" href="moving.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h13m0 0l-4-4m4 4l-4 4M20 5v14"/></svg><b>把文件搬进来</b><span>把你的文件从旧 NAS、U 盘或另一台电脑搬过来。桌面上的导入文件会复制它们，然后在两边把每个文件再读一遍，确保每一个都完整地到达了。</span></a></div></section>
+<section class="topics"><h2>存储</h2><div class="cards"><a class="card" href="storage.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v4H4zM4 14h16v4H4zM7 8h.01M7 16h.01"/></svg><b>存储</b><span>在“存储”里，你可以查看硬盘，把它们合并成存储池，创建文件夹，并检查一切是否健康。本页先把几个概念讲清楚，再讲每件事怎么做。</span></a>
+<a class="card" href="pools.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c4.4 0 8 1.1 8 2.5v11c0 1.4-3.6 2.5-8 2.5s-8-1.1-8-2.5v-11C4 5.100 7.600 4 12 4zM4 6.5C4 7.900 7.600 9 12 9s8-1.100 8-2.500M4 12c0 1.400 3.600 2.500 8 2.500s8-1.100 8-2.500"/></svg><b>适合你硬盘的存储池</b><span>针对你手上的硬盘，该选哪种存储池，以及以后如何更改存储池：替换硬盘、添加硬盘、添加读取缓存，或者让硬盘休眠。</span></a>
+<a class="card" href="snapshots.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2M4.500 12a7.500 7.500 0 1 0 2.200-5.300M4 4v4h4"/></svg><b>快照和旧版本</b><span>快照会记住某一刻文件夹的样子。它一开始几乎不占空间，可以让你找回改过或删掉的文件，也可以在出了大问题之后找回整个文件夹。</span></a>
+<a class="card" href="encryption.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z"/></svg><b>加密文件夹</b><span>加密文件夹无法从被偷走、被卖掉或送去维修的硬盘上读取。请用它保存证件、信件，以及任何你不想让陌生人读到的东西。</span></a></div></section>
+<section class="topics"><h2>保持安全</h2><div class="cards"><a class="card" href="safety.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/></svg><b>保障安全</b><span>有五件事能让家用 NAS 用得安全：一条没人能偷看的连接、登录时多一道验证、一种不向互联网开放任何东西的外出访问方式、应对断电的办法，以及备份。本页讲前四件。</span></a>
+<a class="card" href="alerts.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.500 2h-15zM10 21h4"/></svg><b>提醒与健康状况</b><span>NAS 会监视它自己：硬盘、存储池、备份、电源等等。当有事需要你处理时，它会说明出了什么问题、你的文件是否安全，以及下一步该怎么做。本页讲如何确保这条消息能送到你手上，以及如何看懂 NAS 的运行情况。</span></a>
+<a class="card" href="backup.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.500-7.970A5.500 5.500 0 0 1 17.300 9 4.500 4.500 0 0 1 17 18M12 12v8m0-8l-3 3m3-3l3 3"/></svg><b>异地备份</b><span>把所有内容复制一份放到另一座建筑里：在线存储、朋友家的一台电脑，或者第二台 JhyalOS NAS。数据在离开你家之前就已加密。</span></a>
+<a class="card" href="network.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v6M5 21v-4h14v4M12 9v4M5 17v-4h14v4M10 3h4v0"/></svg><b>网络和地址</b><span>固定地址、把两个端口合成一个、独立网络，以及你自己的网址。大多数家庭用不到这些：网线一插，NAS 就能用。</span></a></div></section>
+<section class="topics"><h2>维护</h2><div class="cards"><a class="card" href="updates.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 12-4.900L19 9M19 4v5h-5M19 12a7 7 0 0 1-12 4.900L5 15M5 20v-5h5"/></svg><b>更新、时间和重置</b><span>JhyalOS 的新版本，以及出了问题的版本如何自动撤销。本页还讲：时钟和电源计划、恢复设置，以及在你把 NAS 送人之前抹掉它。</span></a>
+<a class="card" href="recovery.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM5.600 5.600l3.600 3.600M14.800 14.800l3.600 3.600M18.400 5.600l-3.600 3.600M9.200 14.800l-3.600 3.600"/></svg><b>出问题时</b><span>硬盘坏了、系统盘坏了、整台 NAS 没了，或者你被锁在外面。每种情况都有办法回来。先深呼吸：在其中大多数情况下，你的文件仍然是安全的。</span></a>
+<a class="card" href="troubleshooting.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 5.500a4.500 4.500 0 0 0-5.800 5.800L3 17l4 4 5.700-5.700a4.500 4.500 0 0 0 5.800-5.800l-3 3-2.500-.500-.500-2.500z"/></svg><b>故障排除</b><span>常见问题以及解决办法，最可能的原因排在最前面。如果你的问题不在这里，请附上支持文件寻求帮助。</span></a></div></section>
+<section class="topics"><h2>帮助与参考</h2><div class="cards"><a class="card" href="faq.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.700.300-1 .900-1 1.700M12 17h.010"/></svg><b>常见问题</b><span>简短的回答，附有指向详细说明的链接。</span></a>
+<a class="card" href="glossary.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg><b>词汇表</b><span>JhyalOS 使用平实的词语。下面是每一个词，以及你可能在别处见过的技术名称。</span></a>
+<a class="card" href="commands.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM8 10l3 2-3 2M13 14h3"/></svg><b>命令行</b><span>给喜欢终端的人。这里的一切都不是使用 NAS 所必需的：网页能做的所有事情，也都可以用 jhyal 完成，在 NAS 上或从另一台电脑上都可以。</span></a></div></section>
+<h2 id="words-you-will-meet"><a class="self" href="#words-you-will-meet">你会遇到的词</a></h2>
+<ul><li><b>硬盘</b>是 NAS 里面的机械硬盘或 SSD。</li><li><b>存储池</b>把多块硬盘合成一个存放文件的地方，这样其中一块坏了也不要紧。</li><li><b>文件夹</b>位于存储池上。<b>共享文件夹</b>是可以通过网络打开的文件夹。</li><li><b>快照</b>会记住某一刻文件夹的样子，让你可以回到过去。</li></ul>
+<p><a href="glossary.html">词汇表</a>里有其余的词，每个通俗的说法旁边都标有技术名称。</p>
+<footer>
+<div class="turn"><span></span><a class="next" href="install.html"><small>下一页</small>安装</a></div>
+<p class="tell">这一页有不清楚或不对的地方？ <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">告诉我们</a></p>
+</footer>
 </main>
+
 </body>
 </html>

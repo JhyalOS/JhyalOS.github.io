@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ligne de commande · Guide de JhyalOS</title>
+<meta name="description" content="Pour ceux qui aiment le terminal. Rien ici n’est nécessaire pour utiliser le NAS : tout ce que fait la page web peut aussi se faire avec jhyal, sur le NAS ou depuis un autre ordinateur.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guide"><b>Guide de JhyalOS</b>
-<a href="./">Pour commencer</a>
-<a href="install.html">Installation</a>
-<a href="setup.html">Première configuration</a>
-<a href="shares.html">Dossiers partagés</a>
-<a href="moving.html">Emménager</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Sécurité</a>
-<a href="backup.html">Sauvegarde externe</a>
-<a href="network.html">Réseau et adresse</a>
-<a href="encryption.html">Dossiers chiffrés</a>
-<a href="pools.html">Des pools adaptés à vos disques</a>
-<a href="updates.html">Mises à jour</a>
-<a href="recovery.html">Quand quelque chose tombe en panne</a>
-<a href="commands.html" aria-current="page">Ligne de commande</a>
-<div class="langs" aria-label="Langues"><a href="../commands.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Aller à la page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guide de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Chercher dans le guide" aria-label="Chercher dans le guide" autocomplete="off" spellcheck="false" data-none="Rien trouvé. Essayez un autre mot."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Français</span></summary><div><a href="../commands.html" lang="en" hreflang="en">English</a>
 <a href="../de/commands.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/commands.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/commands.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
@@ -31,30 +23,61 @@
 <a href="../ne/commands.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/commands.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/commands.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/commands.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="command-line">Ligne de commande</h1>
-<p>Tout ce que fait la page web peut aussi se faire avec <code>jhyal</code>, sur le NAS ou depuis un autre ordinateur.</p>
+<a href="../zh/commands.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Toutes les pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Pour commencer</h2>
+<a href="./">Guide de JhyalOS</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="desktop.html">Le bureau</a>
+<h2>Au quotidien</h2>
+<a href="shares.html">Dossiers partagés</a>
+<a href="files.html">Fichiers dans le navigateur</a>
+<a href="people.html">Utilisateurs et groupes</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Importer ses fichiers</a>
+<h2>Stockage</h2>
+<a href="storage.html">Stockage</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="snapshots.html">Instantanés et anciennes versions</a>
+<a href="encryption.html">Dossiers chiffrés</a>
+<h2>Le garder en sécurité</h2>
+<a href="safety.html">Le garder en sécurité</a>
+<a href="alerts.html">Alertes et état de santé</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<h2>En prendre soin</h2>
+<a href="updates.html">Mises à jour, heure et réinitialisation</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="troubleshooting.html">Dépannage</a>
+<h2>Aide et référence</h2>
+<a href="faq.html">Questions fréquentes</a>
+<a href="glossary.html">Les mots</a>
+<a href="commands.html" aria-current="page">Ligne de commande</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guide de JhyalOS</a> <span aria-hidden="true">›</span> Aide et référence</p>
+
+<h1 id="ligne-de-commande">Ligne de commande</h1>
+<p class="lead">Pour ceux qui aiment le terminal. Rien ici n’est nécessaire pour utiliser le NAS : tout ce que fait la page web peut aussi se faire avec <code>jhyal</code>, sur le NAS ou depuis un autre ordinateur.</p>
 <pre><code>jhyal login NAME
-jhyal drives
-jhyal pools
-jhyal alerts
-jhyal updates
-jhyal network
-jhyal backup
-jhyal backup copies
-jhyal domain
-jhyal encryption
-jhyal restart
 jhyal -h</code></pre>
+<div class="scroll"><table><thead><tr><th>Commande</th><th>Montre ou fait</th></tr></thead><tbody><tr><td><code>jhyal drives</code>, <code>jhyal pools</code></td><td>Les disques et les pools, et leur état de santé</td></tr><tr><td><code>jhyal alerts</code>, <code>jhyal alerts history</code></td><td>Ce qui demande de l’attention maintenant, et les alertes passées</td></tr><tr><td><code>jhyal users</code>, <code>jhyal groups</code>, <code>jhyal shares</code></td><td>Les utilisateurs, les groupes et les dossiers partagés</td></tr><tr><td><code>jhyal apps</code>, <code>jhyal apps store</code></td><td>Les apps de ce NAS, et celles de la boutique</td></tr><tr><td><code>jhyal app install ID</code>, <code>start</code>, <code>stop</code>, <code>restart</code>, <code>update</code>, <code>rollback</code>, <code>logs</code>, <code>remove</code></td><td>S’occuper d’une app</td></tr><tr><td><code>jhyal updates</code>, <code>jhyal updates undo</code></td><td>Les mises à jour du système, et le retour en arrière</td></tr><tr><td><code>jhyal network</code>, <code>jhyal remote</code>, <code>jhyal domain</code></td><td>Le réseau, l’accès à distance et votre adresse web</td></tr><tr><td><code>jhyal backup</code>, <code>jhyal backup copies</code></td><td>La sauvegarde externe, et les copies sur un autre NAS</td></tr><tr><td><code>jhyal encryption</code></td><td>Les dossiers chiffrés</td></tr><tr><td><code>jhyal notify</code>, <code>jhyal security</code>, <code>jhyal two-step</code></td><td>Les alertes, les adresses bloquées et la connexion en deux étapes</td></tr><tr><td><code>jhyal audit</code></td><td>Qui a changé quoi</td></tr><tr><td><code>jhyal support</code></td><td>Un fichier d’assistance</td></tr><tr><td><code>jhyal restart</code>, <code>jhyal shutdown</code></td><td>Redémarrer ou éteindre</td></tr><tr><td><code>sudo jhyal console</code></td><td>Le <a href="recovery.html#the-recovery-menu">menu de récupération</a></td></tr></tbody></table></div>
+<p><code>jhyal -h</code> liste toutes les commandes, et <code>jhyal COMMAND -h</code> en explique une.</p>
 <p>Depuis un autre ordinateur, ajoutez l’adresse : <code>jhyal -url http://attic.local login NAME</code>. Il retient l’adresse et la connexion.</p>
 <p>Ajoutez <code>-json</code> pour obtenir une réponse que d’autres programmes peuvent lire.</p>
-<h2 id="where-things-are">Où se trouvent les choses</h2>
-<div class="scroll"><table><tr><th>Emplacement</th><th>Contenu</th></tr><tr><td><code>/mnt/pools</code></td><td>vos pools et vos fichiers</td></tr><tr><td><code>/var/lib/jhyal</code></td><td>utilisateurs, partages, apps et autres réglages</td></tr><tr><td><code>/etc/jhyal</code></td><td>certificats, noms, réseau, et façon dont les dossiers chiffrés se déverrouillent</td></tr><tr><td><code>.jhyal</code> sur chaque pool</td><td>copies verrouillées des réglages</td></tr></table></div>
-<p>Voyez ce que fait JhyalOS avec <code>journalctl -u jhyald -u jhyal-agent</code>.</p>
-<h2 id="for-your-own-programs">Pour vos propres programmes</h2>
-<p>La page web et <code>jhyal</code> utilisent tous deux l’API du NAS à <code>/api/v1</code>, décrite dans <code>api/openapi.yaml</code> dans le code source de JhyalOS. La version 1 est figée : une version ultérieure peut y ajouter des choses, mais elle ne retire, ne renomme ni ne rend obligatoire rien de ce qu’utilise un programme écrit pour la version 1. Ignorez les champs que vous ne connaissez pas, et attendez-vous à de nouvelles valeurs dans les listes de choix. Un test vérifie chaque version par rapport à <code>api/v1.yaml</code>, l’API telle qu’elle a été promise.</p>
-
+<h2 id="where-things-are"><a class="self" href="#where-things-are">Où se trouvent les choses</a></h2>
+<div class="scroll"><table><thead><tr><th>Emplacement</th><th>Contenu</th></tr></thead><tbody><tr><td><code>/mnt/pools</code></td><td>vos pools et vos fichiers</td></tr><tr><td><code>/var/lib/jhyal</code></td><td>utilisateurs, partages, apps et autres réglages</td></tr><tr><td><code>/etc/jhyal</code></td><td>certificats, noms, réseau, et façon dont les dossiers chiffrés se déverrouillent</td></tr><tr><td><code>.jhyal</code> sur chaque pool</td><td>copies verrouillées des réglages</td></tr></tbody></table></div>
+<p>Regardez ce que fait JhyalOS avec <code>journalctl -u jhyald -u jhyal-agent</code>.</p>
+<h2 id="for-your-own-programs"><a class="self" href="#for-your-own-programs">Pour vos propres programmes</a></h2>
+<p>La page web et <code>jhyal</code> utilisent tous deux l’API du NAS à <code>/api/v1</code>, décrite dans <code>api/openapi.yaml</code> dans le code source de JhyalOS. La version 1 est figée : une version ultérieure peut y ajouter des choses, mais elle ne retire, ne renomme ni n’exige rien de nouveau de ce qu’utilise un programme écrit pour la version 1. Ignorez les champs que vous ne connaissez pas, et attendez-vous à de nouvelles valeurs dans les listes de choix. Un test vérifie chaque version par rapport à <code>api/v1.yaml</code>, l’API telle qu’elle a été promise.</p>
+<footer>
+<div class="turn"><a class="prev" href="glossary.html"><small>Précédent</small>Les mots</a></div>
+<p class="tell">Quelque chose de flou ou de faux sur cette page ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Dites-le-nous</a></p>
+</footer>
 </main>
+
 </body>
 </html>

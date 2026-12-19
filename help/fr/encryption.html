@@ -4,25 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dossiers chiffrés · Guide de JhyalOS</title>
+<meta name="description" content="Un dossier chiffré ne peut pas être lu depuis un disque volé, vendu ou envoyé en réparation. Utilisez-en un pour les papiers, les courriers et tout ce qu’un inconnu ne devrait pas pouvoir lire.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Guide"><b>Guide de JhyalOS</b>
-<a href="./">Pour commencer</a>
-<a href="install.html">Installation</a>
-<a href="setup.html">Première configuration</a>
-<a href="shares.html">Dossiers partagés</a>
-<a href="moving.html">Emménager</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Sécurité</a>
-<a href="backup.html">Sauvegarde externe</a>
-<a href="network.html">Réseau et adresse</a>
-<a href="encryption.html" aria-current="page">Dossiers chiffrés</a>
-<a href="pools.html">Des pools adaptés à vos disques</a>
-<a href="updates.html">Mises à jour</a>
-<a href="recovery.html">Quand quelque chose tombe en panne</a>
-<a href="commands.html">Ligne de commande</a>
-<div class="langs" aria-label="Langues"><a href="../encryption.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Aller à la page</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>Guide de JhyalOS</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Chercher dans le guide" aria-label="Chercher dans le guide" autocomplete="off" spellcheck="false" data-none="Rien trouvé. Essayez un autre mot."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Français</span></summary><div><a href="../encryption.html" lang="en" hreflang="en">English</a>
 <a href="../de/encryption.html" lang="de" hreflang="de">Deutsch</a>
 <a href="../es/encryption.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/encryption.html" lang="fr" hreflang="fr" aria-current="true">Français</a>
@@ -31,21 +23,71 @@
 <a href="../ne/encryption.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/encryption.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/encryption.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="encrypted-folders">Dossiers chiffrés</h1>
-<p>Un dossier chiffré ne peut pas être lu depuis un disque volé, vendu ou envoyé en réparation. Cochez <b>Chiffrer ce dossier</b> quand vous le créez, pendant la configuration ou dans <b>Stockage</b>. Un dossier existant ne peut pas être chiffré après coup : créez-en un nouveau et déplacez-y les fichiers.</p>
-<h2 id="how-it-unlocks">Comment il se déverrouille</h2>
-<p>Vous choisissez une seule fois, pour tous les dossiers chiffrés.</p>
-<div class="scroll"><table><tr><th>Choix</th><th>Après un redémarrage</th><th>Si quelqu’un emporte tout le NAS</th></tr><tr><td>Se déverrouiller automatiquement</td><td>s’ouvre tout seul</td><td>il peut le démarrer, et les dossiers s’ouvrent. Il lui faut quand même un mot de passe pour se connecter.</td></tr><tr><td>Me demander</td><td>reste verrouillé jusqu’à ce que vous tapiez une phrase secrète</td><td>les fichiers restent verrouillés</td></tr><tr><td>Clé sur une clé USB</td><td>s’ouvre tant que la clé USB est branchée</td><td>les fichiers restent verrouillés, si la clé USB est ailleurs</td></tr></table></div>
-<p><b>Se déverrouiller automatiquement</b> garde la clé dans la puce de sécurité de l’ordinateur (TPM), s’il en a une. La clé ne peut alors pas être lue depuis le disque système. Sans puce, la clé est un fichier sur le disque système, et quiconque possède ce disque peut l’utiliser.</p>
-<p>Tant que les dossiers sont verrouillés, leurs partages sont absents et les apps qui les utilisent attendent. Tout redémarre quand vous déverrouillez.</p>
-<h2 id="the-recovery-key-for-folders">La clé de récupération des dossiers</h2>
-<p>Vous recevez une clé de récupération la première fois. Ce n’est pas la même que la <a href="setup.html#the-recovery-key">clé de récupération des réglages</a>, et il vous faut les deux si le disque système lâche. Imprimez-la ou rangez-la dans un gestionnaire de mots de passe.</p>
-<p class="note">Personne ne peut ouvrir les dossiers sans la phrase secrète, la clé USB, la puce ou cette clé. Il n’existe aucun moyen de contourner cela. Le NAS ne garde pas la clé de récupération, mais <b>Stockage</b> peut en créer une nouvelle tant que les dossiers sont ouverts.</p>
-<h2 id="what-it-does-not-do">Ce que le chiffrement ne fait pas</h2>
-<ul><li>Il ne protège pas tant que le dossier est ouvert. Quiconque peut se connecter au partage peut le lire.</li><li>Les noms des dossiers, leur taille et le nombre de fichiers d’un pool ne sont pas cachés à quelqu’un qui a les disques.</li><li>Ce que les apps gardent pour elles-mêmes, comme la base de données et les aperçus d’une app de photos, n’est pas chiffré. Seuls les dossiers que vous leur donnez le sont.</li></ul>
-<p class="next"><a href="pools.html">Suivant : Des pools adaptés à vos disques</a></p>
+<a href="../zh/encryption.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Toutes les pages</label>
+<nav class="side" aria-label="Guide">
+<h2>Pour commencer</h2>
+<a href="./">Guide de JhyalOS</a>
+<a href="install.html">Installation</a>
+<a href="setup.html">Première configuration</a>
+<a href="desktop.html">Le bureau</a>
+<h2>Au quotidien</h2>
+<a href="shares.html">Dossiers partagés</a>
+<a href="files.html">Fichiers dans le navigateur</a>
+<a href="people.html">Utilisateurs et groupes</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Importer ses fichiers</a>
+<h2>Stockage</h2>
+<a href="storage.html">Stockage</a>
+<a href="pools.html">Des pools adaptés à vos disques</a>
+<a href="snapshots.html">Instantanés et anciennes versions</a>
+<a href="encryption.html" aria-current="page">Dossiers chiffrés</a>
+<h2>Le garder en sécurité</h2>
+<a href="safety.html">Le garder en sécurité</a>
+<a href="alerts.html">Alertes et état de santé</a>
+<a href="backup.html">Sauvegarde externe</a>
+<a href="network.html">Réseau et adresse</a>
+<h2>En prendre soin</h2>
+<a href="updates.html">Mises à jour, heure et réinitialisation</a>
+<a href="recovery.html">Quand quelque chose tombe en panne</a>
+<a href="troubleshooting.html">Dépannage</a>
+<h2>Aide et référence</h2>
+<a href="faq.html">Questions fréquentes</a>
+<a href="glossary.html">Les mots</a>
+<a href="commands.html">Ligne de commande</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">Guide de JhyalOS</a> <span aria-hidden="true">›</span> Stockage</p>
+
+<h1 id="dossiers-chiffr-s">Dossiers chiffrés</h1>
+<p class="lead">Un dossier chiffré ne peut pas être lu depuis un disque volé, vendu ou envoyé en réparation. Utilisez-en un pour les papiers, les courriers et tout ce qu’un inconnu ne devrait pas pouvoir lire.</p>
+<h2 id="make-an-encrypted-folder"><a class="self" href="#make-an-encrypted-folder">Créer un dossier chiffré</a></h2>
+<p>Cochez <b>Chiffrer ce dossier</b> quand vous créez le dossier, dans la configuration ou dans <b>Stockage</b>. La première fois, le NAS demande comment les dossiers chiffrés doivent se déverrouiller, et affiche leur clé de récupération.</p>
+<div class="note note"><b>Bon à savoir</b><p>Un dossier qui existe déjà ne peut pas être chiffré après coup : créez-en un nouveau, chiffré, et déplacez-y les fichiers.</p></div>
+<p>Les pools flexibles ne peuvent pas contenir de dossiers chiffrés.</p>
+<h2 id="how-it-unlocks"><a class="self" href="#how-it-unlocks">Comment il se déverrouille</a></h2>
+<p>Vous choisissez une fois, pour tous les dossiers chiffrés.</p>
+<div class="scroll"><table><thead><tr><th>Choix</th><th>Après un redémarrage</th><th>Si quelqu’un emporte tout le NAS</th></tr></thead><tbody><tr><td>Se déverrouiller automatiquement</td><td>s’ouvre tout seul</td><td>la personne peut le démarrer, et les dossiers s’ouvrent. Elle a quand même besoin d’un mot de passe pour se connecter.</td></tr><tr><td>Me demander</td><td>reste verrouillé jusqu’à ce que vous tapiez une phrase secrète</td><td>les fichiers restent verrouillés</td></tr><tr><td>Clé sur une clé USB</td><td>s’ouvre tant que la clé USB est branchée</td><td>les fichiers restent verrouillés, si la clé USB est ailleurs</td></tr></tbody></table></div>
+<p><b>Se déverrouiller automatiquement</b> garde la clé dans la puce de sécurité de l’ordinateur (TPM), s’il en a une. La clé ne peut alors pas être lue depuis le disque système. Sans puce, la clé est un fichier sur le disque système, et toute personne qui a ce disque peut l’utiliser.</p>
+<p>Tant que des dossiers sont verrouillés, leurs partages sont indisponibles et les apps qui les utilisent attendent. Ils redémarrent quand vous déverrouillez.</p>
+<h2 id="unlock-and-lock-by-hand"><a class="self" href="#unlock-and-lock-by-hand">Déverrouiller et verrouiller à la main</a></h2>
+<p>Quand des dossiers sont verrouillés, <b>Stockage</b> affiche <b>Les dossiers chiffrés sont verrouillés</b> avec un bouton <b>Déverrouiller</b> : tapez la phrase secrète, branchez la clé USB, ou choisissez <b>Utiliser plutôt la clé de récupération</b>. <b>Verrouiller maintenant</b> les reverrouille aussitôt, par exemple avant que le NAS ne quitte la maison.</p>
+<h2 id="the-recovery-key-for-folders"><a class="self" href="#the-recovery-key-for-folders">La clé de récupération des dossiers</a></h2>
+<p>Vous obtenez une clé de récupération la première fois. Ce n’est pas la même que la <a href="setup.html#the-recovery-key">clé de récupération des réglages</a>, et vous avez besoin des deux si le disque système tombe en panne. Imprimez-la ou rangez-la dans un gestionnaire de mots de passe.</p>
+<div class="note warn"><b>Attention</b><p>Personne ne peut ouvrir les dossiers sans la phrase secrète, la clé USB, la puce ou cette clé. Il n’y a aucun moyen de contourner cela. Le NAS ne garde pas la clé de récupération, mais <b>Stockage</b> peut en créer une nouvelle tant que les dossiers sont ouverts.</p></div>
+<h2 id="what-it-does-not-do"><a class="self" href="#what-it-does-not-do">Ce que cela ne fait pas</a></h2>
+<ul><li>Cela n’aide pas tant que le dossier est ouvert. Quiconque peut se connecter au partage peut le lire.</li><li>Les noms des dossiers, leurs tailles et le nombre de fichiers d’un pool ne sont pas cachés à quelqu’un qui a les disques.</li><li>Ce que les apps gardent pour elles, comme la base de données et les aperçus d’une app de photos, n’est pas chiffré. Seuls les dossiers que vous leur donnez le sont.</li></ul>
+<footer>
+<div class="turn"><a class="prev" href="snapshots.html"><small>Précédent</small>Instantanés et anciennes versions</a><a class="next" href="safety.html"><small>Suivant</small>Le garder en sécurité</a></div>
+<p class="tell">Quelque chose de flou ou de faux sur cette page ? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Dites-le-nous</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Sur cette page"><b>Sur cette page</b>
+<a href="#make-an-encrypted-folder">Créer un dossier chiffré</a>
+<a href="#how-it-unlocks">Comment il se déverrouille</a>
+<a href="#unlock-and-lock-by-hand">Déverrouiller et verrouiller à la main</a>
+<a href="#the-recovery-key-for-folders">La clé de récupération des dossiers</a>
+<a href="#what-it-does-not-do">Ce que cela ne fait pas</a></aside>
 </body>
 </html>

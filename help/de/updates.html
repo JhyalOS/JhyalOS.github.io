@@ -3,26 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Updates · JhyalOS-Anleitung</title>
+<title>Updates, Uhrzeit und Zurücksetzen · JhyalOS-Anleitung</title>
+<meta name="description" content="Neue Versionen von JhyalOS und wie sich eine misslungene selbst rückgängig macht. Außerdem auf dieser Seite: die Uhr und der Ein-/Ausschaltplan, Einstellungen zurücksetzen und das NAS löschen, bevor du es weggibst.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../guide.css">
+<script src="../search.js" defer></script>
 </head>
-<body>
-<nav aria-label="Anleitung"><b>JhyalOS-Anleitung</b>
-<a href="./">Hier anfangen</a>
-<a href="install.html">Installieren</a>
-<a href="setup.html">Ersteinrichtung</a>
-<a href="shares.html">Freigegebene Ordner</a>
-<a href="moving.html">Einziehen</a>
-<a href="apps.html">Apps</a>
-<a href="safety.html">Sicher halten</a>
-<a href="backup.html">Externes Backup</a>
-<a href="network.html">Netzwerk und Adresse</a>
-<a href="encryption.html">Verschlüsselte Ordner</a>
-<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
-<a href="updates.html" aria-current="page">Updates</a>
-<a href="recovery.html">Wenn etwas kaputtgeht</a>
-<a href="commands.html">Befehlszeile</a>
-<div class="langs" aria-label="Sprachen"><a href="../updates.html" lang="en" hreflang="en">English</a>
+<body class="page">
+<a class="skip" href="#main">Zur Seite springen</a>
+<header class="top">
+<a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="lg"><rect x="4" y="4" width="56" height="56" rx="14"/></clipPath><rect x="4" y="4" width="56" height="56" rx="14" fill="#465369"/><g clip-path="url(#lg)"><path d="M-8 14 50 72M14-8 72 50M50-8-8 50M72 14 14 72" stroke="#F3F5F9" stroke-width="6.500" fill="none"/><path d="M16.500 16.500h9v9h-9ZM38.500 16.500h9v9h-9ZM16.500 38.500h9v9h-9ZM38.500 38.500h9v9h-9Z" fill="#F3F5F9"/></g></svg><span>JhyalOS-Anleitung</span></a>
+<div class="find" role="search" hidden><input type="search" id="q" placeholder="Anleitung durchsuchen" aria-label="Anleitung durchsuchen" autocomplete="off" spellcheck="false" data-none="Nichts gefunden. Versuchen Sie ein anderes Wort."><div id="hits" hidden></div></div>
+<details class="lang"><summary><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.700" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></svg><span>Deutsch</span></summary><div><a href="../updates.html" lang="en" hreflang="en">English</a>
 <a href="../de/updates.html" lang="de" hreflang="de" aria-current="true">Deutsch</a>
 <a href="../es/updates.html" lang="es" hreflang="es">Español</a>
 <a href="../fr/updates.html" lang="fr" hreflang="fr">Français</a>
@@ -31,42 +23,95 @@
 <a href="../ne/updates.html" lang="ne" hreflang="ne">नेपाली</a>
 <a href="../pt/updates.html" lang="pt" hreflang="pt">Português</a>
 <a href="../ru/updates.html" lang="ru" hreflang="ru">Русский</a>
-<a href="../zh/updates.html" lang="zh" hreflang="zh">简体中文</a></div></nav>
-<main>
-<h1 id="updates">Updates</h1>
-<p>Alles hier findest du unter <b>Einstellungen</b>, dann <b>Updates und Zurücksetzen</b>.</p>
-<h2 id="installing-a-new-version">Eine neue Version installieren</h2>
-<ol><li>Drücke <b>Installieren</b> neben einer neuen Version. Oder lade eine Update-Datei herunter (sie endet auf <code>.jhyalos</code>) und drücke <b>Aus Datei installieren</b>. Eine Datei auf einem USB-Stick, der am NAS steckt, erscheint von selbst.</li><li>Das NAS arbeitet weiter, während es installiert.</li><li>Drücke <b>Jetzt neu starten</b>, wenn es dir passt. Freigaben und Apps sind dann etwa eine Minute weg.</li></ol>
-<p>Angenommen werden nur Dateien, die von JhyalOS signiert sind, egal woher du sie hast.</p>
-<h2 id="when-an-update-does-not-work">Wenn ein Update nicht funktioniert</h2>
-<p>Die neue Version wird neben die vorhandene gelegt, nie darüber. Nach dem Neustart prüft sich das NAS selbst: Der Speicherdienst, die Webseite und deine Pools müssen funktionieren. Tun sie es nicht, oder startet es gar nicht, versucht es das dreimal und <b>kehrt dann zur vorigen Version zurück</b>. Das kann eine Viertelstunde dauern. Ein Raspberry Pi versucht es einmal. Du bekommst eine Meldung, die sagt, was falsch war.</p>
+<a href="../zh/updates.html" lang="zh" hreflang="zh">简体中文</a></div></details>
+</header>
+<input type="checkbox" id="menu" class="menu-box"><label for="menu" class="menu-btn">Alle Seiten</label>
+<nav class="side" aria-label="Anleitung">
+<h2>Erste Schritte</h2>
+<a href="./">JhyalOS-Anleitung</a>
+<a href="install.html">Installieren</a>
+<a href="setup.html">Ersteinrichtung</a>
+<a href="desktop.html">Der Schreibtisch</a>
+<h2>Im Alltag</h2>
+<a href="shares.html">Freigegebene Ordner</a>
+<a href="files.html">Dateien im Browser</a>
+<a href="people.html">Personen und Gruppen</a>
+<a href="apps.html">Apps</a>
+<a href="moving.html">Umzug</a>
+<h2>Speicher</h2>
+<a href="storage.html">Speicher</a>
+<a href="pools.html">Pools, die zu deinen Laufwerken passen</a>
+<a href="snapshots.html">Snapshots und alte Versionen</a>
+<a href="encryption.html">Verschlüsselte Ordner</a>
+<h2>Sicher halten</h2>
+<a href="safety.html">Sicher halten</a>
+<a href="alerts.html">Meldungen und Zustand</a>
+<a href="backup.html">Externes Backup</a>
+<a href="network.html">Netzwerk und Adresse</a>
+<h2>Pflegen</h2>
+<a href="updates.html" aria-current="page">Updates, Uhrzeit und Zurücksetzen</a>
+<a href="recovery.html">Wenn etwas kaputtgeht</a>
+<a href="troubleshooting.html">Fehlerbehebung</a>
+<h2>Hilfe und Nachschlagen</h2>
+<a href="faq.html">Fragen, die Leute stellen</a>
+<a href="glossary.html">Wörter</a>
+<a href="commands.html">Befehlszeile</a>
+</nav>
+<main id="main">
+<p class="crumbs"><a href="./">JhyalOS-Anleitung</a> <span aria-hidden="true">›</span> Pflegen</p>
+
+<h1 id="updates-uhrzeit-und-zur-cksetzen">Updates, Uhrzeit und Zurücksetzen</h1>
+<p class="lead">Neue Versionen von JhyalOS und wie sich eine misslungene selbst rückgängig macht. Außerdem auf dieser Seite: die Uhr und der Ein-/Ausschaltplan, Einstellungen zurücksetzen und das NAS löschen, bevor du es weggibst.</p>
+<p>Alles hier findest du unter <b>Einstellungen</b>, dann <b>Updates und Zurücksetzen</b>, sofern nichts anderes dabeisteht.</p>
+<figure><img src="../img/updates.webp" alt="Updates und Zurücksetzen: die Version, die du hast, neue und das Zurückgehen." loading="lazy"><figcaption>Updates und Zurücksetzen: die Version, die du hast, neue und das Zurückgehen.</figcaption></figure>
+<h2 id="installing-a-new-version"><a class="self" href="#installing-a-new-version">Eine neue Version installieren</a></h2>
+<ol><li>Drücke neben einer neuen Version auf <b>Installieren</b>. Oder lade eine Update-Datei herunter (sie endet auf <code>.jhyalos</code>) und drücke <b>Aus Datei installieren</b>. Eine Datei auf einem USB-Stick, der am NAS steckt, erscheint von selbst.</li><li>Das NAS arbeitet weiter, während es installiert.</li><li>Drücke <b>Jetzt neu starten</b>, wenn es dir passt. Freigaben und Apps sind etwa eine Minute lang weg.</li></ol>
+<p>Es werden nur von JhyalOS signierte Dateien akzeptiert, egal, woher du sie hast.</p>
+<h2 id="when-an-update-does-not-work"><a class="self" href="#when-an-update-does-not-work">Wenn ein Update nicht funktioniert</a></h2>
+<p>Die neue Version wird neben die, die du hast, gelegt, nie darüber. Nach dem Neustart prüft sich das NAS selbst: Der Speicherhelfer, die Webseite und deine Pools müssen funktionieren. Tun sie das nicht, oder startet es gar nicht, versucht es dreimal und <b>geht dann zur Version von vorher zurück</b>. Das kann eine Viertelstunde dauern. Ein Raspberry Pi versucht es einmal. Du bekommst eine Meldung, die sagt, was nicht stimmte.</p>
 <p>Deine Dateien werden von einem Update nicht angerührt.</p>
-<h2 id="going-back-yourself">Selbst zurückkehren</h2>
-<p>Drücke bei der vorigen Version <b>Zu … zurückkehren</b>. Das NAS startet mit der vorigen Version neu. Öffnet sich die Webseite nicht, nutze <b>Letztes Update widerrufen</b> im <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a>.</p>
-<p>Die Einstellungen bleiben, wie sie sind. Nur wenn die ältere Version sie nicht lesen kann, nutzt sie die von vor dem Update, und sie sagt das.</p>
-<p class="note">Du kannst eine Version zurückgehen, bis du die nächste installierst.</p>
-<h2 id="security-updates">Sicherheitsupdates</h2>
-<p>Sie installieren sich nachts zwischen 3 und 5 Uhr von selbst. Du kannst das ausschalten. Alle anderen Updates warten auf dich.</p>
-<h2 id="if-you-used-the-install-script">Wenn du das Installationsskript benutzt hast</h2>
-<p>Dann läuft JhyalOS auf einem System, um das du dich selbst kümmerst, und es gibt keine zweite Version, zu der du zurückkehren kannst. Zum Aktualisieren führst du das Installationsprogramm der neueren Version aus.</p>
-<h2 id="date-time-and-the-power-schedule">Datum, Uhrzeit und der Ein-/Ausschaltplan</h2>
-<p><b>Einstellungen</b>, <b>Datum und Uhrzeit</b> zeigt die Uhr des NAS. Wähle dort deine Zeitzone, damit Zeitpläne, Snapshots und Protokolle deine Zeit verwenden. Das NAS stellt seine Uhr über das Internet; schalte das nur aus, wenn es das Internet nie erreicht, und stell die Zeit dann von Hand ein.</p>
-<p>Darunter kann der <b>Ein-/Ausschaltplan</b> das NAS zu festen Zeiten ausschalten oder neu starten, etwa werktags um 23:00 aus. Ist es einmal aus, bleibt es aus, bis jemand den Einschaltknopf drückt, außer die Einstellungen des Computers selbst schalten es zu einer bestimmten Zeit ein.</p>
+<h2 id="going-back-yourself"><a class="self" href="#going-back-yourself">Selbst zurückgehen</a></h2>
+<p>Drücke bei der Version davor auf <b>Zu … zurückkehren</b>. Das NAS startet mit der Version von vorher neu. Öffnet sich die Webseite nicht, nutze <b>Letztes Update widerrufen</b> im <a href="recovery.html#the-recovery-menu">Wiederherstellungsmenü</a>.</p>
+<p>Die Einstellungen bleiben, wie sie sind. Nur wenn die ältere Version sie nicht lesen kann, nutzt sie die von vor dem Update, und sie sagt es.</p>
+<div class="note tip"><b>Tipp</b><p>Du kannst eine Version zurückgehen, bis du die nächste installierst.</p></div>
+<h2 id="security-updates"><a class="self" href="#security-updates">Sicherheitsupdates</a></h2>
+<p>Sie werden von selbst zwischen 3 und 5 Uhr nachts installiert. Du kannst das ausschalten. Alle anderen Updates warten auf dich.</p>
+<h2 id="if-you-used-the-install-script"><a class="self" href="#if-you-used-the-install-script">Wenn du das Installationsskript genutzt hast</a></h2>
+<p>Dann läuft JhyalOS auf einem System, das dir gehört, und es gibt keine zweite Version, zu der du zurückgehen könntest. Zum Aktualisieren führe das Installationsprogramm der neueren Version aus.</p>
+<h2 id="restart-and-turn-off"><a class="self" href="#restart-and-turn-off">Neu starten und ausschalten</a></h2>
+<p><b>Neu starten</b> und <b>Ausschalten</b> findest du im Menü unter deinem Anfangsbuchstaben und in der Suche: Drücke <kbd>Ctrl</kbd>+<kbd>K</kbd> und tippe „Neustart“. Freigaben und Apps sind weg, bis das NAS zurück ist. Schalte das NAS immer so aus, nicht durch Ziehen des Steckers.</p>
+<h2 id="date-time-and-the-power-schedule"><a class="self" href="#date-time-and-the-power-schedule">Datum, Uhrzeit und der Ein-/Ausschaltplan</a></h2>
+<p><b>Einstellungen</b>, <b>Datum und Uhrzeit</b> zeigt die Uhr des NAS. Wähle dort deine Zeitzone, damit Zeitpläne, Snapshots und Protokolle deine Zeit nutzen. Das NAS stellt seine Uhr aus dem Internet; schalte das nur aus, wenn es das Internet nie erreicht, und stell dann die Zeit von Hand ein.</p>
+<p>Darunter kann der <b>Ein-/Ausschaltplan</b> das NAS zu festgelegten Zeiten ausschalten oder neu starten, etwa werktags um 23:00 Uhr aus. Ist es einmal aus, bleibt es aus, bis jemand die Einschalttaste drückt, es sei denn, die eigenen Einstellungen des Computers schalten es zu einer Zeit ein.</p>
 <p><b>Uhr</b> wählt für diesen Browser eine 12- oder 24-Stunden-Uhr.</p>
-<h2 id="reset-settings-keep-files">Einstellungen zurücksetzen, Dateien behalten</h2>
-<p>Unter <b>Einstellungen</b>, <b>Updates und Zurücksetzen</b> setzt <b>Einstellungen zurücksetzen</b> das Netzwerk, den Fernzugriff, die Meldungen, den Ein-/Ausschaltplan, WebDAV, die Update-Einstellungen, die UPS und die Sicherheit auf den Stand nach der Ersteinrichtung zurück. Das ist für den Fall, dass etwas geändert wurde und nichts mehr so funktioniert, wie es soll.</p>
+<h2 id="reset-settings-keep-files"><a class="self" href="#reset-settings-keep-files">Einstellungen zurücksetzen, Dateien behalten</a></h2>
+<p>In <b>Einstellungen</b>, <b>Updates und Zurücksetzen</b> setzt <b>Einstellungen zurücksetzen</b> das Netzwerk, den Fernzugriff, Meldungen, den Ein-/Ausschaltplan, WebDAV, die Update-Einstellungen, die UPS und die Sicherheit auf den Stand nach der Ersteinrichtung zurück. Es ist für den Fall gedacht, dass etwas geändert wurde und nichts mehr so funktioniert, wie es soll.</p>
 <p>Was bleibt: Dateien, Ordner, Snapshots, Pools, Personen und ihre Passwörter, Gruppen, Freigaben, Apps, das externe Backup, der Wiederherstellungsschlüssel, der Name des NAS und seine Zeitzone.</p>
-<p>Alle anderen werden abgemeldet. Hat sich das Netzwerk geändert, kann sich auch die Adresse des NAS ändern; die Seite zählt eine Minute herunter, wie bei jeder Netzwerkänderung, und du drückst <b>Funktioniert, behalten</b>, wenn es noch antwortet. Wenn nicht, kommt das alte Netzwerk von selbst zurück. Öffne <code>name.local</code> (den Namen des NAS), um es wiederzufinden.</p>
+<p>Alle anderen werden abgemeldet. Hat sich das Netzwerk geändert, kann sich auch die Adresse des NAS ändern; die Seite zählt wie bei jeder Netzwerkänderung eine Minute herunter, und du drückst <b>Funktioniert, behalten</b>, wenn es noch antwortet. Tut es das nicht, kommt das alte Netzwerk von selbst zurück. Öffne <code>name.local</code> (der Name des NAS), um es wiederzufinden.</p>
 <p>Die alten Einstellungen werden gespeichert. 7 Tage lang holt <b>Alte Einstellungen wiederherstellen</b> sie zurück. Der Fernzugriff wird wieder eingeschaltet, falls er an war.</p>
-<h2 id="erase-everything">Alles löschen</h2>
-<p><b>Alles löschen</b> ist zum Verkaufen oder Weitergeben des NAS oder für einen Neuanfang. Es löscht jede Datei, jeden Snapshot, jede Person, jede Freigabe und jede App und alles, was JhyalOS sich merkt, und beginnt dann mit der Ersteinrichtung. JhyalOS selbst bleibt installiert.</p>
-<p>Laufwerke, die nie in einem Pool waren, USB-Laufwerke und dein externes Backup rührt es nicht an. Um ein externes Backup auf ein neues NAS zurückzuholen, brauchst du den Wiederherstellungsschlüssel, also stell sicher, dass du ihn hast.</p>
+<h2 id="erase-everything"><a class="self" href="#erase-everything">Alles löschen</a></h2>
+<div class="note warn"><b>Vorsicht</b><p>Das lässt sich nicht rückgängig machen.</p></div>
+<p><b>Alles löschen</b> ist zum Verkaufen des NAS, Weggeben oder Neuanfangen. Es löscht jede Datei, jeden Snapshot, jede Person, jede Freigabe und jede App und alles, was JhyalOS sich merkt, und beginnt dann bei der Ersteinrichtung. JhyalOS selbst bleibt installiert.</p>
+<p>Es rührt Laufwerke nicht an, die nie in einem Pool waren, auch nicht USB-Laufwerke oder dein externes Backup. Um ein externes Backup auf einem neuen NAS wiederherzustellen, brauchst du den Wiederherstellungsschlüssel, also stell sicher, dass du ihn hast.</p>
 <p>Du wählst, wie:</p>
-<ul><li><b>Schnell</b> dauert ein paar Minuten. Danach lässt sich mit normalen Mitteln nichts mehr öffnen oder sehen. Das genügt, solange die Laufwerke dein Zuhause nicht verlassen.</li><li><b>Gründlich</b> überschreibt jedes Laufwerk, das in einem Pool war, einmal. Bei großen Festplatten dauert das Stunden. Zum Verkaufen oder Weitergeben des NAS.</li></ul>
-<p>Damit es schwer ist, das aus Versehen zu tun, oder für jemanden, der dein Passwort gestohlen hat:</p>
-<ul><li>nur der Eigentümer kann es, mit erneuter Eingabe seines Passworts (und des Codes, bei Anmeldung in zwei Schritten),</li><li>nur von einem Computer zu Hause, nicht über Fernzugriff oder deine eigene Webadresse,</li><li>du gibst den Namen des NAS ein,</li><li>es wartet eine Minute. Alle, die Meldungen bekommen, erfahren sofort davon, und jeder Administrator kann <b>Stoppen</b> drücken.</li></ul>
-<p>Das Wiederherstellungsmenü auf dem eigenen Bildschirm des NAS kann ebenfalls zurücksetzen und löschen.</p>
-<p class="next"><a href="recovery.html">Weiter: Wenn etwas kaputtgeht</a></p>
+<ul><li><b>Schnell</b> dauert ein paar Minuten. Danach kann mit normalen Mitteln nichts mehr geöffnet oder gesehen werden. Ausreichend, solange die Laufwerke dein Zuhause nicht verlassen.</li><li><b>Gründlich</b> überschreibt jedes Laufwerk, das in einem Pool war, einmal. Bei großen Festplatten dauert es Stunden. Zum Verkaufen oder Weitergeben des NAS.</li></ul>
+<p>Damit es schwer ist, es aus Versehen zu tun oder durch jemanden, der dein Passwort gestohlen hat:</p>
+<ul><li>nur der Eigentümer kann es, mit erneuter Eingabe seines Passworts (und des Codes, bei Anmeldung in zwei Schritten),</li><li>nur von einem Computer zu Hause, nicht über den Fernzugriff oder deine eigene Webadresse,</li><li>du gibst den Namen des NAS ein,</li><li>es wartet eine Minute. Alle, die Meldungen bekommen, erfahren es sofort, und jeder Administrator kann <b>Stoppen</b> drücken.</li></ul>
+<p>Auch das Wiederherstellungsmenü auf dem eigenen Bildschirm des NAS kann zurücksetzen und löschen.</p>
+<footer>
+<div class="turn"><a class="prev" href="network.html"><small>Davor</small>Netzwerk und Adresse</a><a class="next" href="recovery.html"><small>Weiter</small>Wenn etwas kaputtgeht</a></div>
+<p class="tell">Etwas auf dieser Seite ist unklar oder falsch? <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">Sagen Sie es uns</a></p>
+</footer>
 </main>
+<aside class="toc" aria-label="Auf dieser Seite"><b>Auf dieser Seite</b>
+<a href="#installing-a-new-version">Eine neue Version installieren</a>
+<a href="#when-an-update-does-not-work">Wenn ein Update nicht funktioniert</a>
+<a href="#going-back-yourself">Selbst zurückgehen</a>
+<a href="#security-updates">Sicherheitsupdates</a>
+<a href="#if-you-used-the-install-script">Wenn du das Installationsskript genutzt hast</a>
+<a href="#restart-and-turn-off">Neu starten und ausschalten</a>
+<a href="#date-time-and-the-power-schedule">Datum, Uhrzeit und der Ein-/Ausschaltplan</a>
+<a href="#reset-settings-keep-files">Einstellungen zurücksetzen, Dateien behalten</a>
+<a href="#erase-everything">Alles löschen</a></aside>
 </body>
 </html>
