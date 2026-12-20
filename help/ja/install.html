@@ -100,7 +100,7 @@ sudo ./install.sh</code></pre>
 <h2 id="measure-it"><a class="self" href="#measure-it">速さを測る</a></h2>
 <p>ダウンロードには、JhyalOS が目指す速さに NAS が届いているかを調べるスクリプトがもう 1 つ入っています。メモリの使用量、電源を入れてから Web ページが応答するまでの時間、デスクトップが開く速さ、ネットワーク越しのファイルコピーの速さを測ります。前半は、NAS の電源を入れて 5 分間そのままにしたあと NAS 上で実行し、後半は同じネットワークにある別のコンピューターで実行します。</p>
 <pre><code>sudo ./speed.sh here
-./speed.sh from jhyal.local Family sita</code></pre>
+./speed.sh from jhyal.local Family nora</code></pre>
 <p>ディスクイメージの場合、1 つ目は <code>sudo /usr/lib/jhyal/speed.sh here</code> です。コピーの測定には、もう一方のコンピューターに <code>smbclient</code> が必要です。表示された結果を<a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">ハードウェアレポート</a>で共有していただければ、お使いのボードを一覧の上位に移せます。</p>
 <h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">アップデートと削除</a></h2>
 <p>ディスクイメージから入れたシステムは、<a href="updates.html">設定</a>でアップデートします。インストールスクリプトの場合は、新しいバージョンのインストーラーを実行します。JhyalOS を取り除くには <code>sudo ./install.sh --uninstall</code> を実行します。プール、ファイル、設定はそのまま残ります。</p>

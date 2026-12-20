@@ -100,7 +100,7 @@ sudo ./install.sh</code></pre>
 <h2 id="measure-it"><a class="self" href="#measure-it">इसे नापें</a></h2>
 <p>डाउनलोड में एक दूसरी स्क्रिप्ट है जो किसी NAS को उन रफ़्तारों से मिलाकर जांचती है जिनका JhyalOS लक्ष्य रखता है: कितनी मेमोरी लगती है, चालू करने के कितनी देर बाद वेब पेज जवाब देता है, डेस्कटॉप कितनी तेज़ी से खुलता है, और नेटवर्क पर फ़ाइलें कितनी तेज़ कॉपी होती हैं। पहला हिस्सा NAS पर चलाएं, उसे चालू करने के ठीक बाद और पांच मिनट अकेला छोड़ने पर, और दूसरा उसी नेटवर्क के किसी दूसरे कंप्यूटर पर:</p>
 <pre><code>sudo ./speed.sh here
-./speed.sh from jhyal.local Family sita</code></pre>
+./speed.sh from jhyal.local Family nora</code></pre>
 <p>डिस्क इमेज पर पहली कमांड <code>sudo /usr/lib/jhyal/speed.sh here</code> है। कॉपी करने के लिए दूसरे कंप्यूटर पर <code>smbclient</code> चाहिए। अगर आप जो यह छापती है उसे <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">हार्डवेयर रिपोर्ट</a> में शेयर करते हैं, तो आपका बोर्ड सूची में ऊपर आ सकता है।</p>
 <h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">अपडेट करना और हटाना</a></h2>
 <p>डिस्क इमेज वाला सिस्टम <a href="updates.html">सेटिंग्स</a> में अपडेट होता है। इंस्टॉल स्क्रिप्ट के साथ, नए वर्शन का इंस्टॉलर चलाएं। JhyalOS को फिर से हटाने के लिए <code>sudo ./install.sh --uninstall</code> चलाएं। आपके पूल, फ़ाइलें और सेटिंग्स जहां हैं वहीं रहती हैं।</p>

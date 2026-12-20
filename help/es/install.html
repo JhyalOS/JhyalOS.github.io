@@ -100,7 +100,7 @@ sudo ./install.sh</code></pre>
 <h2 id="measure-it"><a class="self" href="#measure-it">Mídelo</a></h2>
 <p>La descarga incluye un segundo script que compara un NAS con las velocidades que busca JhyalOS: cuánta memoria usa, cuánto tarda la página web en responder tras encenderlo, lo rápido que se abre el escritorio y lo rápido que se copian archivos por la red. Ejecuta la primera parte en el NAS, justo después de encenderlo y dejarlo tranquilo cinco minutos, y la segunda en otro ordenador de la misma red:</p>
 <pre><code>sudo ./speed.sh here
-./speed.sh from jhyal.local Family sita</code></pre>
+./speed.sh from jhyal.local Family nora</code></pre>
 <p>Con la imagen de disco, la primera es <code>sudo /usr/lib/jhyal/speed.sh here</code>. Para copiar hace falta <code>smbclient</code> en el otro ordenador. Si compartes lo que muestra en un <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">informe de hardware</a>, tu placa puede subir en la lista.</p>
 <h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">Actualizar y desinstalar</a></h2>
 <p>Un sistema instalado con la imagen de disco se actualiza en <a href="updates.html">Ajustes</a>. Con el script de instalación, ejecuta el instalador de una versión más reciente. Para quitar JhyalOS, ejecuta <code>sudo ./install.sh --uninstall</code>. Tus grupos de almacenamiento, archivos y ajustes se quedan donde están.</p>

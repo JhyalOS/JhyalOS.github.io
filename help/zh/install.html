@@ -100,7 +100,7 @@ sudo ./install.sh</code></pre>
 <h2 id="measure-it"><a class="self" href="#measure-it">测一测速度</a></h2>
 <p>下载文件中还有第二个脚本，用来对照 JhyalOS 的目标速度检查一台 NAS：它占用多少内存、开机后多久网页能响应、桌面打开有多快，以及通过网络复制文件有多快。第一部分在 NAS 上运行，在开机后放着不动五分钟再运行；第二部分在同一网络中的另一台电脑上运行：</p>
 <pre><code>sudo ./speed.sh here
-./speed.sh from jhyal.local Family sita</code></pre>
+./speed.sh from jhyal.local Family nora</code></pre>
 <p>在磁盘映像上，第一条命令是 <code>sudo /usr/lib/jhyal/speed.sh here</code>。复制测试需要另一台电脑上装有 <code>smbclient</code>。如果你把它输出的结果写进<a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">硬件报告</a>分享出来，你的主板就有可能在列表中排得更靠前。</p>
 <h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">更新和卸载</a></h2>
 <p>用磁盘映像安装的系统在<a href="updates.html">设置</a>中更新。如果用的是安装脚本，请运行新版本的安装程序。要卸载 JhyalOS，请运行 <code>sudo ./install.sh --uninstall</code>。你的存储池、文件和设置都会保持原样。</p>

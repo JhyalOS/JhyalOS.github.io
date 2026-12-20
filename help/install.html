@@ -100,7 +100,7 @@ sudo ./install.sh</code></pre>
 <h2 id="measure-it"><a class="self" href="#measure-it">Measure it</a></h2>
 <p>The download has a second script that checks a NAS against the speeds JhyalOS aims for: how much memory it uses, how soon after power-on the web page answers, how fast the desktop opens, and how fast files copy over the network. Run the first part on the NAS, right after turning it on and leaving it alone for five minutes, and the second on another computer on the same network:</p>
 <pre><code>sudo ./speed.sh here
-./speed.sh from jhyal.local Family sita</code></pre>
+./speed.sh from jhyal.local Family nora</code></pre>
 <p>On the disk image the first one is <code>sudo /usr/lib/jhyal/speed.sh here</code>. Copying needs <code>smbclient</code> on the other computer. If you share what it prints in a <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">hardware report</a>, your board can move up the list.</p>
 <h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">Updating and removing</a></h2>
 <p>A system from the disk image is updated in <a href="updates.html">Settings</a>. With the install script, run the installer of a newer version. To take JhyalOS off again, run <code>sudo ./install.sh --uninstall</code>. Your pools, files and settings stay where they are.</p>

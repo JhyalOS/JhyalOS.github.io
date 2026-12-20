@@ -100,7 +100,7 @@ sudo ./install.sh</code></pre>
 <h2 id="measure-it"><a class="self" href="#measure-it">Измерьте скорость</a></h2>
 <p>В загруженном архиве есть второй скрипт, который сверяет NAS со скоростями, к которым стремится JhyalOS: сколько он использует памяти, через какое время после включения отвечает веб-страница, как быстро открывается рабочий стол и как быстро копируются файлы по сети. Первую часть запустите на NAS сразу после включения, оставив его в покое на пять минут, а вторую — на другом компьютере в той же сети:</p>
 <pre><code>sudo ./speed.sh here
-./speed.sh from jhyal.local Family sita</code></pre>
+./speed.sh from jhyal.local Family nora</code></pre>
 <p>На образе диска первая команда выглядит так: <code>sudo /usr/lib/jhyal/speed.sh here</code>. Для копирования на другом компьютере нужен <code>smbclient</code>. Если вы поделитесь тем, что он выведет, в <a href="https://github.com/JhyalOS/JhyalOS/issues/new/choose" rel="noreferrer">отчёте об оборудовании</a>, ваша плата сможет подняться в списке.</p>
 <h2 id="updating-and-removing"><a class="self" href="#updating-and-removing">Обновление и удаление</a></h2>
 <p>Система с образа диска обновляется в <a href="updates.html">Настройках</a>. С установочным скриптом запустите установщик более новой версии. Чтобы снова удалить JhyalOS, выполните <code>sudo ./install.sh --uninstall</code>. Ваши пулы, файлы и настройки останутся на месте.</p>
